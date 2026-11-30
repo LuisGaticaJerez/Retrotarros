@@ -413,6 +413,15 @@ def test_nueva_sin_vinetas_ni_plataformas_avisa():
     assert not _hay(avisos, "campo plataformas"), avisos
 
 
+def test_nueva_sin_trama_avisa_salvo_sin_trama():
+    _, avisos = L.revisar(_data(grafica="nueva"), "resena-juego")
+    assert _hay(avisos, "LA TRAMA"), avisos
+    _, avisos = L.revisar(_data(grafica="nueva", sin_trama=True), "resena-juego")
+    assert not _hay(avisos, "LA TRAMA"), avisos
+    _, avisos = L.revisar(_data(), "resena-juego")
+    assert not _hay(avisos, "LA TRAMA"), avisos
+
+
 def test_vinetas_forma_invalida():
     for malas in ([None, 5, ["x"]],
                   [["A", 1], ["B", "b"], ["C", "c"]],
