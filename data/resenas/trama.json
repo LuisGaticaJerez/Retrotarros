@@ -1189,5 +1189,92 @@
         ]
       }
     }
+  },
+  "resena-snow-bros": {
+    "trama": {
+      "premisa": "Dos munecos de nieve gemelos suben 50 pisos para rescatar a las princesas gemelas que alguien tiene cautivas.",
+      "actos": [
+        [
+          "EL MUNDO",
+          "Un reino nevado hecho de 50 pisos de una sola pantalla, llenos de monstruos chiquitos y con un jefe cada diez pisos."
+        ],
+        [
+          "EL CONFLICTO",
+          "Las princesas gemelas Puripuri y Puchipuchi estan cautivas y solo Nick y Tom pueden ir por ellas."
+        ],
+        [
+          "LA META",
+          "Cubrir de nieve a los enemigos, patear las bolas gigantes y llegar al piso 50 para rescatarlas."
+        ]
+      ],
+      "personajes": [
+        [
+          "NICK",
+          "muneco de nieve, overol azul"
+        ],
+        [
+          "TOM",
+          "muneco de nieve, overol rojo"
+        ],
+        [
+          "PURIPURI Y PUCHIPUCHI",
+          "las princesas gemelas"
+        ]
+      ],
+      "cinematica": true
+    },
+    "notas": {
+      "trama": {
+        "titulo": "LA TRAMA",
+        "lineas": [
+          "EN CAMARA: la historia del arcade es una excusa sencilla (rescatar a las princesas) y el juego se cuenta con las bolas rodando; la trama mas elaborada esta en las versiones de consola, que la cambian. Mostrar en la TarroVision la pantalla de titulo del arcade o el primer piso.",
+          "Las princesas gemelas se llaman Puripuri y Puchipuchi segun Wikipedia, que cita los manuales. En el arcade no se nombra a un villano; no inventar uno en camara.",
+          "Cada version cuenta algo distinto (Wikipedia): en NES hay una intro nueva donde un demonio, el rey King Scorch, convierte en munecos de nieve a Nick y Tom (que serian principes) y secuestra a dos princesas que alli se llaman Teri y Tina. En Game Boy uno de los gemelos es secuestrado y el otro sale a rescatarlo. En Mega Drive (solo Japon, 1993) hay una apertura nueva con un nuevo enemigo y 20 pisos extra donde juegas con las princesas.",
+          "POR CONFIRMAR: el nombre del villano segun la fuente (King Scorch en la version de NES; otras bases hablan de King Atchichi o King Artich en otras versiones, sin verificar). Giant Bomb y Sega Retro bloquean la lectura automatica: no se leyeron. Por eso en pantalla no se nombra villano.",
+          "Dato para improvisar: hay un jefe cada diez pisos y en el arcade algunos pelean de a pares, mientras que en el Game Boy van individuales (Wikipedia).",
+          "TRANSICION: de la historia sencilla del arcade a la comparativa con la version de NES, que si la cambia."
+        ]
+      }
+    }
+  },
+  "resena-tumble-pop": {
+    "trama": {
+      "premisa": "Dos cazafantasmas viajan por el mundo aspirando monstruos para salvarlo, de Moscu a la Luna.",
+      "actos": [
+        [
+          "EL MUNDO",
+          "Escenarios inspirados en lugares reales: Moscu, Egipto, Paris, Nueva York, Rio de Janeiro, la Antartida, Australia, Japon, el espacio y la Luna."
+        ],
+        [
+          "EL CONFLICTO",
+          "Monstruos, fantasmas, alienigenas y personajes raros ocupan cada mundo, con un jefe que bloquea el paso."
+        ],
+        [
+          "LA META",
+          "Aspirarlos con la mochila, lanzarlos como bolas rodantes y salvar el mundo."
+        ]
+      ],
+      "personajes": [
+        [
+          "LOS DOS CAZAFANTASMAS",
+          "los jugadores 1 y 2"
+        ]
+      ],
+      "cinematica": true
+    },
+    "notas": {
+      "trama": {
+        "titulo": "LA TRAMA",
+        "lineas": [
+          "EN CAMARA: esta es una trama chiquita a proposito. Los dos cazafantasmas viajan por el mundo para salvarlo y la gracia esta en el viaje: cada mundo tiene su lugar, sus enemigos raros y sus guiños. Mostrar en la TarroVision el gameplay de un par de mundos para que se vea el recorrido.",
+          "Segun Wikipedia, los jugadores son dos cazafantasmas que viajan para salvar el mundo, y enfrentan monstruos, fantasmas, alienigenas y otros personajes raros. Hay un jefe al final de cada mundo. La misma fuente no da nombres de los protagonistas, ni villano ni final.",
+          "NO inventar: ninguna fuente consultada da los nombres de los cazafantasmas ni el relato de apertura ni el final. Giant Bomb y TV Tropes bloquearon la lectura automatica (403) y no se leyeron; el manual del port de Game Boy de Norteamerica podria traer nombres, pero no se pudo revisar.",
+          "POR CONFIRMAR: cuantos mundos y fases son (Wikipedia habla de diez mundos de diez fases; Arcade-History, cinco fases por pais; Vida Extra, una decena de mundos). Por eso en pantalla no se dice una cifra.",
+          "La version de Game Boy cambia la estructura (mapa del mundo con ciudades, claves de acceso, tienda), pero Wikipedia no describe un cambio de historia.",
+          "Dato para improvisar: Diet Go Go (1992, Data East) reutiliza ideas del juego, pero no es una continuacion de la historia.",
+          "TRANSICION: con el viaje claro, vamos a la comparativa entre el arcade y su version de Game Boy."
+        ]
+      }
+    }
   }
 }
