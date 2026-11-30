@@ -215,6 +215,8 @@ def _avisos(data: dict) -> list[str]:
             avisos.append("grafica nueva sin jugabilidad_vinetas (la slide usa el bloque de texto de hoy)")
         if "·" in str(data.get("consola") or "") and not data.get("plataformas"):
             avisos.append("grafica nueva con varias plataformas y falta el campo plataformas (chips sin año)")
+        if not data.get("trama") and not data.get("sin_trama"):
+            avisos.append("grafica nueva sin slide LA TRAMA (es estandar desde 2026-11-30): agrega `trama` al DATA o una entrada en data/resenas/trama.json; si el juego no tiene trama, avisale a Luis y marca sin_trama=True solo con su ok")
 
     lineas_ficha = " ".join(_lineas(data, "ficha")).lower()
     if "·" in str(data.get("consola") or "") and "primer" not in lineas_ficha:
