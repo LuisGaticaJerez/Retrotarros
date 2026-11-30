@@ -64,6 +64,10 @@
 > última vez se publicó Dreamcast Top Mundial (dom 22 nov, 20:30). Queda programada solo la reseña
 > de Diablo (mar 24 nov, 20:30), ya grabada, no tocar.
 
+> **Verificación con la API de YouTube: 2026-11-30** (101 publicados + 0 programados). Desde la
+> última vez se publicaron la reseña de Diablo (mar 24 nov), la reseña de Metal Slug (jue 26 nov, armada
+> el 22 nov) y el Joyas ocultas de PS1 (lun 30 nov). Nada programado. Se retiraron los tres del estudio.
+
 > **Consolidación completa contra el disco: 2026-11-22** (estudio/ y docs/ revisados archivo por archivo,
 > más `data/youtube/estado-canal.json` del 2026-11-20). Correcciones: Rankings 42 armados / 21 de backlog
 > (faltaban PS2 y Xbox Top Mundial y los 3 Joyas ocultas de GameCube, Mega Drive y PS1); Specials 7
@@ -91,14 +95,14 @@
 
 | Categoría | Armados | Publicados | Programados | Backlog sin fecha |
 |---|---:|---:|---:|---:|
-| Reseñas | 63 | 36 | 1 | 26 |
-| Rankings (Top Mundial + Top Precios, Top Peores y Joyas ocultas por consola; los publicados que ya se retiraron siguen contados) | 42 | 21 | 0 | 21 |
+| Reseñas | 63 | 38 | 0 | 25 |
+| Rankings (Top Mundial + Top Precios, Top Peores y Joyas ocultas por consola; los publicados que ya se retiraron siguen contados) | 42 | 22 | 0 | 20 |
 | Sagas de videojuegos | 12 | 1 | 0 | 11 |
 | Specials | 7 | 2 | 0 | 5 |
 | Curaduría N64-only | 5 | 0 | 0 | 5 |
 | RetroNotas | 3 | 0 | 0 | 3 |
 | Colecciones | 4 | 4 | 0 | 0 |
-| **TOTAL** | **136** | **64** | **1** | **71** |
+| **TOTAL** | **136** | **67** | **0** | **69** |
 
 Aparte, fuera de esta tabla: **Abriendo el tarro** (2 publicados: Arturo y Rodrigo; formato dependiente de
 invitado, no tiene "backlog" fijo) y **2 episodios G-OLD** archivados (versiones viejas
@@ -107,17 +111,19 @@ superadas, playlist muerta, no cuentan como activo). **Colecciones** (4 de 4 pub
 
 ---
 
-### 1.1 Programados (leídos de YouTube con la API, 2026-11-23)
+### 1.1 Programados (leídos de YouTube con la API, 2026-11-30)
 
 **Calendario de publicación: martes, jueves y domingo a las 20:30 (hora de Chile).** Se actualiza solo los lunes, miércoles y viernes (el día siguiente) con `scripts/youtube_estado.py` (datos en `data/youtube/estado-canal.json`). **Un video programado ya está grabado: no tocar su HTML ni sus textos.**
 
 | Publicación (hora de Chile) | Título | Contenido del repo |
 |---|---|---|
-| Mar 24 nov 2026, 20:30 | Diablo (1996): ¿sigue dando miedo bajar un nivel más? \| RetroReseñas (31 min, privado, programado) | `studio/resenas/resena-diablo.html`, `docs/descripciones/descripcion-resena-diablo.md` |
+| (ninguno) | Nada programado a 2026-11-30 | |
 
-**Grabado y todavía sin fecha de publicación:** nada conocido a 2026-11-23 aparte de los programados (confirmar con Luis si hay algo grabado que no esté en YouTube). La reseña de Mighty Morphin Power Rangers se publicó el 2026-10-20. Todo lo demás del backlog (resto de reseñas y rankings) sigue sin grabar y se puede actualizar.
+**Grabado y todavía sin fecha de publicación:** nada conocido a 2026-11-30 aparte de los programados (confirmar con Luis si hay algo grabado que no esté en YouTube). La reseña de Mighty Morphin Power Rangers se publicó el 2026-10-20. Todo lo demás del backlog (resto de reseñas y rankings) sigue sin grabar y se puede actualizar.
 
 Tras la publicación, esos HTML y kits se retiran del estudio como el resto de lo ya publicado (regla de 2026-10-09). Qué se retira, qué se exceptúa (rankings y reforges), pendientes y registro: `docs/canal/retiro-publicados.md`.
+
+**Retiro del estudio 2026-11-30:** se retiraron las reseñas Diablo y Metal Slug y el ranking PS1 Joyas ocultas (HTML, capturas, imágenes, kit, discusión y pauta, y las carpetas y `.docx` del Drive). Las tramas de `data/resenas/trama.json` se conservan.
 
 **Retiro del estudio 2026-11-23:** se retiró el ranking Dreamcast Top Mundial (HTML, capturas, imágenes, kit, pauta y carpeta y `.docx` del Drive).
 
@@ -133,7 +139,7 @@ Tras la publicación, esos HTML y kits se retiran del estudio como el resto de l
 
 ### 1.2 Publicados (26 + Abriendo el Tarro + 2 G-OLD, más las Reseñas nuevas de abajo)
 
-**Reseñas (36) — API de YouTube 2026-11-20, del más reciente al más antiguo:** Final Fight (19 nov), The Witcher (pedida, 17 nov), Contra (12 nov), Need for Speed Underground 2 (10 nov), The Legend of Zelda: Ocarina of Time (pedida, 5 nov), Yoshi's Island (3 nov), God of War (PS2, 29 oct), International Superstar Soccer (27 oct),
+**Reseñas (38) — API de YouTube 2026-11-30, del más reciente al más antiguo:** Metal Slug (26 nov), Diablo (24 nov), Final Fight (19 nov), The Witcher (pedida, 17 nov), Contra (12 nov), Need for Speed Underground 2 (10 nov), The Legend of Zelda: Ocarina of Time (pedida, 5 nov), Yoshi's Island (3 nov), God of War (PS2, 29 oct), International Superstar Soccer (27 oct),
 Montezuma's Revenge (pedida), Mighty Morphin Power Rangers (pedida), Melee (pedida), Metal Warriors (pedida), Worms Armageddon (pedida), Samurai Shodown (pedida), Doom (pedida), King of Fighters '94,
 Battletoads, Super Mario World, Street Fighter II, Golden Axe, Metal Gear Solid (pedida),
 Chrono Trigger, The Legend of Zelda (pedida), Cadillacs and Dinosaurs (pedida), Jewel Master
@@ -143,7 +149,7 @@ Pitfall: The Mayan Adventure (pedida), Mortal Kombat, Super Mario Bros. 3. Sus H
 del Drive y kits de YouTube (`docs/descripciones/`) se retiraron el 2026-10-09 (siguen en el historial de git).
 Metal Warriors y Melee se retiraron el 2026-10-19, igual que los 2 Specials publicados (Día del Padre y Mes del Mar: HTML, capturas, imágenes, kit y carpeta del Drive; se conservan sus pautas, discusiones y shorts).
 
-**Rankings (21):** Dreamcast Top Mundial (dom 22 nov), SNES Joyas ocultas (dom 15 nov), PS1 Top Peores (dom 8 nov), Master System Top Mundial + Top Precios, Mega Drive Top Mundial, NES
+**Rankings (22):** PS1 Joyas ocultas (lun 30 nov), Dreamcast Top Mundial (dom 22 nov), SNES Joyas ocultas (dom 15 nov), PS1 Top Peores (dom 8 nov), Master System Top Mundial + Top Precios, Mega Drive Top Mundial, NES
 Top Mundial + Top Precios, SNES Top Mundial + Top Precios, N64 Top Mundial + Top Precios,
 PS Vita Top Mundial, Atari 2600 Top Mundial + Top Precios, Game Boy Top Mundial + Top
 Precios, GameCube Top Mundial, PS1 Top Mundial (dom 18 oct), N64 Top Peores (dom 11 oct), SNES Top Peores (dom 25 oct).
@@ -162,15 +168,15 @@ Precios, GameCube Top Mundial, PS1 Top Mundial (dom 18 oct), N64 Top Peores (dom
 
 ---
 
-### 1.3 Backlog armado — listo para programar, sin fecha (71)
+### 1.3 Backlog armado — listo para programar, sin fecha (69)
 
-**Reseñas (26) — consolidado 2026-11-22 contra `studio/resenas/` (27 HTML: 26 de backlog + Diablo programada):** Age of Empires II (PC), Aladdin, Altered Beast, Commandos: Behind Enemy Lines (PC), Counter-Strike (PC), Crash Bandicoot, Earthbound, Earthworm Jim, Fatal Fury, Gears of War (Xbox 360), Halo: Combat Evolved (Xbox), JoJo's Bizarre Adventure (pedida), Kingdom Hearts (PS2), Kirby Super Star, A Link to the Past, Sonic the Hedgehog, Sonic the Hedgehog 2, Star Fox y The Sims (PC). Más **7 reseñas de juegos de origen arcade armadas el 2026-11-22**, con el póster oficial del arcade como imagen principal y gráfica nueva (PR 30 a 36, ya en master y en Drive, sin grabar): Tumble Pop (arcade 1991, port Game Boy), Snow Bros., Michael Jackson's Moonwalker (arcade y Mega Drive, 1990), Bubble Bobble (arcade 1986), Double Dragon (arcade 1987), Captain Commando y Metal Slug (1996). Tumble Pop, Moonwalker y Captain Commando tienen aún el "Sigue con" por elegir al publicar; a las siete les falta `proxima` tras grabar. Programada: Diablo (mar 24 nov). Ya publicadas y retiradas del estudio: Contra, Final Fight, The Witcher, Yoshi's Island, Ocarina of Time, Need for Speed: Underground 2, Mighty Morphin Power Rangers, Metal Warriors, Melee, Montezuma's Revenge, International Superstar Soccer y God of War (PS2).
+**Reseñas (25) — consolidado 2026-11-30 contra `studio/resenas/` (25 HTML; todas con slide LA TRAMA salvo The Sims, que se omite por decisión de Luis):** Age of Empires II (PC), Aladdin, Altered Beast, Commandos: Behind Enemy Lines (PC), Counter-Strike (PC), Crash Bandicoot, Earthbound, Earthworm Jim, Fatal Fury, Gears of War (Xbox 360), Halo: Combat Evolved (Xbox), JoJo's Bizarre Adventure (pedida), Kingdom Hearts (PS2), Kirby Super Star, A Link to the Past, Sonic the Hedgehog, Sonic the Hedgehog 2, Star Fox y The Sims (PC). Más **7 reseñas de juegos de origen arcade armadas el 2026-11-22**, con el póster oficial del arcade como imagen principal y gráfica nueva (PR 30 a 36, ya en master y en Drive, sin grabar): Tumble Pop (arcade 1991, port Game Boy), Snow Bros., Michael Jackson's Moonwalker (arcade y Mega Drive, 1990), Bubble Bobble (arcade 1986), Double Dragon (arcade 1987) y Captain Commando (la séptima de la tanda, Metal Slug, se publicó el 26 nov). Tumble Pop, Moonwalker y Captain Commando tienen aún el "Sigue con" por elegir al publicar; a las siete les falta `proxima` tras grabar. Ya publicadas y retiradas del estudio: Diablo, Metal Slug, Contra, Final Fight, The Witcher, Yoshi's Island, Ocarina of Time, Need for Speed: Underground 2, Mighty Morphin Power Rangers, Metal Warriors, Melee, Montezuma's Revenge, International Superstar Soccer y God of War (PS2).
 
-**Rankings (21) — consolidado 2026-11-22 contra `studio/rankings/` (Dreamcast Top Mundial está programado para el dom 22 nov y no cuenta acá):**
+**Rankings (20) — consolidado 2026-11-30 contra `studio/rankings/` (Dreamcast Top Mundial y PS1 Joyas ocultas ya se publicaron y se retiraron):**
 - **Top Mundial (4):** Atari 8-bit, PS2, Saturn y Xbox.
 - **Top Precios (7):** Atari 8-bit, Dreamcast, GameCube, Mega Drive, PS1, PS Vita y Saturn (Top Precios con la auditoría canon de grial y rarezas aplicada).
 - **Top Peores (7):** Atari 2600 (el piloto del formato, restaurado el 2026-11-22), Dreamcast, Game Boy (restaurado el 2026-11-22), GameCube, Mega Drive, NES y Saturn (Saturn relaja la regla NTSC USA con 2 juegos solo Japón, avisado en pantalla). Todos con gráfica nueva y notas largas; ver sus pautas en `docs/pautas/`.
-- **Joyas ocultas (3):** GameCube, Mega Drive y PS1 (el de SNES ya se publicó el 15 nov; el de N64 está en Curaduría N64).
+- **Joyas ocultas (2):** GameCube y Mega Drive (SNES y PS1 ya se publicaron; el de N64 está en Curaduría N64).
 - **Publicados que se conservan para su reforge (7):** N64, SNES y NES Top Mundial y Top Precios, y PS Vita Top Mundial (no son backlog; ver `docs/canal/retiro-publicados.md`).
 
 **Sagas (11):** Donkey Kong, Kirby, Mario, Mega Man, Metal Gear, Metroid, Mortal Kombat,
@@ -238,10 +244,10 @@ se publica tal cual.
 
 - **Sagas:** 12 armadas, 1 publicada (11 de backlog) — **sigue siendo la brecha más
   grande del canal**, sin cambios desde julio.
-- **Reseñas:** 63 armadas, 36 publicadas, 1 programada (Diablo) y 26 de backlog sin
+- **Reseñas:** 63 armadas, 38 publicadas, 0 programadas y 25 de backlog sin
   fecha — el formato que más rápido está publicando, y aun así sigue siendo el mayor
   backlog en volumen absoluto tras sumar las 7 de arcade.
-- **Rankings:** 42 armados, 20 publicados, 1 programado (Dreamcast Top Mundial) y 21 de backlog.
+- **Rankings:** 42 armados, 22 publicados, 0 programados y 20 de backlog.
 - **Specials:** 7 armados, 2 publicados, 5 de backlog (con los dos de juegos de película).
 - **Curaduría N64:** 5 armados, 0 publicados — sigue sin casa en el menú de playlists.
 - **RetroNotas:** 3 armadas, 0 publicadas — formato nuevo, sin playlist propia todavía.
