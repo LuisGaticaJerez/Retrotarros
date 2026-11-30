@@ -939,5 +939,104 @@
         ]
       }
     }
+  },
+  "resena-aladdin": {
+    "trama": {
+      "premisa": "Un joven ladron de Agrabah encuentra una lampara magica y debe impedir que el visir Jafar se quede con el trono y con el poder del Genio.",
+      "actos": [
+        [
+          "EL MUNDO",
+          "Agrabah: mercados, azoteas y el palacio del Sultan, con la Cueva de las Maravillas escondida en el desierto."
+        ],
+        [
+          "EL CONFLICTO",
+          "Jafar necesita la lampara para tomar el poder, y Aladdin la consigue sin querer, junto con un Genio."
+        ],
+        [
+          "LA META",
+          "Cruzar Agrabah y la Cueva de las Maravillas, escapar de la lava y enfrentar a Jafar."
+        ]
+      ],
+      "personajes": [
+        [
+          "ALADDIN",
+          "el ladron de buen corazon"
+        ],
+        [
+          "GENIO",
+          "el espiritu de la lampara"
+        ],
+        [
+          "JASMINE",
+          "la princesa"
+        ],
+        [
+          "JAFAR",
+          "el visir villano"
+        ]
+      ],
+      "cinematica": true
+    },
+    "notas": {
+      "trama": {
+        "titulo": "LA TRAMA",
+        "lineas": [
+          "EN CAMARA: los dos juegos adaptan la misma pelicula de 1992, pero cada estudio eligio sus escenas. Aqui la trama es la de la pelicula: contarla como 'ya la conoces, mira como la juega cada version'.",
+          "GENESIS (Virgin): el Genio aparece como la lampara que mide tu salud (el humo es la barra de vida) y como bonus de fichas. Abu es jugable en los niveles de bonus.",
+          "SNES (Capcom): diseñada por Shinji Mikami (el futuro creador de Resident Evil). Tiene un vuelo en alfombra con Jasmine como bonus, con 'A Whole New World', entre los niveles 5 y 6.",
+          "En ambas versiones la huida de la Cueva de las Maravillas es una carrera en alfombra con lava; es la escena mas reconocible de la pelicula y del juego.",
+          "POR CONFIRMAR: nombres exactos de los jefes de cada version (la lista de niveles no sale completa en las fuentes revisadas) y el orden de los niveles de la version SNES.",
+          "TRANSICION: de 'que pasa en la historia' a 'por que se juega tan distinto cada una'."
+        ]
+      }
+    }
+  },
+  "resena-sonic-the-hedgehog-2": {
+    "trama": {
+      "premisa": "Robotnik construye una estacion espacial, la Death Egg, y necesita las Esmeraldas del Caos; Sonic y su nuevo amigo Tails deben detenerlo en West Side Island.",
+      "actos": [
+        [
+          "EL MUNDO",
+          "West Side Island: colinas verdes, fabricas quimicas, casinos y ciudades metalicas repartidas en 11 zonas."
+        ],
+        [
+          "EL CONFLICTO",
+          "Robotnik atrapa a los animales dentro de robots y busca las siete Esmeraldas para dar energia a la Death Egg."
+        ],
+        [
+          "LA META",
+          "Cruzar las zonas junto a Tails, reunir las Esmeraldas y llegar hasta la Death Egg."
+        ]
+      ],
+      "personajes": [
+        [
+          "SONIC",
+          "el erizo veloz"
+        ],
+        [
+          "TAILS",
+          "el zorro de dos colas"
+        ],
+        [
+          "DR. ROBOTNIK",
+          "el villano"
+        ]
+      ],
+      "cinematica": true
+    },
+    "notas": {
+      "trama": {
+        "titulo": "LA TRAMA",
+        "lineas": [
+          "EN CAMARA: Tails debuta en este juego. Por defecto lo maneja la consola y un segundo jugador puede tomarlo en cualquier momento: es el origen del modo cooperativo de la saga.",
+          "Las siete Esmeraldas se ganan en las etapas especiales (el tubo 3D) y con las siete, mas 50 anillos, Sonic se transforma en Super Sonic. Es la recompensa de mirar la historia hasta el final.",
+          "Robotnik se llama Eggman en Japon; por eso la estacion se llama Death Egg. Buen chiste de nombre.",
+          "El recorrido de la historia sube de la tierra al cielo: Emerald Hill, Chemical Plant, Aquatic Ruin, Casino Night, Hill Top, Mystic Cave, Oil Ocean, Metropolis, Sky Chase, Wing Fortress y la Death Egg. Mostrar como la idea escala.",
+          "Contra el primer Sonic: aqui la historia gana ritmo porque Robotnik ya no esta en una isla, esta en el espacio. No spoilear los jefes finales en camara.",
+          "POR CONFIRMAR: como se relata que Tails se une a Sonic (el juego no lo explica en pantalla; viene del manual) y que Tails nacio de un concurso interno de diseno, dato que solo vimos en un resumen.",
+          "TRANSICION: de 'de que va la historia' a 'por que se siente mas rapido y mas grande que el primero'."
+        ]
+      }
+    }
   }
 }
