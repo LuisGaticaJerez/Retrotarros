@@ -1038,5 +1038,156 @@
         ]
       }
     }
+  },
+  "resena-michael-jacksons-moonwalker": {
+    "trama": {
+      "premisa": "Mr. Big, el criminal de la historia, secuestra a un grupo de niños, y Michael recorre cada nivel para rescatarlos con baile y magia.",
+      "actos": [
+        [
+          "EL MUNDO",
+          "Un club, la calle, un bosque con cementerio, unas cavernas y la guarida del villano: escenarios que salen del tramo 'Smooth Criminal' de la pelicula."
+        ],
+        [
+          "EL CONFLICTO",
+          "Mr. Big tiene secuestrados a los niños y los esconde tras puertas, ventanas y maleteros de cada nivel."
+        ],
+        [
+          "LA META",
+          "Rescatar a todos los niños para que Bubbles marque el camino al jefe, y enfrentar a Mr. Big en la pelea final."
+        ]
+      ],
+      "personajes": [
+        [
+          "MICHAEL",
+          "el protagonista, que pelea bailando"
+        ],
+        [
+          "BUBBLES",
+          "su chimpance, que marca el camino al jefe"
+        ],
+        [
+          "MR. BIG",
+          "el villano que secuestra a los niños"
+        ],
+        [
+          "LOS NIÑOS",
+          "escondidos en cada nivel"
+        ]
+      ],
+      "cinematica": true
+    },
+    "notas": {
+      "trama": {
+        "titulo": "LA TRAMA",
+        "lineas": [
+          "EN CAMARA: la trama es simple a proposito y funciona: un villano secuestra niños y el heroe los rescata nivel por nivel. No hace falta mas: la gracia esta en como se pelea (bailando) y en las canciones de cada ronda.",
+          "Base de la historia: el tramo 'Smooth Criminal' de la pelicula Moonwalker (1988); tanto Wikipedia como Sega Retro dicen que los juegos siguen esa parte de forma libre. TV Tropes agrega que el juego deja afuera la trama de drogas de la pelicula y deja a Mr. Big como un villano que secuestra niños sin mas (una sola fuente; no decirlo en camara).",
+          "Los niños (Mega Drive): Wikipedia dice que todos se parecen a Katie, la niña de la pelicula, y que estan escondidos en cada nivel, algunos tras puertas. Rescatar a uno devuelve parte de la energia. Al rescatar al ultimo, Bubbles se sube al hombro de Michael y le señala el camino a la pelea final, donde Mr. Big se burla y manda oleadas de secuaces. En el Master System no esta Bubbles.",
+          "El arcade (Sega System 18) es otro juego con la misma idea: rescatar a los niños secuestrados por Mr. Big, en vista isometrica y para hasta tres jugadores. Conviene decir que la historia es la misma en las versiones y que cambia la forma de contarla y de jugarla.",
+          "Cierre de la historia en Mega Drive: la ultima ronda es un duelo en nave contra Mr. Big. Se puede mencionar sin detallar el final, para no arruinarlo.",
+          "POR CONFIRMAR: cuantas rondas tiene el arcade (cinco segun Sega Retro; otras descripciones hablan de tres etapas) y si el arcade nombra a Katie; no lo encontre confirmado. No decirlo en camara.",
+          "TRANSICION: de la historia a la comparativa entre el arcade isometrico y el Mega Drive lateral."
+        ]
+      }
+    }
+  },
+  "resena-captain-commando": {
+    "trama": {
+      "titulo": "LA TRAMA",
+      "premisa": "En el Metro City del año 2026, Captain Commando y sus tres Commando Companions salen a detener a los Super Criminals y a su lider, Scumocide.",
+      "actos": [
+        [
+          "EL MUNDO",
+          "Una Metro City futurista, llena de crimen y de criminales con superpoderes."
+        ],
+        [
+          "EL CONFLICTO",
+          "Los Super Criminals, mutantes y soldados bioingenieria, responden a Scumocide, un alien tirano."
+        ],
+        [
+          "LA META",
+          "Abrirse paso por nueve fases, hasta el espacio, y derrotar a Scumocide."
+        ]
+      ],
+      "personajes": [
+        [
+          "CAPTAIN COMMANDO",
+          "el lider, con sus Energy Gloves"
+        ],
+        [
+          "MACK THE KNIFE",
+          "la momia alienigena de los cuchillos"
+        ],
+        [
+          "GINZU",
+          "el ninja de la katana"
+        ],
+        [
+          "BABY HEAD",
+          "el bebe genio en su robot"
+        ]
+      ]
+    },
+    "notas": {
+      "trama": {
+        "titulo": "LA TRAMA",
+        "lineas": [
+          "EN CAMARA: que la trama no te complique. Es una excusa de ciencia ficcion, y el humor sale de los nombres: Mack the Knife viene de la cancion que hizo famosa Louis Armstrong y luego Bobby Darin; Ginzu viene de los cuchillos de cocina de las teletiendas de los 70 (Arcade-History, una fuente). Sho, el nombre japones de Ginzu, quizas alude al actor Sho Kosugi (Arcade-History, 'probablemente').",
+          "Nombres en Japon: Captain Commando es igual, Mack the Knife es 'Jennety', Ginzu es 'Sho' y Baby Head es 'Hoover'. Scumocide se llama 'Genocide' en Japon (Wikipedia).",
+          "Dato de universo: Wikipedia dice que Captain Commando comparte universo con Final Fight y Street Fighter, y que el padre de Ginzu, Gou, es sucesor del estilo Bushin-ryu de Guy y aparece en Street Fighter 6; por confirmar antes de decirlo con certeza.",
+          "Cierre de la historia: segun Retro XP, el juego termina con agradecimiento a los heroes por haber liberado la ciudad de los Super Criminales; vale un chiste del propio Retro XP: los villanos terminan vencidos por un bebe.",
+          "TRANSICION: de la historia a la comparativa 'arcade contra SNES'."
+        ]
+      }
+    }
+  },
+  "resena-double-dragon": {
+    "trama": {
+      "premisa": "En una ciudad arrasada por la guerra nuclear, la banda Black Warriors secuestra a Marian y los gemelos Billy y Jimmy Lee salen a rescatarla.",
+      "actos": [
+        [
+          "EL MUNDO",
+          "Una Nueva York en ruinas, dominada por pandillas despues de la guerra nuclear."
+        ],
+        [
+          "EL CONFLICTO",
+          "Los Black Warriors, liderados por Willy Mackey, raptan a Marian, instructora de artes marciales."
+        ],
+        [
+          "LA META",
+          "Cruzar barrio, fabrica y bosque hasta el escondite y enfrentar a Willy, el de la ametralladora."
+        ]
+      ],
+      "personajes": [
+        [
+          "BILLY LEE",
+          "el hermano de azul"
+        ],
+        [
+          "JIMMY LEE",
+          "su gemelo, de rojo"
+        ],
+        [
+          "MARIAN",
+          "la rescatada"
+        ],
+        [
+          "WILLY",
+          "jefe de los Black Warriors"
+        ]
+      ]
+    },
+    "notas": {
+      "trama": {
+        "titulo": "LA TRAMA · TRAMA RESUMIDA (para llevar el hilo)",
+        "lineas": [
+          "TRAMA RESUMIDA: despues de una guerra nuclear, las calles de Nueva York las dominan las pandillas. Los gemelos Billy y Jimmy Lee, maestros de artes marciales (en la version japonesa, del estilo ficticio Sou-Setsu-Ken, que da el nombre 双截龍), dirigian un dojo. Los Black Warriors, liderados por Willy Mackey, raptan a Marian, instructora y novia de Billy; los hermanos salen a rescatarla (Sega Retro y Wikipedia). Jimmy, segun la historia, tambien estaba enamorado de ella.",
+          "Final distinto segun cuantos jueguen (Wikipedia, Killer List y Wikipedia en español): si lo termina un solo jugador, derrota a Willy y Marian lo premia con un beso. Si lo terminan los dos juntos, los hermanos deben pelear entre si para decidir quien se queda con ella: se reinician las barras de vida, se pierden las vidas extra y se reinicia el tiempo.",
+          "Dato de la version japonesa (Killer List): la historia original esta mas desarrollada y no usa los nombres Spike y Hammer. Wikipedia dice que los dos personajes ni siquiera tenian nombre en Japon: los jugadores los llamaban Dragon Azul y Dragon Rojo. Los nombres Billy y Jimmy Lee quedaron fijos con el Famicom/NES.",
+          "Los jefes: Jack Abobo (primer jefe, de pelo mohicano), Jeff (jefe de la mision 2, un clon de los hermanos) y Willy Mackey, que dispara una ametralladora. Los secuaces: Williams, Roper, Linda (la unica mujer de la banda, con latigo) y Zack Abobo.",
+          "TRANSICION: ahora que se sabe quien es quien, vamos a mostrar el arcade contra el NES, que casi es otro juego."
+        ]
+      }
+    }
   }
 }
