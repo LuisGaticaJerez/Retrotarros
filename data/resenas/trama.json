@@ -1276,5 +1276,164 @@
         ]
       }
     }
+  },
+  "resena-age-of-empires-ii": {
+    "trama": {
+      "premisa": "No hay una sola historia: hay cinco campañas con lideres reales, una por cada guerra. Wallace, Juana de Arco, Saladino, Gengis Khan y Barbarroja.",
+      "actos": [
+        [
+          "EL MUNDO",
+          "Europa, Tierra Santa y Asia entre los años 1100 y 1450: castillos, cruzadas, ciudades y ejercitos medievales."
+        ],
+        [
+          "EL CONFLICTO",
+          "Cada campaña es una guerra real: independencia, invasion, cruzadas y conquista, con un narrador que las cuenta."
+        ],
+        [
+          "LA META",
+          "Guiar a cada lider por sus escenarios, empezando por el tutorial de Wallace, y dominar la Edad Media."
+        ]
+      ],
+      "personajes": [
+        [
+          "WILLIAM WALLACE",
+          "tutorial, Escocia contra Inglaterra"
+        ],
+        [
+          "JUANA DE ARCO",
+          "tu controlas a la heroina"
+        ],
+        [
+          "SALADINO",
+          "defiende Tierra Santa"
+        ],
+        [
+          "GENGIS KHAN",
+          "conquista Eurasia"
+        ]
+      ],
+      "cinematica": true
+    },
+    "notas": {
+      "trama": {
+        "titulo": "LA TRAMA",
+        "lineas": [
+          "EN CAMARA: el juego no tiene un argumento unico, tiene cinco campañas historicas. Cada una se presenta con un narrador y escenarios que son guerras reales. Para la TarroVision: montar la cinematica de una campaña o un escenario de Juana de Arco, que es la mas reconocible.",
+          "WALLACE (Celtas) es el tutorial: aprendes el juego mientras peleas las guerras de independencia de Escocia contra Inglaterra (Stirling y Falkirk estan entre sus escenarios). Controlas una unidad que representa a Wallace.",
+          "JUANA DE ARCO (Francos contra Britones): ultima etapa de la Guerra de los Cien Años, hacia 1429-1453. Escenarios como 'La Doncella de Orleans' y 'El asedio de Paris'. Tambien controlas una unidad que es ella.",
+          "SALADINO (Sarracenos): defiende Tierra Santa de los cruzados, hacia 1168-1191. Escenarios como 'El asedio de Jerusalen' y 'Jihad!'. Una fuente fan la llama la mas dificil de las originales.",
+          "GENGIS KHAN (Mongoles): seis escenarios, de 'Crisol' a 'Pax Mongolia', 1206-1241 segun la wiki fan. Sigue la unificacion de las tribus y la conquista de Eurasia. Aqui y en Barbarroja no controlas al lider: recibes ordenes de un espiritu guia.",
+          "BARBARROJA (Federico I, Sacro Imperio, civilizacion Teutones): hacia 1152-1191. Se describe como unir a los alemanes y luego defender la nueva nacion. Dato de la wiki fan, por confirmar el detalle de cada escenario.",
+          "NO CONTAR EN PANTALLA el final de las campañas de Juana de Arco y Barbarroja: segun fuentes fan el lider muere (es un cierre agridulce, no feliz). Si lo hablan en camara, avisar de spoiler.",
+          "Atila, Montezuma y El Cid NO estan en este juego base: llegan con la expansion The Conquerors (2000). Si salen en la conversacion, aclararlo para no confundir.",
+          "POR CONFIRMAR: fechas exactas de cada campaña (vienen de una wiki fan, no de Microsoft) y la lista de escenarios de Barbarroja."
+        ]
+      }
+    }
+  },
+  "resena-commandos-behind-enemy-lines": {
+    "trama": {
+      "premisa": "En plena Segunda Guerra Mundial, un grupo de seis comandos aliados cumple misiones de sabotaje, rescate y asesinato detras de las lineas alemanas.",
+      "actos": [
+        [
+          "EL MUNDO",
+          "La Europa ocupada y el norte de Africa: Noruega, desiertos, pueblos franceses, costas y bases alemanas."
+        ],
+        [
+          "EL CONFLICTO",
+          "Alemania controla media Europa y el enemigo esta en alerta en cada mapa; tu equipo es diminuto y no tiene refuerzos."
+        ],
+        [
+          "LA META",
+          "Completar 20 misiones, de la primera estacion de radio al ultimo golpe, y dejar todo listo para el final de la guerra."
+        ]
+      ],
+      "personajes": [
+        [
+          "EL EQUIPO",
+          "seis comandos, seis especialidades"
+        ],
+        [
+          "CORONEL MONTAGUE SMITH",
+          "da los briefings, solo se oye su voz"
+        ],
+        [
+          "GREGOR MCRAE",
+          "piloto de la RAF a rescatar"
+        ],
+        [
+          "CLAUDE GILBERT",
+          "lider de la Resistencia francesa"
+        ]
+      ],
+      "cinematica": true
+    },
+    "notas": {
+      "trama": {
+        "titulo": "LA TRAMA",
+        "lineas": [
+          "EN CAMARA: Commandos no tiene una cinematica de historia larga; la trama se cuenta con los briefings antes de cada mision: primero el contexto y el lugar, despues el mapa con los objetivos y la ruta de escape. Para la TarroVision: montar el briefing de una mision o la primera mision en pleno gameplay.",
+          "Contexto: Europa occidental bajo control aleman. El teniente coronel britanico Dudley Clarke impulsa una unidad de comandos para operaciones ofensivas. Las misiones se basan libremente en hechos de la guerra, sin ser calcos historicos (por confirmar si algun operativo concreto inspiro alguna).",
+          "Los seis comandos son: boina verde, francotirador, marine, conductor, zapador y espia. IMPORTANTE: son seis, no siete: el ladron llega en las secuelas, no en el original (por confirmar en cual debuta).",
+          "Misiones que sirven de ejemplo: 'Baptism of Fire' (mision 1, febrero de 1941, Noruega, volar una estacion de radio), 'David and Goliath' (hundir el Bismarck II) y 'Frustrate Retaliation' (destruir los cohetes V2). La ultima es 'Operation Valhalla' (mision 20). Los nombres vienen de wikis fan y de Giant Bomb; por confirmar el destino exacto de cada una.",
+          "Dato util: los briefings los da el coronel Montague Smith, del que solo se conoce la voz. Hay personajes puntuales: el piloto de la RAF Gregor McRae (mision 10) y el lider de la Resistencia francesa Claude Gilbert, a quien hay que rescatar.",
+          "NO CONTAR EN PANTALLA el detalle de las ultimas misiones ni el cierre: sirve de gancho para quien no lo ha jugado.",
+          "POR CONFIRMAR: cantidad exacta de misiones segun cada fuente (unas dicen 20, otras 24 o 25 contando la expansion Beyond the Call of Duty) y que mision esta en que pais."
+        ]
+      }
+    }
+  },
+  "resena-counter-strike": {
+    "trama": {
+      "titulo": "LA PREMISA",
+      "premisa": "No hay campaña ni protagonista: dos equipos, terroristas y antiterroristas, se enfrentan ronda tras ronda por un objetivo.",
+      "actos": [
+        [
+          "EL MUNDO",
+          "Mapas cerrados y reconocibles, como el desierto de Dust2 o la oficina de Office, donde cada esquina importa."
+        ],
+        [
+          "EL CONFLICTO",
+          "Terroristas contra antiterroristas: unos plantan la bomba o retienen rehenes, los otros intentan impedirlo."
+        ],
+        [
+          "LA META",
+          "Ganar la ronda: eliminar al otro equipo o cumplir el objetivo, ya sea desactivar la bomba, rescatar rehenes o llevar al VIP."
+        ]
+      ],
+      "personajes": [
+        [
+          "TERRORISTAS",
+          "cuatro facciones, entre ellas Phoenix Connexion"
+        ],
+        [
+          "ANTITERRORISTAS",
+          "SEAL Team 6, GSG-9, SAS y GIGN"
+        ],
+        [
+          "EL VIP",
+          "un antiterrorista a escoltar"
+        ],
+        [
+          "LOS REHENES",
+          "hay que sacarlos vivos"
+        ]
+      ],
+      "cinematica": true
+    },
+    "notas": {
+      "trama": {
+        "titulo": "LA PREMISA",
+        "lineas": [
+          "ADVERTENCIA: trama muy delgada. Counter-Strike NO tiene historia ni campaña; el relato es la premisa de dos bandos en rondas con objetivos. Esta slide es mas 'el escenario' que una trama.",
+          "EN CAMARA: para la TarroVision, montar gameplay de una ronda de Dust2 o Office, que es lo que hace especial al juego.",
+          "Hay 8 modelos de personaje por defecto: cuatro por bando. Cada jugador parte con USP (antiterroristas) o Glock 18c (terroristas), 800 dolares y cuchillo; antes de cada ronda hay una breve fase de compra.",
+          "Objetivos segun el mapa: desactivar la bomba (prefijo de_, bombsite A o B), rescatar rehenes (prefijo cs_) y escoltar al VIP (prefijo as_). Existio un cuarto objetivo, 'Escape', hoy retirado.",
+          "Facciones: Phoenix Connexion es la mas antigua del lado terrorista y SEAL Team 6 la mas antigua del lado antiterrorista (desde la Beta 1.0, segun el wiki de Counter-Strike). POR CONFIRMAR el listado completo de las ocho para 1.6 (Elite Crew, Arctic Avengers, Guerilla Warfare, GSG-9, SAS y GIGN son los nombres habituales).",
+          "La campaña con historia (Condition Zero, 'Deleted Scenes') es otro juego distinto; no mezclar con este.",
+          "Si Luis prefiere no mostrar la slide: Counter-Strike es el caso claro de 'sin trama que valga una slide'. Mientras no diga nada va con la premisa real, sin inventar historia; con su ok se marca sin_trama y se quita."
+        ]
+      }
+    }
   }
 }
