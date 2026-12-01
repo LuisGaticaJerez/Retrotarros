@@ -8,7 +8,7 @@
 > **Última verificación contra YouTube: 2026-08-20** (canal, pestaña Videos, extraído del
 > JSON interno `ytInitialData` — 1.26 K suscriptores, 55 videos totales incluyendo shorts).
 > La sección 1 (capítulos largos) fue reconstruida completa esta fecha. La sección 2
-> (shorts) sigue con la última verificación de 2026-07-21 — no se reauditó esta vez.
+> (shorts) se reauditó el 2026-12-01 contra la API y los HTML del repo.
 >
 > **Re-verificación puntual de Reseñas: 2026-09-03** (pestaña Videos en vivo, orden "Más
 > recientes", 1.41 K suscriptores, 64 videos). Solo se reauditó la categoría Reseñas (fila
@@ -197,36 +197,38 @@ asignada** (pendiente de decidir con Luis — ver sección 4).
 
 ## 2. Shorts (9:16)
 
-> **Sin reauditar en esta pasada (2026-08-20).** Datos de la última verificación,
-> 2026-07-21 — pueden estar desactualizados; el canal pasó de 41 a 55 videos totales en un
-> mes, así que hay shorts nuevos sin contar acá. Reauditar del JSON `ytInitialData` de la
-> pestaña Shorts cuando se necesite el número real.
+> **Reauditado el 2026-12-01** contra `data/youtube/estado-canal.json` (30 videos de hasta
+> 2 min, todos publicados) y los HTML de `studio/shorts/shorts-html/`. El armado cuenta los
+> HTML que siguen en el repo más el short de Master System Top Precios, retirado el 17 nov.
 
 ### TarroShorts (pipeline HTML + render automático)
 
 | Sub-tipo | Armados | Publicados | Backlog |
 |---|---:|---:|---:|
-| Derivados de episodio (top-mundial/precios/colección + cross-console) | 17 | 11 | 6 |
-| De DATOS (tema curioso libre, lane TarroBot) | 15 | 6 | 9 |
-| **TOTAL TarroShort** | **32** | **17** | **15** |
+| Derivados de episodio (top-mundial/precios/colección + cross-console + specials) | 22 | 14 | 8 |
+| De DATOS (tema curioso libre, lane TarroBot) | 15 | 7 | 8 |
+| **TOTAL TarroShort** | **37** | **21** | **16** |
 
-**Publicados (17):** `mas-caros-historia`, `mejor-consola-retro`, `retro-glorias-navales`,
-`retro-padres-gamer`, `n64-coleccion`, `n64-top-mundial`, `n64-top-precios`,
-`snes-coleccion`, `snes-top-mundial`, `snes-top-precios`, `nes-top-mundial`,
-`datos-sonic`, `datos-tetris`, `datos-juegos-peliculas`, `datos-ports-rotos`,
-`datos-clones-mario`, `datos-zelda-feos`.
+**Publicados (21):** `mas-caros-historia`, `mejor-consola-retro`, `mejor-consola-retro-sega`,
+`mejor-mario-retro`, `mejor-zelda-retro`, `retro-glorias-navales`, `retro-padres-gamer`,
+`n64-coleccion`, `n64-top-mundial`, `n64-top-precios`, `snes-coleccion`, `snes-top-mundial`,
+`snes-top-precios`, `nes-top-mundial`, `datos-sonic`, `datos-tetris`, `datos-juegos-peliculas`,
+`datos-ports-rotos`, `datos-clones-mario`, `datos-zelda-feos`, `datos-finales-raros`.
 
-**Backlog (15):** `dreamcast-top-precios`, `master-system-top-precios`,
-`mega-drive-top-precios`, `saturn-top-precios`, `nes-coleccion`, `nes-top-precios`,
-`datos-cartuchos-caros`, `datos-easter-egg`, `datos-finales-raros`, `datos-game-boy`,
-`datos-jefes-dificiles`, `datos-mario-secretos`, `datos-mortal-kombat`, `datos-pacman`,
-`datos-secretos-escondidos`.
+**Backlog (16):** `dreamcast-top-precios`, `master-system-top-precios` (retirado del repo, solo
+queda en el historial), `mega-drive-top-precios`, `saturn-top-precios`, `nes-coleccion`,
+`nes-top-precios`, `mejor-kirby-retro`, `exprimio-mas-la-consola`, `datos-cartuchos-caros`,
+`datos-easter-egg`, `datos-game-boy`, `datos-jefes-dificiles`, `datos-mario-secretos`,
+`datos-mortal-kombat`, `datos-pacman`, `datos-secretos-escondidos`.
 
 ### Shorts simples de B-roll / trivia (sin pipeline TarroBot)
 
-5 publicados: "Generaciones Nintendo en sus controles", "controles N64", "Pequeña
-colección de consolas de Nintendo 64", "La mujer que inventó los videojuegos", "El primer
-juego de plantas". Edición directa en CapCut, sin HTML ni narración generada.
+9 publicados: "Generaciones Nintendo en sus controles", "controles N64", "Pequeña colección de
+consolas de Nintendo 64", "La mujer que inventó los videojuegos", "El primer juego de plantas",
+"Las portátiles de la colección" (la más vista del canal, 35 mil vistas), "Colección Zelda",
+"Colección Mortal Kombat" y "RetroTarros" (43 s). Edición directa en CapCut, sin HTML ni
+narración generada: los cuatro últimos no tienen HTML en el repo, así que se asumen simples;
+**por confirmar con Luis** si alguno salió de otro pipeline.
 
 ### Lane Luis / Lane Koko (guionados, sin HTML)
 
@@ -264,7 +266,7 @@ se publica tal cual.
    "Programado" en YouTube Studio (1 cada 3-4 días, casi todo Reseñas) sugiere que Reseñas
    se está usando como la cadencia principal mientras Sagas queda estancado.
 4. Si los shorts de B-roll simple (sin TarroBot) siguen siendo un formato válido aparte.
-5. **Reauditar la sección 2 (shorts):** la API del 2026-11-20 muestra unos 30 videos de hasta 2 minutos publicados (13 de hasta 60 s y 17 entre 1 y 2 min), contra los 22 que cuenta esta sección. Falta cruzarlos uno a uno por título.
+5. **Confirmar con Luis el origen de 4 shorts publicados sin HTML en el repo:** "Las portátiles de la colección", "Colección Zelda", "Colección Mortal Kombat" y "RetroTarros". La sección 2 los cuenta como simples de B-roll.
 
 ---
 
