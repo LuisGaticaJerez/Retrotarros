@@ -1,7 +1,7 @@
 # Phaze Games x Retrotarros: respuesta a la propuesta de publicidad pagada
 
 **Fecha:** 2026-11-17
-**Estado:** borrador aprobado por Luis para enviar él mismo. No se ha enviado nada ni se ha aceptado nada.
+**Estado (2026-12-01):** Luis envió la respuesta y Phaze Games todavía no contesta. No se ha aceptado nada. Si responden, seguir el checklist de abajo antes de decir que sí.
 
 ## El pedido
 
