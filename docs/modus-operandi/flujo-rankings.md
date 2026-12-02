@@ -43,6 +43,15 @@ Ranking de **calidad**, sin precios. Categoría de salida `studio/rankings/joyas
 4. Box arts de libretro: el índice `https://thumbnails.libretro.com/<Sistema>/Named_Boxarts/` se puede listar con urllib; verificar en mosaico.
 5. Driver: copiar `.cache/gen_xbox_top_mundial.py` o el de PS2. Capturas con `capture-slides.py` y revisión en mosaico (un PNG 3x3 de 14 slides alcanza).
 
+## 2c. Top Mundial de Xbox 360 (2026-12-02)
+
+1. Lista de la consola: `https://www.metacritic.com/browse/game/xbox-360/all/all-time/metascore/?page=1..6` (300 juegos; mismo parseo que la 2b). Ojo: la lista mezcla DLC, relanzamientos de juegos antiguos (XBLA) y deportes anuales: se descartan antes de ordenar.
+2. **Lanzamientos simultáneos 360/PS3/PC:** casi todo el top salió el mismo día en las tres; la regla "un juego va donde salió primero" no tiene respuesta. Decisión provisional (a confirmar con Luis): quedan en el Top que se arma primero.
+3. Nota y fecha de cada juego: ficha de Metacritic con `?platform=xbox-360`. Desarrollo, ventas y premios: Wikipedia (API `extracts`, un artículo por juego; el de Gears of War es `Gears of War (video game)`).
+4. Cajas: la 360 tiene solo 12 cajas en Libretro (repositorio `Microsoft_-_Xbox_360`; el índice de `thumbnails.libretro.com` da 404); usar la portada del artículo de Wikipedia (REST summary, tandas de 3 con pausa de 15 s). Verificar en mosaico.
+5. Para las consultas HTTP de esta receta usar un cliente propio con un nombre genérico (ver el pendiente de HANDOFF del 2026-11-18).
+6. Driver: copiar `.cache/gen_xbox_top_mundial.py`, agregar `"grafica": "nueva"` y apuntar las imágenes a `img/<slug>/`. `generar_top` solo escribe el HTML (la pauta y los docs se escriben a mano).
+
 ## 3. Sync a Drive (rápido)
 
 - Un episodio nuevo o modificado: `powershell -NoProfile -ExecutionPolicy Bypass -File scripts/sync-to-drive.ps1 -Episodios <slug1>,<slug2>` (unos 6 s) y `... scripts/sync-tarrobot-to-drive.ps1 -Rapido` (unos 2 s).

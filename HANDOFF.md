@@ -6,6 +6,20 @@
 
 TarroDL, TarroStudio, TarroBot y TarroLauncher tienen repo propio en `D:\Recursos Retrotarros\TarroTools\` (ver la tabla en `CLAUDE.md` y `docs/tarrobot/plan-separacion-tarrobot-studio.md`). **Trabajo sobre una herramienta = sesión aparte en su repo.** Este repo es solo contenido. Quedan aquí `tarrobot.py`, `capture-slides.py` y `_studio_layout.py`. El sync `sync-tarrobot-to-drive.ps1` lleva solo datos; el panel se publica con `publicar-en-drive.ps1` de TarroStudio.
 
+## Pack de rankings de Xbox 360 (2026-12-02): armado el Top Mundial
+
+**Hecho (en la rama `claude/rankings-xbox360-1f80e3`, commit local, sin push, sin sync a Drive hasta el dale de Luis):** `xbox360-top-mundial` (HTML en `studio/rankings/top-mundial/`, 14 slides, gráfica nueva, letra grande para TV, caja alta, notas ocultas de 440 a 500 palabras por juego, 10 cajas), pauta, discusión, kit de YouTube, capturas y tablero del arco (`docs/arcos/xbox360.md`). Driver y notas en `.cache/gen_xbox360_top_mundial.py` (gitignored; copia en la carpeta de notas de la sesión).
+
+**Top (de #1 a #10), orden = nota Metacritic de la versión Xbox 360 y premios de Juego del Año como desempate:** GTA IV (98), Skyrim (96), BioShock (96), Mass Effect 2 (96), Red Dead Redemption (95), Portal 2 (95), Gears of War (94), Call of Duty 4 (94), Batman: Arkham City (94), Halo 3 (94).
+
+**Falta:**
+1. Luis confirma la composición del pack (propuesta: Top Mundial, Top Precios, Top Peores y Joyas ocultas, un ranking por sesión) y su orden.
+2. Tres decisiones mías por confirmar (están en `docs/discusiones/discusion-xbox360-top-mundial.md`): los juegos simultáneos en 360, PS3 y PC se quedan en este top; The Orange Box (96) queda fuera y entra Portal 2 (95) por Half-Life 2; Halo 3 en el #10.
+3. Dale de Luis para push de la rama, PR, merge y syncs (`sync-to-drive.ps1 -Episodios xbox360-top-mundial` y `sync-tarrobot-to-drive.ps1 -Rapido`).
+4. Lo "por confirmar" de la pauta: ventas y premios vienen solo de Wikipedia; fecha de Portal 2 en 360; premios BAFTA de Arkham City y CoD4.
+5. Medir `#Xbox360` en YouTube antes de pegar el kit; elegir el "Sigue con" al publicar.
+6. Siguiente ranking del pack (si Luis lo confirma): Top Precios de Xbox 360, con la receta de `flujo-rankings.md`. Ojo: la Xbox 360 tiene solo 12 cajas en Libretro; usar la imagen de la ficha de PriceCharting.
+
 ## Especial de juegos de película (2026-11-20): armado el de los peores
 
 **Hecho (en la rama `claude/ecstatic-wright-aea0c3`, sin push ni PR hasta el dale de Luis):** `retro-peliculas-peores` (HTML en `studio/specials/`, 14 slides, gráfica nueva, notas ocultas de 450 a 550 palabras por juego, 10 cajas NTSC USA), pauta, discusión, kit de YouTube y capturas. Es el segundo capítulo independiente del especial; mismo método y reglas que `retro-peliculas-mejores`, sin tocarlo. Driver y notas en `.cache/gen_retro_peliculas_peores.py` y `.cache/notas_retro_peliculas_peores.py` (gitignored).
