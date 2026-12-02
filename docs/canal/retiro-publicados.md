@@ -38,7 +38,7 @@ Los demás rankings publicados (Master System Top Mundial y Top Precios, Mega Dr
 
 ## Pendientes de retiro (al 2026-11-17)
 
-Ninguno. Lo publicado que no entra al reforge se retiró el 2026-11-17.
+Reseña Commandos: Behind Enemy Lines (publicada el 2026-12-01): HTML, capturas, imágenes, kit y carpeta del Drive. Espera el dale de Luis. Lo publicado antes que no entra al reforge se retiró el 2026-11-17.
 
 ## Registro de retiros hechos
 
