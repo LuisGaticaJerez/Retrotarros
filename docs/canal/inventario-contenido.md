@@ -93,16 +93,18 @@
 
 ### 1.0 Resumen
 
+> **Actualizado el 2026-12-02:** Commandos se publicó el 1 dic (39 reseñas publicadas) y se sumaron 4 reseñas armadas, sin grabar: World of Warcraft, The House of the Dead (arcade, con póster), The Lost Vikings y Heroes of the Storm. Quedan 3 reseñas de arcade y las nuevas con "Sigue con" por elegir al publicar. El pack de rankings de Xbox 360 (Top Mundial armado, rama `claude/rankings-xbox360-1f80e3` sin integrar) todavía no suma a la tabla.
+
 | Categoría | Armados | Publicados | Programados | Backlog sin fecha |
 |---|---:|---:|---:|---:|
-| Reseñas | 63 | 38 | 0 | 25 |
+| Reseñas | 67 | 39 | 0 | 28 |
 | Rankings (Top Mundial + Top Precios, Top Peores y Joyas ocultas por consola; los publicados que ya se retiraron siguen contados) | 42 | 22 | 0 | 20 |
 | Sagas de videojuegos | 12 | 1 | 0 | 11 |
 | Specials | 7 | 2 | 0 | 5 |
 | Curaduría N64-only | 5 | 0 | 0 | 5 |
 | RetroNotas | 3 | 0 | 0 | 3 |
 | Colecciones | 4 | 4 | 0 | 0 |
-| **TOTAL** | **136** | **67** | **0** | **69** |
+| **TOTAL** | **140** | **68** | **0** | **72** |
 
 Aparte, fuera de esta tabla: **Abriendo el tarro** (2 publicados: Arturo y Rodrigo; formato dependiente de
 invitado, no tiene "backlog" fijo) y **2 episodios G-OLD** archivados (versiones viejas
@@ -246,7 +248,7 @@ se publica tal cual.
 
 - **Sagas:** 12 armadas, 1 publicada (11 de backlog) — **sigue siendo la brecha más
   grande del canal**, sin cambios desde julio.
-- **Reseñas:** 63 armadas, 38 publicadas, 0 programadas y 25 de backlog sin
+- **Reseñas:** 67 armadas, 39 publicadas, 0 programadas y 28 de backlog sin
   fecha — el formato que más rápido está publicando, y aun así sigue siendo el mayor
   backlog en volumen absoluto tras sumar las 7 de arcade.
 - **Rankings:** 42 armados, 22 publicados, 0 programados y 20 de backlog.
