@@ -2,7 +2,7 @@
 
 **Generación 7 · 2005-2016 · La consola de Xbox Live**
 
-> Arco nuevo, abierto el 2026-12-02. Luis pidió un pack de rankings de Xbox 360 en una sesión aparte, un ranking por sesión. Composición propuesta (a confirmar con Luis): Top Mundial, Top Precios, Top Peores y Joyas ocultas, en ese orden.
+> Arco nuevo, abierto el 2026-12-02. Luis pidió un pack de rankings de Xbox 360 en una sesión aparte, un ranking por sesión. Composición confirmada por Luis (2026-12-02): Top Mundial, Top Peores, Top Precios y Joyas ocultas, en ese orden propuesto.
 
 ---
 
@@ -58,7 +58,7 @@ La Xbox 360 tiene precios bajos en general; los candidatos al grial suelen ser e
 
 ## Próximo paso concreto
 
-Luis confirma la composición del pack, las tres decisiones de arriba y el orden. Después, un ranking por sesión (Top Precios sigue en la propuesta).
+Luis confirma las tres decisiones de arriba y el orden. Después, un ranking por sesión: Top Peores, Top Precios y Joyas ocultas.
 
 ---
 

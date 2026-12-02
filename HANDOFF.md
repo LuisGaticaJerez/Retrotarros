@@ -13,12 +13,12 @@ TarroDL, TarroStudio, TarroBot y TarroLauncher tienen repo propio en `D:\Recurso
 **Top (de #1 a #10), orden = nota Metacritic de la versión Xbox 360 y premios de Juego del Año como desempate:** GTA IV (98), Skyrim (96), BioShock (96), Mass Effect 2 (96), Red Dead Redemption (95), Portal 2 (95), Gears of War (94), Call of Duty 4 (94), Batman: Arkham City (94), Halo 3 (94).
 
 **Falta:**
-1. Luis confirma la composición del pack (propuesta: Top Mundial, Top Precios, Top Peores y Joyas ocultas, un ranking por sesión) y su orden.
+1. Composición confirmada por Luis (2026-12-02): Top Mundial (hecho), Top Peores, Top Precios y Joyas ocultas, un ranking por sesión. Orden propuesto: ese mismo; falta su visto bueno al orden.
 2. Tres decisiones mías por confirmar (están en `docs/discusiones/discusion-xbox360-top-mundial.md`): los juegos simultáneos en 360, PS3 y PC se quedan en este top; The Orange Box (96) queda fuera y entra Portal 2 (95) por Half-Life 2; Halo 3 en el #10.
 3. Dale de Luis para push de la rama, PR, merge y syncs (`sync-to-drive.ps1 -Episodios xbox360-top-mundial` y `sync-tarrobot-to-drive.ps1 -Rapido`).
 4. Lo "por confirmar" de la pauta: ventas y premios vienen solo de Wikipedia; fecha de Portal 2 en 360; premios BAFTA de Arkham City y CoD4.
 5. Medir `#Xbox360` en YouTube antes de pegar el kit; elegir el "Sigue con" al publicar.
-6. Siguiente ranking del pack (si Luis lo confirma): Top Precios de Xbox 360, con la receta de `flujo-rankings.md`. Ojo: la Xbox 360 tiene solo 12 cajas en Libretro; usar la imagen de la ficha de PriceCharting.
+6. Siguiente ranking del pack: Top Peores de Xbox 360 (cuñas graciosas, humor al juego); después Top Precios (receta de `flujo-rankings.md`) y Joyas ocultas. Ojo: la Xbox 360 tiene solo 12 cajas en Libretro; usar la imagen de la ficha de PriceCharting.
 
 ## Especial de juegos de película (2026-11-20): armado el de los peores
 
