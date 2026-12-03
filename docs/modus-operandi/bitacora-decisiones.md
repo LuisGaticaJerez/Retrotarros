@@ -248,3 +248,9 @@
 - **Hecho:** `xbox360-joyas-ocultas` (gráfica nueva, caja alta, letra grande para TV, notas ocultas de 454 a 550 palabras por juego, `.tarrobot.json`, pauta, discusión y kit). Orden por la nota Metacritic de la versión Xbox 360 (lista leída el 2026-12-03); el olvido solo desempata.
 - **Decisiones mías, por confirmar con Luis:** "oculto" excluye lo ya canon (Street Fighter IV, Fallout 3, The Walking Dead, Far Cry 3, Assassin's Creed II quedan de reserva); XBLA fuera; Rock Band 3 como #1; ocho cajas son carátula neutral de Wikipedia (Bayonetta vino de Libretro por GitHub).
 - **Fuentes y límites:** ventas y premios de Wikipedia (una fuente, "por confirmar"). Wikimedia devolvió 429: descargas una a una con pausas de 15 s y nombre de cliente genérico.
+
+## 2026-12-03 - Xbox 360 Joyas ocultas: verificación cruzada antes de grabar
+- **Pedido de Luis:** cruzar notas, fechas, ventas y premios antes de grabar.
+- **Confirmado:** las diez notas de Metacritic de la versión Xbox 360 (página de plataforma, de 30 a 95 reseñas); Fable II 21 oct (NA) y 24 oct (UK); NPD de Deus Ex y Fable II; BAFTA de Fable II; Famitsu de Bayonetta y Dark Souls II; Golden Joystick de Dark Souls II; AIAS de Forza 3 y Dead Space 2; primera semana de Ghost Recon (Ubisoft); Kotaku y PC Gamer para XCOM; cierre propuesto de Lionhead (7 mar 2016); Rayman Legends Retold retrasado al 3 dic 2026.
+- **Cambió en pantalla:** se sacó lo que solo estaba en Wikipedia (cita de Edge en Rayman Legends, GameTrailers 9,9 y la venta más rápida en Ghost Recon, cuatro Juego del Año de XCOM, la frase de Joystiq en Rock Band 3); Deus Ex pasó de Norteamérica a Estados Unidos; chip de Ghost Recon: Ubisoft Paris.
+- **Sigue dudoso:** día exacto de Ghost Recon, empates editoriales en 90 y 89, ventas y premios solo en notas, OpenCritic no disponible como segunda fuente de notas (parcial con GameRankings de Wikipedia).
