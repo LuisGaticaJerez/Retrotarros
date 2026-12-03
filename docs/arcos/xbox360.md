@@ -56,9 +56,9 @@ Notas de la lista de Metacritic, fuera del Top Mundial por franquicia o por cort
 
 ### 3. Top Precios — armado (2026-12-03)
 
-Top retail (de #10 a #1), CIB NTSC USA de PriceCharting: Dark Souls II Collector's (153), BioShock Infinite Ultimate Songbird (160), GTA V Collector's (206), Batman: Arkham Origins Collector's (220), Gears of War 3 Epic (223), Marvel: Ultimate Alliance Gold (229), Halo: Reach Legendary (250), Metal Gear Rising Limited (290), Fallout 3 Survival (545) y Call of Duty: World at War Box Set (1.184). Rarezas no-retail: Dead Rising 2 High Stakes (203), Kingdoms of Amalur Signature (350) y Dead Space Ultra Limited (800). Grial: Xbox 360 Simpsons Console (13.224, hardware). Las cajas son fotos de producto de las fichas de PriceCharting (Libretro solo tiene 12 cajas de 360).
+Top retail (de #10 a #1), CIB NTSC USA de PriceCharting: Dark Souls II Collector's (153), BioShock Infinite Ultimate Songbird (160), Call of Duty: Modern Warfare 2 Prestige (170), GTA V Collector's (206), Batman: Arkham Origins Collector's (220), Gears of War 3 Epic (223), Marvel: Ultimate Alliance Gold (229), Halo: Reach Legendary (250), Metal Gear Rising Limited (290) y Fallout 3 Survival (545). Rarezas no-retail: Dead Rising 2 High Stakes (203), Kingdoms of Amalur Signature (414, estimación) y Dead Space Ultra Limited (800). Grial: Xbox 360 Simpsons Console (13.000, hardware). Cruzado con ventas de eBay el 2026-12-03: el CoD World at War Box Set salió del top por tener solo dos ventas. Las cajas son fotos de producto de las fichas de PriceCharting (Libretro solo tiene 12 cajas de 360).
 
-**Decisiones mías, a confirmar con Luis:** grial consola o solo software (opción B: el grial pasa a ser el CoD Box Set); Dark Souls II repetido con el #3 de Joyas ocultas; GTA IV Special Edition (325) y Halo 3 Legendary (260) fuera por estar sus juegos en el Top Mundial. Auditoría canon documentada en la discusión.
+**Decisiones mías, a confirmar con Luis:** grial consola o solo software (opción B: el grial pasa a ser Dead Space Ultra Limited); Dark Souls II repetido con el #3 de Joyas ocultas; GTA IV Special Edition (325) y Halo 3 Legendary (260) fuera por estar sus juegos en el Top Mundial. Auditoría canon documentada en la discusión.
 
 ---
 
