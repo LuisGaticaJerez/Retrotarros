@@ -45,13 +45,36 @@ Los 10 peores juegos de **disco** de Xbox 360, del #10 (menos malo) al #1 (peor)
 - El humor va al **juego** y a lo que pasó con él (el limbo de cinco años, la demo que no existía, el título "Fracaso de taquilla"), nunca a las personas: ni a quienes lo hicieron, ni a los actores que prestaron su voz (Mickey Rourke en Rogue Warrior, Stallone en Rambo, Artie Lange y el reparto de Larry), ni a quienes lo quieren.
 - Sonic '06 y Steel Battalion tienen defensores (Play Magazine, Famitsu): vale contarlo para no cargar la mano.
 
-## Por confirmar antes de decirlo en cámara
+## Verificación de datos (2026-12-03)
 
-- Las ventas y los premios vienen de Wikipedia. La nota y la fecha se cruzaron con la lista de Metacritic leída el 2026-12-02.
-- El detalle del error de tipeo que arregló un modder en Aliens (2017) y el porcentaje exacto que hizo TimeGate.
-- El pago de 30.000 dólares a Artie Lange (viene de una entrevista citada por Wikipedia).
-- La nota de IGN para Fast & Furious (2,5) no está en pantalla: no pudimos abrir la fuente original.
+Contrastamos lo que sale en pantalla contra las páginas originales y fuentes de segundo nivel. Detalle completo en la sección "Verificación de fuentes" de la pauta.
+
+**Confirmado:**
+- Las notas de Metacritic (lista y páginas de críticas).
+- Game Informer: Aliens 4, DARK 2 y Ride to Hell 2, con sus frases (en su propia lista de peores de 2013).
+- IGN: Fast & Furious 2,5 (frase y duración de unas tres horas) y la frase de Rambo.
+- Famitsu 33/40 de Steel Battalion y 23/40 de Bomberman: Act Zero.
+- Hudson admitió que Act Zero fue un error (Engadget, 2007); 99 niveles y reinicio al morir (GamesRadar y HonestGamers).
+- El acuerdo de 1,25 millones de dólares de Sega por Aliens y los 1,31 millones de unidades enviadas.
+- Giant Bomb: Ride to Hell fue Peor Juego de 2013, Larry de 2009, y Rambo quedó de finalista en 2014 (ganó Ghostship: Aftermath).
+
+**Corregido en pantalla porque no se pudo confirmar:**
+- EGM 0,5 de Ride to Hell: ahora dice Official Xbox Magazine 1 de 10 (sale en Metacritic).
+- OXM UK 1/10 de Leisure Suit Larry: ahora dice Eurogamer 2 de 10.
+- "Giant Bomb lo nominó" en Rambo: ahora dice que lo dejó entre los finalistas.
+- Play Magazine a Sonic: ahora 8,5, que es lo que lista Metacritic.
+- La cita de Eurogamer sobre 1996 (solo se pudo leer en una copia de la reseña): quedó con redacción más cercana a esa copia.
+
+**Sigue por confirmar (viene solo de Wikipedia o de una copia):**
+- La frase de GameSpot sobre Rogue Warrior (GameSpot bloquea la lectura automática) y el autor de su reseña de Ride to Hell.
+- GameTrailers #1 de peores secuelas: el video existe en su canal, pero no pudimos ver el orden de la lista.
+- El porcentaje de TimeGate y los 10 a 15 millones que perdió Pitchford (Wikipedia, citando a IGN).
+- Las 870.000 copias de Sonic (no hay informe de Sega).
+- El pago de 30.000 dólares a Artie Lange.
+- Los 25 Kill Moves de Rogue Warrior.
 - La lista de TheGamer solo se pudo leer del #25 al #16.
+
+Para el aire: lo que sigue por confirmar se dice con cautela ("según se reportó") o se omite.
 
 ## Qué falta cerrar
 
@@ -61,4 +84,4 @@ Los 10 peores juegos de **disco** de Xbox 360, del #10 (menos malo) al #1 (peor)
 
 ---
 
-*Slug:* `xbox360-top-peores` · *Última actualización:* 2026-12-02
+*Slug:* `xbox360-top-peores` · *Última actualización:* 2026-12-03
