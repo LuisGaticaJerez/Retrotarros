@@ -93,7 +93,7 @@
 
 ### 1.0 Resumen
 
-> **Actualizado el 2026-12-02:** Commandos se publicó el 1 dic (39 reseñas publicadas) y se sumaron 4 reseñas armadas, sin grabar: World of Warcraft, The House of the Dead (arcade, con póster), The Lost Vikings y Heroes of the Storm. Quedan 3 reseñas de arcade y las nuevas con "Sigue con" por elegir al publicar. El pack de rankings de Xbox 360 (Top Mundial armado, rama `claude/rankings-xbox360-1f80e3` sin integrar) todavía no suma a la tabla.
+> **Actualizado el 2026-12-02:** Commandos se publicó el 1 dic (39 reseñas publicadas) y se sumaron 4 reseñas armadas, sin grabar: World of Warcraft, The House of the Dead (arcade, con póster), The Lost Vikings y Heroes of the Storm. **Pedidas (aclarado el 2026-12-03, con slide 00 y sufijo `-pedido`):** World of Warcraft (@nataliaconcha930) y The Lost Vikings y Heroes of the Storm (@Maktub84, un mismo comentario); The House of the Dead no es pedida. Quedan 3 reseñas de arcade y las nuevas con "Sigue con" por elegir al publicar. El pack de rankings de Xbox 360 tiene armados el Top Mundial y el Top Peores (en master desde el PR 48, sin grabar); todavía no suman a la tabla.
 
 | Categoría | Armados | Publicados | Programados | Backlog sin fecha |
 |---|---:|---:|---:|---:|
