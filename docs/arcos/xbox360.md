@@ -8,8 +8,13 @@
 
 ## Resumen
 
+<<<<<<< HEAD
 - **Episodios planeados:** Top Mundial, Top Peores y Top Precios (armados); sigue Joyas ocultas, un ranking por sesión.
 - **Cerrados:** 3 (Top Mundial, Top Peores y Top Precios, armados y sin grabar).
+=======
+- **Episodios planeados:** Top Mundial y Top Peores (armados); Joyas ocultas (armado, rama aparte); sigue Top Precios, un ranking por sesión.
+- **Cerrados:** 2 (Top Mundial y Top Peores, armados y sin grabar).
+>>>>>>> 25fb047 (feat(rankings): Xbox 360 Joyas ocultas, ranking de calidad olvidada)
 - **Objetivo narrativo:** abrir el arco con la crítica y, después, el mercado y los formatos de nicho.
 - **Colección de Retrotarros en Xbox 360:** 44 ítems en el CSV; en el Top Mundial están Grand Theft Auto IV (CIB) y Mass Effect Trilogy (CIB, que incluye el 2).
 
@@ -22,7 +27,7 @@
 | 1 | `xbox360-top-mundial` | Ranking · crítica | Armado, sin grabar (HTML, capturas, pauta, discusión y kit listos) | [pauta](../pautas/pauta-xbox360-top-mundial.md) | [discusión](../discusiones/discusion-xbox360-top-mundial.md) | [html](../../studio/rankings/top-mundial/xbox360-top-mundial.html) |
 | 2 | `xbox360-top-precios` | Ranking · mercado | Armado, sin grabar (HTML, capturas, pauta, discusión, `.tarrobot.json` y kit listos) | [pauta](../pautas/pauta-xbox360-top-precios.md) | [discusión](../discusiones/discusion-xbox360-top-precios.md) | [html](../../studio/rankings/top-precios/xbox360-top-precios.html) |
 | 3 | `xbox360-top-peores` | Ranking · humor | Armado, sin grabar (HTML, capturas, pauta, discusión, `.tarrobot.json` y kit listos) | [pauta](../pautas/pauta-xbox360-top-peores.md) | [discusión](../discusiones/discusion-xbox360-top-peores.md) | [html](../../studio/rankings/top-peores/xbox360-top-peores.html) |
-| 4 | `xbox360-joyas-ocultas` | Ranking · calidad olvidada | Idea con candidatos ya investigados (ver abajo) | — | — | — |
+| 4 | `xbox360-joyas-ocultas` | Ranking · calidad olvidada | Armado, sin grabar (HTML, capturas, pauta, discusión, `.tarrobot.json` y kit listos) | [pauta](../pautas/pauta-xbox360-joyas-ocultas.md) | [discusión](../discusiones/discusion-xbox360-joyas-ocultas.md) | [html](../../studio/rankings/joyas-ocultas/xbox360-joyas-ocultas.html) |
 
 ---
 
@@ -44,7 +49,13 @@ Top 10 (de #10 a #1): Aliens: Colonial Marines (48), Sonic the Hedgehog 2006 (46
 
 **Decisiones mías, a confirmar con Luis:** los descargables con notas aún más bajas (Yaris 17, Double Dragon II 17, Amy 25) quedan fuera; Sonic 2006 se juzga aquí aunque está en la saga de Sonic; empates 28 y 38 resueltos por cantidad de listas; cajas europeas en tres juegos. Banco de reservas: Duke Nukem Forever (49), X-Men: Destiny (47), Tony Hawk: Ride (46), Darkest of Days (44), Quantum Theory (37).
 
-### 2. Candidatos para Xbox 360 Joyas ocultas (propuestos, sin confirmar)
+### 2c. Joyas ocultas — armado (2026-12-03)
+
+Top 10 (de #10 a #1): Deus Ex: Human Revolution (89), Fable II (89), Rayman Legends (90), Dead Space 2 (90), Bayonetta (90), Ghost Recon Advanced Warfighter (90), XCOM: Enemy Unknown (90), Dark Souls II (91), Forza Motorsport 3 (92) y Rock Band 3 (93). Orden por la nota Metacritic de la versión Xbox 360; el olvido solo desempata (regla de Luis, 2026-10-20). Una entrada por franquicia, sin repetir juegos del Top Mundial ni del Top Peores.
+
+**Decisiones mías, a confirmar con Luis:** (1) "oculto" = no es canon conocido: Street Fighter IV, Fallout 3, The Walking Dead, Far Cry 3 y Assassin's Creed II quedan de reserva; (2) los descargables de XBLA quedan fuera (solo juegos de disco, como en el Top Peores); (3) Rock Band 3 en el #1, con gancho de batería para Coco; (4) desempates en las bandas de 90 y 89; (5) ocho de las diez cajas son la carátula neutral de Wikipedia, no la caja de 360 con el logo de la consola. Ventas y premios vienen solo de Wikipedia: "por confirmar".
+
+### 2. Candidatos para Xbox 360 Joyas ocultas (propuestos antes de armar el ranking; ya resuelto arriba)
 
 Notas de la lista de Metacritic, fuera del Top Mundial por franquicia o por corte: Fallout 3 (93), Street Fighter IV (93), The Walking Dead (92), Forza Motorsport 3 (92), Bayonetta (90), Dead Space 2 y Dead Space (90 y 89), Left 4 Dead (89), Fable II (89), Burnout Revenge (89), L.A. Noire (89), Deus Ex: Human Revolution (89), Dishonored (88) y los descargables de XBLA: Braid (93), Pac-Man Championship Edition DX (93), Limbo (90), Super Meat Boy (90), Geometry Wars: Retro Evolved 2 (90), Shadow Complex (88), Castle Crashers (82). Ordenar con la regla de Luis: pesa más la crítica que el olvido.
 
@@ -66,7 +77,11 @@ Top retail (de #10 a #1), CIB NTSC USA de PriceCharting: Dark Souls II Collector
 
 ## Próximo paso concreto
 
+<<<<<<< HEAD
 Luis confirma las decisiones de los tres rankings armados y el orden. Después, Joyas ocultas en su propia sesión.
+=======
+Luis confirma las decisiones de los tres rankings armados y el orden. Después, Top Precios en su propia sesión.
+>>>>>>> 25fb047 (feat(rankings): Xbox 360 Joyas ocultas, ranking de calidad olvidada)
 
 ---
 
