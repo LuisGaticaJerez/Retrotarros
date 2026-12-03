@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "slug": "xbox360-top-peores",
+  "episodio": "Top 10 Xbox 360 los peores juegos",
+  "creado": "2026-12-02",
+  "actualizado": "2026-12-02",
+  "voz": "es-CL-CatalinaNeural",
+  "pitch": "+12Hz",
+  "rate": "+0%",
+  "top": 10,
+  "datos": [
+    {
+      "id": "xbox360-top-peores-1",
+      "tema": "Ride to Hell: Retribution",
+      "texto": "Ride to Hell: Retribution, de Eutechnyx y Deep Silver, dos mil trece. Cinco años en el limbo para salir como un pasillo con quick-time events. Metacritic, diecinueve. GameSpot le puso uno de diez, Game Informer dos, y EGM, cero coma cinco. Giant Bomb lo eligió peor juego del año. Tardó cinco años en salir, y en todo ese tiempo no aprendió a ser un juego.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2013,
+      "editor": "Deep Silver",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Cinco años de espera, y en todo ese tiempo no aprendió a ser un juego."
+    },
+    {
+      "id": "xbox360-top-peores-2",
+      "tema": "Fast & Furious: Showdown",
+      "texto": "Fast and Furious: Showdown, de Firebrand Games y Activision, dos mil trece. Una historia puente entre Fast Five y la sexta película... sin Dominic Toretto. Metacritic, veintidós. IGN dijo que el juego parecía querer convencerte de dejar de jugar antes de llegar a la meta. La saga es sobre la familia, y en el juego la familia faltó a la cena.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2013,
+      "editor": "Activision",
+      "fuente": "pauta-manual",
+      "reaccion_short": "En una saga sobre la familia, la familia faltó a la cena."
+    },
+    {
+      "id": "xbox360-top-peores-3",
+      "tema": "Leisure Suit Larry: Box Office Bust",
+      "texto": "Leisure Suit Larry: Box Office Bust, de Team Seventeen y Codemasters, dos mil nueve. El Larry sin su creador y con un reparto de comediantes famosos. Metacritic, veinticinco. GameTrailers le puso dos coma tres, su nota más baja, y Official Xbox Magazine, uno de diez. Giant Bomb lo eligió peor juego del año. Se llama Box Office Bust, fracaso de taquilla: el único título que dijo la verdad.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2009,
+      "editor": "Codemasters",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Se llama fracaso de taquilla: el único título que dijo la verdad."
+    },
+    {
+      "id": "xbox360-top-peores-4",
+      "tema": "Rambo: The Video Game",
+      "texto": "Rambo: The Video Game, de Teyon y Reef Entertainment, dos mil catorce. Un shooter sobre rieles con escenas de las tres primeras películas y voces recicladas de las cintas originales. Metacritic, veintiocho. IGN dijo que era una pérdida de tiempo para todos los involucrados. El comando más famoso del cine, de pasajero en un carrito de feria.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2014,
+      "editor": "Reef Entertainment",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El comando más famoso del cine, de pasajero en un carrito de feria."
+    },
+    {
+      "id": "xbox360-top-peores-5",
+      "tema": "Rogue Warrior",
+      "texto": "Rogue Warrior, de Rebellion y Bethesda, dos mil nueve. Una misión secreta en mil novecientos ochenta y seis, con más de veinticinco remates especiales. Metacritic, veintiocho. GameSpot lo llamó un shooter aburrido, lleno de groserías y cortísimo. Bethesda cambió de estudio a mitad de camino y lo rehízo casi de cero. La misión secreta más corta de la Guerra Fría.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2009,
+      "editor": "Bethesda",
+      "fuente": "pauta-manual",
+      "reaccion_short": "La misión secreta más corta de la Guerra Fría."
+    },
+    {
+      "id": "xbox360-top-peores-6",
+      "tema": "Bomberman: Act Zero",
+      "texto": "Bomberman: Act Zero, de Hudson Soft y Konami, dos mil seis. El Bomberman serio: futuro oscuro, noventa y nueve pisos, una sola vida y cero guardado. Metacritic, treinta y cuatro. Famitsu le puso veintitrés de cuarenta, y la propia Hudson habló mal del juego en un video. El Bomberman que se tomó la vida demasiado en serio.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2006,
+      "editor": "Konami",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El Bomberman que se tomó la vida demasiado en serio."
+    },
+    {
+      "id": "xbox360-top-peores-7",
+      "tema": "Steel Battalion: Heavy Armor",
+      "texto": "Steel Battalion: Heavy Armor, de FromSoftware y Capcom, dos mil doce. Pilotar un tanque gigante moviendo los brazos frente al Kinect. Metacritic, treinta y ocho. Para varios críticos era casi injugable, porque el sensor no entendía los gestos rápidos que el juego pedía. Tú pedías una palanca, y el tanque recibía un saludo.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2012,
+      "editor": "Capcom",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Pedías una palanca... y el tanque recibía un saludo."
+    },
+    {
+      "id": "xbox360-top-peores-8",
+      "tema": "DARK",
+      "texto": "DARK, de Realmforge y Kalypso, dos mil trece. Un vampiro con amnesia que salta entre sombras. Game Informer le puso dos de diez y lo llamó uno de los peores juegos de la generación. Metacritic, treinta y ocho. Se pasa a prueba y error, o aprovechando un fallo de la inteligencia artificial. Un vampiro que se esconde de la luz y de los críticos.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2013,
+      "editor": "Kalypso Media",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Un vampiro que se esconde de la luz... y de los críticos."
+    },
+    {
+      "id": "xbox360-top-peores-9",
+      "tema": "Sonic the Hedgehog (2006)",
+      "texto": "Sonic the Hedgehog, el de dos mil seis, de Sonic Team y Sega. Un reinicio para celebrar los quince años del erizo que salió sin terminar para la Navidad. Metacritic, cuarenta y seis. Pantallas de carga eternas, una cámara que se vuelve loca y hasta un romance con una princesa humana. El erizo más veloz del mundo, esperando que cargue el nivel.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2006,
+      "editor": "Sega",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El erizo más rápido del mundo... esperando que cargue el nivel."
+    },
+    {
+      "id": "xbox360-top-peores-10",
+      "tema": "Aliens: Colonial Marines",
+      "texto": "Aliens: Colonial Marines, de Gearbox y Sega, dos mil trece. Seis años de desarrollo, demos que no se parecían al juego final y hasta una demanda por publicidad engañosa. Metacritic, cuarenta y ocho. Los xenomorfos corren derecho hacia ti y tus compañeros marines se quedan mirando una esquina. Los marines más entrenados de la galaxia, esperando que el alien haga fila.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2013,
+      "editor": "Sega",
+      "fuente": "pauta-manual",
+      "reaccion_short": "¡Los marines mirando una esquina mientras el alien hace fila!"
+    }
+  ]
+}

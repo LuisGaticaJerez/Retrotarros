@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RETROTARROS · XBOX 360 TOP PEORES</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+:root {
+  --mg: #FF2E88; --cy: #00E5FF; --ye: #FFD23F; --pu: #2D1B69;
+  --bo: #F5F0E8; --dk: #06030f; --card-bg: rgba(12, 6, 32, 0.92);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; overflow: hidden; background: var(--dk); font-family: 'Share Tech Mono', monospace; color: var(--bo); }
+body {
+  background-image:
+    radial-gradient(ellipse 100% 50% at 50% -5%, rgba(255,46,136,.12) 0%, transparent 65%),
+    repeating-linear-gradient(0deg, transparent 0px, transparent 39px, rgba(255,255,255,.014) 39px, rgba(255,255,255,.014) 40px),
+    repeating-linear-gradient(90deg, transparent 0px, transparent 39px, rgba(255,255,255,.014) 39px, rgba(255,255,255,.014) 40px);
+}
+header { position: fixed; top: 0; left: 0; right: 0; height: 56px; z-index: 200; background: rgba(6, 3, 15, 0.97); border-bottom: 2px solid var(--mg); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; }
+.hdr-logo { font-family: 'Orbitron'; font-weight: 900; font-size:23px; color: var(--mg); text-shadow: 0 0 14px rgba(255,46,136,.6); letter-spacing: 3px; }
+.hdr-tag { font-family: 'Share Tech Mono'; font-size:14px; color: var(--ye); letter-spacing: 3px; }
+.hdr-rec { display: flex; align-items: center; gap: 8px; font-family: 'Press Start 2P'; font-size:9px; color: var(--mg); }
+.dot { width: 10px; height: 10px; background: var(--mg); border-radius: 50%; animation: blink 1.2s ease-in-out infinite; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.15} }
+.deck { position: fixed; top: 56px; left: 0; right: 0; bottom: 64px; overflow: hidden; }
+.slide { position: absolute; inset: 0; padding: 28px 44px; overflow: hidden; opacity: 0; pointer-events: none; transition: opacity .22s; }
+.slide.active { opacity: 1; pointer-events: auto; }
+.slide-num { position: absolute; top: 16px; right: 24px; font-family: 'Press Start 2P'; font-size:10px; color: rgba(255,255,255,.22); letter-spacing: 2px; }
+.portada { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; height: 100%; }
+.portada .ep-tag { font-family: 'Press Start 2P'; font-size:13px; color: var(--cy); letter-spacing: 5px; margin-bottom: 22px; }
+.portada .ep-title { font-family: 'Orbitron'; font-weight: 900; font-size:71px; letter-spacing: 1.5px; line-height: 1.05; color: #fff; margin-bottom: 18px; max-width: 1100px; }
+.portada .ep-title .vs { color: var(--mg); text-shadow: 0 0 22px rgba(255,46,136,.55); }
+.portada .ep-sub { font-family: 'Share Tech Mono'; font-size:21px; color: var(--ye); letter-spacing: 4px; }
+.divider { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; height: 100%; }
+.divider .pre { font-family: 'Press Start 2P'; font-size:13px; letter-spacing: 6px; margin-bottom: 24px; }
+.divider .pre.cy { color: var(--cy); } .divider .pre.mg { color: var(--mg); }
+.divider .title { font-family: 'Orbitron'; font-weight: 900; font-size:90px; letter-spacing: 2px; line-height: 1; color: #fff; margin-bottom: 22px; }
+.divider .title.cy { color: var(--cy); text-shadow: 0 0 22px rgba(0,229,255,.5); }
+.divider .title.mg { color: var(--mg); text-shadow: 0 0 22px rgba(255,46,136,.55); }
+.divider .sub { font-family: 'Share Tech Mono'; font-size:21px; color: rgba(255,255,255,.7); letter-spacing: 2px; max-width: 800px; line-height: 1.6; }
+
+/* HIBRIDO */
+.slide-hybrid { display: grid; grid-template-rows: auto 1fr auto auto; height: 100%; gap: 14px; max-width: 1400px; margin: 0 auto; }
+.hybrid-head { display: flex; align-items: center; justify-content: space-between; }
+.game-pos { font-family: 'Orbitron'; font-weight: 900; font-size:74px; line-height: 1; letter-spacing: 1px; }
+.game-pos.cy { color: var(--cy); text-shadow: 0 0 20px rgba(0,229,255,.55); }
+.game-pos.mg { color: var(--mg); text-shadow: 0 0 20px rgba(255,46,136,.6); }
+.game-pos .hash { font-size:32px; color: rgba(255,255,255,.35); margin-right: 4px; }
+.game-block-label { font-family: 'Press Start 2P'; font-size:10px; letter-spacing: 3px; padding: 6px 12px; border: 1px solid; }
+.game-block-label.cy { color: var(--cy); border-color: var(--cy); }
+.game-block-label.mg { color: var(--mg); border-color: var(--mg); }
+.hybrid-body { display: grid; grid-template-columns: 38% 1fr; gap: 32px; align-items: center; justify-items: center; min-height: 0; }
+.cart-wrap { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; min-height: 0; }
+.cart { position: relative; width: min(100%, 380px); aspect-ratio: 5/4; max-height: 100%; background: linear-gradient(180deg, #1f1f24 0%, #0d0d12 100%); border-radius: 12px 12px 6px 6px; box-shadow: 0 0 0 2px rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08); }
+.cart::before { content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 78%; height: 14%; background: linear-gradient(180deg, #2a2a2f 0%, #1a1a1f 100%); border-radius: 0 0 6px 6px; box-shadow: inset 0 -1px 0 rgba(0,0,0,.6); z-index: 3; }
+.cart-img-wrap { position: absolute; inset: 14% 10% 10%; border-radius: 4px; overflow: hidden; background: var(--label-1, #2D1B69); box-shadow: inset 0 0 0 3px rgba(255,255,255,.07), inset 0 0 0 6px rgba(0,0,0,.25), 0 4px 14px rgba(0,0,0,.4); }
+.cart-img-wrap img { display: block; width: 100%; height: 100%; object-fit: contain; position: relative; z-index: 2; }
+.cart-img-wrap img.cart-img-bg { object-fit: cover; filter: blur(22px) brightness(0.55) saturate(1.2); transform: scale(1.1); z-index: 1; position: absolute; inset: 0; }
+.cart-fallback { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 18px; background: linear-gradient(135deg, var(--label-1, #2D1B69) 0%, var(--label-2, #4a2a99) 100%); text-align: center; }
+.cart-fallback::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 22%; background: linear-gradient(180deg, rgba(255,255,255,.16) 0%, transparent 100%); pointer-events: none; }
+.cart-fallback .title { font-family: 'Orbitron'; font-weight: 900; font-size: clamp(14px, 1.8vw, 22px); line-height: 1.05; color: #fff; letter-spacing: .5px; text-shadow: 0 2px 4px rgba(0,0,0,.5); z-index: 2; }
+.cart-fallback .sub { font-family: 'Press Start 2P'; font-size:9px; letter-spacing: 2px; color: rgba(255,255,255,.7); margin-top: 8px; z-index: 2; }
+.cart-console { position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); font-family: 'Press Start 2P'; font-size:8px; letter-spacing: 3px; color: rgba(255,255,255,.22); z-index: 4; }
+.lb-default { --label-1:#2D1B69; --label-2:#4a2a99; }
+.lb-mario   { --label-1:#a01818; --label-2:#d62828; }
+.lb-zelda   { --label-1:#1a4a1a; --label-2:#2f7a2f; }
+.lb-rpg     { --label-1:#5a1a8a; --label-2:#8a2fc4; }
+.lb-action  { --label-1:#a01818; --label-2:#d62828; }
+.lb-metroid { --label-1:#3a1a6b; --label-2:#5a2a9b; }
+.lb-yoshi   { --label-1:#1a6b3a; --label-2:#2f9b5a; }
+.lb-dkc     { --label-1:#7a3a1a; --label-2:#b85820; }
+.lb-eb      { --label-1:#c2872f; --label-2:#e8b04a; }
+.lb-kart    { --label-1:#c25c00; --label-2:#ff8a1f; }
+.lb-fox     { --label-1:#1a2a4a; --label-2:#3a5fa0; }
+
+.tv-wrap { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; min-height: 0; container-type: size; }
+.tarrovision { width: min(100cqh, 100cqw); height: min(100cqh, 100cqw); max-width: 100%; max-height: 100%; background: linear-gradient(180deg, #1a1a1f 0%, #0d0d12 100%); border-radius: 22px; padding: 18px 22px; box-shadow: 0 0 0 2px rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.08), inset 0 -2px 0 rgba(0,0,0,.4); display: grid; grid-template-rows: auto 1fr auto; gap: 10px; }
+.tv-controls-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 4px; }
+.tv-led { width: 9px; height: 9px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #ff8fb8 0%, var(--mg) 60%, #7a0030 100%); box-shadow: 0 0 10px rgba(255,46,136,.8), inset 0 0 2px rgba(0,0,0,.5); }
+.tv-brand { flex: 1; text-align: center; font-family: 'Press Start 2P'; font-size:12px; color: var(--ye); letter-spacing: 3px; text-shadow: 0 0 8px rgba(255,210,63,.4); }
+.tv-channel { font-family: 'Share Tech Mono'; font-size:13px; color: var(--cy); letter-spacing: 2px; padding: 3px 9px; border: 1px solid rgba(0,229,255,.4); background: rgba(0,229,255,.06); }
+.tv-screen { position: relative; background: #2a2a2f; border-radius: 12px; padding: 14px; box-shadow: inset 0 0 0 2px #3a3a3f, inset 0 0 14px rgba(0,0,0,.6); min-height: 0; }
+.tv-screen-inner { position: relative; width: 100%; height: 100%; background: #000; border-radius: 16px / 8px; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(255,255,255,.05), inset 0 0 40px rgba(0,0,0,.95); }
+.tv-screen-inner img, .tv-screen-inner video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tv-screen-inner::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(0,0,0,0) 0px, rgba(0,0,0,0) 2px, rgba(0,0,0,.18) 2px, rgba(0,0,0,.18) 3px); z-index: 3; mix-blend-mode: multiply; }
+.tv-screen-inner::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 110% 70% at 50% 0%, rgba(255,255,255,.08) 0%, transparent 55%), radial-gradient(ellipse 90% 50% at 50% 100%, rgba(0,229,255,.06) 0%, transparent 60%); z-index: 4; }
+.tv-noscreen { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 50%, rgba(45,27,105,.6) 0%, #000 80%), repeating-linear-gradient(0deg, #0a0a14 0px, #0a0a14 1px, #14142a 1px, #14142a 2px); color: rgba(255,255,255,.35); text-align: center; padding: 24px; z-index: 2; }
+.tv-noscreen .tv-noscreen-big { font-family: 'Press Start 2P'; font-size:16px; color: var(--mg); letter-spacing: 3px; margin-bottom: 10px; text-shadow: 0 0 12px rgba(255,46,136,.5); }
+.tv-noscreen .tv-noscreen-sub { font-family: 'Share Tech Mono'; font-size:13px; letter-spacing: 2px; color: rgba(0,229,255,.55); }
+.tv-controls-bottom { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 12px; padding: 2px 4px 0; }
+.tv-knob { width: 28px; height: 28px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #5a5a60 0%, #2a2a30 60%, #0a0a0e 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.15), inset 0 -2px 0 rgba(0,0,0,.4), 0 2px 4px rgba(0,0,0,.6); position: relative; }
+.tv-knob::after { content: ""; position: absolute; top: 5px; left: 50%; width: 2px; height: 9px; background: var(--ye); transform-origin: bottom center; transform: translateX(-50%) rotate(45deg); box-shadow: 0 0 4px rgba(255,210,63,.6); }
+.tv-knob.cy::after { background: var(--cy); box-shadow: 0 0 4px rgba(0,229,255,.6); transform: translateX(-50%) rotate(-30deg); }
+.tv-speaker { height: 22px; background: repeating-linear-gradient(90deg, #0a0a0e 0px, #0a0a0e 3px, #1a1a1f 3px, #1a1a1f 6px); border-radius: 4px; box-shadow: inset 0 1px 0 rgba(255,255,255,.05), inset 0 -1px 0 rgba(0,0,0,.6); }
+
+.hybrid-title { text-align: center; display: flex; flex-direction: column; gap: 4px; }
+.game-title { font-family: 'Orbitron'; font-weight: 900; font-size:30px; color: #fff; letter-spacing: 1px; line-height: 1.1; }
+.game-meta { font-family: 'Share Tech Mono'; font-size:14px; color: rgba(255,255,255,.5); letter-spacing: 2px; }
+.game-why { max-width: 1200px; margin: 0 auto; padding: 12px 22px; background: rgba(255,255,255,.04); border-left: 4px solid var(--ye); font-family: 'Share Tech Mono'; font-size:16.7px; line-height: 1.55; color: rgba(255,255,255,.86); text-align: left; }
+.game-why .lbl { display: block; font-family: 'Press Start 2P'; font-size:9px; color: var(--ye); letter-spacing: 2px; margin-bottom: 6px; }
+
+nav.footer { position: fixed; bottom: 0; left: 0; right: 0; height: 64px; background: rgba(6, 3, 15, 0.97); border-top: 2px solid var(--cy); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; z-index: 200; }
+.nav-btn { background: transparent; border: 2px solid var(--cy); color: var(--cy); font-family: 'Press Start 2P'; font-size:10px; padding: 10px 18px; letter-spacing: 2px; cursor: pointer; transition: all .15s; border-radius: 2px; }
+.nav-btn:hover:not(:disabled) { background: var(--cy); color: #000; }
+.nav-btn:disabled { opacity: .25; cursor: not-allowed; }
+.nav-center { display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 1; margin: 0 24px; }
+.nav-counter { font-family: 'Press Start 2P'; font-size:12px; color: var(--mg); letter-spacing: 3px; }
+.nav-progress { width: 100%; max-width: 480px; height: 4px; background: rgba(255,255,255,.08); border-radius: 2px; overflow: hidden; }
+.nav-progress .bar { height: 100%; background: linear-gradient(90deg, var(--mg), var(--cy)); width: 0; transition: width .25s; box-shadow: 0 0 8px rgba(255,46,136,.5); }
+.nav-hint { font-family: 'Share Tech Mono'; font-size:13px; color: rgba(255,255,255,.4); letter-spacing: 2px; }
+.nav-hint kbd { display: inline-block; padding: 2px 8px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 3px; font-family: 'Share Tech Mono'; font-size:13px; color: var(--ye); margin: 0 2px; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--dk); }
+::-webkit-scrollbar-thumb { background: var(--mg); border-radius: 3px; }
+</style>
+<style>
+.game-price{font-family:'Orbitron';font-weight:900;font-size:48px;line-height:1;color:var(--ye);text-shadow:3px 3px 0 #000, 0 0 26px rgba(255,210,63,.7);letter-spacing:1px;white-space:nowrap;border:3px solid var(--ye);padding:8px 18px;border-radius:6px;background:rgba(255,210,63,.07);align-self:flex-start}
+.notas{position:absolute;top:0;right:0;width:460px;height:100%;z-index:150;display:none;flex-direction:column;gap:10px;padding:26px 22px 30px;overflow-y:auto;background:linear-gradient(90deg,rgba(6,3,15,.55) 0%,rgba(6,3,15,.96) 26%);border-left:2px solid var(--ye);backdrop-filter:blur(2px)}
+body.read-mode .slide.active .notas{display:flex}
+.notas h4{font-family:'Press Start 2P';font-size:9px;color:var(--ye);letter-spacing:2px;margin-top:4px}
+.notas h4:first-child{margin-top:0}
+.notas .n-line{font-family:'Share Tech Mono';font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.92);border-left:3px solid var(--cy);padding:3px 0 3px 11px}
+.notas .n-cue{border-left-color:var(--mg);color:var(--ye)}
+.notas .n-cue b{color:#fff}
+.read-indicator{position:fixed;top:64px;right:16px;z-index:300;font-family:'Press Start 2P';font-size:8px;color:#000;background:var(--ye);padding:6px 10px;border-radius:3px;display:none;box-shadow:0 0 14px rgba(255,210,63,.5)}
+body.read-mode .read-indicator{display:block}
+.game-title{font-size:44px !important}
+.game-meta{font-size:19px !important}
+.game-why{font-size:26px !important;line-height:1.5 !important}
+.game-why .lbl{font-size:13px !important}
+.hybrid-body{display:contents}
+.slide-hybrid{max-width:1750px;grid-template-columns:40% 1fr;grid-template-rows:auto auto auto 1fr;grid-template-areas:"head head" "cart tv" "title tv" "why tv";gap:20px 44px}
+.hybrid-head{grid-area:head}
+.cart-wrap{grid-area:cart;align-self:start}
+.cart{width:min(100%,620px)}
+.tv-wrap{grid-area:tv;align-items:flex-start}
+.tarrovision{width:100%;height:100%;aspect-ratio:auto;max-width:100%;max-height:100%}
+.hybrid-title{grid-area:title;text-align:left;align-items:flex-start}
+.game-why{grid-area:why;max-width:none}
+.game-title{font-size:52px !important}
+.game-meta{font-size:24px !important;line-height:1.35 !important}
+.game-why{font-size:32px !important;line-height:1.4 !important}
+.game-why .lbl{font-size:19px !important;margin-bottom:10px !important;line-height:1.5 !important}
+.slide-hybrid{grid-template-columns:46% 1fr !important}
+.cart{width:min(100%,440px) !important}
+.divider .pre{font-size:22px !important;letter-spacing:5px !important}
+.divider .sub{font-size:34px !important;line-height:1.5 !important;max-width:1500px !important;letter-spacing:1px !important}
+.portada .ep-sub{font-size:34px !important}
+.slide-hybrid.box-alta{grid-template-columns:auto minmax(0,1fr) 51% !important;grid-template-rows:auto auto 1fr !important;grid-template-areas:"head head head" "cart title tv" "why why tv" !important;gap:26px 40px !important;max-width:1800px !important}
+.slide-hybrid.box-alta .cart-wrap{align-self:stretch !important;justify-content:flex-start !important;align-items:flex-start !important;height:auto !important;min-height:auto !important}
+.slide-hybrid.box-alta .cart{height:min(var(--bh),40vh) !important;max-height:var(--bh) !important;width:auto !important;aspect-ratio:var(--ar) !important;background:none !important;box-shadow:none !important;border-radius:0 !important}
+.slide-hybrid.box-alta .cart::before{display:none !important}
+.slide-hybrid.box-alta .cart-img-wrap{position:relative !important;inset:auto !important;width:100% !important;height:100% !important;background:none !important;box-shadow:none !important;overflow:visible !important}
+.slide-hybrid.box-alta .cart-img-wrap img.cart-img-bg{display:none !important}
+.slide-hybrid.box-alta .cart-img-wrap img:not(.cart-img-bg){width:100% !important;height:100% !important;object-fit:fill !important;border-radius:6px;box-shadow:0 0 0 2px var(--cy),0 0 34px rgba(0,229,255,.35),0 18px 40px rgba(0,0,0,.65)}
+.slide-hybrid.box-alta .cart-fallback{border-radius:6px;box-shadow:0 0 0 2px var(--cy),0 0 34px rgba(0,229,255,.35),0 18px 40px rgba(0,0,0,.65)}
+.slide-hybrid.box-alta .cart-console{position:absolute !important;top:100% !important;bottom:auto !important;left:0 !important;transform:none !important;margin-top:8px;font-size:11px !important;color:rgba(255,255,255,.45) !important}
+.slide-hybrid.box-alta .hybrid-title{align-self:center !important}
+.slide-hybrid.box-alta .game-why{align-self:stretch !important;display:flex !important;flex-direction:column !important;justify-content:center !important}
+.slide-hybrid.box-alta .game-title{font-size:48px !important;line-height:1.05 !important}
+.slide-hybrid.box-alta .game-meta{font-size:22px !important}
+.g-nueva{}
+.g-nueva .slide-num{z-index:3}
+.g-mos{position:absolute;inset:-20px;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr);filter:blur(10px) brightness(.35) saturate(1.2);z-index:0}
+.g-mos.tenue{filter:blur(12px) brightness(.24) saturate(1.2)}
+.g-mos i{display:block;background-size:cover;background-position:center}
+.g-mos i.g-lb{background:linear-gradient(135deg,var(--label-1,#2D1B69),var(--label-2,#4a2a99))}
+.slide.g-nueva .portada,.slide.g-nueva .divider{position:relative;z-index:2}
+.slide.g-nueva .portada{text-shadow:0 0 30px #000,0 0 10px #000}
+.slide.g-div{display:flex;align-items:center;justify-content:center}
+.slide.g-div .divider{height:auto;width:min(1500px,78%);padding:48px 64px;background:rgba(6,3,15,.72);border:3px solid;border-radius:14px}
+.slide.g-div.g-cy .divider{border-color:var(--cy);box-shadow:0 0 40px rgba(0,229,255,.3)}
+.slide.g-div.g-mg .divider{border-color:var(--mg);box-shadow:0 0 40px rgba(255,46,136,.3)}
+.g-bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(22px) brightness(.3) saturate(1.3);z-index:0}
+.g-bg.g-lb{background:linear-gradient(135deg,var(--label-1,#2D1B69),var(--label-2,#4a2a99));filter:blur(22px) brightness(.45)}
+.slide.g-nueva .slide-hybrid{position:relative;z-index:2}
+.g-chips{display:flex;flex-wrap:wrap;gap:10px}
+.g-extra{margin-top:6px}
+.g-chip{font-family:'Orbitron';font-weight:700;font-size:22px;letter-spacing:1px;padding:6px 14px;border:2px solid rgba(0,229,255,.7);border-radius:6px;color:var(--cy);background:rgba(6,3,15,.55)}
+.g-chip.y{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 16px rgba(255,210,63,.5)}
+.slide.g-nueva .hybrid-head{position:relative}
+.slide.g-nueva .hybrid-head .game-pos{max-width:360px}
+.g-barra{position:absolute;left:50%;top:50%;transform:translate(calc(-50% + var(--dx,0px)),-50%);display:flex;align-items:center;gap:6px;z-index:5}
+.g-th{position:relative;height:var(--u);width:calc(var(--u)*var(--w));flex:none;border:2px solid rgba(0,229,255,.75);border-radius:4px;overflow:hidden;background:#0c0720}
+.g-th i{position:absolute;inset:0;background-size:cover;background-position:center}
+.g-th em{position:absolute;left:4px;bottom:0;font-style:normal;font-family:'Orbitron';font-weight:900;font-size:19px;color:#fff;text-shadow:0 0 4px #000,0 0 4px #000}
+.g-th.f{border-color:rgba(255,255,255,.2)}
+.g-th.f em{color:rgba(255,255,255,.45)}
+.g-th.cur{border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.8)}
+.g-th.cur em{color:var(--ye)}
+.g-pip{width:var(--u);height:var(--u);flex:none;display:flex;align-items:center;justify-content:center;border:2px solid rgba(0,229,255,.75);background:rgba(0,229,255,.18);border-radius:4px;font-family:'Orbitron';font-weight:900;font-size:16px;color:#fff}
+.g-pip.f{border-color:rgba(255,255,255,.2);background:transparent;color:rgba(255,255,255,.35)}
+.g-pip.rr{border-color:rgba(255,46,136,.8);color:var(--mg);background:transparent}
+.g-pip.gg{border-color:rgba(255,210,63,.85);color:var(--ye);background:transparent}
+.g-pip.cur{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.8)}
+.g-sep{width:3px;height:30px;flex:none;margin:0 6px;background:rgba(255,255,255,.28)}
+</style>
+<script id="g-fit">
+(function(){function fit(){document.querySelectorAll('.slide-hybrid.box-alta .game-why,.slide-hybrid.box-ancha .game-why').forEach(function(w){var h=w.closest('.slide-hybrid'),fs=40;w.style.setProperty('font-size',fs+'px','important');while(fs>32&&w.getBoundingClientRect().bottom>h.getBoundingClientRect().bottom+1){fs--;w.style.setProperty('font-size',fs+'px','important');}});}
+window.addEventListener('load',fit);window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();
+</script>
+</head>
+<body>
+<div class="read-indicator">● MODO LECTURA (N)</div>
+
+
+<header>
+  <div class="hdr-logo">RETROTARROS</div>
+  <div class="hdr-tag">MICROSOFT XBOX 360 · TOP PEORES</div>
+  <div class="hdr-rec"><div class="dot"></div>EN VIVO</div>
+</header>
+
+<div class="deck" id="deck">
+
+  <section class="slide active g-nueva">
+    <span class="slide-num">01</span>
+    <div class="g-mos"><i style="background-image:url(img/xbox360-top-peores/ride-to-hell-retribution.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/rambo-the-video-game.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/leisure-suit-larry-box-office-bust.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/dark.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/fast-furious-showdown.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><i style="background-image:url(img/xbox360-top-peores/bomberman-act-zero.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/rogue-warrior.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/steel-battalion-heavy-armor.jpg)"></i></div>
+    <div class="portada">
+      <div class="ep-tag">GENERACION 7 · LA CONSOLA DE XBOX LIVE</div>
+      <div class="ep-title">TOP 10 <span class="vs">XBOX 360</span> LOS PEORES</div>
+      <div class="ep-sub">LA CONSOLA DE LOS LOGROS... Y DE ESTOS DIEZ DESLOGROS</div>
+    </div>
+<aside class="notas"><h4>INTRO · DATOS BOMBA</h4><div class="n-line">Es el espejo del Top Mundial de Xbox 360: los peores juegos de disco de la consola, con tono divertido. El humor apunta siempre al juego y a lo que paso con el, nunca a las personas que lo hicieron ni a quienes lo quieren. La Xbox 360 salio en noviembre de 2005 y tiene unos 1.670 juegos con nota en Metacritic (lista leida el 2026-12-02). Los diez de este top estan entre 19 y 48.</div><div class="n-line">Criterio mixto: entran los juegos que aparecen en listas de peores de la prensa (WatchMojo, TheGamer, SVG, Maxim, 247 Wall St, GamingBolt, Game Informer, N4G y TheTopTens) y se ordenan por la nota Metacritic de la version de Xbox 360, de la mas baja (#1) a la mas alta (#10). En los empates (28 con Rambo y Rogue Warrior; 38 con Steel Battalion y DARK) va mas abajo el que aparece en menos listas.</div><div class="n-line">Reglas: solo juegos de disco con venta normal en Norteamerica, una entrada por franquicia, ninguno repetido del Top Mundial de Xbox 360 ni de otros rankings, y los que salieron a la vez en 360, PS3 y PC se quedan aqui, igual que en el Top Mundial. Sonic 2006 salio primero en 360 (14 de noviembre de 2006).</div><div class="n-line">Decision a confirmar con Luis: quedaron fuera por ser solo descargables Yaris (17), Double Dragon II: Wander of the Dragons (17) y Amy (25), que tienen notas aun mas bajas. Si se prefiere incluirlos, Ride to Hell seguiria #1 entre los de disco y habria que sacar a Aliens, Sonic o DARK. En el banco tambien quedan Duke Nukem Forever (49), Tony Hawk: Ride (46), Darkest of Days (44) y X-Men: Destiny (47).</div><div class="n-line">Ojo: la lista de TheGamer solo se pudo leer del #25 al #16; las otras listas se leyeron completas. Cruzar cada dato con segunda fuente antes de decirlo en camara.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-cy">
+    <span class="slide-num">02</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/xbox360-top-peores/ride-to-hell-retribution.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/rambo-the-video-game.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/leisure-suit-larry-box-office-bust.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/dark.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/fast-furious-showdown.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><i style="background-image:url(img/xbox360-top-peores/bomberman-act-zero.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/rogue-warrior.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/steel-battalion-heavy-armor.jpg)"></i></div>
+    <div class="divider">
+      <div class="pre cy">EL CRITERIO</div>
+      <div class="title cy" style="font-size:78px;">DEL MALO AL PEOR</div>
+      <div class="sub">La Xbox 360 tuvo cerca de 1.700 juegos con nota. Para armar el top cruzamos las listas de peores de WatchMojo, TheGamer, SVG y Maxim con la nota de Metacritic de la version de Xbox 360. Solo juegos de disco, y nada que ya este en el Top Mundial. Del #10 al #1, de menos malo a peor.</div>
+    </div>
+<aside class="notas"><h4>EL CRITERIO · PARA DECIRLO EN CAMARA</h4><div class="n-line">Que decir: 'No es un top de gustos. Cruzamos las listas de peores de la prensa y la nota que le puso la critica a la version de Xbox 360'. La nota se muestra arriba a la derecha de cada juego (NOTA 19, NOTA 22...).</div><div class="n-line">Aclarar al aire que solo entran juegos de disco. Los descargables mas mal calificados (Yaris, Double Dragon II y Amy) estan fuera por regla; si alguien los pide en los comentarios, se pueden mencionar como menciones deshonrosas.</div><div class="n-line">Reto del formato: aguantar 30 segundos de cada juego en la TarroVision, con reaccion en vivo. Cierre: Coco toca el tema de Game Over en bateria.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">03</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th cur" style="--w:0.804"><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><em>10</em></div><div class="g-th f" style="--w:0.667"><em>9</em></div><div class="g-th f" style="--w:0.776"><em>8</em></div><div class="g-th f" style="--w:0.714"><em>7</em></div><div class="g-th f" style="--w:0.707"><em>6</em></div><div class="g-th f" style="--w:0.667"><em>5</em></div><div class="g-th f" style="--w:0.806"><em>4</em></div><div class="g-th f" style="--w:0.800"><em>3</em></div><div class="g-th f" style="--w:0.794"><em>2</em></div><div class="g-th f" style="--w:0.810"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>10</div><div class="game-price">NOTA 48</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.8024">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-peores/aliens-colonial-marines.png" alt="" aria-hidden="true"><img src="img/xbox360-top-peores/aliens-colonial-marines.png" alt="ALIENS: COLONIAL MARINES box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 10</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">ALIENS: COLONIAL MARINES</div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2013</span><span class="g-chip">SEGA</span></div><div class="game-meta g-extra">DEV. GEARBOX SOFTWARE · METACRITIC 48 · GAME INFORMER 4/10 · 1,31 MILLONES DE COPIAS</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL MARINE QUE MIRA UNA ESQUINA MIENTRAS TODO ARDE</span>Seis años de desarrollo, demos que no se parecian al juego final y una demanda por publicidad enganosa. Game Informer le puso 4 de 10. Los xenomorfos corren derecho hacia ti y los marines miran las esquinas.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL AÑO EN QUE ALIEN SE FUE DE VACACIONES</h4><div class="n-line">Metacritic 48 en Xbox 360 (lista leida el 2026-12-02). Game Informer le puso 4 de 10 y lo metio en su lista de los 10 peores juegos de 2013. WatchMojo lo pone #4 de los peores de la septima generacion. Es el menos malo por nota, pero tiene la historia de bastidores mas cinematografica del top, con demanda incluida.</div><div class="n-line">Lo hizo Gearbox Software y lo publico Sega, el 12 de febrero de 2013, para Xbox 360, PS3 y PC. Sega compro los derechos de juegos de la franquicia en diciembre de 2006. Gearbox propuso un shooter en primera persona que fuera secuela directa de Aliens (1986), con el guion final de Mikey Neumann y ayuda de los guionistas de Battlestar Galactica durante la huelga de guionistas de 2007-2008. Syd Mead, el diseñador de la nave Sulaco en la pelicula, fue contratado para recrear sus pasillos.</div><div class="n-line">El desarrollo duro unos seis años y fue un tropiezo largo. Entre 2007 y 2010, segun el articulo de Wikipedia, Gearbox puso su foco en Borderlands y en Duke Nukem Forever, y subcontrato buena parte del juego a TimeGate Studios (los de Section 8: Prejudice), mas Demiurge y Nerve Software. TimeGate dijo que, al llegar, el proyecto era una coleccion de recursos sueltos. Cuando Gearbox retomo el juego a mediados de 2012, le quedaban nueve meses para revisarlo y terminarlo. Randy Pitchford, el CEO, dijo que TimeGate puso entre 20 y 25 por ciento del tiempo de desarrollo; algunos ex integrantes de TimeGate calculan la mitad de la campaña.</div><div class="n-line">La polemica: en abril de 2013 dos jugadores demandaron a Gearbox y a Sega por publicidad enganosa, porque las demos de las ferias (descritas como juego real) mostraban graficos, inteligencia artificial y niveles que no estaban en el juego final. Sega ofrecio pagar 1,25 millones de dolares para cerrar el caso sin admitir culpa; la demanda perdio el estatus de demanda colectiva y Gearbox salio del caso en mayo de 2015. Pitchford dijo que perdio entre 10 y 15 millones de dolares de su bolsillo.</div><div class="n-line">Lo que se juega: shooter en primera persona, campaña para uno o cooperativo de cuatro, y multijugador donde un equipo son marines y el otro xenomorfos. Se critico que los xenomorfos corren derecho hacia ti, asi que el detector de movimiento no sirve de nada, y que los companeros de escuadron hacian cosas raras: la resena de Game Informer (Jeff Cork) cuenta a su compañero O'Neil barriendo una habitacion pegado a la esquina y mirando la nada con la punta de la Smartgun metida en la cabeza de un alien. En 2017 un modder descubrio un error de tipeo en el codigo; al corregirlo, la IA de los enemigos mejoraba mucho. Por confirmar: el detalle exacto del error.</div><div class="n-line">Ventas y recepcion: 1,31 millones de unidades en Estados Unidos y Europa a marzo de 2013, numero uno en Reino Unido su primera semana. Edge elogio la fidelidad estetica; EGM lo llamo 'la mejor representacion del juego de la franquicia hasta ahora'. Para no cargar la mano: los modos Escape y Survivor gustaron.</div><div class="n-line">Para la conversacion (no va en pantalla): Gearbox es tambien el estudio de Duke Nukem Forever (Metacritic 49 en 360), que queda en el banco de reservas por muy poco.</div><div class="n-line">Por confirmar: la cifra de 1,25 millones del acuerdo (Wikipedia, citando reportes de prensa) y el porcentaje de TimeGate (hay tres versiones).</div><div class="n-cue">RETO 30 SEG: avanzar por un pasillo con el detector de movimiento y ver que los xenomorfos llegan igual en fila india. CHISTE: 'los marines mas entrenados de la galaxia... y se quedaron mirando una esquina mientras el alien hacia fila'. Tono: abre el top suave; la anecdota de la demanda es el gancho.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">04</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.804"><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><em>10</em></div><div class="g-th cur" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><em>9</em></div><div class="g-th f" style="--w:0.776"><em>8</em></div><div class="g-th f" style="--w:0.714"><em>7</em></div><div class="g-th f" style="--w:0.707"><em>6</em></div><div class="g-th f" style="--w:0.667"><em>5</em></div><div class="g-th f" style="--w:0.806"><em>4</em></div><div class="g-th f" style="--w:0.800"><em>3</em></div><div class="g-th f" style="--w:0.794"><em>2</em></div><div class="g-th f" style="--w:0.810"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>9</div><div class="game-price">NOTA 46</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.6667">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg" alt="SONIC THE HEDGEHOG (2006) box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 09</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">SONIC THE HEDGEHOG (2006)</div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2006</span><span class="g-chip">SEGA</span></div><div class="game-meta g-extra">DEV. SONIC TEAM · METACRITIC 46 · GAMESPOT: 'UN DESASTRE DE ARRIBA A ABAJO'</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL ERIZO MAS VELOZ... PARA LA PANTALLA DE CARGA</span>El reinicio por los 15 años de Sonic salio sin terminar para la Navidad de 2006. Eurogamer dijo que sus errores se habrian notado hasta en 1996. Pantallas de carga, camara loca y un romance con una humana.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA CELEBRACION QUE SALIO SIN TERMINAR</h4><div class="n-line">Metacritic 46 en Xbox 360. WatchMojo lo pone #3 de los peores de la septima generacion y #16 de los peores juegos de Xbox de la historia; GamesRadar lo pone #43 de su lista de los 50 peores de todos los tiempos. Es el Sonic 2006, 'Sonic '06' para los amigos.</div><div class="n-line">Contexto: era un reinicio de la franquicia para la septima generacion, hecho por Sonic Team y publicado por Sega, para celebrar los 15 años de Sonic. Yuji Naka, cocreador de Sonic y jefe del equipo, quiso copiar el tono de las peliculas de superheroes como Batman Begins y Spider-Man 2. Se uso el motor de fisica Havok, el diseño de Silver el erizo tuvo mas de 50 iteraciones (la primera idea era un vison naranja).</div><div class="n-line">Antes de salir tenia buena prensa: GameSpot dijo que 'mostraba mucha promesa' tras la demo del E3 2006. El problema vino despues: Naka renuncio para fundar su propia empresa, Prope, y el equipo se dividio para hacer Sonic and the Secret Rings en Wii. Segun Wikipedia, Sega insistio en lanzarlo para la temporada navideña de 2006 y, como coincidia con el aniversario, salio sin terminar: se cortaron funciones y se cancelaron las versiones de Wii y PC. Salio en Xbox 360 en Norteamerica el 14 de noviembre de 2006, y en PS3 el 30 de enero de 2007.</div><div class="n-line">Lo que se juega: tres campañas (Sonic, Shadow y Silver), cada una con sus habilidades, mundos centrales con gente, jefes y vehiculos. Los criticos se quejaron de las pantallas de carga, de la camara, de los controles y de los fallos. Eurogamer dijo que la camara era la peor que habian visto y que los errores se habrian notado incluso si saliera en 1996. GameSpot escribio que era 'un desastre de arriba a abajo', y la historia, con un romance entre Sonic y la princesa humana Elise, fue lo que mas se cito como el momento en que la serie 'se fue al sinsentido absoluto'.</div><div class="n-line">Giro: no todos lo odiaron. Dave Halverson de Play Magazine primero le dio 9,5, luego 8,5 al enterarse de que los errores se arreglarian, y a la version de PS3 le puso 5,5 cuando vio que no se habian arreglado. The A.V. Club dijo años despues que, aun siendo malo, tiene 'genuinos temazos' en la banda sonora: la cancion 'His World' la canta Zebrahead, Crush 40 hace el tema de Shadow y Akon remezclo 'Sweet Sweet Sweet'.</div><div class="n-line">Ventas y legado: Sega reporto 870.000 copias en Estados Unidos y Europa en cuatro meses, y la version de 360 llego a Platinum Hits. En octubre de 2010 Sega lo retiro de las tiendas junto a otros Sonic de baja nota; volvio a la tienda de Xbox 360 en algunos paises el 24 de mayo de 2022. Hoy es un clasico de los videos de glitches, y la cuenta oficial de Sonic en Twitter se rie del juego.</div><div class="n-line">Para la conversacion (no va en pantalla): Sonic esta en la saga de Sonic del canal (el juego esta en la linea de tiempo por ser principal); aqui lo juzgamos como juego de Xbox 360 porque salio primero en 360 (14 de noviembre de 2006 contra enero de 2007 en PS3). Por confirmar: la fecha exacta de la salida en PS3 en Norteamerica, y que Halverson haya dado esos tres puntajes (viene del articulo de Wikipedia).</div><div class="n-cue">RETO 30 SEG: correr con Sonic hasta toparte con una pantalla de carga y ver cuanto dura. CHISTE: 'el erizo mas veloz del mundo... esperando que cargue el nivel'. Mencionar el romance con Elise con respeto: el chiste es del guion, no de nadie.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">05</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-peores/dark.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.804"><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><em>9</em></div><div class="g-th cur" style="--w:0.776"><i style="background-image:url(img/xbox360-top-peores/dark.jpg)"></i><em>8</em></div><div class="g-th f" style="--w:0.714"><em>7</em></div><div class="g-th f" style="--w:0.707"><em>6</em></div><div class="g-th f" style="--w:0.667"><em>5</em></div><div class="g-th f" style="--w:0.806"><em>4</em></div><div class="g-th f" style="--w:0.800"><em>3</em></div><div class="g-th f" style="--w:0.794"><em>2</em></div><div class="g-th f" style="--w:0.810"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>8</div><div class="game-price">NOTA 38</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7738">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-peores/dark.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-peores/dark.jpg" alt="DARK box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 08</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">DARK</div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2013</span><span class="g-chip">KALYPSO MEDIA</span></div><div class="game-meta g-extra">DEV. REALMFORGE STUDIOS · METACRITIC 38 · GAME INFORMER 2/10</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL VAMPIRO QUE PREFIERE QUE NO LO VEAN JUGAR</span>Un vampiro con amnesia que salta entre sombras. Game Informer le puso 2 de 10 y lo llamo uno de los peores juegos de la generacion. Se supera a prueba y error, o explotando fallos de la IA.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL VAMPIRO AL QUE NO LE DIERON LUZ</h4><div class="n-line">Metacritic 38 en Xbox 360. Game Informer le puso 2 de 10 y lo incluyo en su lista de los peores de 2013; TheGamer lo pone #20 en su lista de los 25 peores de Xbox 360 y WatchMojo lo nombra como mencion deshonrosa entre los peores de la generacion. Es DARK, en mayusculas, el de 2013.</div><div class="n-line">Lo hizo el estudio aleman Realmforge y lo publico Kalypso Media. Se anuncio el 4 de mayo de 2012, se mostro en el E3 de 2012 y salio en julio de 2013 para PC y Xbox 360 (en Norteamerica el 9 de julio, segun Metacritic). Tambien se vendio en la tienda digital de Xbox 360. El protagonista es Eric Bane, un vampiro recien convertido con amnesia, doblado por Doug Cockle, la voz en ingles de Geralt de Rivia.</div><div class="n-line">Lo que se juega: sigilo con poderes. Eric puede dar un salto de sombras para teletransportarse y hacer ejecuciones silenciosas, volverse invisible, ver en la oscuridad y frenar el tiempo; todo eso gasta puntos de sangre, que se recuperan bebiendo de los enemigos. Si no bebe la sangre de su creador, muta en un monstruo sin mente; un angel aparece para guiarlo por el buen camino. La idea sobre el papel es entretenida.</div><div class="n-line">Las criticas fueron duras con el combate cuerpo a cuerpo, la camara, el guion y la falta de interes por el protagonista. Andrew Reiner, de Game Informer, escribio: 'He jugado muchos juegos malos de Xbox 360 por los logros, pero pocos tan sin pulir y mal ejecutados como DARK. Es facilmente uno de los peores juegos de esta generacion'. Agrego que la mayoria de los niveles se superan a prueba y error, hasta que el exito llega explotando un fallo de la IA o una decision de diseño rara.</div><div class="n-line">Otras voces: Official Xbox Magazine UK lo califico como mixto y destaco que la sensacion inicial de ser 'un borron veloz de vampiro en una ciudad de neones' nunca se va, pero que queda ahogada por malas decisiones de diseño y un guion que pasa de pasable a risible. Eurogamer dijo que los juegos de bajo presupuesto pueden ser una sorpresa solo si funciona lo esencial, y que aqui no funciona. The Game Scouts escribio: 'Preferiria [inserte aqui el cliche de como matar a un vampiro] antes que jugar esto'.</div><div class="n-line">Dato para el chiste: la propia reseña de Reiner habla de jugar malos juegos 'por los logros', que es algo muy de Xbox 360: el sistema de Gamerscore hizo que mucha gente comprara juegos baratos para sumar puntos. Pregunta para la conversacion: ¿cuanto Gamerscore se le perdona a un juego?</div><div class="n-line">Para la conversacion (no va en pantalla): la propuesta, un vampiro que se mueve como una sombra en la ciudad, tenia con que, y varios criticos lo reconocieron; es un ejemplo de la categoria 'idea buena, ejecucion floja'. Por confirmar: que sea el unico juego del estudio en 360 y la fecha exacta de salida en Norteamerica.</div><div class="n-cue">RETO 30 SEG: usar el salto de sombras y ver que el vampiro llegue a donde queria... o a una pared. CHISTE: 'un vampiro que se esconde de la luz... y de los criticos'. Mencionar la frase de Reiner sobre los logros.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">06</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-peores/steel-battalion-heavy-armor.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.804"><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><em>9</em></div><div class="g-th r" style="--w:0.776"><i style="background-image:url(img/xbox360-top-peores/dark.jpg)"></i><em>8</em></div><div class="g-th cur" style="--w:0.714"><i style="background-image:url(img/xbox360-top-peores/steel-battalion-heavy-armor.jpg)"></i><em>7</em></div><div class="g-th f" style="--w:0.707"><em>6</em></div><div class="g-th f" style="--w:0.667"><em>5</em></div><div class="g-th f" style="--w:0.806"><em>4</em></div><div class="g-th f" style="--w:0.800"><em>3</em></div><div class="g-th f" style="--w:0.794"><em>2</em></div><div class="g-th f" style="--w:0.810"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>7</div><div class="game-price">NOTA 38</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7143">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-peores/steel-battalion-heavy-armor.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-peores/steel-battalion-heavy-armor.jpg" alt="STEEL BATTALION: HEAVY ARMOR box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 07</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">STEEL BATTALION: HEAVY ARMOR</div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2012</span><span class="g-chip">CAPCOM</span></div><div class="game-meta g-extra">DEV. FROMSOFTWARE · METACRITIC 38 · GAMEZONE 3/10 · FAMITSU 33/40</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL PILOTO QUE PEDIA UNA PALANCA Y RECIBIO UN SALUDO</span>FromSoftware y Capcom quisieron pilotar un tanque gigante moviendo los brazos frente al Kinect. Para varios criticos era casi injugable: el sensor no leia los gestos rapidos que el juego pedia.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL TANQUE QUE PEDIA UNA PALANCA Y RECIBIO UN SALUDO</h4><div class="n-line">Metacritic 38 en Xbox 360. WatchMojo lo pone #2 de los peores juegos de la septima generacion, #3 de los peores de Xbox de la historia y #12 de los peores de la decada de 2010; tambien aparece en la lista de TheTopTens. Es exclusivo de Xbox 360 y exige Kinect.</div><div class="n-line">La historia: el Steel Battalion original (Xbox, 2002) se jugaba con un controlador especial de unos 200 dolares. Capcom no queria exigirle algo asi a un juego de 360 y la franquicia parecia muerta, hasta que Microsoft mostro un prototipo de lo que seria Kinect (entonces 'Project Natal'). El productor Tatsuya Kitabayashi vio que el control por movimiento podia reemplazar el panel. Capcom tuvo que pedir un permiso especial a Microsoft: sus reglas de certificacion normalmente exigian usar el control o Kinect, no los dos juntos.</div><div class="n-line">Desarrollo: lo hizo FromSoftware, los de Armored Core, Chromehounds y Dark Souls, y salio el 19 de junio de 2012. La musica la compuso Yoshikazu Takayama, y el tema principal es de Motoi Sakuraba, que tambien trabajo con FromSoftware en Dark Souls. El productor Kenji Kataoka dijo que el juego no era tan dificil como Dark Souls.</div><div class="n-line">Lo que se juega: manejas un Vertical Tank, un robot bipedo, desde adentro, con una tripulacion de cuatro (piloto, dos cargadores y radio). Con el control mueves el robot y apuntas; con los brazos, via Kinect, le das ordenes y accionas palancas, y debes cuidar a tu tripulacion durante el combate. El mundo: año 2083, 63 años despues del 'Datacide', un microbio que se comio los microprocesadores del planeta; China es la superpotencia y ha invadido a Estados Unidos, dejandolo en ocho estados.</div><div class="n-line">El problema: los gestos tenian que ser rapidos y precisos, pero Kinect no los leia bien. Segun Wikipedia, para algunos jugadores el juego era casi injugable por los controles erraticos. GameZone (Mike Splechta) le puso 3 de 10 y escribio que 'pudo ser mi juego soñado... pero con controles de Kinect casi sin funcionar, termina siendo una decepcion enorme', sin dejar de reconocer la ambicion. The Escapist le dio 1,5 de 5. Digital Spy fue amable: 3 de 5 y 'el primer juego Kinect hardcore de verdad'.</div><div class="n-line">Contraste: en Japon, Famitsu le puso 33 de 40 (un 9 y tres 8). La historia, el apartado visual y el concepto recibieron aplausos incluso en las resenas malas; lo que fallo fue el sensor. Es un juego que quiso hacer algo audaz y termino siendo la prueba de lo que el sensor no podia hacer.</div><div class="n-line">Para la conversacion (no va en pantalla): en la lista de Xbox 360 ya hubo un Metacritic de Kinect mas bajo (Fighters Uncaged, 32; Deca Sports Freedom, 26), pero este es el que la prensa elige como ejemplo. Por confirmar: el precio del controlador original (se cita unos 200 dolares) y el reparto de la tripulacion.</div><div class="n-cue">RETO 30 SEG: intentar tirar una palanca imaginaria con el brazo y ver si el tanque se entera. CHISTE: 'pilotar un robot gigante moviendo los brazos en el living... y que el robot no te de ni las gracias'. Tono: es el unico donde el problema es el sensor, no el juego.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">07</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-peores/bomberman-act-zero.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.804"><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><em>9</em></div><div class="g-th r" style="--w:0.776"><i style="background-image:url(img/xbox360-top-peores/dark.jpg)"></i><em>8</em></div><div class="g-th r" style="--w:0.714"><i style="background-image:url(img/xbox360-top-peores/steel-battalion-heavy-armor.jpg)"></i><em>7</em></div><div class="g-th cur" style="--w:0.707"><i style="background-image:url(img/xbox360-top-peores/bomberman-act-zero.jpg)"></i><em>6</em></div><div class="g-th f" style="--w:0.667"><em>5</em></div><div class="g-th f" style="--w:0.806"><em>4</em></div><div class="g-th f" style="--w:0.800"><em>3</em></div><div class="g-th f" style="--w:0.794"><em>2</em></div><div class="g-th f" style="--w:0.810"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>6</div><div class="game-price">NOTA 34</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7048">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-peores/bomberman-act-zero.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-peores/bomberman-act-zero.jpg" alt="BOMBERMAN: ACT ZERO box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 06</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">BOMBERMAN: ACT ZERO</div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2006</span><span class="g-chip">KONAMI</span></div><div class="game-meta g-extra">DEV. HUDSON SOFT · METACRITIC 34 · FAMITSU 23/40 · GAMETRAILERS: PEOR SECUELA</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL BOMBERMAN QUE SE TOMO LA VIDA DEMASIADO EN SERIO</span>El Bomberman serio: futuro oscuro, 99 pisos, una sola vida y nada de guardado. La propia Hudson hablo mal del juego en un video, y GameTrailers lo puso #1 entre las peores secuelas.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL BOMBERMAN QUE SE TOMO LA VIDA EN SERIO</h4><div class="n-line">Metacritic 34 en Xbox 360. Es el juego con mas apariciones en listas de peores de esta lista de diez: WatchMojo (#10 de la septima generacion, #8 de Xbox y #12 del siglo), TheGamer (#16 de los 25 peores de Xbox 360), la lista de 2007 de los diez peores de 360 que recogio N4G, la de exclusivos de 2010 y TheTopTens. GameTrailers lo puso #1 en su lista de 2010 de 'las peores secuelas'.</div><div class="n-line">Hecho por Hudson Soft y publicado por Konami en todo el mundo (y por Hudson en Japon), salio el 29 de agosto de 2006 en Norteamerica. Lo anunciaron en el Tokyo Game Show 2005 con un breve avance del nuevo Bomberman rediseñado, y en el E3 2006 Konami anuncio que lo publicaria. La demo del E3 la probo Justin Calvert de GameSpot, que anoto que la jugabilidad estaba 'en gran parte sin cambios' respecto de los clasicos.</div><div class="n-line">Lo que cambio: en vez del Bomberman de dibujo animado, caricaturesco y simpatico, pusieron un futuro distopico con graficos mas realistas y personajes sombrios. La historia es que los Bomberman deben destruirse entre si para abrirse paso a la superficie. Son 99 pisos, y si mueres debes empezar de cero: no hay checkpoints ni guardado. Tiene un modo llamado First-Person Battle (que se juega en tercera persona, no en primera) y un modo en linea para ocho jugadores, 'World Battle'.</div><div class="n-line">Las criticas: tiempos de carga largos, mala deteccion de colisiones, banda sonora olvidable, las mismas texturas en todas las fases, jugabilidad repetitiva, la IA desbalanceada y la falta de guardado. GamePro (Patrick Shaw) dijo que no se debia usar para presentar la serie a nadie, y que los fans de la serie debian saltarselo. En Electronic Gaming Monthly de marzo de 2007, Seanbaby lo incluyo en los 'Peores Juegos con Peor Venta de 2006', describiendolo como 'El Bomberman que apesta'. GamesRadar+ y The Guardian lo nombraron entre los peores juegos de todos los tiempos.</div><div class="n-line">Detalle curioso: la propia Hudson Soft hablo mal de este juego. Wikipedia cuenta que, en un video para Bomberman Live (el juego descargable de 2007, que si gusto), la empresa expreso opiniones negativas sobre Act Zero. En Japon, Famitsu le dio 23 de 40, mientras Famitsu Xbox 360 le dio 30 de 40 (dos 8 y dos 7), que muestra que la vara cambia segun la revista.</div><div class="n-line">Para la conversacion (no va en pantalla): ¿que es mas raro, un Bomberman serio o un Mario sin colores? Dato util para el chiste: es de los pocos exclusivos de Xbox 360 de la lista (ni PS3 ni PC), asi que el golpe es todo para Microsoft y Konami. Por confirmar: las ventas exactas (solo hay referencias a ventas bajas en 2006) y la fecha del anuncio de Konami.</div><div class="n-cue">RETO 30 SEG: poner una bomba y ver cuanto tarda en cargar el siguiente piso. CHISTE: 'el unico Bomberman que se toma tan en serio que tiene 99 pisos, una sola vida y cero ganas de que te diviertas'. Dato: la propia Hudson se rio del juego en un video.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">08</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-peores/rogue-warrior.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.804"><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><em>9</em></div><div class="g-th r" style="--w:0.776"><i style="background-image:url(img/xbox360-top-peores/dark.jpg)"></i><em>8</em></div><div class="g-th r" style="--w:0.714"><i style="background-image:url(img/xbox360-top-peores/steel-battalion-heavy-armor.jpg)"></i><em>7</em></div><div class="g-th r" style="--w:0.707"><i style="background-image:url(img/xbox360-top-peores/bomberman-act-zero.jpg)"></i><em>6</em></div><div class="g-th cur" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/rogue-warrior.jpg)"></i><em>5</em></div><div class="g-th f" style="--w:0.806"><em>4</em></div><div class="g-th f" style="--w:0.800"><em>3</em></div><div class="g-th f" style="--w:0.794"><em>2</em></div><div class="g-th f" style="--w:0.810"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>5</div><div class="game-price">NOTA 28</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.6667">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-peores/rogue-warrior.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-peores/rogue-warrior.jpg" alt="ROGUE WARRIOR box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 05</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">ROGUE WARRIOR</div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2009</span><span class="g-chip">BETHESDA</span></div><div class="game-meta g-extra">DEV. REBELLION · METACRITIC 28 · GAMESPOT: 'UN ROBO ABSOLUTO' · EN 3 LISTAS</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO A LA MISION SECRETA MAS CORTA DE LA GUERRA FRIA</span>Una mision en 1986 con 25 Kill Moves y la voz de Mickey Rourke. GameSpot lo llamo un shooter aburrido, lleno de groserias y cortisimo. Bethesda cambio de estudio a mitad de camino y lo rehizo casi de cero.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA MISION SECRETA QUE DURO MUY POCO</h4><div class="n-line">Metacritic 28 en Xbox 360 (empatado con Rambo, pero mas abajo en cantidad de listas). WatchMojo lo pone #6 de los peores de la septima generacion, #20 de los peores de Xbox y #19 de los peores del siglo, y lo llama el peor juego que Bethesda ha publicado.</div><div class="n-line">El juego se basa en Richard Marcinko, un ex Navy SEAL que escribio la autobiografia 'Rogue Warrior' en 1992, aunque Wikipedia aclara que la historia del juego no tiene relacion con el libro. Lo hizo Rebellion, lo publico Bethesda y salio el 1 de diciembre de 2009 en Norteamerica. Mickey Rourke pone la voz de Marcinko y Neal McDonough la del almirante Payton.</div><div class="n-line">El desarrollo: se anuncio en 2006 como 'Rogue Warrior: Black Razor', a cargo de Zombie Studios y para salir en 2007, con cooperativo de cuatro y un multijugador de 24 con mapas armados por los equipos. En 2009 Bethesda dijo que no estaba satisfecha con la direccion que tomaba Zombie, descarto el proyecto y le pidio a Rebellion rehacerlo desde cero. Rebellion cambio la jugabilidad, la trama y las funciones; elimino el cooperativo y los mapas por equipos, y puso el foco en el caracter de Marcinko y sus 'Kill Moves'.</div><div class="n-line">Lo que se juega: shooter en primera persona con elementos tacticos, en 1986, con una mision en Corea del Norte que termina en la Union Sovietica. Empiezas con una Beretta 92FS con silenciador y cargadores infinitos, una MP5 y cinco granadas. Hay mas de 25 movimientos de remate, que cambian la camara a tercera persona, y un sistema de cobertura parecido al de Rainbow Six: Vegas. Puedes disparar a las cajas de fusibles para apagar la luz.</div><div class="n-line">Las criticas: GameSpot dijo que este 'tedioso, lleno de groserias y cortisimo shooter es un robo absoluto'. IGN dijo que la jugabilidad esta mal hecha. Natalie Romano, de GameZone, escribio que es 'un juego muy decepcionante de principio a fin'. Game Informer (Andrew Reiner) titulo su resena 'Un juego que hace que casi todos los juegos anteriores se vean mejor', y se quejo de la historia 'como la interpretacion de un niño de seis años de los eventos de la Guerra Fria' y de una de las campañas mas cortas de los ultimos años. Las groserias frecuentes y los movimientos de remate que se podian abusar tambien se criticaron.</div><div class="n-line">Matiz para no cargar la mano: hubo gente que defendio el juego en las criticas de usuarios, diciendo que la ira era exagerada. Y los 'Kill Moves' son, para lo bueno y lo malo, la firma del juego: una coleccion de remates exagerados a lo accion de los ochenta.</div><div class="n-line">Para la conversacion (no va en pantalla): el humor es del juego y de su idea de heroe, nunca del actor ni del veterano real que inspiro el nombre. Es el caso clasico de 'proyecto reiniciado a medio camino': Bethesda cambio de estudio y casi todo se rehizo en menos de un año. Por confirmar: la duracion exacta de la campaña (las reseñas hablan de 'una de las mas cortas' pero no de una cifra) y la fecha de la salida en Australia.</div><div class="n-cue">RETO 30 SEG: lanzar un Kill Move y ver que la camara se va a tercera persona para el remate. CHISTE: 'la mision secreta mas corta de la Guerra Fria: en menos tiempo del que tarda Bethesda en explicar que paso'. Tono: el chiste es del juego, nunca de la voz ni del veterano.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">09</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-peores/rambo-the-video-game.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.804"><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><em>9</em></div><div class="g-th r" style="--w:0.776"><i style="background-image:url(img/xbox360-top-peores/dark.jpg)"></i><em>8</em></div><div class="g-th r" style="--w:0.714"><i style="background-image:url(img/xbox360-top-peores/steel-battalion-heavy-armor.jpg)"></i><em>7</em></div><div class="g-th r" style="--w:0.707"><i style="background-image:url(img/xbox360-top-peores/bomberman-act-zero.jpg)"></i><em>6</em></div><div class="g-th r" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/rogue-warrior.jpg)"></i><em>5</em></div><div class="g-th cur" style="--w:0.806"><i style="background-image:url(img/xbox360-top-peores/rambo-the-video-game.jpg)"></i><em>4</em></div><div class="g-th f" style="--w:0.800"><em>3</em></div><div class="g-th f" style="--w:0.794"><em>2</em></div><div class="g-th f" style="--w:0.810"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>4</div><div class="game-price">NOTA 28</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:418px;--ar:0.8062">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-peores/rambo-the-video-game.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-peores/rambo-the-video-game.jpg" alt="RAMBO: THE VIDEO GAME box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 04</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">RAMBO: THE VIDEO GAME</div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2014</span><span class="g-chip">REEF ENTERTAINMENT</span></div><div class="game-meta g-extra">DEV. TEYON · METACRITIC 28 · IGN: 'UNA PERDIDA DE TIEMPO' · EN 4 LISTAS</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL COMANDO MAS FAMOSO... QUE VA SOBRE RIELES</span>Un shooter sobre rieles con escenas de las tres primeras peliculas y voces recicladas de las cintas originales. IGN lo llamo una perdida de tiempo para todos los involucrados. Giant Bomb lo nomino a Peor Juego de 2014.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL COMANDO MAS FAMOSO... SOBRE RIELES</h4><div class="n-line">Metacritic 28 en Xbox 360 (12 criticas, segun un agregador de resultados). Aparece en la lista de WatchMojo de los peores juegos de Xbox (#9), en la de los peores de la decada de 2010 (#13), en la de Maxim de los peores segun la critica (#14) y en la lista de GamingBolt de los peores por Metacritic. Giant Bomb lo nomino al Peor Juego de 2014.</div><div class="n-line">Lo hizo Teyon, el estudio polaco conocido por la serie Heavy Fire, y lo publico Reef Entertainment. Reef compro los derechos de videojuegos de Rambo a StudioCanal en agosto de 2011, cuando las tres primeras peliculas llevaban recaudados mas de 600 millones de dolares, y dijo que usaria la licencia como plataforma de lanzamiento de la empresa. Se anuncio para 2012, luego para el invierno de 2013 y salio el 21 de febrero de 2014 en PC, PS3 y Xbox 360.</div><div class="n-line">Lo que se juega: un 'rail shooter' (disparas desde un punto y la camara avanza sola) con escenas de las tres primeras peliculas: Rambo: First Blood, Rambo: First Blood Part II y Rambo III. Hay sigilo, demolicion, cuchillo, arco y armas de fuego, con sistema de cobertura, terreno destructible y fisica de muñeco de trapo. Entre misiones se compran mejoras que suben la resistencia y el manejo de armas, y se acumula 'ira' al matar rapido: gastarla regenera salud y resalta a los enemigos. Hay 'Desafios de Trautman' para repetir misiones.</div><div class="n-line">Un dato de produccion: segun Wikipedia, los actores originales no grabaron nada nuevo. Se uso el audio de las peliculas: Sylvester Stallone como Rambo y Richard Crenna como el coronel Trautman (Crenna murio en 2003), que Reef consiguio pidiendole a StudioCanal copias de las cintas de voz originales. Un efecto: segun GameSpot, el volumen de los cortes varia mucho porque se mezclan clips de distintas peliculas.</div><div class="n-line">Las criticas: IGN dijo que su mecanica de riel 'se siente como una perdida de tiempo para todos los involucrados'. Destructoid escribio que era 'un juego de pistola de luz sin pulir ni inspiracion', donde 'ni siquiera disparar se siente con impacto'. Se criticaron los graficos desactualizados, el abuso de quick-time events, los cuelgues frecuentes, la IA floja y la corta duracion (la historia se termina en pocas horas). Ojo con el matiz: GameSpot fue mas generoso y dijo que la accion frenetica es divertida si se acepta lo que es, y elogio el sistema de cobertura direccional.</div><div class="n-line">Contexto del canal: Rambo (2014) quedo fuera del especial de peores juegos de pelicula porque ese especial corta en 2006; aqui entra por ser un juego de Xbox 360. Es otro ejemplo de licencia cara y ejecucion barata.</div><div class="n-line">Para la conversacion (no va en pantalla): ¿como puede el unico heroe que no necesita guion tener el juego con mas guion de todos? Por confirmar: el puntaje de IGN (no lo pudimos leer; la frase viene de Wikipedia) y las ventas (no hay cifras publicas).</div><div class="n-cue">RETO 30 SEG: disparar a los enemigos mientras la camara te lleva de paseo por la jungla. CHISTE: 'el comando mas famoso del cine... y aqui va de pasajero en un carrito de feria'. Dato: las voces son las de las peliculas, recicladas.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">10</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-peores/leisure-suit-larry-box-office-bust.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.804"><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><em>9</em></div><div class="g-th r" style="--w:0.776"><i style="background-image:url(img/xbox360-top-peores/dark.jpg)"></i><em>8</em></div><div class="g-th r" style="--w:0.714"><i style="background-image:url(img/xbox360-top-peores/steel-battalion-heavy-armor.jpg)"></i><em>7</em></div><div class="g-th r" style="--w:0.707"><i style="background-image:url(img/xbox360-top-peores/bomberman-act-zero.jpg)"></i><em>6</em></div><div class="g-th r" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/rogue-warrior.jpg)"></i><em>5</em></div><div class="g-th r" style="--w:0.806"><i style="background-image:url(img/xbox360-top-peores/rambo-the-video-game.jpg)"></i><em>4</em></div><div class="g-th cur" style="--w:0.800"><i style="background-image:url(img/xbox360-top-peores/leisure-suit-larry-box-office-bust.jpg)"></i><em>3</em></div><div class="g-th f" style="--w:0.794"><em>2</em></div><div class="g-th f" style="--w:0.810"><em>1</em></div></div><div class="game-pos mg"><span class="hash">#</span>3</div><div class="game-price">NOTA 25</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.8000">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-peores/leisure-suit-larry-box-office-bust.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-peores/leisure-suit-larry-box-office-bust.jpg" alt="LEISURE SUIT LARRY: BOX OFFICE BUST box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">LEISURE SUIT LARRY: BOX OFFICE BUST</div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2009</span><span class="g-chip">CODEMASTERS</span></div><div class="game-meta g-extra">DEV. TEAM17 · METACRITIC 25 · GAMETRAILERS 2,3/10 · OXM UK 1/10</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL TITULO MAS HONESTO DE LA GENERACION</span>El Larry sin Al Lowe y con un reparto de comediantes famosos. GameTrailers le puso 2,3 de 10, su nota mas baja; Official Xbox Magazine UK, 1 de 10. Giant Bomb lo eligio Peor Juego de 2009.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL TITULO MAS HONESTO DE LA GENERACION</h4><div class="n-line">Metacritic 25 en Xbox 360 (GameRankings 26,08%). En PS3 saco 17 y es, segun Wikipedia, el juego con la nota mas baja de PS3 en Metacritic. Aparece en WatchMojo (#5 de los peores de la septima generacion), TheGamer (#19 de los 25 peores de Xbox 360), Maxim (#4 de los peores segun la critica) y GamingBolt. GamesRadar lo puso #28 de los peores juegos de todos los tiempos.</div><div class="n-line">Contexto: es el octavo Leisure Suit Larry y el primero de la septima generacion. Lo anuncio Sierra Entertainment el 17 de enero de 2008, para el otoño. Despues de que Vivendi se fusiono con Activision en julio de ese año, el nuevo grupo dijo que solo publicaria cinco titulos de Sierra, y este quedo fuera; el juego quedo en el limbo hasta que Codemasters compro los derechos en febrero de 2009. Lo hizo Team17. Salio en Europa el 27 de marzo de 2009 y en Norteamerica el 31 de marzo (fecha de Metacritic).</div><div class="n-line">Es el segundo Larry hecho sin Al Lowe, el creador de la serie, que lo agradecio a Vivendi en su pagina web por mantenerlo alejado de 'el ultimo desastre'. En el juego, el personaje 'Big Al' es un homenaje a Lowe. El guion lo escribio Allen Covert, de Happy Madison (la productora de Adam Sandler), y las voces las pusieron Josh Keaton como Larry Lovage y Jeffrey Tambor como Larry Laffer, con un reparto que incluia a Artie Lange, Jay Mohr, Shannon Elizabeth, Patrick Warburton, Dave Attell, Jane Lynch, Carmen Electra, Nikki Cox, Tom Arnold y Peter Graves. Lange conto que le pagaron 30.000 dolares por una sesion de una hora y media; segun Lange, tenia el presupuesto mas alto de toda la serie.</div><div class="n-line">Lo que se juega: un mundo abierto con plataformas, carreras, puzles, tiros y peleas, ambientado en un estudio de cine. A diferencia del anterior (Magna Cum Laude), este no tiene desnudos; el productor ejecutivo, John Melchior, dijo que el desnudo era una 'mascara para una mala jugabilidad'. Las criticas dicen que mezcla muchos estilos de juego sin cuidar ninguno, con controles poco receptivos y fallos tecnicos.</div><div class="n-line">Las criticas: Chris Walters, de GameSpot, escribio 'es un fracaso total'. IGN (Charles Onyett) dijo que las notas mas bajas se reservan para juegos sin ninguna cualidad que los redima, y que este es uno de ellos. GameTrailers le puso 2,3 de 10, la nota mas baja de su sitio. Official Xbox Magazine UK le puso 1 de 10 y lo llamo 'astroturd' (un 'astro-mojon'), diciendo que era el peor juego de 360 hasta entonces.</div><div class="n-line">Premios al reves: Giant Bomb y el programa australiano Good Game lo eligieron Peor Juego de 2009. GameSpot lo nomino a 'Peor Juego del Año' y perdio contra Stalin vs. Martians. ScrewAttack le dio el premio de peor juego multiconsola. Anecdota: la revista oficial de PlayStation bromeo con castigar al perro de un lector, que habia orinado su PS3, obligandolo a jugar este juego.</div><div class="n-line">Para la conversacion (no va en pantalla): el humor apunta al juego y a la mala suerte de su produccion, no a los actores. Por confirmar: el monto pagado a Lange (viene de una entrevista citada por Wikipedia) y la fecha de Norteamerica.</div><div class="n-cue">RETO 30 SEG: probar el mundo abierto del estudio y contar cuantos generos distintos aparecen. CHISTE: 'se llama Box Office Bust, que en español es... fracaso de taquilla. El unico titulo que dijo la verdad'. Tono: ligero, con mucho cuidado de no pasarse con las bromas del tema.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">11</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-peores/fast-furious-showdown.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.804"><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><em>9</em></div><div class="g-th r" style="--w:0.776"><i style="background-image:url(img/xbox360-top-peores/dark.jpg)"></i><em>8</em></div><div class="g-th r" style="--w:0.714"><i style="background-image:url(img/xbox360-top-peores/steel-battalion-heavy-armor.jpg)"></i><em>7</em></div><div class="g-th r" style="--w:0.707"><i style="background-image:url(img/xbox360-top-peores/bomberman-act-zero.jpg)"></i><em>6</em></div><div class="g-th r" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/rogue-warrior.jpg)"></i><em>5</em></div><div class="g-th r" style="--w:0.806"><i style="background-image:url(img/xbox360-top-peores/rambo-the-video-game.jpg)"></i><em>4</em></div><div class="g-th r" style="--w:0.800"><i style="background-image:url(img/xbox360-top-peores/leisure-suit-larry-box-office-bust.jpg)"></i><em>3</em></div><div class="g-th cur" style="--w:0.794"><i style="background-image:url(img/xbox360-top-peores/fast-furious-showdown.jpg)"></i><em>2</em></div><div class="g-th f" style="--w:0.810"><em>1</em></div></div><div class="game-pos mg"><span class="hash">#</span>2</div><div class="game-price">NOTA 22</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7929">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-peores/fast-furious-showdown.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-peores/fast-furious-showdown.jpg" alt="FAST & FURIOUS: SHOWDOWN box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">FAST & FURIOUS: SHOWDOWN</div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2013</span><span class="g-chip">ACTIVISION</span></div><div class="game-meta g-extra">DEV. FIREBRAND GAMES · METACRITIC 22 · EN 5 LISTAS DE PEORES</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO A LA FAMILIA QUE FALTO A LA CENA</span>Una historia puente entre Fast Five y Fast & Furious 6... sin Dominic Toretto. IGN dijo que el juego parecia querer convencerte de dejar de jugar antes de llegar a la meta. Se termina en unas tres horas.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA FAMILIA QUE FALTO A LA CENA</h4><div class="n-line">Metacritic 22 en Xbox 360 (la version de 3DS saco 50, segun GamingBolt). Aparece en TheGamer (#23 de los 25 peores de Xbox 360), en la lista de 247 Wall St (#13), en Maxim (#13, con 22/100) y en GamingBolt (#13), ademas de en la lista de WatchMojo de los peores juegos de Xbox (#7). El usuario promedio de Metacritic le puso 1,3 de 10 con 136 votos (por confirmar).</div><div class="n-line">Lo hizo Firebrand Games y lo publico Activision. Salio el 21 de mayo de 2013 en Xbox 360, PS3, Wii U, 3DS y PC. Se inventa una historia 'puente' entre las peliculas Fast Five y Fast &amp; Furious 6, y por eso la lista de personajes tiene a casi todos los de la serie, menos Dominic Toretto, que segun Wikipedia esta 'notablemente ausente'. El cuento: Riley Hicks le saca informacion a Monica Fuentes para encontrar a Luke Hobbs, y las misiones son los recuerdos que Monica le cuenta.</div><div class="n-line">Lo que se juega: carreras cooperativas con combate entre autos, en circuitos semidestructibles. Hay misiones de carrera normal, de sobrevivir cierta cantidad de vueltas y de saltar de un auto a otro para secuestrarlo. Un jugador puede conducir mientras el otro maneja la torreta, o uno puede saltar del auto para robar otro. No hay modo en linea y se puede jugar con un companero de IA o en cooperativo local. A medida que avanzas, desbloqueas arte conceptual, escenas de las peliculas y modificadores (tres por auto) para tener mas vida o municion infinita.</div><div class="n-line">Las criticas: Marty Sliva, de IGN, dijo que el juego 'parecia tratar activamente de convencerme de dejar de jugar antes de llegar a la meta'. Una resena de Blogcritics lo califica de 'un copia-y-pega ofensivamente malo', y cuenta que una mision te marca 'Busted' (arrestado) sin explicar que hiciste mal, que las calles estan bloqueadas por barreras y que el juego se termina en unas tres horas, con dificultad que sube y baja sin logica. Esa resena tambien sospecha que se apuro para llegar a tiempo para el estreno de la pelicula.</div><div class="n-line">Dato de contexto: es un caso de licencia que salio justo antes del estreno de Fast &amp; Furious 6 (mayo de 2013). Para el canal, es el caso clasico de 'la pelicula es muy buena y el juego, nada que ver': Wikipedia no hace comentarios sobre el cine, pero las listas que lo incluyen coinciden en la expresion 'licencia usada de la peor forma'.</div><div class="n-line">Para la conversacion (no va en pantalla): ¿el mayor misterio es por que no esta Dominic? Pregunta posible: ¿que seria Fast &amp; Furious sin la 'familia' en la mesa? El humor va al juego, nunca a los actores de la saga. Por confirmar: el puntaje exacto de IGN (2,5 segun una tabla de Wikipedia que no pudimos abrir directo) y la fecha de Norteamerica en cada plataforma.</div><div class="n-cue">RETO 30 SEG: correr una mision y esperar el cartel 'Busted' sin saber por que. CHISTE: 'es una pelicula sobre la familia... y en el juego la familia no fue a la cena; falto el que daba la bendicion antes de comer'. Mencionar que la 3DS saco 50 y la Xbox 360, 22.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">12</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-peores/ride-to-hell-retribution.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.804"><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><em>9</em></div><div class="g-th r" style="--w:0.776"><i style="background-image:url(img/xbox360-top-peores/dark.jpg)"></i><em>8</em></div><div class="g-th r" style="--w:0.714"><i style="background-image:url(img/xbox360-top-peores/steel-battalion-heavy-armor.jpg)"></i><em>7</em></div><div class="g-th r" style="--w:0.707"><i style="background-image:url(img/xbox360-top-peores/bomberman-act-zero.jpg)"></i><em>6</em></div><div class="g-th r" style="--w:0.667"><i style="background-image:url(img/xbox360-top-peores/rogue-warrior.jpg)"></i><em>5</em></div><div class="g-th r" style="--w:0.806"><i style="background-image:url(img/xbox360-top-peores/rambo-the-video-game.jpg)"></i><em>4</em></div><div class="g-th r" style="--w:0.800"><i style="background-image:url(img/xbox360-top-peores/leisure-suit-larry-box-office-bust.jpg)"></i><em>3</em></div><div class="g-th r" style="--w:0.794"><i style="background-image:url(img/xbox360-top-peores/fast-furious-showdown.jpg)"></i><em>2</em></div><div class="g-th cur" style="--w:0.810"><i style="background-image:url(img/xbox360-top-peores/ride-to-hell-retribution.jpg)"></i><em>1</em></div></div><div class="game-pos mg"><span class="hash">#</span>1</div><div class="game-price">NOTA 19</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:418px;--ar:0.8086">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-peores/ride-to-hell-retribution.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-peores/ride-to-hell-retribution.jpg" alt="RIDE TO HELL: RETRIBUTION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">RIDE TO HELL: RETRIBUTION</div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2013</span><span class="g-chip">DEEP SILVER</span></div><div class="game-meta g-extra">DEV. EUTECHNYX · METACRITIC 19 · GAMESPOT 1/10 · GAME INFORMER 2/10 · EGM 0,5</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL JUEGO QUE ESPERO CINCO AÑOS PARA SALIR ASI</span>Cinco años en el limbo para salir como pasillo con quick-time events. GameSpot le puso 1 de 10, Game Informer 2 de 10 y EGM 0,5. Giant Bomb lo eligio Peor Juego de 2013 y varias listas lo ponen #1 de la generacion.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · CINCO AÑOS DE LIMBO PARA ESTO</h4><div class="n-line">Metacritic 19 en Xbox 360 (13 a 19 segun la plataforma): es la nota mas baja de todo el top y la mas baja entre los juegos de disco de Xbox 360 de la lista que leimos el 2026-12-02. Aparece en nueve listas de peores: WatchMojo lo pone #1 de los peores de la septima generacion, #1 de los peores de Xbox, #1 de la decada de 2010 y #2 del siglo; tambien lo nombran Maxim (#2), 247 Wall St, GamingBolt, Game Informer (peores de 2013) y TheTopTens. Giant Bomb lo eligio Peor Juego de 2013.</div><div class="n-line">La historia: se anuncio en 2008 como 'Ride to Hell', un mundo abierto en la California de fines de los sesenta, con motos, autos, peleas y tiros, que iba a salir en 2009. Lo hacian Deep Silver Vienna y Eutechnyx, con guion escrito, dialogos grabados y escenas de captura de movimiento. Cuando Deep Silver Vienna cerro, a principios de 2010, el proyecto quedo en el limbo, tanto que varios medios lo dieron por cancelado. Eutechnyx siguio solo, cambio el diseño, quito el mundo abierto y lo repartio en tres titulos: Retribution (PS3, Xbox 360 y PC), Route 666 (descargable, de Black Forest Games) y Beatdown (celulares).</div><div class="n-line">El juego salio el 25 de junio de 2013 en Norteamerica. El protagonista es Jake Conway, un veterano de Vietnam que vuelve a su pueblo, Dead End, en 1969 y busca vengar a su hermano Mikey, asesinado por una pandilla de motoqueros, los Devil's Hand.</div><div class="n-line">Lo que se juega: segmentos de moto donde solo puedes avanzar y esquivar, y niveles que mezclan tiros con cobertura, peleas y quick-time events. Si te chocas, la pantalla se funde a negro y te devuelve unos metros atras. Entre niveles caminas por un pedazo de Dead End a comprar armas y vender droga; si intentas salir de esa zona, el juego te devuelve.</div><div class="n-line">Las criticas: Game Informer (Dan Ryckert) le puso 2 de 10 y dijo que, con la excepcion de juegos de Kinect y Wii que 'simplemente no funcionan', 'es el peor videojuego que he jugado en esta generacion'; cuenta que los checkpoints se activan una fraccion de segundo antes de que la dinamita te mate, que las piernas de los motoqueros enemigos se alargan tres metros y que, en un momento, su cuerpo desaparecio y quedo un casco de minero flotando que disparaba. GameSpot (Daniel Starkey) le puso 1 de 10; fue el segundo juego despues de Big Rigs en recibir su nota mas baja. EGM le puso 0,5. Eurogamer le puso 1 de 10.</div><div class="n-line">Un par de matices serios: varias resenas, entre ellas la de Eurogamer y la de la revista oficial de PlayStation del Reino Unido, criticaron el trato a las mujeres en el juego, y eso se dice tal cual, sin chiste. Ben 'Yahtzee' Croshaw lo llamo 'explosiva, apocaliptica mente malo', lo comparo con Plan 9 del espacio exterior (tan malo que entretiene) y le dio su 'Premio a la Trayectoria por Abominacion Total'.</div><div class="n-line">Para la conversacion (no va en pantalla): el chiste esta en la espera: cinco años, un cambio de diseño completo y un resultado que la critica considero el peor de su generacion. Por confirmar: que Dan Ryckert haya excluido los juegos de Kinect y Wii (es la frase textual de su resena segun Wikipedia) y la cifra de ventas (no hay datos publicos).</div><div class="n-cue">RETO 30 SEG: manejar la moto hacia adelante y chocar con una rampa a proposito, para ver el cartel de reinicio. CHISTE: 'tardo cinco años en salir, y en ese tiempo no aprendio a ser un juego'. Cierre: Coco redoble de bateria y pasar al Game Over.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-mg">
+    <span class="slide-num">13</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/xbox360-top-peores/ride-to-hell-retribution.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/rambo-the-video-game.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/leisure-suit-larry-box-office-bust.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/dark.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/fast-furious-showdown.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><i style="background-image:url(img/xbox360-top-peores/bomberman-act-zero.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/rogue-warrior.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/steel-battalion-heavy-armor.jpg)"></i></div>
+    <div class="divider">
+      <div class="pre mg">ANALISIS DEL TOP</div>
+      <div class="title mg" style="font-size:54px;">CUATRO DE 2013 Y TRES LICENCIAS</div>
+      <div class="sub">Cuatro de los diez salieron en 2013: Ride to Hell, Fast & Furious, DARK y Aliens. Tres son licencias de cine (Fast & Furious, Rambo y Aliens) y uno solo funciona con Kinect. Y Gearbox, el estudio del #10, tambien hizo Duke Nukem Forever, que quedo fuera con 49: un punto mas que Aliens.</div>
+    </div>
+<aside class="notas"><h4>ANALISIS · HILOS QUE SE CIERRAN</h4><div class="n-line">Años: 2006 (Bomberman y Sonic), 2009 (Rogue Warrior y Leisure Suit Larry), 2012 (Steel Battalion), 2013 (Ride to Hell, Fast &amp; Furious, DARK y Aliens) y 2014 (Rambo). Mas de la mitad sale entre 2009 y 2013, cuando los presupuestos de los juegos de licencia y de Kinect se disparaban.</div><div class="n-line">Hilo de las licencias de cine: Fast &amp; Furious (Activision), Rambo (Reef) y Aliens (Sega). Rambo y Aliens ya se mencionan en el especial de juegos de pelicula, donde quedaron fuera por el corte de 2006. Hilo de Kinect: Steel Battalion, el exclusivo que pedia gestos que el sensor no entendia.</div><div class="n-line">Hilo de Gearbox: el estudio de Aliens (#10) tambien hizo Duke Nukem Forever, que tardo catorce años y saco 49 en Metacritic de Xbox 360. Quedo primero en el banco de reservas, a un punto del #10.</div><div class="n-line">Matiz para no cargar la mano: la Xbox 360 tiene una biblioteca enorme, y el Top Mundial lo prueba (GTA IV, Skyrim, BioShock). Varios de estos juegos tienen defensores: EGM elogio Aliens, Play Magazine puso 9,5 a Sonic y Famitsu le dio 33 de 40 a Steel Battalion.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-cy">
+    <span class="slide-num">14</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/xbox360-top-peores/ride-to-hell-retribution.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/rambo-the-video-game.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/leisure-suit-larry-box-office-bust.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/dark.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/fast-furious-showdown.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/sonic-the-hedgehog-2006.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/aliens-colonial-marines.png)"></i><i style="background-image:url(img/xbox360-top-peores/bomberman-act-zero.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/rogue-warrior.jpg)"></i><i style="background-image:url(img/xbox360-top-peores/steel-battalion-heavy-armor.jpg)"></i></div>
+    <div class="divider">
+      <div class="pre cy">GAME OVER</div>
+      <div class="title cy" style="font-size:54px;">INSERTA MONEDA PARA CONTINUAR</div>
+      <div class="sub">Coco cierra tocando el tema de Game Over en bateria. ¿Cual fue el peor juego de Xbox 360 que te toco jugar? Cuentanos en los comentarios y suscribete a Retrotarros.</div>
+    </div>
+<aside class="notas"><h4>CIERRE · GAME OVER</h4><div class="n-line">Cierre con Coco: redoble de bateria y tema de Game Over. Gancho: preguntar si alguien jugo a Ride to Hell completo, y que ponga en los comentarios cuanto aguanto.</div><div class="n-line">Mencion a los descargables: Yaris (17), Double Dragon II (17) y Amy (25) quedaron fuera por no ser juegos de disco. Si Luis quiere, se pueden nombrar aqui como menciones deshonrosas.</div></aside>  </section>
+
+</div>
+
+<nav class="footer">
+  <button class="nav-btn" id="prevBtn">◀ ANTERIOR</button>
+  <div class="nav-center">
+    <div class="nav-counter" id="counter">01 / 14</div>
+    <div class="nav-progress"><div class="bar" id="bar"></div></div>
+  </div>
+  <div class="nav-hint"><kbd>←</kbd> <kbd>→</kbd> NAVEGAR · <kbd id="notasBtn" style="cursor:pointer" title="Mostrar/ocultar notas">N</kbd> NOTAS</div>
+  <button class="nav-btn" id="nextBtn">SIGUIENTE ▶</button>
+</nav>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+const counter = document.getElementById('counter');
+const bar = document.getElementById('bar');
+let current = 0;
+const total = slides.length;
+function pad(n) { return String(n).padStart(2, '0'); }
+function go(i) {
+  if (i < 0 || i >= total) return;
+  slides[current].classList.remove('active');
+  current = i;
+  slides[current].classList.add('active');
+  prevBtn.disabled = current === 0;
+  nextBtn.disabled = current === total - 1;
+  counter.textContent = pad(current + 1) + ' / ' + pad(total);
+  bar.style.width = ((current + 1) / total * 100) + '%';
+}
+prevBtn.addEventListener('click', () => go(current - 1));
+nextBtn.addEventListener('click', () => go(current + 1));
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); go(current + 1); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); go(current - 1); }
+  if (e.key === 'Home') { go(0); }
+  if (e.key === 'End') { go(total - 1); }
+  if (e.key === 'n' || e.key === 'N') { setRead(!document.body.classList.contains('read-mode')); }
+});
+function setRead(on) { document.body.classList.toggle('read-mode', on); }
+if (new URLSearchParams(location.search).get('notas') === '1') setRead(true);
+const notasBtn = document.getElementById('notasBtn');
+if (notasBtn) notasBtn.addEventListener('click', () => setRead(!document.body.classList.contains('read-mode')));
+const deckEl = document.getElementById('deck');
+deckEl.addEventListener('click', (e) => {
+  if (e.target.closest('.notas, button, a, kbd, input, textarea, select')) return;
+  const w = window.innerWidth;
+  if (e.clientX < w * 0.2) { go(current - 1); }
+  else if (e.clientX > w * 0.8) { go(current + 1); }
+});
+go(0);
+</script>
+
+</body>
+</html>

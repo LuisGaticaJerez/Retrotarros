@@ -229,3 +229,10 @@
 - **Decisiones mías, por confirmar con Luis:** (1) los lanzamientos simultáneos en 360, PS3 y PC se quedan en el Top de Xbox 360, el que se arma primero; (2) The Orange Box (96) queda fuera porque trae Half-Life 2, que ya está en el Top de Xbox, y entra Portal 2; (3) Halo 3 queda #10 dentro de la banda de 94.
 - **Fuentes:** Metacritic (lista y fichas) y Wikipedia por juego; ventas y premios son una sola fuente y quedan como "por confirmar". Cajas de Wikipedia (9) y Libretro (Portal 2).
 
+
+## 2026-12-02 - Pack de rankings de Xbox 360: Top Peores
+- **Hecho:** `xbox360-top-peores` (gráfica nueva, caja alta, letra grande para TV, notas ocultas de 460 a 560 palabras por juego, `.tarrobot.json`, pauta, discusión y kit). Orden por la nota Metacritic de la versión Xbox 360, de menor a mayor, con las listas de peores de la prensa (WatchMojo, TheGamer, SVG, Maxim, 247 Wall St, GamingBolt, Game Informer, N4G y TheTopTens) como filtro de entrada: Ride to Hell (19), Fast & Furious: Showdown (22), Leisure Suit Larry: Box Office Bust (25), Rambo (28), Rogue Warrior (28), Bomberman: Act Zero (34), Steel Battalion: Heavy Armor (38), DARK (38), Sonic 2006 (46) y Aliens: Colonial Marines (48).
+- **Cómo se leyó Metacritic:** la lista `?page=N` solo ordena de mayor a menor nota; las más bajas están en las páginas 30 a 34 (1.672 juegos con nota). No hay orden ascendente.
+- **Decisiones mías, por confirmar con Luis:** solo juegos de disco (Yaris 17, Double Dragon II 17 y Amy 25 quedan fuera por ser descargables); empates 28 y 38 por cantidad de listas; Sonic 2006 se juzga aquí aunque está en la saga de Sonic; cajas europeas en Ride to Hell, DARK y Leisure Suit Larry (Wikipedia no trae la NTSC USA).
+- **Fuentes y límites:** ventas y premios de Wikipedia (una fuente, "por confirmar"); la lista de TheGamer solo se leyó del #25 al #16; el IGN 2,5 de Fast & Furious se dejó fuera de pantalla por no verificarse.
+- **Trampa de red:** Wikimedia devolvió 429 a un cliente con identificación de navegador; con un nombre genérico de script funcionó. Las cajas se bajaron una a una con pausas de 15 s.

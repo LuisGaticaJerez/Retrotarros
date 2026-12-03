@@ -8,8 +8,8 @@
 
 ## Resumen
 
-- **Episodios planeados:** Top Mundial primero; después Top Precios, Top Peores y Joyas ocultas si Luis los confirma.
-- **Cerrados:** 1 (Top Mundial, armado y sin grabar).
+- **Episodios planeados:** Top Mundial y Top Peores (armados); siguen Top Precios y Joyas ocultas, un ranking por sesión.
+- **Cerrados:** 2 (Top Mundial y Top Peores, armados y sin grabar).
 - **Objetivo narrativo:** abrir el arco con la crítica y, después, el mercado y los formatos de nicho.
 - **Colección de Retrotarros en Xbox 360:** 44 ítems en el CSV; en el Top Mundial están Grand Theft Auto IV (CIB) y Mass Effect Trilogy (CIB, que incluye el 2).
 
@@ -21,7 +21,7 @@
 |---|------|------|--------|-------|-----------|------|
 | 1 | `xbox360-top-mundial` | Ranking · crítica | Armado, sin grabar (HTML, capturas, pauta, discusión y kit listos) | [pauta](../pautas/pauta-xbox360-top-mundial.md) | [discusión](../discusiones/discusion-xbox360-top-mundial.md) | [html](../../studio/rankings/top-mundial/xbox360-top-mundial.html) |
 | 2 | `xbox360-top-precios` | Ranking · mercado | Idea | — | — | — |
-| 3 | `xbox360-top-peores` | Ranking · humor | Idea | — | — | — |
+| 3 | `xbox360-top-peores` | Ranking · humor | Armado, sin grabar (HTML, capturas, pauta, discusión, `.tarrobot.json` y kit listos) | [pauta](../pautas/pauta-xbox360-top-peores.md) | [discusión](../discusiones/discusion-xbox360-top-peores.md) | [html](../../studio/rankings/top-peores/xbox360-top-peores.html) |
 | 4 | `xbox360-joyas-ocultas` | Ranking · calidad olvidada | Idea con candidatos ya investigados (ver abajo) | — | — | — |
 
 ---
@@ -37,6 +37,12 @@ Top 10 (de #10 a #1): Halo 3 (94), Batman: Arkham City (94), Call of Duty 4: Mod
 - **Juegos simultáneos en 360, PS3 y PC:** casi todo el top salió el mismo día en las tres. Se quedan en el Top de Xbox 360 porque es el que se arma primero; el Top de PS3 (aún no existe) se queda con sus exclusivos o se reparte después.
 - **The Orange Box (96) contra Portal 2 (95):** la caja trae Half-Life 2, que ya está en el Top Mundial de Xbox. Entra Portal 2.
 - **Halo 3 en el #10:** pierde por premios de Juego del Año dentro de la banda de 94.
+
+### 2b. Top Peores — armado (2026-12-02)
+
+Top 10 (de #10 a #1): Aliens: Colonial Marines (48), Sonic the Hedgehog 2006 (46), DARK (38), Steel Battalion: Heavy Armor (38), Bomberman: Act Zero (34), Rogue Warrior (28), Rambo: The Video Game (28), Leisure Suit Larry: Box Office Bust (25), Fast & Furious: Showdown (22) y Ride to Hell: Retribution (19). Orden por la nota Metacritic de la versión Xbox 360 (lista de 1.672 juegos leída el 2026-12-02); entran los que aparecen en listas de peores de la prensa (WatchMojo, TheGamer, SVG, Maxim, 247 Wall St, GamingBolt, Game Informer, N4G, TheTopTens). Solo juegos de disco.
+
+**Decisiones mías, a confirmar con Luis:** los descargables con notas aún más bajas (Yaris 17, Double Dragon II 17, Amy 25) quedan fuera; Sonic 2006 se juzga aquí aunque está en la saga de Sonic; empates 28 y 38 resueltos por cantidad de listas; cajas europeas en tres juegos. Banco de reservas: Duke Nukem Forever (49), X-Men: Destiny (47), Tony Hawk: Ride (46), Darkest of Days (44), Quantum Theory (37).
 
 ### 2. Candidatos para Xbox 360 Joyas ocultas (propuestos, sin confirmar)
 
@@ -58,7 +64,7 @@ La Xbox 360 tiene precios bajos en general; los candidatos al grial suelen ser e
 
 ## Próximo paso concreto
 
-Luis confirma las tres decisiones de arriba y el orden. Después, un ranking por sesión: Top Peores, Top Precios y Joyas ocultas.
+Luis confirma las decisiones de los dos rankings armados y el orden. Después, un ranking por sesión: Top Precios y Joyas ocultas.
 
 ---
 
