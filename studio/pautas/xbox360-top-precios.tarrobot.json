@@ -11,20 +11,8 @@
   "datos": [
     {
       "id": "xbox360-top-precios-1",
-      "tema": "Call of Duty: World at War Box Set",
-      "texto": "Call of Duty: World at War, Box Set, de Treyarch y Activision, dos mil ocho. El juego más el DVD de Enemy at the Gates en una sola caja. Es el retail más caro de la consola: más del doble del segundo, con pocas ventas que lo respalden.",
-      "estado": "wow",
-      "consola": "Xbox 360",
-      "ano": 2008,
-      "editor": "Activision",
-      "fuente": "pauta-manual",
-      "reaccion_short": "¡Un DVD de regalo que vale más que cualquier Halo!",
-      "precio_short": "CIB ~USD 1.184"
-    },
-    {
-      "id": "xbox360-top-precios-2",
       "tema": "Fallout 3 Survival Edition",
-      "texto": "Fallout tres, edición Survival, de Bethesda, dos mil ocho. Exclusiva de Amazon, con un reloj de réplica del Pip-Boy tres mil. Casi el doble del tercero y casi tres veces lo que vale el disco solo.",
+      "texto": "Fallout tres, edición Survival, de Bethesda, dos mil ocho. Exclusiva de Amazon, con un reloj de réplica del Pip-Boy tres mil. Casi el doble del segundo y casi tres veces lo que vale el disco solo.",
       "estado": "wow",
       "consola": "Xbox 360",
       "ano": 2008,
@@ -34,7 +22,7 @@
       "precio_short": "CIB ~USD 545"
     },
     {
-      "id": "xbox360-top-precios-3",
+      "id": "xbox360-top-precios-2",
       "tema": "Metal Gear Rising Limited Edition",
       "texto": "Metal Gear Rising: Revengeance, edición limitada, de PlatinumGames y Konami, dos mil trece. Steelbook, banda sonora y una lámpara con forma de la espada de Raiden. El único del top con un objeto que se enchufa.",
       "estado": "wow",
@@ -46,7 +34,7 @@
       "precio_short": "CIB ~USD 290"
     },
     {
-      "id": "xbox360-top-precios-4",
+      "id": "xbox360-top-precios-3",
       "tema": "Halo: Reach Legendary Edition",
       "texto": "Halo: Reach, edición Legendary, de Bungie y Microsoft, dos mil diez. Caja metálica con una estatua de cuatro coma cinco kilos. El último Halo de Bungie, en su versión más grande.",
       "estado": "wow",
@@ -58,7 +46,7 @@
       "precio_short": "CIB ~USD 250"
     },
     {
-      "id": "xbox360-top-precios-5",
+      "id": "xbox360-top-precios-4",
       "tema": "Marvel: Ultimate Alliance Gold Edition",
       "texto": "Marvel: Ultimate Alliance, edición Gold, de Raven Software y Activision, dos mil siete. Exclusiva de Xbox 360, con ocho personajes extra. Aquí lo caro es el disco: suelto ya vale doscientos dólares.",
       "estado": "wow",
@@ -70,7 +58,7 @@
       "precio_short": "CIB ~USD 229"
     },
     {
-      "id": "xbox360-top-precios-6",
+      "id": "xbox360-top-precios-5",
       "tema": "Gears of War 3 Epic Edition",
       "texto": "Gears of War tres, edición Epic, de Epic Games y Microsoft, dos mil once. Estatua de Marcus Fenix, libro de arte y pack de armas. El disco suelto vale treinta y uno; la caja, doscientos veintitrés.",
       "estado": "wow",
@@ -82,7 +70,7 @@
       "precio_short": "CIB ~USD 223"
     },
     {
-      "id": "xbox360-top-precios-7",
+      "id": "xbox360-top-precios-6",
       "tema": "Batman: Arkham Origins Collector's Edition",
       "texto": "Batman: Arkham Origins, edición de coleccionista, de Warner Bros. y WB Games Montreal, dos mil trece. Una estatua del Joker con luz propia. El disco cuesta cincuenta y cinco dólares; la caja completa, doscientos veinte.",
       "estado": "wow",
@@ -94,7 +82,7 @@
       "precio_short": "CIB ~USD 220"
     },
     {
-      "id": "xbox360-top-precios-8",
+      "id": "xbox360-top-precios-7",
       "tema": "GTA V Collector's Edition",
       "texto": "Grand Theft Auto cinco, edición de coleccionista, de Rockstar, dos mil trece. El juego que facturó mil millones de dólares en tres días. El disco vale sesenta y seis; completa, doscientos seis.",
       "estado": "wow",
@@ -104,6 +92,18 @@
       "fuente": "pauta-manual",
       "reaccion_short": "¡El botín de Los Santos no era el dinero... era la caja completa!",
       "precio_short": "CIB ~USD 206"
+    },
+    {
+      "id": "xbox360-top-precios-8",
+      "tema": "Call of Duty: Modern Warfare 2 Prestige Edition",
+      "texto": "Call of Duty: Modern Warfare dos, edición Prestige, de Infinity Ward y Activision, dos mil nueve. Trae unas gafas de visión nocturna que funcionan, un soporte con forma de cabeza y un libro de arte. El disco suelto vale noventa y cinco dólares; completa, ciento setenta.",
+      "estado": "wow",
+      "consola": "Xbox 360",
+      "ano": 2009,
+      "editor": "Activision",
+      "fuente": "pauta-manual",
+      "reaccion_short": "¡Pagabas ciento cincuenta dólares por unas gafas de visión nocturna... y de yapa venía un juego!",
+      "precio_short": "CIB ~USD 170"
     },
     {
       "id": "xbox360-top-precios-9",
@@ -120,7 +120,7 @@
     {
       "id": "xbox360-top-precios-10",
       "tema": "Dark Souls II Collector's Edition",
-      "texto": "Dark Souls II, edición de coleccionista, de FromSoftware y Bandai Namco, dos mil catorce. Caja metálica, figura de caballero, mapa de tela y libro de arte. Completa vale unos ciento cincuenta y tres dólares, y el disco suelto solo sesenta.",
+      "texto": "Dark Souls II, edición de coleccionista, de FromSoftware y Bandai Namco, dos mil catorce. Figura de caballero de treinta centímetros, mapa de tela, libro de arte y banda sonora. Completa vale unos ciento cincuenta y tres dólares, y el disco suelto solo sesenta.",
       "estado": "wow",
       "consola": "Xbox 360",
       "ano": 2014,
@@ -144,14 +144,14 @@
     {
       "id": "xbox360-top-precios-r2",
       "tema": "Kingdoms of Amalur: Reckoning Signature Edition",
-      "texto": "Rareza número dos. Kingdoms of Amalur: Reckoning, edición Signature, de Electronic Arts, dos mil doce. Firmada por sus creadores, en preventa en línea y, según la prensa, de solo trescientas unidades. El estudio cerró meses después.",
+      "texto": "Rareza número dos. Kingdoms of Amalur: Reckoning, edición Signature, de Electronic Arts, dos mil doce. Firmada por sus creadores, en preventa en línea y, según Game Informer, de solo trescientas unidades. El estudio cerró meses después.",
       "estado": "wow",
       "consola": "Xbox 360",
       "ano": 2012,
       "editor": "Electronic Arts",
       "fuente": "pauta-manual",
-      "reaccion_short": "¡Trescientas cajas firmadas, o doce... el misterio ya es parte del valor!",
-      "precio_short": "CIB ~USD 350"
+      "reaccion_short": "¡Trescientas cajas firmadas y el estudio que las hizo ya no existe!",
+      "precio_short": "CIB ~USD 414"
     },
     {
       "id": "xbox360-top-precios-r3",
@@ -168,14 +168,14 @@
     {
       "id": "xbox360-top-precios-g",
       "tema": "Xbox 360 Simpsons Console",
-      "texto": "El santo grial. La Xbox 360 Simpsons: una consola Pro amarilla que Microsoft y Fox regalaron en dos mil siete para promocionar la película. Solo cien unidades, nunca se vendieron en tiendas. Vale más de once veces el número uno del retail.",
+      "texto": "El santo grial. La Xbox 360 Simpsons: una consola Pro amarilla que Microsoft y Fox regalaron en dos mil siete para promocionar la película. Solo cien unidades, nunca se vendieron en tiendas. Vale más de veinte veces el número uno del retail.",
       "estado": "wow",
       "consola": "Xbox 360",
       "ano": 2007,
       "editor": "Microsoft",
       "fuente": "pauta-manual",
       "reaccion_short": "¡Lo más caro de la Xbox 360 no es un juego: es una consola amarilla que nunca se vendió!",
-      "precio_short": "CIB ~USD 13.224"
+      "precio_short": "CIB ~USD 13 mil"
     }
   ]
 }
