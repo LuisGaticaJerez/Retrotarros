@@ -23,7 +23,9 @@ Los 10 peores juegos de **disco** de Xbox 360, del #10 (menos malo) al #1 (peor)
 | 2 | Fast & Furious: Showdown | 22 |
 | 1 | Ride to Hell: Retribution | 19 |
 
-## Decisiones que necesito que confirmen
+## Decisiones (confirmadas por Luis el 2026-12-02)
+
+*Luis confirmó las cinco tal como están propuestas (descargables fuera, orden por nota, Sonic repetido con la saga, empates por listas, cajas europeas por ahora).*
 
 1. **¿Dejamos fuera los descargables?** Yaris (17), Double Dragon II: Wander of the Dragons (17) y Amy (25) tienen notas aún más bajas, pero solo se vendieron en la tienda digital. Dejé la regla de los otros Top Peores ("juegos de disco con venta normal"). Si los quieren, Ride to Hell sigue #1 entre los de disco y habría que sacar a Aliens, Sonic o DARK. Mi propuesta: nombrarlos al cierre como menciones deshonrosas.
 2. **Orden por nota de Metacritic.** Es la regla más simple de defender, pero deja a los dos más famosos (Sonic '06 y Aliens) abajo, en el #9 y el #10. ¿Les tinca así, que parte "suave" y termine fuerte con Ride to Hell, o prefieren subirlos por leyenda?
