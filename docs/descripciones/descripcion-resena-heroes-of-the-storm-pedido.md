@@ -14,7 +14,7 @@ Doc para copiar/pegar al subir la reseña. Español chileno neutro, con tildes.
 ## Descripción (copiar/pegar)
 
 ```
-Volvemos a 2015 para revisar Heroes of the Storm, el MOBA de Blizzard que partió como un mapa de StarCraft II llamado Blizzard DOTA y terminó reuniendo a héroes de Warcraft, StarCraft, Diablo y Overwatch en un mismo campo de batalla 🎮
+Nos lo pidieron en los comentarios, en el mismo mensaje que The Lost Vikings (que también salen como personajes jugables en este juego): Heroes of the Storm, el MOBA de Blizzard que partió como un mapa de StarCraft II llamado Blizzard DOTA y terminó reuniendo a héroes de Warcraft, StarCraft, Diablo y Overwatch en un mismo campo de batalla 🎮
 
 Te contamos cómo nació y por qué cambió de nombre, cómo se juega hoy con experiencia compartida por todo el equipo, mapas con objetivos y talentos cada pocos niveles, y comparamos el juego del lanzamiento con la gran actualización 2.0 de 2017. Cerramos con nuestro veredicto retrotarrista.
 
@@ -41,11 +41,11 @@ heroes of the storm, heroes of the storm reseña, heroes of the storm 2015, bliz
 ## Comentario fijado (copiar/pegar)
 
 ```
-Dato random: antes de llamarse Heroes of the Storm, el juego se llamó Blizzard DOTA y después Blizzard All-Stars, y cambió de nombre dos veces por la disputa con Valve por la marca DOTA. ¿Cuál era tu héroe favorito del Nexo y de qué universo venía?
+Dato random: este video nació de un comentario que pedía The Lost Vikings y, de paso, esta reseña, porque los Lost Vikings son personajes jugables del juego. Antes de llamarse Heroes of the Storm, el juego se llamó Blizzard DOTA y después Blizzard All-Stars, y cambió de nombre dos veces por la disputa con Valve por la marca DOTA. ¿Cuál era tu héroe favorito del Nexo y de qué universo venía?
 ```
 
 ---
 
-**Slug:** `resena-heroes-of-the-storm`
+**Slug:** `resena-heroes-of-the-storm-pedido`
 **Formato:** Reseña (horizontal, hasta 10 min)
 **Última actualización:** 2026-12-02
