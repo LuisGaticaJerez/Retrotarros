@@ -8,13 +8,8 @@
 
 ## Resumen
 
-<<<<<<< HEAD
-- **Episodios planeados:** Top Mundial, Top Peores y Top Precios (armados); sigue Joyas ocultas, un ranking por sesión.
-- **Cerrados:** 3 (Top Mundial, Top Peores y Top Precios, armados y sin grabar).
-=======
-- **Episodios planeados:** Top Mundial y Top Peores (armados); Joyas ocultas (armado, rama aparte); sigue Top Precios, un ranking por sesión.
-- **Cerrados:** 2 (Top Mundial y Top Peores, armados y sin grabar).
->>>>>>> 25fb047 (feat(rankings): Xbox 360 Joyas ocultas, ranking de calidad olvidada)
+- **Episodios planeados:** Top Mundial, Top Peores, Top Precios y Joyas ocultas (los cuatro armados), un ranking por sesión.
+- **Cerrados:** 4 (Top Mundial, Top Peores, Top Precios y Joyas ocultas, armados y sin grabar).
 - **Objetivo narrativo:** abrir el arco con la crítica y, después, el mercado y los formatos de nicho.
 - **Colección de Retrotarros en Xbox 360:** 44 ítems en el CSV; en el Top Mundial están Grand Theft Auto IV (CIB) y Mass Effect Trilogy (CIB, que incluye el 2).
 
@@ -77,11 +72,7 @@ Top retail (de #10 a #1), CIB NTSC USA de PriceCharting: Dark Souls II Collector
 
 ## Próximo paso concreto
 
-<<<<<<< HEAD
-Luis confirma las decisiones de los tres rankings armados y el orden. Después, Joyas ocultas en su propia sesión.
-=======
-Luis confirma las decisiones de los tres rankings armados y el orden. Después, Top Precios en su propia sesión.
->>>>>>> 25fb047 (feat(rankings): Xbox 360 Joyas ocultas, ranking de calidad olvidada)
+Luis confirma las decisiones de los cuatro rankings armados y el orden. El pack de Xbox 360 queda completo.
 
 ---
 

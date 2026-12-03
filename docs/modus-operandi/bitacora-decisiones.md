@@ -237,7 +237,6 @@
 - **Fuentes y límites:** ventas y premios de Wikipedia (una fuente, "por confirmar"); la lista de TheGamer solo se leyó del #25 al #16; el IGN 2,5 de Fast & Furious se dejó fuera de pantalla por no verificarse.
 - **Trampa de red:** Wikimedia devolvió 429 a un cliente con identificación de navegador; con un nombre genérico de script funcionó. Las cajas se bajaron una a una con pausas de 15 s.
 
-<<<<<<< HEAD
 ## 2026-12-03 - Pack de rankings de Xbox 360: Top Precios
 - **Hecho:** `xbox360-top-precios` (gráfica nueva, letra grande para TV, notas ocultas de ~3 minutos por juego, `.tarrobot.json`, pauta, discusión y kit). Top 10 retail por CIB NTSC USA (Dark Souls II Collector's 153 a Call of Duty: WaW Box Set 1.184), tres rarezas no-retail (Dead Rising 2 High Stakes, Kingdoms of Amalur Signature, Dead Space Ultra Limited) y grial Xbox 360 Simpsons Console (13.224).
 - **Criterio:** en Xbox 360 lo caro son las ediciones especiales, así que el retail son ediciones; lo no-retail es lo que se vendió solo en la tienda del editor o se regaló. Una entrada por franquicia y nada repetido del Top Mundial ni del Top Peores (GTA IV Special Edition y Halo 3 Legendary quedaron fuera).
@@ -245,9 +244,7 @@
 - **Fuentes y límites:** PriceCharting (fichas leídas el 2026-12-03) y Wikipedia por juego. Frágiles: precio del CoD Box Set (pocas ventas), unidades de la Signature de Amalur (300 o 12), Guinness de Dead Space, reparto 95/5 de la consola.
 - **Trampas de esta sesión:** la herramienta del navegador bloquea salidas que parecen datos de cookies o query strings (hay que recortar el texto devuelto); no ejecutar JS largo en la página (timeout de 45 s); Wikimedia con nombre genérico de script y pausas.
 
-=======
 ## 2026-12-03 - Pack de rankings de Xbox 360: Joyas ocultas
 - **Hecho:** `xbox360-joyas-ocultas` (gráfica nueva, caja alta, letra grande para TV, notas ocultas de 454 a 550 palabras por juego, `.tarrobot.json`, pauta, discusión y kit). Orden por la nota Metacritic de la versión Xbox 360 (lista leída el 2026-12-03); el olvido solo desempata.
 - **Decisiones mías, por confirmar con Luis:** "oculto" excluye lo ya canon (Street Fighter IV, Fallout 3, The Walking Dead, Far Cry 3, Assassin's Creed II quedan de reserva); XBLA fuera; Rock Band 3 como #1; ocho cajas son carátula neutral de Wikipedia (Bayonetta vino de Libretro por GitHub).
 - **Fuentes y límites:** ventas y premios de Wikipedia (una fuente, "por confirmar"). Wikimedia devolvió 429: descargas una a una con pausas de 15 s y nombre de cliente genérico.
->>>>>>> 25fb047 (feat(rankings): Xbox 360 Joyas ocultas, ranking de calidad olvidada)
