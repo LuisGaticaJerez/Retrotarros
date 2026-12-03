@@ -8,7 +8,7 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 
 1. **Los 10 juegos de Xbox 360 MÁS CAROS (y una consola regalada)** — 60 chars. (Recomendado)
 2. **Los 10 juegos de Xbox 360 MÁS CAROS (y uno que no es juego)** — 59 chars.
-3. **Xbox 360 Top Precios: Call of Duty, Fallout 3 y una consola de 13.000 dólares** — 77 chars, largo para móvil.
+3. **Xbox 360 Top Precios: Fallout 3, Dead Space y una consola de 13.000 dólares** — 76 chars, largo para móvil.
 4. **Lo que cuesta hoy una Xbox 360 completa en caja: del retail al santo grial** — 74 chars, largo para móvil.
 
 ---
@@ -18,7 +18,7 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ```
 En Xbox 360 los juegos normales valen casi nada, pero las cajas especiales cuestan una fortuna 💰 Hoy repasamos las 10 ediciones retail más caras de la consola completas en caja, con precios aproximados de PriceCharting de diciembre de 2026 (NTSC USA).
 
-Del piso al techo: las ediciones de coleccionista de Dark Souls II, BioShock Infinite, GTA V y Batman: Arkham Origins, la Epic de Gears of War 3, Marvel: Ultimate Alliance, la Legendary de Halo: Reach, Metal Gear Rising con su lámpara, la Survival de Fallout 3 con reloj de Pip-Boy y el trono: un Call of Duty: World at War con un DVD de regalo que vale más de mil dólares.
+Del piso al techo: las ediciones de coleccionista de Dark Souls II, BioShock Infinite, GTA V y Batman: Arkham Origins, la Epic de Gears of War 3, Marvel: Ultimate Alliance, la Legendary de Halo: Reach, Metal Gear Rising con su lámpara, Modern Warfare 2 con sus gafas de visión nocturna y el trono: la Survival de Fallout 3, con un reloj de Pip-Boy, que cuesta más de 500 dólares.
 
 Después, tres rarezas que solo se vendían en la tienda en línea del editor: Dead Rising 2 High Stakes, la Signature de Kingdoms of Amalur firmada por sus creadores y Dead Space Ultra Limited, de solo mil copias. Y el santo grial, que ni siquiera es un juego: una Xbox 360 amarilla de Los Simpson de la que se regalaron 100 unidades.
 
@@ -32,14 +32,14 @@ Valores aproximados: cambian y nunca son consejo de inversión.
 00:45 Cómo medimos el precio
 02:00 #10 Dark Souls II Collector's Edition (~$153)
 03:30 #9 BioShock Infinite Ultimate Songbird (~$160)
-05:00 #8 GTA V Collector's Edition (~$206)
-06:30 #7 Batman: Arkham Origins Collector's Edition (~$220)
-08:00 #6 Gears of War 3 Epic Edition (~$223)
-09:30 #5 Marvel: Ultimate Alliance Gold Edition (~$229)
-11:00 #4 Halo: Reach Legendary Edition (~$250)
-12:30 #3 Metal Gear Rising: Revengeance Limited Edition (~$290)
-14:00 #2 Fallout 3 Survival Edition (~$545)
-15:30 #1 Call of Duty: World at War Box Set (~$1.184)
+05:00 #8 Call of Duty: Modern Warfare 2 Prestige Edition (~$170)
+06:30 #7 GTA V Collector's Edition (~$206)
+08:00 #6 Batman: Arkham Origins Collector's Edition (~$220)
+09:30 #5 Gears of War 3 Epic Edition (~$223)
+11:00 #4 Marvel: Ultimate Alliance Gold Edition (~$229)
+12:30 #3 Halo: Reach Legendary Edition (~$250)
+14:00 #2 Metal Gear Rising: Revengeance Limited Edition (~$290)
+15:30 #1 Fallout 3 Survival Edition (~$545)
 17:00 Rarezas: Dead Rising 2, Kingdoms of Amalur y Dead Space
 20:00 Santo grial: la Xbox 360 de Los Simpson
 22:00 Análisis del top
@@ -61,7 +61,7 @@ Sigue la receta de `docs/canal/guia-youtube-viral.md` sección 4 (Top Precios: `
 ## Tags YouTube (keywords)
 
 ```
-juegos mas caros de xbox 360, xbox 360 juegos caros, cuanto valen los juegos de xbox 360, precio de juegos xbox 360, xbox 360 simpsons console, call of duty world at war box set, fallout 3 survival edition, dead space ultra limited edition, halo reach legendary edition, edicion de coleccionista xbox 360, pricecharting, coleccionismo retro, xbox 360 clasica, top 10 xbox 360, top precios, retrogaming, juegos retro, retrotarros
+juegos mas caros de xbox 360, xbox 360 juegos caros, cuanto valen los juegos de xbox 360, precio de juegos xbox 360, xbox 360 simpsons console, call of duty modern warfare 2 prestige edition, fallout 3 survival edition, dead space ultra limited edition, halo reach legendary edition, edicion de coleccionista xbox 360, pricecharting, coleccionismo retro, xbox 360 clasica, top 10 xbox 360, top precios, retrogaming, juegos retro, retrotarros
 ```
 
 ---
@@ -75,7 +75,7 @@ juegos mas caros de xbox 360, xbox 360 juegos caros, cuanto valen los juegos de 
 ## Post para redes (TikTok / IG / X)
 
 ```
-Un Call of Duty con un DVD de regalo vale más de mil dólares, y lo más caro de la Xbox 360 ni siquiera es un juego: es una consola amarilla de Los Simpson de la que se regalaron 100. Las 10 ediciones más caras de la consola, completas en caja. ¿Tienes alguna en el cajón?
+Un Fallout 3 con un reloj de Pip-Boy vale más de 500 dólares, y lo más caro de la Xbox 360 ni siquiera es un juego: es una consola amarilla de Los Simpson de la que se regalaron 100. Las 10 ediciones más caras de la consola, completas en caja. ¿Tienes alguna en el cajón?
 
 Video completo en el canal. Valores aproximados, no es consejo de inversión.
 
@@ -90,9 +90,9 @@ Video completo en el canal. Valores aproximados, no es consejo de inversión.
 ## Notas de producción
 
 - **Capítulos:** timestamps estimados sobre estructura de 22-24 min. Ajustar al corte real (primero en 00:00, mínimo 3 capítulos de 10 s o más).
-- **Miniatura sugerida:** collage de la Simpsons Console, la caja metálica de Halo: Reach y el Box Set de Call of Duty + texto "LOS 10 MÁS CAROS · XBOX 360" y un precio grande ("USD 13.224") + TarroBot sorprendido (`studio/branding/tarrobot/expresiones/`).
+- **Miniatura sugerida:** collage de la Simpsons Console, la caja metálica de Halo: Reach y la Survival de Fallout 3 + texto "LOS 10 MÁS CAROS · XBOX 360" y un precio grande ("USD 13.000") + TarroBot sorprendido (`studio/branding/tarrobot/expresiones/`).
 - Fuente de datos: `docs/pautas/pauta-xbox360-top-precios.md` y `docs/discusiones/discusion-xbox360-top-precios.md`.
-- Antes de subir: resolver con Luis las decisiones abiertas de la discusión (grial consola o solo software, Dark Souls II repetido con Joyas ocultas, fotos de producto) y confirmar los datos frágiles (Call of Duty Box Set, unidades de la Signature de Amalur, Guinness de Dead Space). Si cambia el top, ajustar títulos, descripción, capítulos y tags.
+- Antes de subir: resolver con Luis las decisiones abiertas de la discusión (grial consola o solo software, Dark Souls II repetido con Joyas ocultas, fotos de producto) y recordar que los datos ya se cruzaron el 3 de diciembre de 2026 con ventas de eBay (queda por confirmar la Signature de Amalur, que no tiene ventas de completa, y la cifra de Metal Gear Rising). Si cambia el top, ajustar títulos, descripción, capítulos y tags. El Call of Duty: World at War Box Set salió del top por datos (ver la discusión).
 
 ---
 
