@@ -8,8 +8,8 @@
 
 ## Resumen
 
-- **Episodios planeados:** Top Mundial y Top Peores (armados); siguen Top Precios y Joyas ocultas, un ranking por sesión.
-- **Cerrados:** 2 (Top Mundial y Top Peores, armados y sin grabar).
+- **Episodios planeados:** Top Mundial, Top Peores y Top Precios (armados); sigue Joyas ocultas, un ranking por sesión.
+- **Cerrados:** 3 (Top Mundial, Top Peores y Top Precios, armados y sin grabar).
 - **Objetivo narrativo:** abrir el arco con la crítica y, después, el mercado y los formatos de nicho.
 - **Colección de Retrotarros en Xbox 360:** 44 ítems en el CSV; en el Top Mundial están Grand Theft Auto IV (CIB) y Mass Effect Trilogy (CIB, que incluye el 2).
 
@@ -20,7 +20,7 @@
 | # | Slug | Tipo | Estado | Pauta | Discusión | HTML |
 |---|------|------|--------|-------|-----------|------|
 | 1 | `xbox360-top-mundial` | Ranking · crítica | Armado, sin grabar (HTML, capturas, pauta, discusión y kit listos) | [pauta](../pautas/pauta-xbox360-top-mundial.md) | [discusión](../discusiones/discusion-xbox360-top-mundial.md) | [html](../../studio/rankings/top-mundial/xbox360-top-mundial.html) |
-| 2 | `xbox360-top-precios` | Ranking · mercado | Idea | — | — | — |
+| 2 | `xbox360-top-precios` | Ranking · mercado | Armado, sin grabar (HTML, capturas, pauta, discusión, `.tarrobot.json` y kit listos) | [pauta](../pautas/pauta-xbox360-top-precios.md) | [discusión](../discusiones/discusion-xbox360-top-precios.md) | [html](../../studio/rankings/top-precios/xbox360-top-precios.html) |
 | 3 | `xbox360-top-peores` | Ranking · humor | Armado, sin grabar (HTML, capturas, pauta, discusión, `.tarrobot.json` y kit listos) | [pauta](../pautas/pauta-xbox360-top-peores.md) | [discusión](../discusiones/discusion-xbox360-top-peores.md) | [html](../../studio/rankings/top-peores/xbox360-top-peores.html) |
 | 4 | `xbox360-joyas-ocultas` | Ranking · calidad olvidada | Idea con candidatos ya investigados (ver abajo) | — | — | — |
 
@@ -48,9 +48,11 @@ Top 10 (de #10 a #1): Aliens: Colonial Marines (48), Sonic the Hedgehog 2006 (46
 
 Notas de la lista de Metacritic, fuera del Top Mundial por franquicia o por corte: Fallout 3 (93), Street Fighter IV (93), The Walking Dead (92), Forza Motorsport 3 (92), Bayonetta (90), Dead Space 2 y Dead Space (90 y 89), Left 4 Dead (89), Fable II (89), Burnout Revenge (89), L.A. Noire (89), Deus Ex: Human Revolution (89), Dishonored (88) y los descargables de XBLA: Braid (93), Pac-Man Championship Edition DX (93), Limbo (90), Super Meat Boy (90), Geometry Wars: Retro Evolved 2 (90), Shadow Complex (88), Castle Crashers (82). Ordenar con la regla de Luis: pesa más la crítica que el olvido.
 
-### 3. Top Precios — notas de partida
+### 3. Top Precios — armado (2026-12-03)
 
-La Xbox 360 tiene precios bajos en general; los candidatos al grial suelen ser ediciones limitadas, variantes de color y juegos de bodega. Auditar con la receta de `docs/modus-operandi/flujo-rankings.md` (PriceCharting, fuente primaria) y recordar que Libretro tiene solo 12 cajas de 360: usar la imagen de la ficha de PriceCharting.
+Top retail (de #10 a #1), CIB NTSC USA de PriceCharting: Dark Souls II Collector's (153), BioShock Infinite Ultimate Songbird (160), GTA V Collector's (206), Batman: Arkham Origins Collector's (220), Gears of War 3 Epic (223), Marvel: Ultimate Alliance Gold (229), Halo: Reach Legendary (250), Metal Gear Rising Limited (290), Fallout 3 Survival (545) y Call of Duty: World at War Box Set (1.184). Rarezas no-retail: Dead Rising 2 High Stakes (203), Kingdoms of Amalur Signature (350) y Dead Space Ultra Limited (800). Grial: Xbox 360 Simpsons Console (13.224, hardware). Las cajas son fotos de producto de las fichas de PriceCharting (Libretro solo tiene 12 cajas de 360).
+
+**Decisiones mías, a confirmar con Luis:** grial consola o solo software (opción B: el grial pasa a ser el CoD Box Set); Dark Souls II repetido con el #3 de Joyas ocultas; GTA IV Special Edition (325) y Halo 3 Legendary (260) fuera por estar sus juegos en el Top Mundial. Auditoría canon documentada en la discusión.
 
 ---
 
@@ -64,7 +66,7 @@ La Xbox 360 tiene precios bajos en general; los candidatos al grial suelen ser e
 
 ## Próximo paso concreto
 
-Luis confirma las decisiones de los dos rankings armados y el orden. Después, un ranking por sesión: Top Precios y Joyas ocultas.
+Luis confirma las decisiones de los tres rankings armados y el orden. Después, Joyas ocultas en su propia sesión.
 
 ---
 

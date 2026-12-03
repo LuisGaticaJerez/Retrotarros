@@ -1,0 +1,616 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RETROTARROS · XBOX 360 TOP PRECIOS</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+:root {
+  --mg: #FF2E88; --cy: #00E5FF; --ye: #FFD23F; --pu: #2D1B69;
+  --bo: #F5F0E8; --dk: #06030f; --card-bg: rgba(12, 6, 32, 0.92);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; overflow: hidden; background: var(--dk); font-family: 'Share Tech Mono', monospace; color: var(--bo); }
+body {
+  background-image:
+    radial-gradient(ellipse 100% 50% at 50% -5%, rgba(255,46,136,.12) 0%, transparent 65%),
+    repeating-linear-gradient(0deg, transparent 0px, transparent 39px, rgba(255,255,255,.014) 39px, rgba(255,255,255,.014) 40px),
+    repeating-linear-gradient(90deg, transparent 0px, transparent 39px, rgba(255,255,255,.014) 39px, rgba(255,255,255,.014) 40px);
+}
+header { position: fixed; top: 0; left: 0; right: 0; height: 56px; z-index: 200; background: rgba(6, 3, 15, 0.97); border-bottom: 2px solid var(--mg); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; }
+.hdr-logo { font-family: 'Orbitron'; font-weight: 900; font-size:23px; color: var(--mg); text-shadow: 0 0 14px rgba(255,46,136,.6); letter-spacing: 3px; }
+.hdr-tag { font-family: 'Share Tech Mono'; font-size:14px; color: var(--ye); letter-spacing: 3px; }
+.hdr-rec { display: flex; align-items: center; gap: 8px; font-family: 'Press Start 2P'; font-size:9px; color: var(--mg); }
+.dot { width: 10px; height: 10px; background: var(--mg); border-radius: 50%; animation: blink 1.2s ease-in-out infinite; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.15} }
+.deck { position: fixed; top: 56px; left: 0; right: 0; bottom: 64px; overflow: hidden; }
+.slide { position: absolute; inset: 0; padding: 28px 44px; overflow: hidden; opacity: 0; pointer-events: none; transition: opacity .22s; }
+.slide.active { opacity: 1; pointer-events: auto; }
+.slide-num { position: absolute; top: 16px; right: 24px; font-family: 'Press Start 2P'; font-size:10px; color: rgba(255,255,255,.22); letter-spacing: 2px; }
+.portada { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; height: 100%; }
+.portada .ep-tag { font-family: 'Press Start 2P'; font-size:13px; color: var(--cy); letter-spacing: 5px; margin-bottom: 22px; }
+.portada .ep-title { font-family: 'Orbitron'; font-weight: 900; font-size:71px; letter-spacing: 1.5px; line-height: 1.05; color: #fff; margin-bottom: 18px; max-width: 1100px; }
+.portada .ep-title .vs { color: var(--mg); text-shadow: 0 0 22px rgba(255,46,136,.55); }
+.portada .ep-sub { font-family: 'Share Tech Mono'; font-size:21px; color: var(--ye); letter-spacing: 4px; }
+.divider { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; height: 100%; }
+.divider .pre { font-family: 'Press Start 2P'; font-size:13px; letter-spacing: 6px; margin-bottom: 24px; }
+.divider .pre.cy { color: var(--cy); } .divider .pre.mg { color: var(--mg); }
+.divider .title { font-family: 'Orbitron'; font-weight: 900; font-size:90px; letter-spacing: 2px; line-height: 1; color: #fff; margin-bottom: 22px; }
+.divider .title.cy { color: var(--cy); text-shadow: 0 0 22px rgba(0,229,255,.5); }
+.divider .title.mg { color: var(--mg); text-shadow: 0 0 22px rgba(255,46,136,.55); }
+.divider .sub { font-family: 'Share Tech Mono'; font-size:21px; color: rgba(255,255,255,.7); letter-spacing: 2px; max-width: 800px; line-height: 1.6; }
+
+/* HIBRIDO */
+.slide-hybrid { display: grid; grid-template-rows: auto 1fr auto auto; height: 100%; gap: 14px; max-width: 1400px; margin: 0 auto; }
+.hybrid-head { display: flex; align-items: center; justify-content: space-between; }
+.game-pos { font-family: 'Orbitron'; font-weight: 900; font-size:74px; line-height: 1; letter-spacing: 1px; }
+.game-pos.cy { color: var(--cy); text-shadow: 0 0 20px rgba(0,229,255,.55); }
+.game-pos.mg { color: var(--mg); text-shadow: 0 0 20px rgba(255,46,136,.6); }
+.game-pos .hash { font-size:32px; color: rgba(255,255,255,.35); margin-right: 4px; }
+.game-block-label { font-family: 'Press Start 2P'; font-size:10px; letter-spacing: 3px; padding: 6px 12px; border: 1px solid; }
+.game-block-label.cy { color: var(--cy); border-color: var(--cy); }
+.game-block-label.mg { color: var(--mg); border-color: var(--mg); }
+.hybrid-body { display: grid; grid-template-columns: 38% 1fr; gap: 32px; align-items: center; justify-items: center; min-height: 0; }
+.cart-wrap { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; min-height: 0; }
+.cart { position: relative; width: min(100%, 380px); aspect-ratio: 5/4; max-height: 100%; background: linear-gradient(180deg, #1f1f24 0%, #0d0d12 100%); border-radius: 12px 12px 6px 6px; box-shadow: 0 0 0 2px rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08); }
+.cart::before { content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 78%; height: 14%; background: linear-gradient(180deg, #2a2a2f 0%, #1a1a1f 100%); border-radius: 0 0 6px 6px; box-shadow: inset 0 -1px 0 rgba(0,0,0,.6); z-index: 3; }
+.cart-img-wrap { position: absolute; inset: 14% 10% 10%; border-radius: 4px; overflow: hidden; background: var(--label-1, #2D1B69); box-shadow: inset 0 0 0 3px rgba(255,255,255,.07), inset 0 0 0 6px rgba(0,0,0,.25), 0 4px 14px rgba(0,0,0,.4); }
+.cart-img-wrap img { display: block; width: 100%; height: 100%; object-fit: contain; position: relative; z-index: 2; }
+.cart-img-wrap img.cart-img-bg { object-fit: cover; filter: blur(22px) brightness(0.55) saturate(1.2); transform: scale(1.1); z-index: 1; position: absolute; inset: 0; }
+.cart-fallback { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 18px; background: linear-gradient(135deg, var(--label-1, #2D1B69) 0%, var(--label-2, #4a2a99) 100%); text-align: center; }
+.cart-fallback::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 22%; background: linear-gradient(180deg, rgba(255,255,255,.16) 0%, transparent 100%); pointer-events: none; }
+.cart-fallback .title { font-family: 'Orbitron'; font-weight: 900; font-size: clamp(14px, 1.8vw, 22px); line-height: 1.05; color: #fff; letter-spacing: .5px; text-shadow: 0 2px 4px rgba(0,0,0,.5); z-index: 2; }
+.cart-fallback .sub { font-family: 'Press Start 2P'; font-size:9px; letter-spacing: 2px; color: rgba(255,255,255,.7); margin-top: 8px; z-index: 2; }
+.cart-console { position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); font-family: 'Press Start 2P'; font-size:8px; letter-spacing: 3px; color: rgba(255,255,255,.22); z-index: 4; }
+.lb-default { --label-1:#2D1B69; --label-2:#4a2a99; }
+.lb-mario   { --label-1:#a01818; --label-2:#d62828; }
+.lb-zelda   { --label-1:#1a4a1a; --label-2:#2f7a2f; }
+.lb-rpg     { --label-1:#5a1a8a; --label-2:#8a2fc4; }
+.lb-action  { --label-1:#a01818; --label-2:#d62828; }
+.lb-metroid { --label-1:#3a1a6b; --label-2:#5a2a9b; }
+.lb-yoshi   { --label-1:#1a6b3a; --label-2:#2f9b5a; }
+.lb-dkc     { --label-1:#7a3a1a; --label-2:#b85820; }
+.lb-eb      { --label-1:#c2872f; --label-2:#e8b04a; }
+.lb-kart    { --label-1:#c25c00; --label-2:#ff8a1f; }
+.lb-fox     { --label-1:#1a2a4a; --label-2:#3a5fa0; }
+
+.tv-wrap { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; min-height: 0; container-type: size; }
+.tarrovision { width: min(100cqh, 100cqw); height: min(100cqh, 100cqw); max-width: 100%; max-height: 100%; background: linear-gradient(180deg, #1a1a1f 0%, #0d0d12 100%); border-radius: 22px; padding: 18px 22px; box-shadow: 0 0 0 2px rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.08), inset 0 -2px 0 rgba(0,0,0,.4); display: grid; grid-template-rows: auto 1fr auto; gap: 10px; }
+.tv-controls-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 4px; }
+.tv-led { width: 9px; height: 9px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #ff8fb8 0%, var(--mg) 60%, #7a0030 100%); box-shadow: 0 0 10px rgba(255,46,136,.8), inset 0 0 2px rgba(0,0,0,.5); }
+.tv-brand { flex: 1; text-align: center; font-family: 'Press Start 2P'; font-size:12px; color: var(--ye); letter-spacing: 3px; text-shadow: 0 0 8px rgba(255,210,63,.4); }
+.tv-channel { font-family: 'Share Tech Mono'; font-size:13px; color: var(--cy); letter-spacing: 2px; padding: 3px 9px; border: 1px solid rgba(0,229,255,.4); background: rgba(0,229,255,.06); }
+.tv-screen { position: relative; background: #2a2a2f; border-radius: 12px; padding: 14px; box-shadow: inset 0 0 0 2px #3a3a3f, inset 0 0 14px rgba(0,0,0,.6); min-height: 0; }
+.tv-screen-inner { position: relative; width: 100%; height: 100%; background: #000; border-radius: 16px / 8px; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(255,255,255,.05), inset 0 0 40px rgba(0,0,0,.95); }
+.tv-screen-inner img, .tv-screen-inner video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tv-screen-inner::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(0,0,0,0) 0px, rgba(0,0,0,0) 2px, rgba(0,0,0,.18) 2px, rgba(0,0,0,.18) 3px); z-index: 3; mix-blend-mode: multiply; }
+.tv-screen-inner::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 110% 70% at 50% 0%, rgba(255,255,255,.08) 0%, transparent 55%), radial-gradient(ellipse 90% 50% at 50% 100%, rgba(0,229,255,.06) 0%, transparent 60%); z-index: 4; }
+.tv-noscreen { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 50%, rgba(45,27,105,.6) 0%, #000 80%), repeating-linear-gradient(0deg, #0a0a14 0px, #0a0a14 1px, #14142a 1px, #14142a 2px); color: rgba(255,255,255,.35); text-align: center; padding: 24px; z-index: 2; }
+.tv-noscreen .tv-noscreen-big { font-family: 'Press Start 2P'; font-size:16px; color: var(--mg); letter-spacing: 3px; margin-bottom: 10px; text-shadow: 0 0 12px rgba(255,46,136,.5); }
+.tv-noscreen .tv-noscreen-sub { font-family: 'Share Tech Mono'; font-size:13px; letter-spacing: 2px; color: rgba(0,229,255,.55); }
+.tv-controls-bottom { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 12px; padding: 2px 4px 0; }
+.tv-knob { width: 28px; height: 28px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #5a5a60 0%, #2a2a30 60%, #0a0a0e 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.15), inset 0 -2px 0 rgba(0,0,0,.4), 0 2px 4px rgba(0,0,0,.6); position: relative; }
+.tv-knob::after { content: ""; position: absolute; top: 5px; left: 50%; width: 2px; height: 9px; background: var(--ye); transform-origin: bottom center; transform: translateX(-50%) rotate(45deg); box-shadow: 0 0 4px rgba(255,210,63,.6); }
+.tv-knob.cy::after { background: var(--cy); box-shadow: 0 0 4px rgba(0,229,255,.6); transform: translateX(-50%) rotate(-30deg); }
+.tv-speaker { height: 22px; background: repeating-linear-gradient(90deg, #0a0a0e 0px, #0a0a0e 3px, #1a1a1f 3px, #1a1a1f 6px); border-radius: 4px; box-shadow: inset 0 1px 0 rgba(255,255,255,.05), inset 0 -1px 0 rgba(0,0,0,.6); }
+
+.hybrid-title { text-align: center; display: flex; flex-direction: column; gap: 4px; }
+.game-title { font-family: 'Orbitron'; font-weight: 900; font-size:30px; color: #fff; letter-spacing: 1px; line-height: 1.1; }
+.game-meta { font-family: 'Share Tech Mono'; font-size:14px; color: rgba(255,255,255,.5); letter-spacing: 2px; }
+.game-why { max-width: 1200px; margin: 0 auto; padding: 12px 22px; background: rgba(255,255,255,.04); border-left: 4px solid var(--ye); font-family: 'Share Tech Mono'; font-size:16.7px; line-height: 1.55; color: rgba(255,255,255,.86); text-align: left; }
+.game-why .lbl { display: block; font-family: 'Press Start 2P'; font-size:9px; color: var(--ye); letter-spacing: 2px; margin-bottom: 6px; }
+
+nav.footer { position: fixed; bottom: 0; left: 0; right: 0; height: 64px; background: rgba(6, 3, 15, 0.97); border-top: 2px solid var(--cy); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; z-index: 200; }
+.nav-btn { background: transparent; border: 2px solid var(--cy); color: var(--cy); font-family: 'Press Start 2P'; font-size:10px; padding: 10px 18px; letter-spacing: 2px; cursor: pointer; transition: all .15s; border-radius: 2px; }
+.nav-btn:hover:not(:disabled) { background: var(--cy); color: #000; }
+.nav-btn:disabled { opacity: .25; cursor: not-allowed; }
+.nav-center { display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 1; margin: 0 24px; }
+.nav-counter { font-family: 'Press Start 2P'; font-size:12px; color: var(--mg); letter-spacing: 3px; }
+.nav-progress { width: 100%; max-width: 480px; height: 4px; background: rgba(255,255,255,.08); border-radius: 2px; overflow: hidden; }
+.nav-progress .bar { height: 100%; background: linear-gradient(90deg, var(--mg), var(--cy)); width: 0; transition: width .25s; box-shadow: 0 0 8px rgba(255,46,136,.5); }
+.nav-hint { font-family: 'Share Tech Mono'; font-size:13px; color: rgba(255,255,255,.4); letter-spacing: 2px; }
+.nav-hint kbd { display: inline-block; padding: 2px 8px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 3px; font-family: 'Share Tech Mono'; font-size:13px; color: var(--ye); margin: 0 2px; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--dk); }
+::-webkit-scrollbar-thumb { background: var(--mg); border-radius: 3px; }
+</style>
+<style>
+.game-price{font-family:'Orbitron';font-weight:900;font-size:48px;line-height:1;color:var(--ye);text-shadow:3px 3px 0 #000, 0 0 26px rgba(255,210,63,.7);letter-spacing:1px;white-space:nowrap;border:3px solid var(--ye);padding:8px 18px;border-radius:6px;background:rgba(255,210,63,.07);align-self:flex-start}
+.notas{position:absolute;top:0;right:0;width:460px;height:100%;z-index:150;display:none;flex-direction:column;gap:10px;padding:26px 22px 30px;overflow-y:auto;background:linear-gradient(90deg,rgba(6,3,15,.55) 0%,rgba(6,3,15,.96) 26%);border-left:2px solid var(--ye);backdrop-filter:blur(2px)}
+body.read-mode .slide.active .notas{display:flex}
+.notas h4{font-family:'Press Start 2P';font-size:9px;color:var(--ye);letter-spacing:2px;margin-top:4px}
+.notas h4:first-child{margin-top:0}
+.notas .n-line{font-family:'Share Tech Mono';font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.92);border-left:3px solid var(--cy);padding:3px 0 3px 11px}
+.notas .n-cue{border-left-color:var(--mg);color:var(--ye)}
+.notas .n-cue b{color:#fff}
+.read-indicator{position:fixed;top:64px;right:16px;z-index:300;font-family:'Press Start 2P';font-size:8px;color:#000;background:var(--ye);padding:6px 10px;border-radius:3px;display:none;box-shadow:0 0 14px rgba(255,210,63,.5)}
+body.read-mode .read-indicator{display:block}
+.game-title{font-size:44px !important}
+.game-meta{font-size:19px !important}
+.game-why{font-size:26px !important;line-height:1.5 !important}
+.game-why .lbl{font-size:13px !important}
+.hybrid-body{display:contents}
+.slide-hybrid{max-width:1750px;grid-template-columns:40% 1fr;grid-template-rows:auto auto auto 1fr;grid-template-areas:"head head" "cart tv" "title tv" "why tv";gap:20px 44px}
+.hybrid-head{grid-area:head}
+.cart-wrap{grid-area:cart;align-self:start}
+.cart{width:min(100%,620px)}
+.tv-wrap{grid-area:tv;align-items:flex-start}
+.tarrovision{width:100%;height:100%;aspect-ratio:auto;max-width:100%;max-height:100%}
+.hybrid-title{grid-area:title;text-align:left;align-items:flex-start}
+.game-why{grid-area:why;max-width:none}
+.game-title{font-size:52px !important}
+.game-meta{font-size:24px !important;line-height:1.35 !important}
+.game-why{font-size:32px !important;line-height:1.4 !important}
+.game-why .lbl{font-size:19px !important;margin-bottom:10px !important;line-height:1.5 !important}
+.slide-hybrid{grid-template-columns:46% 1fr !important}
+.cart{width:min(100%,440px) !important}
+.divider .pre{font-size:22px !important;letter-spacing:5px !important}
+.divider .sub{font-size:34px !important;line-height:1.5 !important;max-width:1500px !important;letter-spacing:1px !important}
+.portada .ep-sub{font-size:34px !important}
+.slide-hybrid.box-ancha{grid-template-columns:auto minmax(0,1fr) 51% !important;grid-template-rows:auto auto 1fr !important;grid-template-areas:"head head head" "cart title tv" "why why tv" !important;gap:26px 40px !important;max-width:1800px !important}
+.slide-hybrid.box-ancha .cart-wrap{align-self:stretch !important;justify-content:flex-start !important;align-items:flex-start !important;height:auto !important;min-height:auto !important}
+.slide-hybrid.box-ancha .cart{height:min(calc(var(--bh)*1.12),42vh) !important;max-height:calc(var(--bh)*1.12) !important;width:auto !important;aspect-ratio:var(--ar) !important;background:none !important;box-shadow:none !important;border-radius:0 !important}
+.slide-hybrid.box-ancha .cart::before{display:none !important}
+.slide-hybrid.box-ancha .cart-img-wrap{position:relative !important;inset:auto !important;width:100% !important;height:100% !important;background:none !important;box-shadow:none !important;overflow:visible !important}
+.slide-hybrid.box-ancha .cart-img-wrap img.cart-img-bg{display:none !important}
+.slide-hybrid.box-ancha .cart-img-wrap img:not(.cart-img-bg){width:100% !important;height:100% !important;object-fit:fill !important;border-radius:6px;box-shadow:0 0 0 2px var(--cy),0 0 34px rgba(0,229,255,.35),0 18px 40px rgba(0,0,0,.65)}
+.slide-hybrid.box-ancha .cart-fallback{border-radius:6px;box-shadow:0 0 0 2px var(--cy),0 0 34px rgba(0,229,255,.35),0 18px 40px rgba(0,0,0,.65)}
+.slide-hybrid.box-ancha .cart-console{position:absolute !important;top:100% !important;bottom:auto !important;left:0 !important;transform:none !important;margin-top:8px;font-size:11px !important;color:rgba(255,255,255,.45) !important}
+.slide-hybrid.box-ancha .hybrid-title{align-self:center !important}
+.slide-hybrid.box-ancha .game-why{align-self:stretch !important;display:flex !important;flex-direction:column !important;justify-content:center !important}
+.slide-hybrid.box-ancha .game-title{font-size:44px !important;line-height:1.05 !important}
+.slide-hybrid.box-ancha .game-meta{font-size:21px !important}
+.g-nueva{}
+.g-nueva .slide-num{z-index:3}
+.g-mos{position:absolute;inset:-20px;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr);filter:blur(10px) brightness(.35) saturate(1.2);z-index:0}
+.g-mos.tenue{filter:blur(12px) brightness(.24) saturate(1.2)}
+.g-mos i{display:block;background-size:cover;background-position:center}
+.g-mos i.g-lb{background:linear-gradient(135deg,var(--label-1,#2D1B69),var(--label-2,#4a2a99))}
+.slide.g-nueva .portada,.slide.g-nueva .divider{position:relative;z-index:2}
+.slide.g-nueva .portada{text-shadow:0 0 30px #000,0 0 10px #000}
+.slide.g-div{display:flex;align-items:center;justify-content:center}
+.slide.g-div .divider{height:auto;width:min(1500px,78%);padding:48px 64px;background:rgba(6,3,15,.72);border:3px solid;border-radius:14px}
+.slide.g-div.g-cy .divider{border-color:var(--cy);box-shadow:0 0 40px rgba(0,229,255,.3)}
+.slide.g-div.g-mg .divider{border-color:var(--mg);box-shadow:0 0 40px rgba(255,46,136,.3)}
+.g-bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(22px) brightness(.3) saturate(1.3);z-index:0}
+.g-bg.g-lb{background:linear-gradient(135deg,var(--label-1,#2D1B69),var(--label-2,#4a2a99));filter:blur(22px) brightness(.45)}
+.slide.g-nueva .slide-hybrid{position:relative;z-index:2}
+.g-chips{display:flex;flex-wrap:wrap;gap:10px}
+.g-extra{margin-top:6px}
+.g-chip{font-family:'Orbitron';font-weight:700;font-size:22px;letter-spacing:1px;padding:6px 14px;border:2px solid rgba(0,229,255,.7);border-radius:6px;color:var(--cy);background:rgba(6,3,15,.55)}
+.g-chip.y{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 16px rgba(255,210,63,.5)}
+.slide.g-nueva .hybrid-head{position:relative}
+.slide.g-nueva .hybrid-head .game-pos{max-width:360px}
+.g-barra{position:absolute;left:50%;top:50%;transform:translate(calc(-50% + var(--dx,0px)),-50%);display:flex;align-items:center;gap:6px;z-index:5}
+.g-th{position:relative;height:var(--u);width:calc(var(--u)*var(--w));flex:none;border:2px solid rgba(0,229,255,.75);border-radius:4px;overflow:hidden;background:#0c0720}
+.g-th i{position:absolute;inset:0;background-size:cover;background-position:center}
+.g-th em{position:absolute;left:4px;bottom:0;font-style:normal;font-family:'Orbitron';font-weight:900;font-size:19px;color:#fff;text-shadow:0 0 4px #000,0 0 4px #000}
+.g-th.f{border-color:rgba(255,255,255,.2)}
+.g-th.f em{color:rgba(255,255,255,.45)}
+.g-th.cur{border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.8)}
+.g-th.cur em{color:var(--ye)}
+.g-pip{width:var(--u);height:var(--u);flex:none;display:flex;align-items:center;justify-content:center;border:2px solid rgba(0,229,255,.75);background:rgba(0,229,255,.18);border-radius:4px;font-family:'Orbitron';font-weight:900;font-size:16px;color:#fff}
+.g-pip.f{border-color:rgba(255,255,255,.2);background:transparent;color:rgba(255,255,255,.35)}
+.g-pip.rr{border-color:rgba(255,46,136,.8);color:var(--mg);background:transparent}
+.g-pip.gg{border-color:rgba(255,210,63,.85);color:var(--ye);background:transparent}
+.g-pip.cur{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.8)}
+.g-sep{width:3px;height:30px;flex:none;margin:0 6px;background:rgba(255,255,255,.28)}
+</style>
+<script id="g-fit">
+(function(){function fit(){document.querySelectorAll('.slide-hybrid.box-alta .game-why,.slide-hybrid.box-ancha .game-why').forEach(function(w){var h=w.closest('.slide-hybrid'),fs=40;w.style.setProperty('font-size',fs+'px','important');while(fs>32&&w.getBoundingClientRect().bottom>h.getBoundingClientRect().bottom+1){fs--;w.style.setProperty('font-size',fs+'px','important');}});}
+window.addEventListener('load',fit);window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();
+</script>
+</head>
+<body>
+<div class="read-indicator">● MODO LECTURA (N)</div>
+
+
+<header>
+  <div class="hdr-logo">RETROTARROS</div>
+  <div class="hdr-tag">MICROSOFT XBOX 360 · TOP PRECIOS · CIB</div>
+  <div class="hdr-rec"><div class="dot"></div>EN VIVO</div>
+</header>
+
+<div class="deck" id="deck">
+
+  <section class="slide active g-nueva">
+    <span class="slide-num">01</span>
+    <div class="g-mos"><i style="background-image:url(img/xbox360-top-precios/batman-arkham-origins-ce.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/koa-reckoning-signature.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/halo-reach-legendary.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/simpsons-console.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/gta-v-collectors.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/dead-space-ultra-limited.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/gears-of-war-3-epic.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/fallout-3-survival-edition.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/bioshock-infinite-songbird.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/dead-rising-2-high-stakes.jpg)"></i></div>
+    <div class="portada">
+      <div class="ep-tag">GENERACION 7 · LO QUE HOY CUESTA UNA FORTUNA</div>
+      <div class="ep-title">TOP 10 <span class="vs">XBOX 360</span> PRECIOS</div>
+      <div class="ep-sub">RETAIL CIB + RAREZAS + EL SANTO GRIAL</div>
+    </div>
+<aside class="notas"><h4>INTRO · DATOS BOMBA</h4><div class="n-line">Ranking por precio CIB (Complete In Box, NTSC USA) leido directo de PriceCharting el 2026-12-03. Valores aproximados: fluctuan y nunca son consejo de inversion. Lo repetimos en cada slide porque el mercado de la Xbox 360 tiene pocas ventas por pieza y un solo remate mueve el numero.</div><div class="n-line">Dato clave de la consola: la Xbox 360 vendio decenas de millones de unidades y casi todos sus juegos valen pocos dolares. Lo caro son las ediciones especiales (coleccionista, limitada, Legendary, Epic) y lo que nunca se vendio en una tienda. Por eso casi todo el top son ediciones, y la lista 'normal' no aparece: un Halo 3 o un GTA IV comunes cuestan lo de un almuerzo.</div><div class="n-line">Estructura: top 10 retail (ediciones que si se vendieron en tiendas), 3 rarezas genuinamente no-retail (ediciones que solo se vendian en la tienda del editor) y un santo grial que ni siquiera es un juego: una consola de la que se regalaron 100 unidades.</div><div class="n-line">Reglas del pack de Xbox 360: una entrada por franquicia y ningun juego repetido del Top Mundial ni del Top Peores de la consola. Por eso GTA IV Special Edition (USD 325) y Halo 3 Legendary (USD 260) quedan fuera: sus juegos ya estan en el Top Mundial. Entran GTA V, Halo: Reach, Gears of War 3 y Batman: Arkham Origins, que son otros juegos de las mismas sagas.</div><div class="n-line">Fuente unica: PriceCharting (promedio de ventas de eBay y otros sitios). Cruzar cada cifra en eBay vendidos antes de grabar, sobre todo el #1 (pocas ventas) y el grial (muy pocas).</div><div class="n-line">Decision a confirmar con Luis: el grial es una consola (hardware). Hay una opcion B con grial de puro software; ver la discusion.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-ye">
+    <span class="slide-num">02</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/xbox360-top-precios/batman-arkham-origins-ce.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/koa-reckoning-signature.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/halo-reach-legendary.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/simpsons-console.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/gta-v-collectors.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/dead-space-ultra-limited.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/gears-of-war-3-epic.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/fallout-3-survival-edition.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/bioshock-infinite-songbird.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/dead-rising-2-high-stakes.jpg)"></i></div>
+    <div class="divider">
+      <div class="pre ye">MERCADO DE COLECCION 2026</div>
+      <div class="title ye" style="font-size:78px;">RETAIL CIB · #10 AL #1</div>
+      <div class="sub">En Xbox 360 los juegos normales valen poco: lo caro son las ediciones especiales que se vendieron en tiendas, las de coleccionista, limitadas y exclusivas de una cadena. Ranking por precio completo en caja. Empezamos desde abajo.</div>
+    </div>
+<aside class="notas"><h4>EL CRITERIO · PARA DECIRLO EN CAMARA</h4><div class="n-line">Que decir: 'Ranking por lo que cuesta hoy el juego completo en su caja, en Norteamerica. Es un precio aproximado que sacamos de PriceCharting en diciembre de 2026; no es consejo de inversion'.</div><div class="n-line">Aclarar por que casi todo son ediciones especiales: en Xbox 360 se imprimieron millones de copias de cada juego grande, asi que el disco normal no vale casi nada. Lo que sube es la caja con estatua, mapa o libro.</div><div class="n-line">Aclarar tambien que quedaron fuera las consolas y accesorios (son hardware), los paquetes con instrumentos de Rock Band, las ediciones de juegos que ya estan en el Top Mundial (GTA IV y Halo 3) y las ediciones de la misma franquicia que otra que ya esta en el top.</div><div class="n-line">Reto del formato: adivinar el precio antes de que aparezca arriba a la derecha de cada slide. Cierre: Coco toca algo de bateria y se revisa el cajon por si hay una caja escondida.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">03</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/dark-souls-ii-collectors.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip cur">10</div><div class="g-pip f">9</div><div class="g-pip f">8</div><div class="g-pip f">7</div><div class="g-pip f">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>10</div><div class="game-price">USD 153</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:274px;--ar:1.6058">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/dark-souls-ii-collectors.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/dark-souls-ii-collectors.jpg" alt="DARK SOULS II COLLECTOR'S EDITION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 10</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">DARK SOULS II<br><span style='font-size:0.8em'>COLLECTOR'S EDITION</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2014</span><span class="g-chip">BANDAI NAMCO</span></div><div class="game-meta g-extra">DEV. FROMSOFTWARE · CIB NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>La edicion de coleccionista del juego que te hace morir cien veces: caja metalica, mapa de tela y mas. El disco suelto vale 60 dolares; completo, mas del doble.</div>
+    </div>
+<aside class="notas"><h4>#10 · DARK SOULS II COLLECTOR'S EDITION · DATOS EXTRA</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 153 (152,55), con el disco suelto en USD 60. Es decir, casi dos tercios del valor esta en la caja, el mapa de tela y lo que venga adentro. Es el tope de abajo del retail de Xbox 360: para entrar al top hay que pasar los 150 dolares completo, y bastante gente se quedo mirando desde afuera con 130 o 140.</div><div class="n-line">Que es: la edicion de coleccionista de Dark Souls II, que salio el 11 de marzo de 2014 para Xbox 360 y PS3 (Bandai Namco; el juego lo hizo FromSoftware). Segun un aviso de venta de eBay, que hay que tomar con pinzas porque no dice de que region es, trae caja metalica, una figura de caballero de 30 centimetros, un mapa de tela, un libro de arte y un CD con la banda sonora. La edicion japonesa tiene otra lista (miniaturas de armas). Por confirmar: el contenido exacto de la version norteamericana.</div><div class="n-line">Contexto del juego: una secuela que llego con la vara altisima de Dark Souls y Demon's Souls. Segun Wikipedia, la critica la recibio con aclamacion universal en Metacritic, aunque algunos la encontraron por debajo de sus antecesores en jefes y combate. A un año de salir llevaba mas de 2,5 millones de copias vendidas. Entre un millon de copias y una caja de museo, la gente igual se las arreglo para guardar solo el disco.</div><div class="n-line">Dato para soltar en camara: en las ediciones de coleccionista, la caja suele valer mas que el juego. Un Dark Souls II normal en Xbox 360 hoy cuesta pocos dolares. Aqui el disco es lo de menos: se paga el cajon de cosas.</div><div class="n-line">Gancho para el humor: el juego que te hace morir cien veces tiene una edicion que tambien te hace sufrir: la billetera. Chiste siempre al precio y a la caja, nunca a quien la compro.</div><div class="n-line">Aclarar al aire: PriceCharting promedia ventas reales de eBay; un solo copy sellado o un mal mes mueve el numero. Por eso decimos 'aproximado' y lo repetimos en cada slide.</div><div class="n-line">Transicion: 'Entramos al top con una caja de mapa de tela. Subimos un escalon, y esta vez el que paga es un pajaro mecanico.'</div><div class="n-line">Como se juega (para hablar del juego mas alla de la caja): segun Wikipedia, cada vez que mueres tu vida maxima baja, un efecto llamado 'hollowing' que puede llegar hasta el 50 por ciento y que solo se repara con un objeto raro. Las almas son la moneda: las gastas para subir de nivel y las pierdes al morir. Es el juego donde la derrota es el sistema de progreso.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos para el juego y la fama de Dark Souls, 60 para lo que trae la edicion, 60 para el precio y la brecha entre disco y caja, 30 para la transicion. Si te sobra tiempo, pregunta a Coco cuantas veces murio en el primer jefe.</div><div class="n-line">Pregunta para la conversacion (no va en pantalla): ¿tu mapa de tela lo ibas a colgar o lo ibas a guardar? Los coleccionistas guardan, los jugadores cuelgan, y por eso las cajas completas son raras.</div><div class="n-cue">TRANSICION: del caballero de Dark Souls II al pajaro mecanico de BioShock Infinite.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">04</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/bioshock-infinite-songbird.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip cur">9</div><div class="g-pip f">8</div><div class="g-pip f">7</div><div class="g-pip f">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>9</div><div class="game-price">USD 160</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:304px;--ar:1.4474">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/bioshock-infinite-songbird.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/bioshock-infinite-songbird.jpg" alt="BIOSHOCK INFINITE ULTIMATE SONGBIRD EDITION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 09</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">BIOSHOCK INFINITE<br><span style='font-size:0.8em'>ULTIMATE SONGBIRD EDITION</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2013</span><span class="g-chip">2K GAMES</span></div><div class="game-meta g-extra">DEV. IRRATIONAL GAMES · CIB NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>La edicion de lujo con la estatua del Songbird, el pajaro mecanico de Columbia. Se hizo en cantidad limitada y salia a 150 dolares en 2012: hoy cuesta casi lo mismo.</div>
+    </div>
+<aside class="notas"><h4>#9 · BIOSHOCK INFINITE ULTIMATE SONGBIRD EDITION · DATOS EXTRA</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 160, con el disco suelto en USD 70 (70,45). Sellada sube a unos USD 224. El que mas se parece a un 'objeto de coleccion de verdad': la estrella es una estatua del Songbird.</div><div class="n-line">Que es: la edicion mas cara de BioShock Infinite, que salio el 26 de marzo de 2013 (2K Games; el juego es de Irrational Games). Segun Wikipedia, la edicion especial trae un libro de arte, un poster de propaganda, una figura del Handyman, un llavero y la banda sonora; la Ultimate Songbird agrega una estatuilla del Songbird disenada por Robb Waters, de Irrational. La prensa de la epoca dice que la estatua mide unos 24 centimetros (9,5 pulgadas). Su precio de lista era de USD 149,99 segun la prensa de 2012.</div><div class="n-line">Edicion limitada de verdad: Ken Levine, el director del juego, dijo que se haria en cantidad limitada, y el blog de Irrational anuncio que estaba casi agotada. En el Reino Unido se vendia solo en GAME. Por confirmar: cuantas se fabricaron (no hay cifra publica que hayamos podido leer) y que cadenas la vendieron en Estados Unidos.</div><div class="n-line">El juego en si: 93 y 94 en Metacritic segun Wikipedia, con elogios a la historia, el ambiente y el arte; y mas de 11 millones de copias vendidas. Booker DeWitt, la ciudad flotante de Columbia y Elizabeth. El final es de los que se discuten en el cafe: sin spoilers en camara.</div><div class="n-line">Conexion con el canal: El primer BioShock esta en el #3 del Top Mundial de Xbox 360. Este es otro juego de la misma saga (la franquicia aparece una sola vez en este top y una vez en el Mundial). Mencionar: 'la saga ya paso por el Mundial; aqui entra por su caja'.</div><div class="n-line">Dato para soltar: precio de lanzamiento de la caja, 150 dolares; hoy completa cuesta mas o menos lo mismo, once años despues. En el mundo de coleccion, no perder plata ya es un resultado decente.</div><div class="n-line">Ojo: la imagen es la foto de la edicion completa (juego, estatua, libro), no una portada plana. Mismo caso en varias de este top.</div><div class="n-line">Como se juega: segun Wikipedia, Booker recorre Columbia a pie o por el Sky-Line, un sistema de rieles al que se engancha con un gancho que tambien sirve como arma cuerpo a cuerpo. Usa pistolas y poderes llamados Vigors (lanzar rayos, mandar enemigos al aire, controlar maquinas) que gastan Salt, y Elizabeth le abre Tears en el espacio-tiempo para traer ayuda. La mezcla de poderes y rieles es lo que lo distingue de los BioShock anteriores.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos de ambientacion (1912, ciudad flotante), 60 para la edicion y la estatua del Songbird, 60 para el precio, 30 para la transicion. El Songbird es la criatura mecanica que persigue a Elizabeth: no spoilear mas.</div><div class="n-line">Pregunta para la conversacion: ¿cual fue el mejor final de la generacion 360? Es tema de cafe; BioShock Infinite siempre sale. Sin spoilers.</div><div class="n-cue">TRANSICION: del Songbird a la ciudad de Los Santos.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">05</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/gta-v-collectors.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip cur">8</div><div class="g-pip f">7</div><div class="g-pip f">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>8</div><div class="game-price">USD 206</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:246px;--ar:1.7886">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/gta-v-collectors.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/gta-v-collectors.jpg" alt="GRAND THEFT AUTO V COLLECTOR'S EDITION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 08</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">GRAND THEFT AUTO V<br><span style='font-size:0.8em'>COLLECTOR'S EDITION</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2013</span><span class="g-chip">ROCKSTAR GAMES</span></div><div class="game-meta g-extra">DEV. ROCKSTAR NORTH · CIB NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>El juego que facturo mil millones en tres dias, en su edicion de coleccionista de 150 dolares. El disco vale 66; el resto lo pone la caja.</div>
+    </div>
+<aside class="notas"><h4>#8 · GRAND THEFT AUTO V COLLECTOR'S EDITION · DATOS EXTRA</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 206 (206,47), con el disco suelto en USD 66 (65,88). Sellada, USD 530: es de los pocos de este top donde el sellado se despega mucho del completo.</div><div class="n-line">Que es: la edicion de coleccionista de GTA V para Xbox 360 y PS3, a la venta el 17 de septiembre de 2013 por Rockstar. Segun la prensa de la epoca (Prima Games, Gematsu), costaba USD 149,99 contra los USD 79,99 de la Special Edition, y venia en una caja exterior coleccionable con el logo en relieve. La Special Edition trae el mapa y varios objetos; la de coleccionista suma extras fisicos. Por confirmar: la lista completa de objetos (la foto muestra una gorra de Los Santos y una polera, pero no la tomamos como lista oficial).</div><div class="n-line">El juego: segun Wikipedia, GTA V fue el producto de entretenimiento de venta mas rapida de la historia: mas de 800 millones de dolares el primer dia y mil millones en tres dias. Tres protagonistas (Michael, Franklin y Trevor), heists, y Los Santos. La critica le dio aclamacion universal en Metacritic, y la version 360 se evaluo con 58 reseñas, segun la misma fuente.</div><div class="n-line">Detalle importante para el criterio del top: GTA IV es el #1 del Top Mundial de Xbox 360, asi que GTA IV Special Edition (USD 325, mas cara que esta) queda fuera por repetir juego. GTA V es otro juego, de la misma franquicia. Decision que hay que defender en camara: 'una edicion de GTA IV ya la contamos en el Mundial'.</div><div class="n-line">Dato para soltar: el juego que mas plata hizo en su momento tiene hoy una edicion en caja a 206 dolares. Para un titulo que vendio decenas de millones de copias, es un precio modesto: lo que cuesta no es el juego, es la caja que casi nadie guardo.</div><div class="n-line">Humor: 'en Los Santos el robo es parte del juego; en el mercado, la caja completa es el botin'.</div><div class="n-line">Ojo: la imagen es la foto de producto de PriceCharting (la caja y objetos). Verificar en la ficha si hay una portada limpia antes de grabar.</div><div class="n-line">Como se juega: segun Wikipedia, en GTA V controlas a tres protagonistas y cambias entre ellos, tanto durante las misiones como fuera de ellas. La historia gira en torno a los robos planeados (heists), con misiones de disparos y manejo, y un sistema de 'wanted' que decide cuanta policia te persigue. GTA Online salio dos semanas despues, el 1 de octubre de 2013.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos para el fenomeno (800 millones en un dia), 60 para la edicion de 150 dolares de 2013, 60 para el precio actual y por que no es una fortuna, 30 para la transicion.</div><div class="n-line">Pregunta para la conversacion: ¿quien era tu protagonista favorito, Michael, Franklin o Trevor? Lleva el humor a los personajes, sin burlarte de quienes interpretaron los papeles.</div><div class="n-cue">TRANSICION: de Los Santos a Gotham, en plena Navidad.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">06</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/batman-arkham-origins-ce.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip cur">7</div><div class="g-pip f">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>7</div><div class="game-price">USD 220</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:208px;--ar:2.1154">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/batman-arkham-origins-ce.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/batman-arkham-origins-ce.jpg" alt="BATMAN: ARKHAM ORIGINS COLLECTOR'S EDITION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 07</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">BATMAN: ARKHAM ORIGINS<br><span style='font-size:0.8em'>COLLECTOR'S EDITION</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2013</span><span class="g-chip">WARNER BROS. INTERACTIVE</span></div><div class="game-meta g-extra">DEV. WB GAMES MONTREAL · CIB NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Un Batman joven en plena Nochebuena, y una estatua del Joker con luz propia. El disco cuesta 55 dolares; la caja completa, cuatro veces mas.</div>
+    </div>
+<aside class="notas"><h4>#7 · BATMAN: ARKHAM ORIGINS COLLECTOR'S EDITION · DATOS EXTRA</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 220, con el disco suelto en USD 55. Una diferencia de 165 dolares entre el disco y la caja completa: la mas grande de proporcion en la primera mitad del top. Sellada: USD 237,50.</div><div class="n-line">Que es: la edicion de coleccionista de Batman: Arkham Origins (Warner Bros. Interactive; lo desarrollo WB Games Montreal). Segun Wikipedia, la version norteamericana trae una estatua del Joker con luz, hecha por Project Triforce, un 'wanted poster' de Batman, planos del prototipo del Batwing y otros objetos de coleccion; las versiones del Reino Unido y Australia traen un steelbook y una estatua de 30 centimetros de Batman y el Joker, asi que ojo con cual caja se muestra. Por confirmar: la fecha de salida en Norteamerica: PriceCharting dice 22 de octubre de 2013 y Wikipedia habla de 25 de octubre a nivel mundial.</div><div class="n-line">El juego: tercera entrega de la serie Arkham, ocho años antes de Arkham Asylum: un Batman joven, la recompensa de Black Mask y ocho asesinos en Nochebuena en Gotham. La critica fue 'mixta o promedio' en la mayoria de las plataformas, segun Wikipedia (la unica con 'generalmente favorable' fue PS3). Arkham City, la entrega anterior, es el #9 del Top Mundial de Xbox 360. Esta es otra entrega de la misma serie, y por eso entra solo una vez en este top.</div><div class="n-line">Lo curioso del precio: el juego fue el mas frio para la critica de toda la serie Arkham (y no lo hizo Rocksteady, sino otro estudio), y su caja de coleccion es la que mas vale. Es lo que pasa con muchas ediciones: la gente las compro porque eran de Batman, no por las notas.</div><div class="n-line">Dato para soltar: un Batman que tiene en el estante una estatua del Joker con luz propia. Para quien la compro, el Joker mira el estante cada noche. Para quien la vende hoy, son 220 dolares.</div><div class="n-line">Cuidado de tono: nada de chistes que menosprecien el juego frente a Arkham City; aqui lo que celebramos es la caja y la nostalgia de la Navidad en Gotham.</div><div class="n-line">Ojo con la imagen: es una foto de producto de baja resolucion (512 px de ancho); revisar como se ve en pantalla grande antes de grabar.</div><div class="n-line">Como se juega: segun Wikipedia, es un juego de accion y aventura en tercera persona con combate y sigilo, habilidades de detective y gadgets, en un Gotham abierto donde ademas de la historia principal puedes ayudar a la policia con delitos en curso. Es la precuela: un Batman joven y menos refinado, a ocho años de Arkham Asylum.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos de trama (Nochebuena, recompensa de Black Mask, ocho asesinos), 60 para la edicion y la estatua del Joker con luz, 60 para el precio y la brecha de 165 dolares entre disco y caja, 30 para la transicion.</div><div class="n-line">Pregunta para la conversacion: ¿Arkham Origins merecia mejor suerte? La critica fue mas fria, pero la nostalgia navidena de Gotham tiene su fan club. Cuida el tono: es un juego querido por mucha gente.</div><div class="n-cue">TRANSICION: de Gotham al mundo de los Gears, el de la estatua de Marcus.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">07</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/gears-of-war-3-epic.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip cur">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>6</div><div class="game-price">USD 223</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:330px;--ar:1.1061">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/gears-of-war-3-epic.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/gears-of-war-3-epic.jpg" alt="GEARS OF WAR 3 EPIC EDITION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 06</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">GEARS OF WAR 3<br><span style='font-size:0.8em'>EPIC EDITION</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2011</span><span class="g-chip">MICROSOFT STUDIOS</span></div><div class="game-meta g-extra">DEV. EPIC GAMES · CIB NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>La Epic trae una estatua de Marcus Fenix, un libro de arte y un pack de armas. La mayor brecha del top: el disco suelto vale 31 dolares.</div>
+    </div>
+<aside class="notas"><h4>#6 · GEARS OF WAR 3 EPIC EDITION · DATOS EXTRA</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 223 (222,50), con el disco suelto en USD 31 (30,60). Es la mayor brecha del top en terminos de proporcion: el disco vale menos de la septima parte de la caja completa. Sellada: USD 405.</div><div class="n-line">Que es: la edicion Epic de Gears of War 3, a la venta el 20 de septiembre de 2011 (Microsoft Studios; juego de Epic Games). Segun Wikipedia, la Limited Edition trae el Octus Award Box con la medalla del doctor Adam Fenix, el personaje Adam Fenix para multijugador, una bandera de la COG y objetos personales de Adam Fenix; la Epic Edition incluye todo eso mas una estatua de Marcus Fenix, un libro de arte de 96 paginas y el Infected Omen Weapon Pack (pieles para Lancer, Hammerburst, Retro Lancer y escopetas). Hubo ademas una consola Gears of War 3 Limited Edition, roja, que no entra aqui porque es hardware.</div><div class="n-line">El juego: el cierre de la trilogia original. Segun Wikipedia, se atraso del 8 de abril al 20 de septiembre de 2011, la historia es de la autora Karen Traviss, vendio mas de 3 millones de copias y fue el segundo juego mas vendido en Estados Unidos. Gears of War (el primero) es el #7 del Top Mundial de Xbox 360: esta es otra entrega, y por eso puede estar aqui.</div><div class="n-line">Dato para soltar: un juego que en disco cuesta lo de un almuerzo y en caja cuesta lo de un televisor chico. En la misma pagina de PriceCharting, la consola Gears of War 3 Limited Edition (aparte) vale USD 483 completa.</div><div class="n-line">Por confirmar: la ficha de PriceCharting y la de eBay mezclan versiones regionales de la Epic Edition con precios distintos (hay una de USD 311 y otra de USD 115 en la busqueda); tomamos la NTSC USA, la de 223 dolares con disco suelto a 31.</div><div class="n-line">Humor sano: 'ponerle una estatua a Marcus es como ponerle chaleco a un tanque: no hace falta, pero se ve increible'.</div><div class="n-line">Ojo con la imagen: es la caja plana de perfil con el lomo 'Epic Edition' (sin la estatua). Es la unica de este top en que se ve el lomo.</div><div class="n-line">Como se juega: segun Wikipedia, es un shooter en tercera persona basado en cubiertas y trabajo de escuadra; en esta entrega los aliados se avisan en pantalla y se pueden intercambiar armas y municion (y plata en modo Horde). Tiene campaña cooperativa (segun Wikipedia, Game Informer la premio como mejor modo cooperativo de 2011) y el modo Horde, donde se resisten oleadas de enemigos.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos para el cierre de la trilogia, 60 para lo que trae la Epic (estatua, libro, armas), 60 para el precio y la brecha disco-caja, 30 para la transicion. Coco puede hacer el sonido del Lancer, la motosierra del fusil.</div><div class="n-line">Pregunta para la conversacion: ¿Horde o campaña? Siempre divide a la mesa. Ojo: spoilers de la historia solo con permiso de quien no la ha jugado.</div><div class="n-cue">TRANSICION: de Marcus Fenix a un equipo mucho mas colorido: los heroes de Marvel.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">08</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/marvel-ua-gold.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip cur">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>5</div><div class="game-price">USD 229</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:330px;--ar:0.7091">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/marvel-ua-gold.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/marvel-ua-gold.jpg" alt="MARVEL: ULTIMATE ALLIANCE GOLD EDITION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 05</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">MARVEL: ULTIMATE ALLIANCE<br><span style='font-size:0.8em'>GOLD EDITION</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2007</span><span class="g-chip">ACTIVISION</span></div><div class="game-meta g-extra">DEV. RAVEN SOFTWARE · CIB NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Exclusiva de Xbox 360: el juego mas ocho heroes y villanos que antes se bajaban por Xbox Live. Aqui lo caro es el disco: suelto ya vale 200 dolares.</div>
+    </div>
+<aside class="notas"><h4>#5 · MARVEL: ULTIMATE ALLIANCE GOLD EDITION · DATOS EXTRA</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 229 (228,75), con el disco suelto en USD 200 (199,61). Fijate en esto: aqui el disco casi vale lo mismo que el juego completo. A diferencia del resto de la lista, la plata no esta en una estatua ni en una caja de lujo: esta en el disco, porque es la unica version que trae todo el contenido extra grabado.</div><div class="n-line">Que es: segun Wikipedia, Marvel: Ultimate Alliance (Raven Software, Activision) salio el 24 de octubre de 2006. La Gold Edition salio el 22 de mayo de 2007 en exclusiva para Xbox 360 y junta el juego con el contenido que antes se bajaba por Xbox Live: el pack de heroes (Cyclops, Hawkeye, Hulk y Nightcrawler) y el de villanos (Doctor Doom, Magneto, Sabretooth y Venom), mas 12 logros nuevos. La ficha de PriceCharting habla de mas de 140 personajes jugables. Por confirmar: la fecha de PriceCharting dice 15 de mayo de 2007 y Wikipedia 22 de mayo; en pantalla solo el año.</div><div class="n-line">El juego: un RPG de accion donde armas tu equipo de cuatro heroes de Marvel y enfrentas a Doctor Doom y su Masters of Evil. Segun Wikipedia, la version de 360 tuvo 82 en Metacritic. Es el sucesor espiritual de X-Men Legends, tambien de Raven.</div><div class="n-line">Por que vale tanto el disco: en PS3 y en el resto de las plataformas, la gente consiguio esos personajes por descarga. En la Gold, vienen en el disco, y la tirada fue corta. Hipotesis nuestra, no confirmada: el contenido extra mas el cierre de servicios pudo hacer que hoy sea el disco 'completo' que la gente quiere. Decirlo como hipotesis, no como dato.</div><div class="n-line">Aclaracion de tipo: hay una Special Edition (USD 190 completa) y una version Gold Edition a 229. Entra una sola, la mas cara, porque se trata del mismo juego.</div><div class="n-line">Dato para soltar: es el unico del top donde casi no hay 'extras' fisicos. Si te quedaste esperando la estatua, no la hay: aqui lo caro es el contenido.</div><div class="n-line">Humor sano: 'ocho heroes y villanos extra, y lo unico que hay que desbloquear hoy es la cuenta del banco'.</div><div class="n-line">Como se juega: segun Wikipedia, armas un equipo de cuatro personajes entre una lista de al menos 23 heroes (algunos hay que desbloquearlos, y ciertas consolas tienen personajes exclusivos). Es un RPG de accion en tercera persona: peleas, subes de nivel y combinas poderes. La Gold suma los ocho personajes descargables.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos para el juego, 60 para lo que cambia en la Gold (todo el contenido en el disco), 60 para la anomalia de precio (disco casi igual que completo), 30 para la transicion. Esa anomalia es lo mas interesante de este slide: usala.</div><div class="n-line">Pregunta para la conversacion: ¿que cuatro heroes pondrias en tu equipo? Tema de cafe garantizado. No dar opiniones sobre peliculas de Marvel, no es el tema.</div><div class="n-cue">TRANSICION: de Marvel a un juego en que la caja trae una bolsa de reliquias.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">09</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/halo-reach-legendary.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip cur">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>4</div><div class="game-price">USD 250</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:330px;--ar:1.3182">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/halo-reach-legendary.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/halo-reach-legendary.jpg" alt="HALO: REACH LEGENDARY EDITION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 04</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">HALO: REACH<br><span style='font-size:0.8em'>LEGENDARY EDITION</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2010</span><span class="g-chip">MICROSOFT</span></div><div class="game-meta g-extra">DEV. BUNGIE · CIB NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>La caja metalica con una estatua de 4,5 kilos y dos horas de comentarios de los creadores. El ultimo Halo de Bungie en su version mas grande.</div>
+    </div>
+<aside class="notas"><h4>#4 · HALO: REACH LEGENDARY EDITION · DATOS EXTRA</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 250, con el disco suelto en USD 102 (101,85). Sellada, USD 459. Para llegar al podio del retail hay que pasar los 250 dolares completo: poco mas de una quinta parte del precio del #1.</div><div class="n-line">Que es: la Legendary Edition de Halo: Reach, a la venta el 14 de septiembre de 2010 (Microsoft; juego de Bungie). Segun Wikipedia, hubo tres ediciones: la estandar (juego y manual), la Limited (bolsa de artefactos con informacion de la historia, otro embalaje y armadura Elite exclusiva en el juego) y la Legendary, que suma dos horas de comentarios de los desarrolladores sobre las cinematicas, un efecto de armadura Spartan en el juego y una estatua de unos 4,5 kilos (10 libras) hecha por McFarlane Toys. La imagen muestra la caja metalica estilo contenedor militar.</div><div class="n-line">El juego: Reach es una precuela de Halo: Combat Evolved. Controlas a Noble Six, parte del Noble Team, en la caida del planeta Reach en 2552. Segun Wikipedia, tiene 91 en Metacritic y mucha gente lo considera el mejor Halo. Es el ultimo Halo de Bungie. La beta multijugador tuvo mas de 2,7 millones de jugadores, segun la misma fuente.</div><div class="n-line">Conexion con el canal: Halo 3 esta en el #10 del Top Mundial de Xbox 360, y su Legendary Edition (USD 260, mas cara que esta) queda fuera de este top por repetir juego. Halo: Reach es otro juego; asi que aqui aparece la Legendary de Reach. Decision a defender en camara.</div><div class="n-line">Dato para soltar: la caja metalica de Reach pesa y ocupa lugar. Ojo con el estado: el precio es para la caja completa, con todo adentro.</div><div class="n-line">Humor: 'el planeta Reach cae en el juego; el precio de su caja, en cambio, no se ha caido nunca'.</div><div class="n-line">Por confirmar: el precio de lista de lanzamiento de la Legendary (no lo pudimos leer en una fuente de la epoca).</div><div class="n-line">Como se juega: segun Wikipedia, Reach reemplaza el equipo de un solo uso de Halo 3 por habilidades de armadura reutilizables (sprint, jetpack y otras) que te acompañan hasta que las cambias; los Elite jugables tienen una esquiva. La beta multijugador reunio a mas de 2,7 millones de jugadores.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos para Reach (precuela, Noble Team, ultimo Halo de Bungie), 60 para las tres ediciones y la Legendary con estatua de 4,5 kilos, 60 para el precio, 30 para la transicion.</div><div class="n-line">Pregunta para la conversacion: ¿Reach o Halo 3 como mejor Halo de 360? Halo 3 ya esta en el Top Mundial; este es el momento de la revancha.</div><div class="n-line">Ojo con la logistica de coleccion: la caja de la Legendary es metalica y pesada, y ese tamaño es parte de por que son pocas las que llegan completas al mercado. Si Luis o Coco la tienen en estante, mostrarla en camara vale mas que cualquier numero.</div><div class="n-cue">TRANSICION: de Halo a un ninja cyborg con una lampara de katana.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">10</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/metal-gear-rising-limited.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip cur">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos mg"><span class="hash">#</span>3</div><div class="game-price">USD 290</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:330px;--ar:0.4061">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/metal-gear-rising-limited.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/metal-gear-rising-limited.jpg" alt="METAL GEAR RISING: REVENGEANCE LIMITED EDITION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">METAL GEAR RISING: REVENGEANCE<br><span style='font-size:0.8em'>LIMITED EDITION</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2013</span><span class="g-chip">KONAMI</span></div><div class="game-meta g-extra">DEV. PLATINUMGAMES · CIB NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Edicion limitada con steelbook, banda sonora y una lampara con forma de la espada de Raiden. El unico del top con un objeto que se enchufa.</div>
+    </div>
+<aside class="notas"><h4>#3 · METAL GEAR RISING: REVENGEANCE LIMITED EDITION · DATOS EXTRA</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 290 (289,91), con el disco suelto en USD 230. Detalle raro: PriceCharting la lista sellada en USD 279, menos que completa; son pocas ventas y los numeros se cruzan. Por eso no le pongamos pasion a la diferencia sellado contra completo.</div><div class="n-line">Que es: la edicion limitada norteamericana de Metal Gear Rising: Revengeance (Konami; el juego es de PlatinumGames), a la venta el 19 de febrero de 2013. Segun la prensa de la epoca (God is a Geek, citando a Konami), trae el juego, la banda sonora, un steelbook de dos caras y una lampara de plasma con forma de katana de alta frecuencia, y costaba unos USD 149,99 segun una base de datos de ediciones. Wikipedia confirma el steelbook, la banda sonora y la lampara con una replica de la espada de Raiden. En Europa hubo otra edicion con una figura de Raiden de 30 centimetros: no es esta.</div><div class="n-line">El juego: spin-off de la serie Metal Gear. Raiden, cuatro años despues de Metal Gear Solid 4, enfrenta a una empresa militar privada. Se juega con la espada y el Blade Mode, que corta enemigos en camara lenta. Segun Wikipedia, empezo en Kojima Productions como Metal Gear Solid: Rising en 2009, se freno porque el equipo no lograba hacer funcionar un juego de espada, y lo retomo PlatinumGames en 2011. Famitsu le dio 39 de 40. Se calcula que vendio mas de 2 millones de copias.</div><div class="n-line">Por que vale tanto: el juego tiene culto y Wikipedia lo estima sobre los 2 millones de copias, y la edicion limitada con la lampara fue de las mas llamativas de 2013. Hipotesis, no dato: un objeto que se enchufa hace mas dificil conseguir la caja completa y funcionando.</div><div class="n-line">Dato para soltar: 'el unico juego del top donde la edicion limitada trae un objeto que se enchufa'. Si la lampara no prende, no esta completa del todo.</div><div class="n-line">Por confirmar: el contenido de la edicion de GameStop (pre-orden con skin cyborg ninja) no es la misma que la limitada; no mezclarlas.</div><div class="n-line">Como se juega: segun Wikipedia, peleas con una espada y otras armas con combos y contraataques; el Blade Mode corta enemigos (y casi cualquier objeto) en camara lenta sobre un plano que tu eliges, y puedes robarles items de salud. El sigilo de la serie es opcional. Hubo dos capitulos descargables antes de la campaña.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos para el giro del juego (de Kojima a PlatinumGames), 60 para la edicion con la lampara, 60 para el precio y la duda del precio sellado, 30 para la transicion.</div><div class="n-line">Pregunta para la conversacion: ¿es un Metal Gear 'de verdad'? Los fans discuten si un juego de accion pura cabe en la saga. Un buen momento para que Coco y Luis tomen bandos opuestos.</div><div class="n-cue">TRANSICION: de Raiden al unico item del top que no es un juego estandar sino una apuesta de Amazon.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">11</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/fallout-3-survival-edition.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip cur">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos mg"><span class="hash">#</span>2</div><div class="game-price">USD 545</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:330px;--ar:1.0030">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/fallout-3-survival-edition.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/fallout-3-survival-edition.jpg" alt="FALLOUT 3 SURVIVAL EDITION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">FALLOUT 3<br><span style='font-size:0.8em'>SURVIVAL EDITION</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2008</span><span class="g-chip">BETHESDA SOFTWORKS</span></div><div class="game-meta g-extra">DEV. BETHESDA GAME STUDIOS · CIB NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Exclusiva de Amazon con un reloj de replica del Pip-Boy 3000. Casi el doble que el #3 y casi tres veces lo que vale el disco solo.</div>
+    </div>
+<aside class="notas"><h4>#2 · FALLOUT 3 SURVIVAL EDITION · DATOS EXTRA</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 545 (544,50), con el disco suelto en USD 185. Sellada: USD 658. Graduada sellada llega a USD 2.400 en la ficha. Es casi el doble del #3 y menos de la mitad del #1.</div><div class="n-line">Que es: la Survival Edition de Fallout 3, que Bethesda vendio de forma exclusiva en Amazon.com para Estados Unidos, segun el anuncio de 2008 (Gematsu, Shacknews y la ficha de la wiki de ediciones de coleccion). Trae una replica del Pip-Boy 3000 que funciona como reloj digital (algunas fuentes dicen que sin alarma y otras que con alarma) y el contenido de la edicion de coleccionista: lonchera metalica Vault-Tec, un muñeco Vault Boy de unos 13 centimetros, el libro The Art of Fallout 3 y el DVD del 'making of'. Esa lista sale de un solo aviso de venta: por confirmar. El precio de lista, entre 120 y 130 dolares segun la fuente. Salio en octubre de 2008 (Wikipedia pone el juego el 28 de octubre en Norteamerica).</div><div class="n-line">El juego: segun Wikipedia, Fallout 3 vendio 4,7 millones de copias en la primera semana, fue juego del año para varios medios y tiene 93 en Metacritic para Xbox 360. Es el primer Fallout de Bethesda tras comprar la franquicia a Interplay. Washington D.C. 200 años despues de la guerra nuclear; sales de la Boveda 101 a buscar a tu padre.</div><div class="n-line">El dato clave para defender el puesto: es un exclusivo de una sola tienda en linea, no de una tienda fisica. Lo dejamos en el retail porque Amazon es un comercio, como pasa con las ediciones exclusivas de GameStop o Walmart en otros tops; pero si Luis prefiere tratarlo como canal directo, pasa a las rarezas y el #1 cambia. Es la decision a confirmar con Luis.</div><div class="n-line">Dato para soltar: el Pip-Boy es el objeto mas buscado; muchos se perdieron o perdieron la pila. La caja completa 'con el reloj' es lo que se paga.</div><div class="n-line">Humor: 'el apocalipsis llego, y lo unico que sobrevivio fue el reloj'. Dato util: la ficha de PriceCharting aclara 'Complete Pip Boy Clock': el precio es con el reloj.</div><div class="n-line">Conexion con el canal: Fallout 3 no esta en el Top Mundial de Xbox 360 (el top tiene otros RPG). Fallout: New Vegas Collector's Edition (USD 195) queda fuera por repetir franquicia.</div><div class="n-line">Como se juega: segun Wikipedia, Fallout 3 es un RPG de accion en mundo abierto; en combate puedes usar V.A.T.S., que pausa el juego y te deja apuntar a partes del cuerpo del enemigo gastando Action Points. Tambien hay karma: tus acciones buenas o malas cambian como te ven los demas. El Pip-Boy 3000 es tu computador de muñeca y funciona como el menu: por eso el reloj es tan simbolico.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos de premisa (Boveda 101), 60 para el Pip-Boy y la exclusividad de Amazon, 60 para el precio y la duda de si va aqui o en rarezas, 30 para la transicion.</div><div class="n-line">Pregunta para la conversacion: ¿bueno o malo en el karma? Y, ¿cual fue la primera cosa que hiciste al salir de la Boveda? Cuenta tu experiencia, es un Fallout.</div><div class="n-cue">TRANSICION: 'Y el numero uno es una caja de Call of Duty con una pelicula adentro'.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">12</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/cod-waw-box-set.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip cur">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos mg"><span class="hash">#</span>1</div><div class="game-price">USD 1.184</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:330px;--ar:0.7182">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/cod-waw-box-set.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/cod-waw-box-set.jpg" alt="CALL OF DUTY: WORLD AT WAR BOX SET box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">CALL OF DUTY: WORLD AT WAR<br><span style='font-size:0.8em'>BOX SET</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2008</span><span class="g-chip">ACTIVISION</span></div><div class="game-meta g-extra">DEV. TREYARCH · CIB NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ EL TRONO</span>El juego mas el DVD de Enemy at the Gates en una sola caja. El retail mas caro de la consola: mas del doble del segundo, con pocas ventas que lo respalden.</div>
+    </div>
+<aside class="notas"><h4>#1 · CALL OF DUTY: WORLD AT WAR BOX SET · DATOS EXTRA</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 1.184 (1.183,89). Sellada, USD 2.131. Aqui no hay precio del disco suelto; la caja sola (Box Only) y el manual aparte tambien se cotizan (USD 474 y USD 296). Es mas del doble del #2 y la brecha con el resto del top es enorme: el retail mas caro de Xbox 360 no es una estatua ni una consola, es una caja de CoD con un DVD.</div><div class="n-line">ADVERTENCIA DE DATOS: PriceCharting muestra pocas ventas de esta ficha (en la pestaña de completos se ven solo dos: una de USD 500 en octubre de 2022 y una de 2026 con el precio escondido). Si el numero no se sostiene, el #1 pasaria a Fallout 3 Survival Edition y esta caja bajaria al #2 o #3. Es la decision mas fragil del top: decirlo al aire como 'segun PriceCharting' y confirmar en eBay vendidos antes de grabar.</div><div class="n-line">Que es: segun la tapa, un 'box set' que incluye el juego y un DVD: Call of Duty: World at War mas la pelicula Enemy at the Gates (Enemigo a las puertas). Un post de Giant Bomb describe haberlo encontrado en Best Buy al mismo precio que el juego normal; es una sola mirada anecdotica, por confirmar. No confundir con Call of Duty: The War Collection (Call of Duty 2, 3 y World at War), que es otro producto.</div><div class="n-line">El juego: segun Wikipedia, World at War (Treyarch, Activision, noviembre de 2008) es el quinto Call of Duty y el cuarto ambientado en la Segunda Guerra Mundial; sigue a un marine de EE. UU. en el Pacifico y a un soldado sovietico en el frente oriental. Trajo el modo Nazi Zombies. Vendio mas de 1,41 millones en Xbox 360 en noviembre de 2008 en Estados Unidos y fue el sexto juego mas vendido de 2008 en esa consola, segun la misma fuente.</div><div class="n-line">Conexion con el canal: Call of Duty 4 esta en el #8 del Top Mundial de Xbox 360; este es otro juego de la franquicia.</div><div class="n-line">Dato para soltar: el juego mas vendido de su año, en una version con un DVD de regalo, es hoy el retail mas caro de la consola. Gran leccion de coleccion: lo que cuesta no es lo famoso, es lo que casi nadie guardo en su caja especial. Y, honestamente, aqui puede haber mucho de rareza del mercado.</div><div class="n-line">Cierre emocional: 'el numero uno no es una estatua, ni un reloj, ni una consola de lujo: es una caja con un DVD de una pelicula de francotiradores'. Es una frase para atar el top. Si luego Luis prefiere un top solo de software sin ediciones dudosas, ver la opcion B en la discusion.</div><div class="n-line">Como se juega: segun Wikipedia, es un shooter en primera persona con campaña doble (Pacifico y frente oriental) y el modo cooperativo Nazi Zombies, que se hizo famoso despues. Es el juego donde empezaron los zombis de la serie, y por eso hay mucha nostalgia.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos para el juego, 60 para el box set (juego mas pelicula), 60 para el precio y la advertencia de datos, 30 para la transicion al apartado de rarezas. Si no se pudo confirmar el precio en eBay antes de grabar, decir: 'segun PriceCharting; el mercado de esta caja es muy chico'.</div><div class="n-line">Pregunta para la conversacion: ¿tenias esta caja en la repisa o la tiraste? El 'box set' con DVD es el tipo de producto que casi nadie conservaba.</div><div class="n-cue">FRASE DE CIERRE: del retail pasamos a lo que nunca se vendio en una tienda.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-mg">
+    <span class="slide-num">13</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/xbox360-top-precios/batman-arkham-origins-ce.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/koa-reckoning-signature.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/halo-reach-legendary.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/simpsons-console.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/gta-v-collectors.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/dead-space-ultra-limited.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/gears-of-war-3-epic.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/fallout-3-survival-edition.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/bioshock-infinite-songbird.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/dead-rising-2-high-stakes.jpg)"></i></div>
+    <div class="divider">
+      <div class="pre mg">FUERA DE LAS TIENDAS</div>
+      <div class="title mg">RAREZAS</div>
+      <div class="sub">Esto no se vendio en una estanteria: ediciones que solo se vendian en la tienda en linea del editor, en tiradas de 1.000 unidades o menos. Aqui los precios dan un salto.</div>
+    </div>
+  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">14</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/dead-rising-2-high-stakes.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip r">1</div><div class="g-sep"></div><div class="g-pip rr cur">R</div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy" style="font-size:24px;letter-spacing:2px;line-height:1.15;">NO-RETAIL · TIENDA CAPCOM</div><div class="game-price">USD 203</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:330px;--ar:1.1576">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/dead-rising-2-high-stakes.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/dead-rising-2-high-stakes.jpg" alt="DEAD RISING 2 HIGH STAKES EDITION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">DEAD RISING 2<br><span style='font-size:0.8em'>HIGH STAKES EDITION</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2010</span><span class="g-chip">CAPCOM</span></div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Solo se vendia en la tienda en linea de Capcom, a 90 dolares: set de poker, mapa de Fortune City y una entrada al torneo.</div>
+    </div>
+<aside class="notas"><h4>RAREZA · DEAD RISING 2 HIGH STAKES EDITION</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 203 (202,63), con el disco suelto en USD 150. Sellado, USD 210. Fijate que el disco solo vale 150: en esta edicion lo caro es hasta el propio disco.</div><div class="n-line">Por que es no-retail: segun Wikipedia y la prensa de 2010 (Kotaku, The HD Room), la High Stakes Edition se vendia exclusivamente en la tienda en linea de Capcom, solo en Norteamerica, y costaba USD 89,99 tanto para Xbox 360 como para PS3. Nunca estuvo en una estanteria de tienda. Trae un set de poker, un mapa de visitante de Fortune City, una entrada 'Terror Is Reality XVII' y la opcion de ganar un busto dorado de 1,8 metros del zombi estatua (la entrada dorada con la que se podia participar iba en una sola de las ediciones, segun una fuente; por confirmar).</div><div class="n-line">El juego: Dead Rising 2 (Blue Castle Games, Capcom, septiembre de 2010) sigue a Chuck Greene, un ex piloto de motocross, en un brote zombi dentro de un casino-centro comercial en Nevada. Segun Wikipedia, vendio mas de 2,2 millones de copias en febrero de 2011 y 3,2 millones a marzo de 2024. Dead Rising no esta en otro top del canal.</div><div class="n-line">Dato para soltar: el set de poker es parte del encanto; muchas cajas hoy vienen sin fichas o sin cartas. La completa es la que paga.</div><div class="n-line">Humor: 'la apuesta alta de verdad era comprar la caja a 90 dolares en 2010 y guardarla en buen estado'. Sin burlarse del que no la guardo.</div><div class="n-line">Aclarar al aire: 'no se vendio en tiendas, solo en la tienda de Capcom; por eso va aqui y no en el top numerado'.</div><div class="n-line">Como se juega: segun Wikipedia, Chuck debe sobrevivir al brote, rescatar sobrevivientes, enfrentar psicopatas y ademas darle a su hija una dosis regular de medicamento (Zombrex) para que no se convierta en zombi. Es un mundo abierto con armas que se fabrican combinando objetos.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos para el juego, 60 para el hecho de que solo se vendio en la tienda de Capcom, 60 para el precio, 30 para la transicion. Tono: queda bien reirse del set de poker.</div><div class="n-line">Dato de mercado para el comentario: el disco suelto de esta edicion ya cuesta USD 150 en PriceCharting, mucho mas que un Dead Rising 2 normal, lo que sugiere que lo que se busca es la edicion completa y su disco. La ficha de PriceCharting no trae descripcion; por eso todo el contexto sale de la prensa de 2010 y de Wikipedia.</div><div class="n-line">Pregunta para la conversacion: ¿que arma combinada inventarias tu? Dead Rising 2 invita a juntar un remo con una sierra. Sin chistes sobre violencia real, solo sobre zombis.</div><div class="n-cue">TRANSICION: de una tienda de Capcom a una edicion firmada por un pitcher y un escritor de fantasia.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">15</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/koa-reckoning-signature.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip r">1</div><div class="g-sep"></div><div class="g-pip rr r">R</div><div class="g-pip rr cur">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy" style="font-size:24px;letter-spacing:2px;line-height:1.15;">NO-RETAIL · TIRADA MINIMA</div><div class="game-price">USD 350</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:330px;--ar:1.2182">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/koa-reckoning-signature.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/koa-reckoning-signature.jpg" alt="KINGDOMS OF AMALUR: RECKONING SIGNATURE EDITION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">KINGDOMS OF AMALUR: RECKONING<br><span style='font-size:0.8em'>SIGNATURE EDITION</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2012</span><span class="g-chip">ELECTRONIC ARTS</span></div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Edicion firmada por sus creadores: un pitcher, un escritor de fantasia y un artista de comics. Preventa en linea, segun la prensa de solo 300 unidades; el estudio cerro meses despues.</div>
+    </div>
+<aside class="notas"><h4>RAREZA · KINGDOMS OF AMALUR: RECKONING SIGNATURE EDITION</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 350 (350,35). No hay precio del disco suelto; sellada, USD 631 (630,63). La ficha se llama 'Exclusive Signature Edition': hay una duda real sobre cual de las dos versiones es (ver abajo).</div><div class="n-line">Por que es no-retail: segun Game Informer, la Signature Edition de Reckoning se hizo en 300 unidades a USD 275 y se vendia por preventa en la tienda en linea oficial; no se encontro un anuncio de que GameStop la vendiera. Segun la wiki de ediciones de coleccion, la tienda vendio de mas la Signature por 12 unidades y esas 12 se resolvieron con una 'Exclusive Edition' hecha solo para esos 12 compradores. Por confirmar: si la ficha de PriceCharting corresponde a las 300 de la Signature o a las 12 de la Exclusive. Si son 12, es la edicion mas escasa de todo el top.</div><div class="n-line">Que trae: segun Wikipedia, la Signature incluye objetos creados o firmados por los lideres creativos del juego; segun la wiki de ediciones, una figura firmada del Troll de Prismere de McFarlane Toys. Los creadores: Curt Schilling (el pitcher), R. A. Salvatore (el escritor) y Todd McFarlane (el artista), que armaron el mundo de Amalur para un MMO.</div><div class="n-line">El juego: segun Wikipedia, Kingdoms of Amalur: Reckoning (Big Huge Games, publicado por 38 Studios y Electronic Arts) salio el 7 de febrero de 2012 en Norteamerica. Vendio 1,3 millones de copias a julio de 2012, mas de lo que esperaba EA, pero 38 Studios necesitaba mas de dos millones para ganar plata. Poco despues 38 Studios cerro y se cancelo la secuela. Dato triste: la edicion firmada es hoy un recuerdo de un estudio que ya no existe. Contar con respeto: aqui trabajo mucha gente.</div><div class="n-line">Conexion con el canal: no esta en ningun otro top. La edicion de coleccionista normal (USD 200) queda fuera para no repetir franquicia.</div><div class="n-line">Dato para soltar: 300 cajas firmadas, o 12; el misterio ya es parte del valor.</div><div class="n-line">Como se juega: segun Wikipedia, es un RPG de accion en el mundo de Amalur, con una combinacion de tipos de arma, arboles de habilidades y el sistema Destiny para elegir tu clase. El protagonista es el 'Fateless One', un resucitado libre del destino que ata a todos en Amalur. El combate fue lo mas elogiado por la critica.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos para el juego, 60 para el misterio de 300 o 12 unidades, 60 para el precio (sin disco suelto, pocas ventas), 30 para la transicion. Contar la historia del estudio con respeto: personas reales perdieron su trabajo.</div><div class="n-line">Pregunta para la conversacion: ¿conocias Amalur? Muchos lo descubrieron tarde, y de ahi parte del culto. Hay una remasterizacion posterior, pero no es tema de este episodio.</div><div class="n-cue">TRANSICION: de un estudio que cerro a una edicion que EA vendio solo por su tienda en linea.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">16</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/dead-space-ultra-limited.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip r">1</div><div class="g-sep"></div><div class="g-pip rr r">R</div><div class="g-pip rr r">R</div><div class="g-pip rr cur">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy" style="font-size:24px;letter-spacing:2px;line-height:1.15;">NO-RETAIL · 1.000 COPIAS</div><div class="game-price">USD 800</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:330px;--ar:0.9182">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/dead-space-ultra-limited.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/dead-space-ultra-limited.jpg" alt="DEAD SPACE ULTRA LIMITED EDITION box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">DEAD SPACE<br><span style='font-size:0.8em'>ULTRA LIMITED EDITION</span></div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2008</span><span class="g-chip">ELECTRONIC ARTS</span></div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Solo 1.000 copias, vendidas unicamente en la tienda en linea de EA y solo para Xbox 360. Costaba unos 150 dolares; hoy supera los 800 y sellada pasa de 1.200.</div>
+    </div>
+<aside class="notas"><h4>RAREZA · DEAD SPACE ULTRA LIMITED EDITION</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 800, con el disco suelto en USD 160 (160,01). Sellada, USD 1.293; graduada y sellada, USD 2.312. Las ventas recientes que muestra la ficha: USD 800 (25 de octubre de 2026), USD 850 (abril de 2025) y en 2024 USD 610, USD 720, USD 650 y USD 800. Al menos seis ventas en dos años: es de los precios mejor respaldados de las rarezas.</div><div class="n-line">Por que es no-retail: segun PriceCharting, solo 1.000 copias, vendidas unicamente en la tienda en linea de EA y solo para Xbox 360. La prensa de 2008 (Hexus, Engadget, Kotaku) coincide en que eran 1.000 copias para Norteamerica y un precio cercano a los USD 150. Wikipedia confirma las 1.000 copias y dice que el paquete trae el juego, la pelicula animada Dead Space: Downfall, un DVD de contenido extra, el libro de arte, una litografia y el comic; otra fuente (Hexus) lista otros objetos, como una ilustracion firmada por Ben Templesmith y un parche de la tripulacion de la Ishimura. Las listas difieren: por confirmar el contenido exacto.</div><div class="n-line">El juego: Dead Space (EA Redwood Shores, Electronic Arts) salio el 13 de octubre de 2008 en Norteamerica para PS3 y Xbox 360 (PC una semana despues), segun Wikipedia. Isaac Clarke, un ingeniero, en la nave minera Ishimura infestada de Necromorfos. Debuto con ventas lentas (193.000 unidades en su primer mes y el decimo lugar en Norteamerica) y llego a mas de un millon, y hoy se considera uno de los mejores juegos de terror y de la generacion.</div><div class="n-line">Dato para soltar: Guinness World Records cita USD 2.999 como el mayor precio pagado por un juego de Xbox 360 de segunda mano, una venta de esta edicion en febrero de 2011 (por confirmar en la pagina original de Guinness). Hoy el precio de mercado es mucho menor que ese record, pero sigue siendo la edicion de software mas cara del top.</div><div class="n-line">Ojo: va en rarezas porque se vendio solo por la tienda de EA. Si Luis decide que el santo grial sea solo software (opcion B de la discusion), el grial pasa a ser el Call of Duty: World at War Box Set (USD 1.184), el item de software mas caro, no esta.</div><div class="n-line">Humor: 'mil copias en una tienda en linea, para una nave donde nadie te escucha gritar... pero todos escuchan la billetera'.</div><div class="n-line">Como se juega: segun Wikipedia, Isaac recorre la nave resolviendo puzzles de entorno y buscando municion y equipo mientras pelea con los Necromorfos y sufre una psicosis creciente. Su creador, Glen Schofield, queria hacer el juego mas aterrador que pudiera imaginar, inspirado en Resident Evil 4 y en peliculas como Event Horizon y Solaris.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos para Dead Space, 60 para las 1.000 copias de la tienda de EA, 60 para el precio y el record de Guinness (por confirmar), 30 para la transicion al grial.</div><div class="n-line">Pregunta para la conversacion: ¿cual fue el susto que mas te marco de esa generacion? Es el momento de que Coco confiese si jugo con la luz prendida.</div><div class="n-cue">FRASE DE CIERRE: y ahora, el santo grial: lo mas caro de todo el episodio, y no es un juego.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">17</span>
+    <div class="g-bg" style="background-image:url(img/xbox360-top-precios/simpsons-console.jpg)"></div>
+    <div class="slide-hybrid box-ancha">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip r">1</div><div class="g-sep"></div><div class="g-pip rr r">R</div><div class="g-pip rr r">R</div><div class="g-pip rr r">R</div><div class="g-sep"></div><div class="g-pip gg cur">★</div></div><div class="game-pos mg" style="font-size:34px;letter-spacing:3px;"><span class="hash" style="font-size:14px;">HOLY</span> GRAIL</div><div class="game-price">USD 13.224</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:330px;--ar:0.8455">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/xbox360-top-precios/simpsons-console.jpg" alt="" aria-hidden="true"><img src="img/xbox360-top-precios/simpsons-console.jpg" alt="XBOX 360 · SIMPSONS CONSOLE box art"></div>
+          <div class="cart-console">XBOX 360</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 04</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">XBOX 360 · SIMPSONS CONSOLE</div><div class="game-meta g-chips"><span class="g-chip">XBOX 360</span><span class="g-chip y">2007</span><span class="g-chip">MICROSOFT</span></div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Una Xbox 360 Pro amarilla para promocionar The Simpsons Movie: solo 100 unidades, regaladas en concursos y nunca puestas a la venta. Es una consola, no un juego, y vale mas de once veces el #1 del retail.</div>
+    </div>
+<aside class="notas"><h4>SANTO GRIAL · XBOX 360 SIMPSONS CONSOLE</h4><div class="n-line">Precio CIB via PriceCharting (2026-12-03): USD 13.224 (13.223,58) completa en caja. La consola suelta aparece en USD 1.629; con caja y sin manual, USD 6.918; con manual y sin caja, USD 4.935; sellada, USD 23.802. Son muy pocas ventas, asi que el numero salta mucho: decirlo con esas palabras, 'segun PriceCharting' y 'aproximado'. Es el item mas caro de todo el episodio, por lejos: mas de once veces el #1 del retail y mas de dieciseis veces el rareza mas cara (Dead Space).</div><div class="n-line">ACLARAR EN CAMARA: esto es hardware, no un juego. Es una consola. Luis decide si va aqui o si el top es solo software (opcion B en la discusion). Lo tenemos de grial porque es la pieza mas famosa y mas cara de toda la Xbox 360 y porque nunca se vendio: se regalo.</div><div class="n-line">Que es: segun el comunicado de Microsoft y la prensa de mayo de 2007 (Engadget, TechCrunch), Microsoft y Fox anunciaron 100 consolas Xbox 360 Pro amarillas, de edicion limitada, para promocionar The Simpsons Movie, que se estreno el 27 de julio de 2007. Se regalaron en eventos y promociones: un concurso 'Play and Win' entre el 2 y el 17 de julio, y otro con un viaje al estreno en Los Angeles. Era el modelo Pro de 20 GB. La ficha de PriceCharting dice que fueron 95 para un sorteo en Estados Unidos y 5 en Europa; la fuente de 2007 habla de 100 consolas. Por confirmar el reparto.</div><div class="n-line">Por que es el grial: 100 unidades, nunca se vendieron en tiendas, ningun precio de lista. Es la definicion de lo no-retail. Para la edicion del top, el grial 'se escapa de todo precio': aqui lo que pesa es la rareza, el diseno (Homero asomado por un costado) y la historia de la promocion.</div><div class="n-line">Otras piezas de ese estilo que no entran: la Game of Thrones Xbox 360 Console (USD 5.008 completa en PriceCharting, sin descripcion ni origen confirmado: por confirmar antes de mencionarla), los kits de desarrollo XDK (USD 900) y XNA (USD 1.065), y las consolas de edicion especial a la venta como la Halo 3 Limited Edition (USD 573) o la Gears of War 3 Limited Edition (USD 483). Todas son hardware: quedan fuera por la regla de juegos y por ser mas baratas que el grial.</div><div class="n-line">Dato para soltar: por fuera es casi la misma Xbox 360 Pro de 2007; lo que cambia es el color y la historia: 100 ganadores de concurso y nadie mas.</div><div class="n-line">Cuidado: no es consejo de inversion. Si alguien dice que tiene una en el atico, que no se confie solo del color: cualquiera puede pintar una consola de amarillo. Decirlo.</div><div class="n-line">Guion sugerido de 3 minutos: 30 segundos para el anuncio de 2007 (Microsoft y Fox, 100 consolas), 60 para como se regalaron (concursos, viaje al estreno), 60 para el precio y por que es incomparable con todo el resto (y la aclaracion de que es hardware), 30 para el cierre.</div><div class="n-line">Pregunta para la conversacion: ¿que harian ustedes con una? ¿La exhibirian o la jugarian? Es el momento de que Luis y Coco discutan el dilema del coleccionista: usar o guardar.</div><div class="n-line">Cierre del episodio: volver al tema del top. En la Xbox 360 lo caro son las ediciones especiales y lo no-retail: lo comun vale poco. Invitar a revisar el cajon: ¿hay una Epic, una Legendary o una Survival guardada? Y pedir que cuenten en los comentarios.</div><div class="n-cue">FRASE DE CIERRE: lo mas caro de la Xbox 360 no es un juego: es una consola amarilla que nunca se vendio.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-mg">
+    <span class="slide-num">18</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/xbox360-top-precios/batman-arkham-origins-ce.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/koa-reckoning-signature.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/halo-reach-legendary.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/simpsons-console.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/gta-v-collectors.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/dead-space-ultra-limited.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/gears-of-war-3-epic.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/fallout-3-survival-edition.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/bioshock-infinite-songbird.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/dead-rising-2-high-stakes.jpg)"></i></div>
+    <div class="divider">
+      <div class="pre mg">ANALISIS DEL TOP</div>
+      <div class="title mg">EL VEREDICTO</div>
+      <div class="sub">En Xbox 360 lo caro no es lo famoso: un Call of Duty con un DVD de regalo cuesta mas que cualquier Halo, Gears o GTA corriente. Mandan las cajas especiales, las tiradas cortas y lo que se vendio solo en una tienda. Y lo mas caro de todo ni siquiera es un juego.</div>
+    </div>
+  </section>
+
+  <section class="slide g-nueva g-div g-cy">
+    <span class="slide-num">19</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/xbox360-top-precios/batman-arkham-origins-ce.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/koa-reckoning-signature.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/halo-reach-legendary.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/simpsons-console.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/gta-v-collectors.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/dead-space-ultra-limited.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/gears-of-war-3-epic.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/fallout-3-survival-edition.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/bioshock-infinite-songbird.jpg)"></i><i style="background-image:url(img/xbox360-top-precios/dead-rising-2-high-stakes.jpg)"></i></div>
+    <div class="divider">
+      <div class="pre cy">TU TURNO</div>
+      <div class="title cy">¿TENIAS IDEA?</div>
+      <div class="sub">¿Tienes una Epic, una Legendary o una Survival guardada en el cajon? Cuentanos en los comentarios y suscribete a Retrotarros. Falta el ultimo del pack: las joyas ocultas de Xbox 360.</div>
+    </div>
+  </section>
+
+</div>
+
+<nav class="footer">
+  <button class="nav-btn" id="prevBtn">◀ ANTERIOR</button>
+  <div class="nav-center">
+    <div class="nav-counter" id="counter">01 / 14</div>
+    <div class="nav-progress"><div class="bar" id="bar"></div></div>
+  </div>
+  <div class="nav-hint"><kbd>←</kbd> <kbd>→</kbd> NAVEGAR · <kbd id="notasBtn" style="cursor:pointer" title="Mostrar/ocultar notas">N</kbd> NOTAS</div>
+  <button class="nav-btn" id="nextBtn">SIGUIENTE ▶</button>
+</nav>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+const counter = document.getElementById('counter');
+const bar = document.getElementById('bar');
+let current = 0;
+const total = slides.length;
+function pad(n) { return String(n).padStart(2, '0'); }
+function go(i) {
+  if (i < 0 || i >= total) return;
+  slides[current].classList.remove('active');
+  current = i;
+  slides[current].classList.add('active');
+  prevBtn.disabled = current === 0;
+  nextBtn.disabled = current === total - 1;
+  counter.textContent = pad(current + 1) + ' / ' + pad(total);
+  bar.style.width = ((current + 1) / total * 100) + '%';
+}
+prevBtn.addEventListener('click', () => go(current - 1));
+nextBtn.addEventListener('click', () => go(current + 1));
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); go(current + 1); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); go(current - 1); }
+  if (e.key === 'Home') { go(0); }
+  if (e.key === 'End') { go(total - 1); }
+  if (e.key === 'n' || e.key === 'N') { setRead(!document.body.classList.contains('read-mode')); }
+});
+function setRead(on) { document.body.classList.toggle('read-mode', on); }
+if (new URLSearchParams(location.search).get('notas') === '1') setRead(true);
+const notasBtn = document.getElementById('notasBtn');
+if (notasBtn) notasBtn.addEventListener('click', () => setRead(!document.body.classList.contains('read-mode')));
+const deckEl = document.getElementById('deck');
+deckEl.addEventListener('click', (e) => {
+  if (e.target.closest('.notas, button, a, kbd, input, textarea, select')) return;
+  const w = window.innerWidth;
+  if (e.clientX < w * 0.2) { go(current - 1); }
+  else if (e.clientX > w * 0.8) { go(current + 1); }
+});
+go(0);
+</script>
+
+</body>
+</html>
