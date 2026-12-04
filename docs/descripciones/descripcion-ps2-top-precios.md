@@ -87,7 +87,7 @@ Video completo en el canal.
 
 - **Capítulos:** timestamps estimados sobre 24-26 min. Ajustar al corte real (primero en 00:00).
 - **Miniatura sugerida:** las cajas de Kuon y Rule of Rose + las del GTA III y Call of Duty con un sello "SELLADO" + texto "USD 22.800" en amarillo + TarroBot con cara de asombro.
-- **Antes de subir:** confirmar el precio del grial en Heritage (o decirlo como "según se reportó") y resolver la decisión pendiente de la discusión (Xenosaga lenticular). Si cambia algo, ajustar capítulos y tags.
+- **Antes de subir:** confirmar el precio del grial en Heritage (o decirlo como "según se reportó") (Xenosaga lenticular ya quedó resuelta: va en el top de tienda). Si cambia algo, ajustar capítulos y tags.
 - Fuente de datos: `docs/pautas/pauta-ps2-top-precios.md` y `docs/discusiones/discusion-ps2-top-precios.md`.
 
 ---

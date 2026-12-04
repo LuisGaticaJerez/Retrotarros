@@ -32,7 +32,7 @@ El gancho del episodio: **todo el top cinco es de terror**, y el más caro (Kuon
 ## Decisiones mías, a confirmar con ustedes
 
 1. **Resuelto por Luis (2026-12-04): grial compartido.** Las dos copias selladas que se vendieron en 22.800 dólares van juntas en el mismo slide: GTA III con nota perfecta (WATA 10) y Call of Duty: Finest Hour (WATA 9,8). Las dos cajas salen lado a lado.
-2. **Xenosaga III con portada lenticular.** La dejé en el top de tienda (#8). Los avisos de venta dicen que fue edición de preventa o exclusiva de Best Buy; si fue solo de preventa, debería pasar a rarezas y entraría Silent Hill 3 o Coraline.
+2. **Xenosaga III con portada lenticular: se queda en el top de tienda (criterio de Luis, 2026-12-04: depende de si fue retail).** Se vendió en tiendas: es la edición de Norteamérica de Namco Bandai con su propio código de barras, y los avisos de venta la describen como edición de preventa o de Best Buy. Preventa o exclusiva de una cadena sigue siendo venta en tienda normal; las rarezas son solo lo que nunca se vendió al público (betas, promocionales). No encontré un anuncio oficial que diga exactamente cómo se repartió, así que se dice "edición especial que se vendió en preventa", sin nombrar la tienda.
 3. **Un solo Silent Hill.** Silent Hill 3 (USD 348) queda fuera por la regla de una entrada por franquicia del pack.
 4. **Precios de las rarezas.** Tienen una o dos ventas registradas, así que usé la venta real (el disco suelto en las dos betas). Se dice "se ha vendido en", no "vale".
 5. **Bully: Collector's Edition** tiene mucha dispersión (de 400 a 984 dólares según lo que traiga). Usé el precio de la ficha (522).

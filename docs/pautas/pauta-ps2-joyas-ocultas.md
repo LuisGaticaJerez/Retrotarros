@@ -33,12 +33,12 @@ Cuarto ranking del pack de PS2 pedido por Luis el 2026-12-04 (con `ps2-top-peore
 | 10 | Beyond Good & Evil | 2003 | Ubisoft Montpellier | 86 | 11 nov 2003 | fracaso al salir (rebajas de hasta 80 %) |
 | 9 | Psychonauts | 2005 | Double Fine / Majesco | 86 | 21 jun 2005 (PS2) | menos de 100 mil en NA a fines de 2005 |
 | 8 | Dark Cloud 2 | 2003 | Level-5 / Sony | 87 | 2003 (fecha NA por confirmar) | 235.917 en Japon (2002) |
-| 7 | Sly 2: Band Of Thieves | 2004 | Sucker Punch / Sony | 88 | 14 sep 2004 | sin cifra (a la sombra de Jak y Ratchet) |
+| 7 | Sly 2: Band Of Thieves | 2004 | Sucker Punch / Sony | 88 | 14 sep 2004 | 1,81 millones en el mundo (estimacion de VGChartz) |
 | 6 | Ico | 2001 | Team Ico / Sony | 90 | 25 sep 2001 | unas 700 mil en el mundo (2009) |
 | 5 | Twisted Metal: Black | 2001 | Incog Inc. / Sony | 91 | 19 jun 2001 | 950 mil en EE. UU. (2006) |
 | 4 | Dead Or Alive 2: Hardcore | 2000 | Team Ninja / Tecmo | 91 | 26 oct 2000 | PS2: mas de 1 millon sumando versiones |
 | 3 | Klonoa 2: Lunatea'S Veil | 2001 | Namco | 91 | 2001 (Metacritic: 25 jul, por confirmar) | 133.401 en Japon (2001) |
-| 2 | Ssx | 2000 | EA Canada / EA Sports Big | 93 | 26 oct 2000 | sin cifra en Wikipedia |
+| 2 | Ssx | 2000 | EA Canada / EA Sports Big | 93 | 26 oct 2000 | menos de 1,73 millones (Guinness: SSX Tricky es el snowboard mas vendido de PS2 con 1,73) |
 | 1 | Virtua Fighter 4 | 2002 | Sega AM2 / Sega | 94 | 17 mar 2002 | mas de 1,5 millones (jun 2002); poca fama en Latinoamerica |
 
 ---
@@ -107,7 +107,7 @@ Cuarto ranking del pack de PS2 pedido por Luis el 2026-12-04 (con `ps2-top-peore
 - Fuentes: Metacritic (ficha PS2), Wikipedia (Sly 2: Band of Thieves), coleccion GameEye
 - Fuente: Metacritic 88 para PS2 (ficha legacy de Metacritic, 64 reseñas). Salio el 14 de septiembre de 2004 en Norteamerica. Lo hizo Sucker Punch (el estudio que despues hizo inFAMOUS y Ghost of Tsushima) y lo publico Sony.
 - EN LA COLECCION de Retrotarros: Sly 2: Band of Thieves y tambien el primero, Sly Cooper and the Thievius Raccoonus. Mostrarlos en mano.
-- Por que es joya oculta: Sly siempre vivio a la sombra de Jak y Ratchet, las otras dos mascotas de plataformas de Sony en PS2. Wikipedia no da cifras de ventas.
+- Por que es joya oculta: Sly siempre vivio a la sombra de Jak y Ratchet, las otras dos mascotas de plataformas de Sony en PS2. VGChartz estima 1,81 millones en el mundo (0,88 en Norteamerica y 0,69 en Europa); es una estimacion, no cifra oficial de Sony. Bajo el umbral de 2 millones del criterio.
 - La historia: Sly Cooper y su banda persiguen a la Klaww Gang, que se robo las piezas de Clockwerk, el villano del primer juego (un buho mecanico).
 - Como se juega: puedes jugar con los tres de la banda, cada uno con lo suyo: Sly es sigiloso y roba, Bentley (la tortuga) hackea y pone bombas, Murray (el hipopotamo) pega fuerte. Cada mundo es un mapa abierto con misiones que arman un golpe grande al final. Hay barra de vida (en el primero te mataban de un toque) y compras mejoras en la tienda ThiefNet.
 - Dura el doble que el primero, con cinco mundos y un jefe de la Klaww Gang en cada uno. El estilo grafico en cel shading se inspira en Batman: La Serie Animada y en los dibujos de los sabados de los setenta.
@@ -202,6 +202,7 @@ Cuarto ranking del pack de PS2 pedido por Luis el 2026-12-04 (con `ps2-top-peore
 - La musica cambia de intensidad segun como te va, y la critica lo destaco. La pista mas celebrada es Tokyo Megaplex: IGN la llamo 'un festival de luces, color y uno de los niveles mejor diseñados'.
 - Desarrollo: empezo en Dreamcast y se paso a PS2 cuando EA corto con Sega. Presupuesto estimado: 8 millones de dolares.
 - Premios: cinco AIAS, entre ellos Juego de Deportes de Consola y Juego de Consola del Año, mas premios de EGM, GameSpot, IGN y la revista oficial de PlayStation.
+- Ventas: no hay cifra oficial publicada (ni EA ni Wikipedia la dan). El dato duro que hay: segun Guinness, el juego de snowboard mas vendido de PS2 es SSX Tricky, con 1,73 millones a 2013, asi que el SSX original vendio menos que eso, bajo el umbral de 2 millones del criterio.
 - Por que esta olvidado: SSX Tricky (2001) y SSX 3 (2003, tambien con 93) son los que la gente recuerda, y el primero quedo como 'el del lanzamiento'. Una entrada por franquicia: elegimos el original porque abrio todo.
 - Hilo del top: SSX y DOA2 Hardcore (#4) salieron el mismo dia, el lanzamiento de la PS2 en America.
 
@@ -229,7 +230,7 @@ Cuarto ranking del pack de PS2 pedido por Luis el 2026-12-04 (con `ps2-top-peore
 ## Metodologia y limites
 
 - **Notas:** Metacritic de la version PS2 desde las paginas legacy (`legacy.prod.metacritic.com`, fichas y lista de PS2, 2026-12-04). Excepcion: DOA2 Hardcore (91) viene de Wikipedia porque su pagina no se pudo abrir; confirmar antes de grabar.
-- **Ventas y datos:** articulo de Wikipedia de cada juego (una sola fuente: cruzar antes de decir cifras en camara). SSX y Sly 2 no tienen cifra de ventas en Wikipedia: entran por poca fama, criterio editorial.
+- **Ventas y datos:** articulo de Wikipedia de cada juego (una sola fuente: cruzar antes de decir cifras en camara). SSX y Sly 2 no tienen cifra oficial: para SSX se usa el tope de Guinness (SSX Tricky, el snowboard mas vendido de PS2, 1,73 millones a 2013) y para Sly 2 la estimacion de VGChartz (1,81 millones). Los dos quedan bajo el umbral de 2 millones.
 - **Cajas:** Libretro Thumbnails (NTSC USA, 512 px de ancho), revisadas en mosaico. DOA2 Hardcore es la foto de la ficha de PriceCharting (163 x 239, baja; Libretro no la tiene).
 
 ## Analisis del top (cierre)

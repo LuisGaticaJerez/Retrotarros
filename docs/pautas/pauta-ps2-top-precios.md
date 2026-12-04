@@ -47,7 +47,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 | R | Ratchet: Deadlocked (Beta Publica) | 2005 | Sony | USD 110 | No-retail |
 | R | Gran Turismo 4 (Beta Online) | 2006 | Polyphony Digital | USD 293 | No-retail |
 | R | 50 Cent: Bulletproof (Chaleco Promocional) | 2005 | Vivendi Universal | USD 1.086 | No-retail |
-| Grial | Gta Iii Y Call Of Duty: Finest Hour (Sellados) | 2001 | Rockstar / Activision | USD 22.800 | Sellado graduado |
+| Grial | Gta Iii Y Call Of Duty: Finest Hour (Sellados) | 2001 Y 2004 | Rockstar / Activision | USD 22.800 | Sellado graduado |
 
 ---
 
@@ -87,7 +87,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 ### #8 — Xenosaga Episode Iii (Portada Lenticular) (2006, NAMCO BANDAI)
 
-**En pantalla:** El cierre de la trilogia Xenosaga, con una portada lenticular que cambia segun como la mires. Fue la primera tirada en Norteamerica, y Europa nunca recibio el juego. La caja normal vale 266.
+**En pantalla:** El cierre de la trilogia Xenosaga, con una portada lenticular que cambia segun como la mires. Fue una edicion especial que se vendio en preventa en Norteamerica, y Europa nunca recibio el juego. La caja normal vale 266.
 
 **Meta:** PLAYSTATION 2 · 2006 · NAMCO BANDAI · DEV. MONOLITH SOFT · DOS DISCOS · NUNCA SALIO EN EUROPA
 
@@ -257,11 +257,11 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 *Cue:* CIERRE: 'el unico chaleco antibalas que no te protege de pagar mil dolares'.
 
-### SANTO GRIAL — Gta Iii Y Call Of Duty: Finest Hour (Sellados) (2001, ROCKSTAR / ACTIVISION)
+### SANTO GRIAL — Gta Iii Y Call Of Duty: Finest Hour (Sellados) (2001 Y 2004, ROCKSTAR / ACTIVISION)
 
 **En pantalla:** Grial compartido: dos copias selladas y calificadas se remataron en Heritage en el mismo precio, 22.800 dolares cada una. GTA III con nota perfecta, 10 de 10, y Call of Duty: Finest Hour con 9,8. No son los discos que tenias en la casa.
 
-**Meta:** PLAYSTATION 2 · 2001 · ROCKSTAR / ACTIVISION · GRIAL COMPARTIDO · COPIAS SELLADAS Y GRADUADAS · HERITAGE AUCTIONS
+**Meta:** PLAYSTATION 2 · 2001 Y 2004 · ROCKSTAR / ACTIVISION · GRIAL COMPARTIDO · COPIAS SELLADAS Y GRADUADAS · HERITAGE AUCTIONS
 
 - Fuentes: LoveToKnow (ventas de Heritage); PriceCharting (GTA III suelto y completo); Wikipedia (Grand Theft Auto III); caja de Call of Duty de Libretro (NTSC USA)
 - Decision de Luis (2026-12-04): si tienen el mismo precio, van los dos. Por eso el grial es compartido.
@@ -282,7 +282,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - **Trampa del listado:** juegos con solo precio CIB pueden no aparecer en el listado. No se encontro ninguno sobre USD 385 al revisar los conocidos de tirada corta; queda como limite del metodo.
 - **Banco de reservas (retail):** Silent Hill 3 (348, misma franquicia que el #4), Coraline (335), Chulip (300, del mismo estudio de Rule of Rose), Robot Alchemic Drive (294), Xenosaga III normal (266), The Guy Game (255), GTA Stories Double Pack (244, es un pack), Steambot Chronicles (243), Gitaroo Man (235), Samurai Western (235).
 - **Fuera de rarezas:** Battlefield 2: Modern Combat disco demo online (USD 141, una sola venta, de una version alfa); quedaria cuarta rareza si se quiere.
-- **Decisiones a confirmar con Luis:** (1) grial resuelto por Luis el 2026-12-04: compartido entre GTA III sellado WATA 10 y Call of Duty: Finest Hour sellado WATA 9,8, porque se vendieron en lo mismo; (2) Xenosaga III lenticular en el retail o en rarezas; (3) Bully CE: precio con mucha dispersion (400 a 984).
+- **Decisiones de Luis y pendientes:** (1) grial resuelto por Luis el 2026-12-04: compartido entre GTA III sellado WATA 10 y Call of Duty: Finest Hour sellado WATA 9,8, porque se vendieron en lo mismo; (2) resuelto: Xenosaga III lenticular se queda en el top de tienda porque se vendio al publico ; (3) Bully CE: precio con mucha dispersion (400 a 984).
 - **Cajas:** fotos de producto de las fichas de PriceCharting (NTSC USA), salvo .hack//Quarantine (Libretro, NTSC USA, mejor resolucion). Bully CE es una foto chica (278 x 360). Ratchet y Gran Turismo 4 son fotos del disco de beta. Verificadas en mosaico.
 
 ## Analisis del top (cierre)

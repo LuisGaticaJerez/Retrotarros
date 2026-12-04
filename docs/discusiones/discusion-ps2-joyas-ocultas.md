@@ -26,19 +26,19 @@ Por este criterio salieron de la versión anterior Jak and Daxter (2 millones so
 | 10 | Beyond Good & Evil | 86 | 2003 | Fracasó al salir; las tiendas lo rebajaron hasta 80 % |
 | 9 | Psychonauts | 86 | 2005 | Menos de 100 mil copias en Norteamérica en su año |
 | 8 | Dark Cloud 2 | 87 | 2003 | Unas 236 mil en Japón; nunca tuvo tercera parte |
-| 7 | Sly 2: Band of Thieves (en la colección) | 88 | 2004 | A la sombra de Jak y Ratchet |
+| 7 | Sly 2: Band of Thieves (en la colección) | 88 | 2004 | 1,81 millones (estimado); a la sombra de Jak y Ratchet |
 | 6 | Ico | 90 | 2001 | Unas 700 mil copias en el mundo |
 | 5 | Twisted Metal: Black (en la colección) | 91 | 2001 | 950 mil en EE. UU.; la saga quedó como recuerdo de PS1 |
 | 4 | Dead or Alive 2: Hardcore | 91 | 2000 | Tapado por Tekken en la PS2 |
 | 3 | Klonoa 2: Lunatea's Veil | 91 | 2001 | 133 mil en Japón; casi nadie lo conoce aquí |
-| 2 | SSX | 93 | 2000 | Lo taparon sus secuelas Tricky y SSX 3 |
+| 2 | SSX | 93 | 2000 | Menos de 1,73 millones; lo taparon Tricky y SSX 3 |
 | 1 | Virtua Fighter 4 | 94 | 2002 | En Latinoamérica la PS2 era de Tekken y Mortal Kombat |
 
 El gancho: **la crítica los amó y las tiendas no.** Varios fueron fracasos comerciales que hoy son de culto.
 
 ## Lo que queda por revisar
 
-1. **SSX y Sly 2 no tienen cifra de ventas en Wikipedia.** Entran por poca fama, que es criterio editorial. Si alguno les parece demasiado conocido, el siguiente por nota con pocas ventas sería Katamari Damacy (86).
+1. **SSX y Sly 2: ventas resueltas.** Ninguno tiene cifra oficial publicada (EA y Sony no la dieron y Wikipedia no la trae). Lo que hay: para SSX, Guinness dice que el juego de snowboard más vendido de PS2 es SSX Tricky con 1,73 millones (2013), así que el original vendió menos; para Sly 2, VGChartz estima 1,81 millones en el mundo (es estimación, no dato oficial). Los dos quedan bajo el umbral de 2 millones, así que se quedan.
 2. **DOA2 Hardcore:** su nota (91) sale de Wikipedia; la página de Metacritic no abrió desde aquí. Hay que confirmarla antes de grabar. Su caja es NTSC USA pero en resolución baja (163 x 239).
 3. **Las cifras de ventas** vienen todas de Wikipedia: cruzarlas antes de decirlas en cámara.
 
