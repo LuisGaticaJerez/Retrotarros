@@ -31,7 +31,7 @@ El #1 es la nota más baja de **toda** la PS2 en Metacritic, y GameSpot lo eligi
 2. **Los juegos de película famosos no se repiten.** Catwoman, Fight Club, Charlie's Angels y Bad Boys: Miami Takedown están en varias de estas listas, pero ya son parte del especial de los peores juegos de película. Lo digo en cámara en la intro.
 3. **Fuera por ser solo de Europa:** Beverly Hills Cop (el #1 de Den of Geek y de SVG), Little Britain y Knight Rider 2. Nunca salieron en Norteamérica. Se pueden nombrar como chiste al cierre.
 4. **Los empates.** 39: Army Men (tres listas) queda más abajo que 25 to Life. 38: Simpsons queda más abajo que Terminator porque Twinfinite lo pone #3. 32: Celebrity Deathmatch (cuatro listas) queda más abajo que el volleyball.
-5. **Cajas que no son NTSC USA.** GoDai (europea), Gravity Games Bike (australiana), Celebrity Deathmatch (europea) y Terminator 3 (europea, en francés: "Le soulèvement des machines"). La fuente de cajas que pude usar no tiene la de Estados Unidos de esos cuatro. Si quieren, las cambio cuando tenga la caja buena; la de Terminator en francés es la que más se nota.
+5. **Dos cajas no son NTSC USA.** Gravity Games Bike (australiana) y Celebrity Deathmatch (europea): la caja de Estados Unidos que encontré mide 169 × 240 px y en la TV se vería borrosa. El arte es el mismo, cambia solo el sello de clasificación. GoDai y Terminator 3 ya tienen la caja de Estados Unidos (la de Terminator es chica, pero la otra opción era la europea en francés).
 
 ## Preguntas guía para antes de grabar
 

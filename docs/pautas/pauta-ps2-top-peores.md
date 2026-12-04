@@ -96,7 +96,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Las criticas: Eurogamer 1 de 10 (Kristan Reed dijo que 'arrastra la reputacion de los juegos de pelicula de vuelta a la alcantarilla'); Game Revolution F ('catastrofe monumental'); GameSpy 1 de 5; EGM 3 de 10; revista oficial de PlayStation de EE. UU. 1,5 de 5. Las quejas: desarrollo apurado, escenarios grises, niveles cortos y faciles, apuntado confuso, peleas simples e inteligencia artificial pobre.
 - Hilo del top: Black Ops Entertainment tambien hizo Fugitive Hunter (#6), que salio una semana despues, el 18 de noviembre de 2003. Dos juegos del mismo estudio en el top, en el mismo mes.
 - Al año siguiente salio Terminator 3: The Redemption (2004), otro juego distinto, de otro estudio, que la critica trato mucho mejor (por confirmar la nota antes de decirla).
-- Caja: la imagen es la edicion europea en frances (la unica disponible en la fuente de cajas); pendiente cambiarla por la NTSC USA.
+- Caja: NTSC USA, foto de la ficha de PriceCharting (resolucion baja, 169 x 240; la de Libretro es la europea en frances).
 
 *Cue:* RETO 30 SEG: una pelea a puño contra la T-X. CHISTE: 'dijo I'll be back... y la critica le contesto: no, gracias'. Pasar a los Simpsons.
 
@@ -194,7 +194,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Lo que se juega: accion 3D con camaras fijas y foco en el combate cuerpo a cuerpo. Eres Hiro, un ninja que parte sin armas y va juntando espadas, cuchillos, lanzas y hachas asiaticas para hacer combos; puedes llevar dos armas de una mision a la siguiente. Tiene shurikens, bombas de humo y bolas de fuego. La firma: no saltas, planeas por fuerza de voluntad, al estilo de las peliculas de wire-fu, y al rodar para esquivar el juego se pone en camara lenta, como en Max Payne.
 - Las criticas: EP Daily 1 de 10, GameSpy 17 de 100, IGN 2,5, GameSpot 3,3, revista oficial de PlayStation de EE. UU. 1,5 de 5. GamePro dijo que planear era 'un concepto inspirado', pero que ejecutarlo, como casi todos los movimientos, 'puede ser increiblemente irritante', y recomendo ver la pelicula The Swordsman II en vez de jugarlo.
 - Ojo para el aire: GoDai ya era una nota baja en su epoca, y la PS2 de 2002 tenia al lado Devil May Cry (que esta en nuestro Top Mundial) como vara del genero. El contraste ayuda a entender la critica.
-- Caja: la imagen es la edicion europea (PAL); pendiente cambiarla por la NTSC USA.
+- Caja: NTSC USA, foto de la ficha de PriceCharting.
 
 *Cue:* RETO 30 SEG: planear de una plataforma a otra sin caer. CHISTE: 'el ninja vuela con fuerza de voluntad... y a nosotros nos falto fuerza de voluntad para seguir'. Pasar al #1.
 
@@ -225,7 +225,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - **Fuera por otro ranking del canal:** Catwoman (46), Fight Club (36), Charlie's Angels y Bad Boys: Miami Takedown (43) estan en `retro-peliculas-peores`.
 - **Fuera por no tener venta en NTSC USA:** Beverly Hills Cop (Den of Geek #1, SVG #1, WatchMojo), Little Britain y Knight Rider 2 salieron solo en Europa.
 - **Fuera por una sola lista (banco de reservas):** The Sopranos: Road to Respect (42, cuatro listas: queda fuera solo por nota; primer reserva), Charlie and the Chocolate Factory (35), McFarlane's Evil Prophecy (34), Frogger: The Great Quest (32), The Shield (36), Pimp My Ride (36), American Idol (41), Zathura (43), Shadow the Hedgehog (45), Crime Life: Gang Wars y Surfing H3O (46).
-- **Cajas:** de Libretro Thumbnails (repositorio de PS2 en GitHub). **Cuatro no son NTSC USA**: GoDai (PAL europea), Gravity Games Bike (PAL australiana), Celebrity Deathmatch (PAL, PEGI) y Terminator 3 (PAL francesa, 'Le soulevement des machines'). Simpsons es la de Canada (NTSC). Verificadas en mosaico (todas son la caja, ningun logo). Pendiente: cambiarlas por la NTSC USA (Wikipedia y PriceCharting no se pudieron abrir desde esta sesion).
+- **Cajas:** de Libretro Thumbnails (repositorio de PS2 en GitHub). GoDai y Terminator 3 son la caja NTSC USA de la ficha de PriceCharting (la de Libretro era europea; Terminator en frances). **Dos no son NTSC USA**: Gravity Games Bike (PAL australiana) y Celebrity Deathmatch (PAL, PEGI), porque PriceCharting solo trae su caja NTSC a 169 x 240 px, muy chica para la TV; el arte es el mismo, cambia solo el sello de clasificacion. Simpsons es la de Canada (NTSC). Verificadas en mosaico (todas son la caja, ningun logo).
 - **Por confirmar (solo una fuente):** desarrollador de Women's Volleyball Championship y su fecha exacta; año de la lista de GameSpot que nombra a Fugitive Hunter; la polemica politica de 25 to Life; la cifra de ventas de la PS2; la nota de Terminator 3: The Redemption. Todo eso va solo en notas y con cautela.
 
 ## Analisis del top (cierre)
