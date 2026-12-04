@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "slug": "ps2-top-precios",
+  "episodio": "Top 10 PS2 los juegos más caros",
+  "creado": "2026-12-04",
+  "actualizado": "2026-12-04",
+  "voz": "es-CL-CatalinaNeural",
+  "pitch": "+12Hz",
+  "rate": "+0%",
+  "top": 10,
+  "datos": [
+    {
+      "id": "ps2-top-precios-1",
+      "tema": "Kuon",
+      "texto": "Kuon, de FromSoftware, dos mil cuatro. Terror en el Japón antiguo, cinco años antes de Demon's Souls. Completo, con caja y manual, ronda los mil novecientos dólares. Es el juego de tienda más caro de toda la PlayStation 2.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2004,
+      "editor": "Agetec",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Dark Souls es difícil... pero conseguir un Kuon completo es más difícil."
+    },
+    {
+      "id": "ps2-top-precios-2",
+      "tema": "Rule of Rose",
+      "texto": "Rule of Rose, de Atlus, dos mil seis. Terror psicológico en un orfanato inglés. Una polémica falsa lo hizo famoso en Europa, y hoy completo pasa los mil dólares.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2006,
+      "editor": "Atlus",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El rumor era falso... pero el precio es bien real."
+    },
+    {
+      "id": "ps2-top-precios-3",
+      "tema": "Haunting Ground",
+      "texto": "Haunting Ground, de Capcom, dos mil cinco. Fiona y su perro Hewie contra un castillo entero. Completo, unos seiscientos cuarenta dólares.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2005,
+      "editor": "Capcom",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Hewie es el mejor guardia del castillo... y de tu plata."
+    },
+    {
+      "id": "ps2-top-precios-4",
+      "tema": "Silent Hill: Shattered Memories",
+      "texto": "Silent Hill, Shattered Memories, de Konami. Salió en PS2 en dos mil diez, cuando ya casi nadie compraba juegos de la consola. Completo, cerca de seiscientos dólares.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2010,
+      "editor": "Konami",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El juego te psicoanaliza... y el precio psicoanaliza al coleccionista."
+    },
+    {
+      "id": "ps2-top-precios-5",
+      "tema": "Obscure",
+      "texto": "Obscure, de DreamCatcher, dos mil cinco. Terror en un colegio, en cooperativo para dos. Completo, casi seiscientos dólares.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2005,
+      "editor": "DreamCatcher",
+      "fuente": "pauta-manual",
+      "reaccion_short": "La linterna pegada a la escopeta: el mejor invento escolar de la PS2."
+    },
+    {
+      "id": "ps2-top-precios-6",
+      "tema": "Bully: Collector's Edition",
+      "texto": "Bully, edición de coleccionista, de Rockstar, dos mil seis. Venía en una caja con forma de casillero. Completa, unos quinientos veinte dólares.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2006,
+      "editor": "Rockstar Games",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El casillero del colegio que sí vale la pena abrir."
+    },
+    {
+      "id": "ps2-top-precios-7",
+      "tema": "Blood Will Tell",
+      "texto": "Blood Will Tell, de Sega, dos mil cuatro. El Dororo de Osamu Tezuka hecho juego. Completo, unos quinientos dólares.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2004,
+      "editor": "Sega",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Un samurái que recupera su cuerpo... y un coleccionista que recupera su plata."
+    },
+    {
+      "id": "ps2-top-precios-8",
+      "tema": "Xenosaga Episode III",
+      "texto": "Xenosaga Episodio tres, con portada lenticular, dos mil seis. Nunca salió en Europa. Completo, unos cuatrocientos setenta y cinco dólares.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2006,
+      "editor": "Namco Bandai",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Tres episodios, dos discos, y una portada que se mueve."
+    },
+    {
+      "id": "ps2-top-precios-9",
+      "tema": "Futurama",
+      "texto": "Futurama, dos mil tres. Un capítulo jugable de la serie, con las voces originales. Completo, unos cuatrocientos treinta dólares.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2003,
+      "editor": "Vivendi Universal",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Bender diría que lo vendas... mejor guárdalo."
+    },
+    {
+      "id": "ps2-top-precios-10",
+      "tema": ".hack//Quarantine",
+      "texto": "Punto hack, Quarantine, de Bandai, dos mil cuatro. La cuarta y última parte de la saga, con un DVD del anime. Completo, unos trescientos ochenta y cinco dólares.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2004,
+      "editor": "Bandai",
+      "fuente": "pauta-manual",
+      "reaccion_short": "La última parte de la saga siempre es la que nunca encuentras."
+    }
+  ]
+}
