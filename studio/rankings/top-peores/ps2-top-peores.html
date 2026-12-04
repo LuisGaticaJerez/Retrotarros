@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RETROTARROS · PS2 TOP PEORES</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+:root {
+  --mg: #FF2E88; --cy: #00E5FF; --ye: #FFD23F; --pu: #2D1B69;
+  --bo: #F5F0E8; --dk: #06030f; --card-bg: rgba(12, 6, 32, 0.92);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; overflow: hidden; background: var(--dk); font-family: 'Share Tech Mono', monospace; color: var(--bo); }
+body {
+  background-image:
+    radial-gradient(ellipse 100% 50% at 50% -5%, rgba(255,46,136,.12) 0%, transparent 65%),
+    repeating-linear-gradient(0deg, transparent 0px, transparent 39px, rgba(255,255,255,.014) 39px, rgba(255,255,255,.014) 40px),
+    repeating-linear-gradient(90deg, transparent 0px, transparent 39px, rgba(255,255,255,.014) 39px, rgba(255,255,255,.014) 40px);
+}
+header { position: fixed; top: 0; left: 0; right: 0; height: 56px; z-index: 200; background: rgba(6, 3, 15, 0.97); border-bottom: 2px solid var(--mg); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; }
+.hdr-logo { font-family: 'Orbitron'; font-weight: 900; font-size:23px; color: var(--mg); text-shadow: 0 0 14px rgba(255,46,136,.6); letter-spacing: 3px; }
+.hdr-tag { font-family: 'Share Tech Mono'; font-size:14px; color: var(--ye); letter-spacing: 3px; }
+.hdr-rec { display: flex; align-items: center; gap: 8px; font-family: 'Press Start 2P'; font-size:9px; color: var(--mg); }
+.dot { width: 10px; height: 10px; background: var(--mg); border-radius: 50%; animation: blink 1.2s ease-in-out infinite; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.15} }
+.deck { position: fixed; top: 56px; left: 0; right: 0; bottom: 64px; overflow: hidden; }
+.slide { position: absolute; inset: 0; padding: 28px 44px; overflow: hidden; opacity: 0; pointer-events: none; transition: opacity .22s; }
+.slide.active { opacity: 1; pointer-events: auto; }
+.slide-num { position: absolute; top: 16px; right: 24px; font-family: 'Press Start 2P'; font-size:10px; color: rgba(255,255,255,.22); letter-spacing: 2px; }
+.portada { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; height: 100%; }
+.portada .ep-tag { font-family: 'Press Start 2P'; font-size:13px; color: var(--cy); letter-spacing: 5px; margin-bottom: 22px; }
+.portada .ep-title { font-family: 'Orbitron'; font-weight: 900; font-size:71px; letter-spacing: 1.5px; line-height: 1.05; color: #fff; margin-bottom: 18px; max-width: 1100px; }
+.portada .ep-title .vs { color: var(--mg); text-shadow: 0 0 22px rgba(255,46,136,.55); }
+.portada .ep-sub { font-family: 'Share Tech Mono'; font-size:21px; color: var(--ye); letter-spacing: 4px; }
+.divider { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; height: 100%; }
+.divider .pre { font-family: 'Press Start 2P'; font-size:13px; letter-spacing: 6px; margin-bottom: 24px; }
+.divider .pre.cy { color: var(--cy); } .divider .pre.mg { color: var(--mg); }
+.divider .title { font-family: 'Orbitron'; font-weight: 900; font-size:90px; letter-spacing: 2px; line-height: 1; color: #fff; margin-bottom: 22px; }
+.divider .title.cy { color: var(--cy); text-shadow: 0 0 22px rgba(0,229,255,.5); }
+.divider .title.mg { color: var(--mg); text-shadow: 0 0 22px rgba(255,46,136,.55); }
+.divider .sub { font-family: 'Share Tech Mono'; font-size:21px; color: rgba(255,255,255,.7); letter-spacing: 2px; max-width: 800px; line-height: 1.6; }
+
+/* HIBRIDO */
+.slide-hybrid { display: grid; grid-template-rows: auto 1fr auto auto; height: 100%; gap: 14px; max-width: 1400px; margin: 0 auto; }
+.hybrid-head { display: flex; align-items: center; justify-content: space-between; }
+.game-pos { font-family: 'Orbitron'; font-weight: 900; font-size:74px; line-height: 1; letter-spacing: 1px; }
+.game-pos.cy { color: var(--cy); text-shadow: 0 0 20px rgba(0,229,255,.55); }
+.game-pos.mg { color: var(--mg); text-shadow: 0 0 20px rgba(255,46,136,.6); }
+.game-pos .hash { font-size:32px; color: rgba(255,255,255,.35); margin-right: 4px; }
+.game-block-label { font-family: 'Press Start 2P'; font-size:10px; letter-spacing: 3px; padding: 6px 12px; border: 1px solid; }
+.game-block-label.cy { color: var(--cy); border-color: var(--cy); }
+.game-block-label.mg { color: var(--mg); border-color: var(--mg); }
+.hybrid-body { display: grid; grid-template-columns: 38% 1fr; gap: 32px; align-items: center; justify-items: center; min-height: 0; }
+.cart-wrap { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; min-height: 0; }
+.cart { position: relative; width: min(100%, 380px); aspect-ratio: 5/4; max-height: 100%; background: linear-gradient(180deg, #1f1f24 0%, #0d0d12 100%); border-radius: 12px 12px 6px 6px; box-shadow: 0 0 0 2px rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08); }
+.cart::before { content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 78%; height: 14%; background: linear-gradient(180deg, #2a2a2f 0%, #1a1a1f 100%); border-radius: 0 0 6px 6px; box-shadow: inset 0 -1px 0 rgba(0,0,0,.6); z-index: 3; }
+.cart-img-wrap { position: absolute; inset: 14% 10% 10%; border-radius: 4px; overflow: hidden; background: var(--label-1, #2D1B69); box-shadow: inset 0 0 0 3px rgba(255,255,255,.07), inset 0 0 0 6px rgba(0,0,0,.25), 0 4px 14px rgba(0,0,0,.4); }
+.cart-img-wrap img { display: block; width: 100%; height: 100%; object-fit: contain; position: relative; z-index: 2; }
+.cart-img-wrap img.cart-img-bg { object-fit: cover; filter: blur(22px) brightness(0.55) saturate(1.2); transform: scale(1.1); z-index: 1; position: absolute; inset: 0; }
+.cart-fallback { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 18px; background: linear-gradient(135deg, var(--label-1, #2D1B69) 0%, var(--label-2, #4a2a99) 100%); text-align: center; }
+.cart-fallback::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 22%; background: linear-gradient(180deg, rgba(255,255,255,.16) 0%, transparent 100%); pointer-events: none; }
+.cart-fallback .title { font-family: 'Orbitron'; font-weight: 900; font-size: clamp(14px, 1.8vw, 22px); line-height: 1.05; color: #fff; letter-spacing: .5px; text-shadow: 0 2px 4px rgba(0,0,0,.5); z-index: 2; }
+.cart-fallback .sub { font-family: 'Press Start 2P'; font-size:9px; letter-spacing: 2px; color: rgba(255,255,255,.7); margin-top: 8px; z-index: 2; }
+.cart-console { position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); font-family: 'Press Start 2P'; font-size:8px; letter-spacing: 3px; color: rgba(255,255,255,.22); z-index: 4; }
+.lb-default { --label-1:#2D1B69; --label-2:#4a2a99; }
+.lb-mario   { --label-1:#a01818; --label-2:#d62828; }
+.lb-zelda   { --label-1:#1a4a1a; --label-2:#2f7a2f; }
+.lb-rpg     { --label-1:#5a1a8a; --label-2:#8a2fc4; }
+.lb-action  { --label-1:#a01818; --label-2:#d62828; }
+.lb-metroid { --label-1:#3a1a6b; --label-2:#5a2a9b; }
+.lb-yoshi   { --label-1:#1a6b3a; --label-2:#2f9b5a; }
+.lb-dkc     { --label-1:#7a3a1a; --label-2:#b85820; }
+.lb-eb      { --label-1:#c2872f; --label-2:#e8b04a; }
+.lb-kart    { --label-1:#c25c00; --label-2:#ff8a1f; }
+.lb-fox     { --label-1:#1a2a4a; --label-2:#3a5fa0; }
+
+.tv-wrap { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; min-height: 0; container-type: size; }
+.tarrovision { width: min(100cqh, 100cqw); height: min(100cqh, 100cqw); max-width: 100%; max-height: 100%; background: linear-gradient(180deg, #1a1a1f 0%, #0d0d12 100%); border-radius: 22px; padding: 18px 22px; box-shadow: 0 0 0 2px rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.08), inset 0 -2px 0 rgba(0,0,0,.4); display: grid; grid-template-rows: auto 1fr auto; gap: 10px; }
+.tv-controls-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 4px; }
+.tv-led { width: 9px; height: 9px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #ff8fb8 0%, var(--mg) 60%, #7a0030 100%); box-shadow: 0 0 10px rgba(255,46,136,.8), inset 0 0 2px rgba(0,0,0,.5); }
+.tv-brand { flex: 1; text-align: center; font-family: 'Press Start 2P'; font-size:12px; color: var(--ye); letter-spacing: 3px; text-shadow: 0 0 8px rgba(255,210,63,.4); }
+.tv-channel { font-family: 'Share Tech Mono'; font-size:13px; color: var(--cy); letter-spacing: 2px; padding: 3px 9px; border: 1px solid rgba(0,229,255,.4); background: rgba(0,229,255,.06); }
+.tv-screen { position: relative; background: #2a2a2f; border-radius: 12px; padding: 14px; box-shadow: inset 0 0 0 2px #3a3a3f, inset 0 0 14px rgba(0,0,0,.6); min-height: 0; }
+.tv-screen-inner { position: relative; width: 100%; height: 100%; background: #000; border-radius: 16px / 8px; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(255,255,255,.05), inset 0 0 40px rgba(0,0,0,.95); }
+.tv-screen-inner img, .tv-screen-inner video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tv-screen-inner::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(0,0,0,0) 0px, rgba(0,0,0,0) 2px, rgba(0,0,0,.18) 2px, rgba(0,0,0,.18) 3px); z-index: 3; mix-blend-mode: multiply; }
+.tv-screen-inner::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 110% 70% at 50% 0%, rgba(255,255,255,.08) 0%, transparent 55%), radial-gradient(ellipse 90% 50% at 50% 100%, rgba(0,229,255,.06) 0%, transparent 60%); z-index: 4; }
+.tv-noscreen { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 50%, rgba(45,27,105,.6) 0%, #000 80%), repeating-linear-gradient(0deg, #0a0a14 0px, #0a0a14 1px, #14142a 1px, #14142a 2px); color: rgba(255,255,255,.35); text-align: center; padding: 24px; z-index: 2; }
+.tv-noscreen .tv-noscreen-big { font-family: 'Press Start 2P'; font-size:16px; color: var(--mg); letter-spacing: 3px; margin-bottom: 10px; text-shadow: 0 0 12px rgba(255,46,136,.5); }
+.tv-noscreen .tv-noscreen-sub { font-family: 'Share Tech Mono'; font-size:13px; letter-spacing: 2px; color: rgba(0,229,255,.55); }
+.tv-controls-bottom { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 12px; padding: 2px 4px 0; }
+.tv-knob { width: 28px; height: 28px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #5a5a60 0%, #2a2a30 60%, #0a0a0e 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.15), inset 0 -2px 0 rgba(0,0,0,.4), 0 2px 4px rgba(0,0,0,.6); position: relative; }
+.tv-knob::after { content: ""; position: absolute; top: 5px; left: 50%; width: 2px; height: 9px; background: var(--ye); transform-origin: bottom center; transform: translateX(-50%) rotate(45deg); box-shadow: 0 0 4px rgba(255,210,63,.6); }
+.tv-knob.cy::after { background: var(--cy); box-shadow: 0 0 4px rgba(0,229,255,.6); transform: translateX(-50%) rotate(-30deg); }
+.tv-speaker { height: 22px; background: repeating-linear-gradient(90deg, #0a0a0e 0px, #0a0a0e 3px, #1a1a1f 3px, #1a1a1f 6px); border-radius: 4px; box-shadow: inset 0 1px 0 rgba(255,255,255,.05), inset 0 -1px 0 rgba(0,0,0,.6); }
+
+.hybrid-title { text-align: center; display: flex; flex-direction: column; gap: 4px; }
+.game-title { font-family: 'Orbitron'; font-weight: 900; font-size:30px; color: #fff; letter-spacing: 1px; line-height: 1.1; }
+.game-meta { font-family: 'Share Tech Mono'; font-size:14px; color: rgba(255,255,255,.5); letter-spacing: 2px; }
+.game-why { max-width: 1200px; margin: 0 auto; padding: 12px 22px; background: rgba(255,255,255,.04); border-left: 4px solid var(--ye); font-family: 'Share Tech Mono'; font-size:16.7px; line-height: 1.55; color: rgba(255,255,255,.86); text-align: left; }
+.game-why .lbl { display: block; font-family: 'Press Start 2P'; font-size:9px; color: var(--ye); letter-spacing: 2px; margin-bottom: 6px; }
+
+nav.footer { position: fixed; bottom: 0; left: 0; right: 0; height: 64px; background: rgba(6, 3, 15, 0.97); border-top: 2px solid var(--cy); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; z-index: 200; }
+.nav-btn { background: transparent; border: 2px solid var(--cy); color: var(--cy); font-family: 'Press Start 2P'; font-size:10px; padding: 10px 18px; letter-spacing: 2px; cursor: pointer; transition: all .15s; border-radius: 2px; }
+.nav-btn:hover:not(:disabled) { background: var(--cy); color: #000; }
+.nav-btn:disabled { opacity: .25; cursor: not-allowed; }
+.nav-center { display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 1; margin: 0 24px; }
+.nav-counter { font-family: 'Press Start 2P'; font-size:12px; color: var(--mg); letter-spacing: 3px; }
+.nav-progress { width: 100%; max-width: 480px; height: 4px; background: rgba(255,255,255,.08); border-radius: 2px; overflow: hidden; }
+.nav-progress .bar { height: 100%; background: linear-gradient(90deg, var(--mg), var(--cy)); width: 0; transition: width .25s; box-shadow: 0 0 8px rgba(255,46,136,.5); }
+.nav-hint { font-family: 'Share Tech Mono'; font-size:13px; color: rgba(255,255,255,.4); letter-spacing: 2px; }
+.nav-hint kbd { display: inline-block; padding: 2px 8px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 3px; font-family: 'Share Tech Mono'; font-size:13px; color: var(--ye); margin: 0 2px; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--dk); }
+::-webkit-scrollbar-thumb { background: var(--mg); border-radius: 3px; }
+
+.hm-wrap{position:absolute;inset:70px 60px 40px;z-index:2;display:flex;flex-direction:column;gap:18px}
+.hm-head{text-align:center}
+.hm-head .pre{font-family:'Press Start 2P';font-size:20px;color:var(--ye);letter-spacing:4px}
+.hm-head .title{font-family:'Press Start 2P';font-size:40px;color:var(--mg);letter-spacing:3px;margin-top:12px;text-shadow:0 0 18px rgba(255,46,136,.5)}
+.hm-grid{flex:1;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:repeat(2,1fr);gap:22px 30px;min-height:0}
+.hm-card{display:flex;flex-direction:column;gap:8px;min-height:0}
+.hm-card .tarrovision{width:100%;height:auto;flex:1;min-height:0;padding:10px 14px;gap:6px;border-radius:16px}
+.hm-card .tv-screen{padding:8px}
+.hm-card .tv-noscreen .tv-noscreen-big{font-size:12px}
+.hm-card .tv-controls-bottom{display:none}
+.hm-name{font-family:'Press Start 2P';font-size:20px;line-height:1.3;color:#F5F0E8;text-align:center;min-height:2.6em;display:flex;align-items:center;justify-content:center}
+.hm-nota{align-self:center;font-family:'Press Start 2P';font-size:20px;color:#06030f;background:var(--ye);padding:6px 12px;border-radius:6px}
+</style>
+<style>
+.game-price{font-family:'Orbitron';font-weight:900;font-size:48px;line-height:1;color:var(--ye);text-shadow:3px 3px 0 #000, 0 0 26px rgba(255,210,63,.7);letter-spacing:1px;white-space:nowrap;border:3px solid var(--ye);padding:8px 18px;border-radius:6px;background:rgba(255,210,63,.07);align-self:flex-start}
+.notas{position:absolute;top:0;right:0;width:460px;height:100%;z-index:150;display:none;flex-direction:column;gap:10px;padding:26px 22px 30px;overflow-y:auto;background:linear-gradient(90deg,rgba(6,3,15,.55) 0%,rgba(6,3,15,.96) 26%);border-left:2px solid var(--ye);backdrop-filter:blur(2px)}
+body.read-mode .slide.active .notas{display:flex}
+.notas h4{font-family:'Press Start 2P';font-size:9px;color:var(--ye);letter-spacing:2px;margin-top:4px}
+.notas h4:first-child{margin-top:0}
+.notas .n-line{font-family:'Share Tech Mono';font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.92);border-left:3px solid var(--cy);padding:3px 0 3px 11px}
+.notas .n-cue{border-left-color:var(--mg);color:var(--ye)}
+.notas .n-cue b{color:#fff}
+.read-indicator{position:fixed;top:64px;right:16px;z-index:300;font-family:'Press Start 2P';font-size:8px;color:#000;background:var(--ye);padding:6px 10px;border-radius:3px;display:none;box-shadow:0 0 14px rgba(255,210,63,.5)}
+body.read-mode .read-indicator{display:block}
+.game-title{font-size:44px !important}
+.game-meta{font-size:19px !important}
+.game-why{font-size:26px !important;line-height:1.5 !important}
+.game-why .lbl{font-size:13px !important}
+.hybrid-body{display:contents}
+.slide-hybrid{max-width:1750px;grid-template-columns:40% 1fr;grid-template-rows:auto auto auto 1fr;grid-template-areas:"head head" "cart tv" "title tv" "why tv";gap:20px 44px}
+.hybrid-head{grid-area:head}
+.cart-wrap{grid-area:cart;align-self:start}
+.cart{width:min(100%,620px)}
+.tv-wrap{grid-area:tv;align-items:flex-start}
+.tarrovision{width:100%;height:100%;aspect-ratio:auto;max-width:100%;max-height:100%}
+.hybrid-title{grid-area:title;text-align:left;align-items:flex-start}
+.game-why{grid-area:why;max-width:none}
+.game-title{font-size:52px !important}
+.game-meta{font-size:24px !important;line-height:1.35 !important}
+.game-why{font-size:32px !important;line-height:1.4 !important}
+.game-why .lbl{font-size:19px !important;margin-bottom:10px !important;line-height:1.5 !important}
+.slide-hybrid{grid-template-columns:46% 1fr !important}
+.cart{width:min(100%,440px) !important}
+.divider .pre{font-size:22px !important;letter-spacing:5px !important}
+.divider .sub{font-size:34px !important;line-height:1.5 !important;max-width:1500px !important;letter-spacing:1px !important}
+.portada .ep-sub{font-size:34px !important}
+.slide-hybrid.box-alta{grid-template-columns:auto minmax(0,1fr) 51% !important;grid-template-rows:auto auto 1fr !important;grid-template-areas:"head head head" "cart title tv" "why why tv" !important;gap:26px 40px !important;max-width:1800px !important}
+.slide-hybrid.box-alta .cart-wrap{align-self:stretch !important;justify-content:flex-start !important;align-items:flex-start !important;height:auto !important;min-height:auto !important}
+.slide-hybrid.box-alta .cart{height:min(var(--bh),40vh) !important;max-height:var(--bh) !important;width:auto !important;aspect-ratio:var(--ar) !important;background:none !important;box-shadow:none !important;border-radius:0 !important}
+.slide-hybrid.box-alta .cart::before{display:none !important}
+.slide-hybrid.box-alta .cart-img-wrap{position:relative !important;inset:auto !important;width:100% !important;height:100% !important;background:none !important;box-shadow:none !important;overflow:visible !important}
+.slide-hybrid.box-alta .cart-img-wrap img.cart-img-bg{display:none !important}
+.slide-hybrid.box-alta .cart-img-wrap img:not(.cart-img-bg){width:100% !important;height:100% !important;object-fit:fill !important;border-radius:6px;box-shadow:0 0 0 2px var(--cy),0 0 34px rgba(0,229,255,.35),0 18px 40px rgba(0,0,0,.65)}
+.slide-hybrid.box-alta .cart-fallback{border-radius:6px;box-shadow:0 0 0 2px var(--cy),0 0 34px rgba(0,229,255,.35),0 18px 40px rgba(0,0,0,.65)}
+.slide-hybrid.box-alta .cart-console{position:absolute !important;top:100% !important;bottom:auto !important;left:0 !important;transform:none !important;margin-top:8px;font-size:11px !important;color:rgba(255,255,255,.45) !important}
+.slide-hybrid.box-alta .hybrid-title{align-self:center !important}
+.slide-hybrid.box-alta .game-why{align-self:stretch !important;display:flex !important;flex-direction:column !important;justify-content:center !important}
+.slide-hybrid.box-alta .game-title{font-size:48px !important;line-height:1.05 !important}
+.slide-hybrid.box-alta .game-meta{font-size:22px !important}
+.g-nueva{}
+.g-nueva .slide-num{z-index:3}
+.g-mos{position:absolute;inset:-20px;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr);filter:blur(10px) brightness(.35) saturate(1.2);z-index:0}
+.g-mos.tenue{filter:blur(12px) brightness(.24) saturate(1.2)}
+.g-mos i{display:block;background-size:cover;background-position:center}
+.g-mos i.g-lb{background:linear-gradient(135deg,var(--label-1,#2D1B69),var(--label-2,#4a2a99))}
+.slide.g-nueva .portada,.slide.g-nueva .divider{position:relative;z-index:2}
+.slide.g-nueva .portada{text-shadow:0 0 30px #000,0 0 10px #000}
+.slide.g-div{display:flex;align-items:center;justify-content:center}
+.slide.g-div .divider{height:auto;width:min(1500px,78%);padding:48px 64px;background:rgba(6,3,15,.72);border:3px solid;border-radius:14px}
+.slide.g-div.g-cy .divider{border-color:var(--cy);box-shadow:0 0 40px rgba(0,229,255,.3)}
+.slide.g-div.g-mg .divider{border-color:var(--mg);box-shadow:0 0 40px rgba(255,46,136,.3)}
+.g-bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(22px) brightness(.3) saturate(1.3);z-index:0}
+.g-bg.g-lb{background:linear-gradient(135deg,var(--label-1,#2D1B69),var(--label-2,#4a2a99));filter:blur(22px) brightness(.45)}
+.slide.g-nueva .slide-hybrid{position:relative;z-index:2}
+.g-chips{display:flex;flex-wrap:wrap;gap:10px}
+.g-extra{margin-top:6px}
+.g-chip{font-family:'Orbitron';font-weight:700;font-size:22px;letter-spacing:1px;padding:6px 14px;border:2px solid rgba(0,229,255,.7);border-radius:6px;color:var(--cy);background:rgba(6,3,15,.55)}
+.g-chip.y{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 16px rgba(255,210,63,.5)}
+.slide.g-nueva .hybrid-head{position:relative}
+.slide.g-nueva .hybrid-head .game-pos{max-width:360px}
+.g-barra{position:absolute;left:50%;top:50%;transform:translate(calc(-50% + var(--dx,0px)),-50%);display:flex;align-items:center;gap:6px;z-index:5}
+.g-th{position:relative;height:var(--u);width:calc(var(--u)*var(--w));flex:none;border:2px solid rgba(0,229,255,.75);border-radius:4px;overflow:hidden;background:#0c0720}
+.g-th i{position:absolute;inset:0;background-size:cover;background-position:center}
+.g-th em{position:absolute;left:4px;bottom:0;font-style:normal;font-family:'Orbitron';font-weight:900;font-size:19px;color:#fff;text-shadow:0 0 4px #000,0 0 4px #000}
+.g-th.f{border-color:rgba(255,255,255,.2)}
+.g-th.f em{color:rgba(255,255,255,.45)}
+.g-th.cur{border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.8)}
+.g-th.cur em{color:var(--ye)}
+.g-pip{width:var(--u);height:var(--u);flex:none;display:flex;align-items:center;justify-content:center;border:2px solid rgba(0,229,255,.75);background:rgba(0,229,255,.18);border-radius:4px;font-family:'Orbitron';font-weight:900;font-size:16px;color:#fff}
+.g-pip.f{border-color:rgba(255,255,255,.2);background:transparent;color:rgba(255,255,255,.35)}
+.g-pip.rr{border-color:rgba(255,46,136,.8);color:var(--mg);background:transparent}
+.g-pip.gg{border-color:rgba(255,210,63,.85);color:var(--ye);background:transparent}
+.g-pip.cur{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.8)}
+.g-sep{width:3px;height:30px;flex:none;margin:0 6px;background:rgba(255,255,255,.28)}
+</style>
+<script id="g-fit">
+(function(){function fit(){document.querySelectorAll('.slide-hybrid.box-alta .game-why,.slide-hybrid.box-ancha .game-why').forEach(function(w){var h=w.closest('.slide-hybrid'),fs=40;w.style.setProperty('font-size',fs+'px','important');while(fs>32&&w.getBoundingClientRect().bottom>h.getBoundingClientRect().bottom+1){fs--;w.style.setProperty('font-size',fs+'px','important');}});}
+window.addEventListener('load',fit);window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();
+</script>
+</head>
+<body>
+<div class="read-indicator">● MODO LECTURA (N)</div>
+
+
+<header>
+  <div class="hdr-logo">RETROTARROS</div>
+  <div class="hdr-tag">SONY PLAYSTATION 2 · TOP PEORES</div>
+  <div class="hdr-rec"><div class="dot"></div>EN VIVO</div>
+</header>
+
+<div class="deck" id="deck">
+
+  <section class="slide active g-nueva">
+    <span class="slide-num">1</span>
+    <div class="g-mos"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><i style="background-image:url(img/ps2-top-peores/gravity-games-bike.png)"></i><i style="background-image:url(img/ps2-top-peores/godai-elemental-force.jpg)"></i><i style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></i><i style="background-image:url(img/ps2-top-peores/fugitive-hunter.png)"></i><i style="background-image:url(img/ps2-top-peores/mike-tyson-heavyweight-boxing.png)"></i><i style="background-image:url(img/ps2-top-peores/womens-volleyball-championship.png)"></i><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><i style="background-image:url(img/ps2-top-peores/celebrity-deathmatch.png)"></i></div>
+    <div class="portada">
+      <div class="ep-tag">GENERACION 6 · LA CONSOLA MAS VENDIDA DE LA HISTORIA</div>
+      <div class="ep-title">TOP 10 <span class="vs">PS2</span> LOS PEORES</div>
+      <div class="ep-sub">MAS DE 150 MILLONES DE CONSOLAS... Y ESTOS DIEZ DISCOS</div>
+    </div>
+<aside class="notas"><h4>INTRO · DATOS BOMBA</h4><div class="n-line">Es el espejo del Top Mundial de PS2 (GTA III #1): los peores juegos de la consola, con tono divertido. El humor apunta siempre al juego y a lo que paso con el, nunca a las personas que lo hicieron, a los famosos que salen en ellos ni a quienes los quieren.</div><div class="n-line">La PS2 salio en marzo de 2000 en Japon y en octubre de 2000 en Norteamerica, y es la consola mas vendida de la historia (mas de 150 millones; por confirmar la cifra exacta antes de decirla). Metacritic tiene unos 1.500 juegos de PS2 con nota (lista leida el 2026-12-04): los diez de este top estan entre 24 y 39.</div><div class="n-line">Criterio mixto: entran los juegos que aparecen en DOS o mas listas de peores de PS2 de la prensa (TheGamer, Den of Geek, WatchMojo, GamingBolt en sus dos listas, SVG y Twinfinite) y se ordenan por la nota Metacritic de la version de PS2, de la mas baja (#1) a la mas alta (#10). En los empates (39, 38 y 32) va mas abajo el que aparece en mas listas o mas arriba en ellas.</div><div class="n-line">Reglas: solo juegos con venta normal en Norteamerica, una entrada por franquicia y ninguno repetido de otros rankings del canal. Por eso quedan fuera Catwoman, Fight Club, Charlie's Angels y Bad Boys: Miami Takedown, que ya estan en el especial de los peores juegos de pelicula.</div><div class="n-line">Decision de Luis (2026-12-04): no hay banca; lo que queda fuera del top va a una slide de menciones (des)honrosas con seis juegos, antes del analisis (Sopranos, Pimp My Ride, Charlie and the Chocolate Factory, Evil Prophecy, Frogger: The Great Quest y Trigger Man). Beverly Hills Cop, Little Britain y Knight Rider 2 aparecen en listas, pero solo salieron en Europa. Dos cajas no son NTSC USA (ver discusion).</div><div class="n-line">Dato para Coco: en la coleccion de Retrotarros esta Trigger Man (Metacritic 32), otro de los peores de PS2 que no aparece en las listas que leimos. Se puede mostrar en mano en la intro o en el cierre.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-mg">
+    <span class="slide-num">2</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><i style="background-image:url(img/ps2-top-peores/gravity-games-bike.png)"></i><i style="background-image:url(img/ps2-top-peores/godai-elemental-force.jpg)"></i><i style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></i><i style="background-image:url(img/ps2-top-peores/fugitive-hunter.png)"></i><i style="background-image:url(img/ps2-top-peores/mike-tyson-heavyweight-boxing.png)"></i><i style="background-image:url(img/ps2-top-peores/womens-volleyball-championship.png)"></i><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><i style="background-image:url(img/ps2-top-peores/celebrity-deathmatch.png)"></i></div>
+    <div class="divider">
+      <div class="pre mg">EL CRITERIO</div>
+      <div class="title mg">DEL MALO AL PEOR</div>
+      <div class="sub">La PS2 tiene cerca de 1.500 juegos con nota. Cruzamos siete listas de peores de la prensa con la nota de Metacritic de la version de PS2: entra el que aparece en dos listas o mas. Del #10 al #1, de menos malo a peor.</div>
+    </div>
+<aside class="notas"><h4>EL CRITERIO · PARA DECIRLO EN CAMARA</h4><div class="n-line">Que decir: 'No es un top de gustos. Juntamos las listas de peores juegos de PS2 de la prensa, y para entrar habia que salir en dos o mas. Despues los ordenamos por la nota que le puso la critica'. La nota sale arriba a la derecha de cada juego (NOTA 39, NOTA 24...).</div><div class="n-line">Aclarar al aire que los juegos de pelicula mas famosos (Catwoman, Fight Club, Charlie's Angels, Bad Boys) ya estan en el especial de los peores juegos de pelicula del canal, y por eso no se repiten.</div><div class="n-line">Reto del formato: aguantar 30 segundos de cada juego en la TarroVision, con reaccion en vivo. Cierre: Coco toca el tema de Game Over en bateria.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">3</span>
+    <div class="g-bg" style="background-image:url(img/ps2-top-peores/25-to-life.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th cur" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><em>10</em></div><div class="g-th f" style="--w:0.709"><em>9</em></div><div class="g-th f" style="--w:0.704"><em>8</em></div><div class="g-th f" style="--w:0.715"><em>7</em></div><div class="g-th f" style="--w:0.705"><em>6</em></div><div class="g-th f" style="--w:0.705"><em>5</em></div><div class="g-th f" style="--w:0.715"><em>4</em></div><div class="g-th f" style="--w:0.715"><em>3</em></div><div class="g-th f" style="--w:0.701"><em>2</em></div><div class="g-th f" style="--w:0.715"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>10</div><div class="game-price">NOTA 39</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:419px;--ar:0.7064">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-top-peores/25-to-life.png" alt="" aria-hidden="true"><img src="img/ps2-top-peores/25-to-life.png" alt="25 TO LIFE box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 10</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">25 TO LIFE</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2006</span><span class="g-chip">EIDOS</span></div><div class="game-meta g-extra">DEV. AVALANCHE SOFTWARE Y RITUAL · METACRITIC 39 · IGN 3/10 · EDGE 2/10</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL POLICIAS Y LADRONES DONDE PERDIMOS TODOS</span>Policias contra pandilleros en la ciudad de Las Ruinas, con online para 16 jugadores. IGN le puso 3 de 10 y Edge 2 de 10. La critica salvo el multijugador... y casi nadie se quedo a jugarlo.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL GTA QUE SE QUEDO EN EL CALLEJON</h4><div class="n-line">Metacritic 39 en PS2 (lista de Metacritic leida el 2026-12-04). En Xbox saco 41 y en PC 39: las tres versiones con resenas desfavorables. Es el menos malo del top por nota, empatado con Army Men: Green Rogue; queda en el #10 porque aparece en menos listas de peores (Den of Geek lo pone #12 de 15 y GamingBolt lo incluye en sus 15 peores de PS2).</div><div class="n-line">Lo hicieron Avalanche Software (el estudio de Utah que despues haria Disney Infinity y, mucho despues, Hogwarts Legacy) y Ritual Entertainment, y lo publico Eidos. Salio el 18 de enero de 2006 en Norteamerica para PS2, Xbox y PC; a Europa recien llego en junio de 2007.</div><div class="n-line">La historia: Freeze, un pandillero de la ciudad ficticia de Las Ruinas, quiere salirse del negocio por su familia, pero su amigo Shaun lo obliga a un ultimo trato que sale mal. Hay tres personajes jugables: Freeze, Shaun y el policia Lester Williams. La campaña alterna entre ladrones y policias, la idea central del juego.</div><div class="n-line">Lo que se juega: shooter en tercera persona, con cobertura y la opcion de tomar rehenes como escudo. La apuesta grande era el online: hasta 16 jugadores por el adaptador de red de PS2, policias contra criminales. En Xbox el online revivio con los servidores de reemplazo Insignia, despues del cierre de Xbox Live original en 2010.</div><div class="n-line">Las criticas: IGN le dio 3 de 10 en PS2, GameSpy 1,5 de 5, la revista oficial de PlayStation de Estados Unidos 1 de 5 y Edge 2 de 10 en todas las plataformas. USA Today rescato 'un multijugador decente' y nada mas. The A.V. Club lo llamo 'una copia a medio cocinar de la pesadilla urbana de alguien'. Den of Geek resume: el resto del juego era tan malo que pocos se molestaron en probar el online.</div><div class="n-line">Contexto de epoca: 2004 a 2006 fue la fiebre de los juegos urbanos tras GTA: San Andreas (que si esta en la coleccion de Retrotarros, junto con Vice City). 25 to Life llego tarde a esa fiesta y con un retraso de casi un año sobre la fecha original (por confirmar la fecha original anunciada).</div><div class="n-line">Para la conversacion: el juego genero ruido politico en su epoca por la violencia contra policias (por confirmar con fuente directa antes de decirlo en camara). Si se menciona, se dice serio, sin chiste.</div><div class="n-cue">RETO 30 SEG: una partida de policia, intentar acertar un tiro a la primera. CHISTE: 'el titulo es la condena... y la condena era jugarlo'. Pasar a Army Men.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">4</span>
+    <div class="g-bg" style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><em>10</em></div><div class="g-th cur" style="--w:0.709"><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><em>9</em></div><div class="g-th f" style="--w:0.704"><em>8</em></div><div class="g-th f" style="--w:0.715"><em>7</em></div><div class="g-th f" style="--w:0.705"><em>6</em></div><div class="g-th f" style="--w:0.705"><em>5</em></div><div class="g-th f" style="--w:0.715"><em>4</em></div><div class="g-th f" style="--w:0.715"><em>3</em></div><div class="g-th f" style="--w:0.701"><em>2</em></div><div class="g-th f" style="--w:0.715"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>9</div><div class="game-price">NOTA 39</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7071">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-top-peores/army-men-green-rogue.png" alt="" aria-hidden="true"><img src="img/ps2-top-peores/army-men-green-rogue.png" alt="ARMY MEN: GREEN ROGUE box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 09</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">ARMY MEN: GREEN ROGUE</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2001</span><span class="g-chip">3DO</span></div><div class="game-meta g-extra">DEV. 3DO · METACRITIC 39 · GAME INFORMER 1/10 · EGM 2/10</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL SOLDADITO QUE SE DERRITIO SOLO</span>Un shooter de scroll vertical con soldaditos de plastico verde, en los primeros meses de la PS2. Game Informer le puso 1 de 10 y los tres criticos de EGM le dieron 2 de 10 cada uno.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA ALFOMBRA DEL LIVING COMO CAMPO DE BATALLA</h4><div class="n-line">Metacritic 39 en PS2. Aparece en tres listas de peores: WatchMojo (10 peores de PS2), GamingBolt (15 peores de PS2) y Twinfinite, que lo pone #2 de sus 10 peores. Empata en nota con 25 to Life y queda un puesto mas abajo por estar en mas listas.</div><div class="n-line">Lo hizo y lo publico The 3DO Company, la empresa de Trip Hawkins (fundador de Electronic Arts) que, tras el fracaso de su consola 3DO, se dedico a hacer juegos. Salio el 20 de marzo de 2001 en PS2, apenas cinco meses despues del lanzamiento de la consola en Norteamerica, y en abril en PS1. En Europa la version de PS1 se llamo Army Men: Omega Soldier.</div><div class="n-line">La saga Army Men nacio en 1998 en PC y 3DO la exprimio con decenas de entregas en pocos años, para casi todas las consolas. Wikipedia lo resume asi: la serie apuntaba a un publico juvenil poco exigente y la critica le daba notas entre regulares y mediocres. 3DO quebro en 2003 y sus marcas se vendieron por separado (dato de contexto general; por confirmar la fecha exacta antes de decirla).</div><div class="n-line">Lo que se juega: un shooter vertical al estilo de Commando o Ikari Warriors, pero en 3D y con la pantalla avanzando sola todo el tiempo. Tienes armas con nueve niveles de mejora, una bomba inteligente llamada biostrike y un modo de supersoldado. Uno de sus diseñadores lamento que la critica no viera esas mecanicas.</div><div class="n-line">Las criticas: Game Informer 1 de 10; EGM 2 de 10 de cada uno de sus tres criticos; Game Revolution D menos; GameSpot 3,8; IGN 4,3. Tim Tracy (GameSpot) elogio algunas texturas, pero dijo que la pantalla que avanza sola hace dificil recoger mejoras y esquivar. GamePro lo llamo 'un miembro decepcionante de la primera ola de Army Men en PS2'.</div><div class="n-line">Nota amable para no cargar la mano: Next Generation dijo que era 'una distraccion inofensiva'. El problema no fue la idea, fue que la PS2 ya prometia otra cosa.</div><div class="n-cue">RETO 30 SEG: sobrevivir a la pantalla que avanza sola sin recoger ninguna mejora. CHISTE: 'el soldadito verde es de plastico... igual que la jugabilidad'. Pasar a Terminator.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">5</span>
+    <div class="g-bg" style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.709"><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><em>9</em></div><div class="g-th cur" style="--w:0.704"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><em>8</em></div><div class="g-th f" style="--w:0.715"><em>7</em></div><div class="g-th f" style="--w:0.705"><em>6</em></div><div class="g-th f" style="--w:0.705"><em>5</em></div><div class="g-th f" style="--w:0.715"><em>4</em></div><div class="g-th f" style="--w:0.715"><em>3</em></div><div class="g-th f" style="--w:0.701"><em>2</em></div><div class="g-th f" style="--w:0.715"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>8</div><div class="game-price">NOTA 38</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7024">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-top-peores/terminator-3.jpg" alt="" aria-hidden="true"><img src="img/ps2-top-peores/terminator-3.jpg" alt="TERMINATOR 3: RISE OF THE MACHINES box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 08</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">TERMINATOR 3: RISE OF THE MACHINES</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2003</span><span class="g-chip">ATARI</span></div><div class="game-meta g-extra">DEV. BLACK OPS ENTERTAINMENT · METACRITIC 38 · EUROGAMER 1/10 · GAMESPY 1/5</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL ROBOT QUE SI, VOLVIO... PERO NO DEBIO</span>Schwarzenegger presto su voz y su cara al T-850, y el juego trae escenas de la pelicula. Eurogamer le puso 1 de 10 y Game Revolution una F: lo llamo una 'catastrofe monumental'.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · HASTA LA VISTA, CRITICA</h4><div class="n-line">Metacritic 38 en PS2 (35 en Xbox; la version de Game Boy Advance, hecha por otro estudio, saco 50). Aparece en WatchMojo (10 peores de PS2) y GamingBolt (15 peores de PS2). Empata en 38 con The Simpsons Skateboarding; queda en el #8 porque Simpsons esta mas arriba en sus listas (Twinfinite lo pone #3).</div><div class="n-line">Lo hizo Black Ops Entertainment y lo publico Atari, el 11 de noviembre de 2003 en Norteamerica, junto con la salida de la pelicula en video. Infogrames compro la licencia en julio de 2002. Ayudaron Legend Entertainment (armas y efectos; fue su ultimo proyecto antes de cerrar en 2004), Atari Melbourne House (sonido) y Shiny Entertainment (las peleas cuerpo a cuerpo). Stan Winston, el de los efectos de la pelicula, entrego diseños al equipo.</div><div class="n-line">Lo bueno del paquete: Arnold Schwarzenegger presto voz y cara al T-850 y grabo una escena en vivo que explica el origen del personaje; Nick Stahl volvio como John Connor. La version de GameCube se cancelo en septiembre de 2003 porque, segun Atari, no alcanzaba el tiempo.</div><div class="n-line">Lo que se juega: shooter en primera persona que sigue la pelicula, con rifles, lanzacohetes y granadas contra cyborgs y drones, misiones de proteger aliados y peleas a puño en tercera persona, incluida una contra la T-X.</div><div class="n-line">Las criticas: Eurogamer 1 de 10 (Kristan Reed dijo que 'arrastra la reputacion de los juegos de pelicula de vuelta a la alcantarilla'); Game Revolution F ('catastrofe monumental'); GameSpy 1 de 5; EGM 3 de 10; revista oficial de PlayStation de EE. UU. 1,5 de 5. Las quejas: desarrollo apurado, escenarios grises, niveles cortos y faciles, apuntado confuso, peleas simples e inteligencia artificial pobre.</div><div class="n-line">Hilo del top: Black Ops Entertainment tambien hizo Fugitive Hunter (#6), que salio una semana despues, el 18 de noviembre de 2003. Dos juegos del mismo estudio en el top, en el mismo mes.</div><div class="n-line">Al año siguiente salio Terminator 3: The Redemption (2004), otro juego distinto, de otro estudio, que la critica trato mucho mejor (por confirmar la nota antes de decirla).</div><div class="n-line">Caja: NTSC USA, foto de la ficha de PriceCharting (resolucion baja, 169 x 240; la de Libretro es la europea en frances).</div><div class="n-cue">RETO 30 SEG: una pelea a puño contra la T-X. CHISTE: 'dijo I'll be back... y la critica le contesto: no, gracias'. Pasar a los Simpsons.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">6</span>
+    <div class="g-bg" style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.709"><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.704"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><em>8</em></div><div class="g-th cur" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></i><em>7</em></div><div class="g-th f" style="--w:0.705"><em>6</em></div><div class="g-th f" style="--w:0.705"><em>5</em></div><div class="g-th f" style="--w:0.715"><em>4</em></div><div class="g-th f" style="--w:0.715"><em>3</em></div><div class="g-th f" style="--w:0.701"><em>2</em></div><div class="g-th f" style="--w:0.715"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>7</div><div class="game-price">NOTA 38</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7143">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-top-peores/the-simpsons-skateboarding.png" alt="" aria-hidden="true"><img src="img/ps2-top-peores/the-simpsons-skateboarding.png" alt="THE SIMPSONS SKATEBOARDING box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 07</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">THE SIMPSONS SKATEBOARDING</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2002</span><span class="g-chip">EA</span></div><div class="game-meta g-extra">DEV. MASS MEDIA Y THE CODE MONKEYS · METACRITIC 38 · GAME INFORMER 1/10 · EUROGAMER 2/10</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL MOU! MAS LARGO DE SPRINGFIELD</span>Springfield convertido en skatepark, con las voces originales de la serie. Game Informer le puso 1 de 10 y GameSpy medio punto de 5. Kent Brockman anuncia cada truco... cada uno.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · AY, CARAMBA</h4><div class="n-line">Metacritic 38 en PS2 (es exclusivo de PS2). Aparece en Den of Geek (#10 de 15 peores de PS2) y en Twinfinite (#3 de 10). Comparte el 38 con Terminator 3 y queda mas abajo por su #3 de Twinfinite.</div><div class="n-line">Lo hicieron Mass Media y The Code Monkeys, lo publico Electronic Arts con licencia de Fox Interactive, y salio el 12 de noviembre de 2002 en Norteamerica. Se anuncio de forma rara: un aviso en la contraportada del manual de The Simpsons: Road Rage (2001), sin decir consola ni como se jugaba. Las primeras imagenes llegaron en mayo de 2002, dias antes de la E3.</div><div class="n-line">Lo bueno del paquete: las voces son del reparto original de la serie y los guionistas Tim Long y Matt Selman, de Los Simpson, escribieron los dialogos. Hay nueve personajes con mas de cuarenta movimientos cada uno, y modos como Skate Fest, concurso de trucos y el clasico H-O-R-S-E.</div><div class="n-line">Lo que se juega: la formula de Tony Hawk, en un Springfield convertido en skatepark para un torneo anual, con desafios que piden deletrear palabras con letras repartidas por el nivel, contra el reloj.</div><div class="n-line">Las criticas: Game Informer 1 de 10, GameSpy 0,5 de 5, Eurogamer 2 de 10, IGN 2,5, GameSpot 3,9. IGN dijo que se sentia 'como un producto concebido por ejecutivos de marketing'. Las quejas: controles que no responden, fisica inconsistente, camara que se acerca de golpe en los saltos, cargas largas y una banda sonora ska que no pega con los Simpsons. Lo mas comentado: Kent Brockman anunciando cada truco y frases repetidas hasta el cansancio.</div><div class="n-line">Matiz amable: X-Play le dio 3 de 5 y dijo que era mejor que la mayoria de los juegos de licencia, y la revista Play llego a llamarlo el mejor juego de los Simpsons. En 2015 HobbyConsolas lo puso #12 en su ranking de juegos de los Simpsons, de peor a mejor.</div><div class="n-line">Caja: la imagen es la edicion de Canada (bilingue, con la clasificacion en frances), NTSC; sirve para el estudio.</div><div class="n-cue">RETO 30 SEG: hacer un truco con Homero y contar cuantas veces habla Kent Brockman. CHISTE: 'Homero dijo: intentarlo es el primer paso hacia el fracaso... y EA le hizo caso'. Pasar a Fugitive Hunter.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">7</span>
+    <div class="g-bg" style="background-image:url(img/ps2-top-peores/fugitive-hunter.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.709"><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.704"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><em>8</em></div><div class="g-th r" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></i><em>7</em></div><div class="g-th cur" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/fugitive-hunter.png)"></i><em>6</em></div><div class="g-th f" style="--w:0.705"><em>5</em></div><div class="g-th f" style="--w:0.715"><em>4</em></div><div class="g-th f" style="--w:0.715"><em>3</em></div><div class="g-th f" style="--w:0.701"><em>2</em></div><div class="g-th f" style="--w:0.715"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>6</div><div class="game-price">NOTA 35</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:419px;--ar:0.7064">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-top-peores/fugitive-hunter.png" alt="" aria-hidden="true"><img src="img/ps2-top-peores/fugitive-hunter.png" alt="FUGITIVE HUNTER: WAR ON TERROR box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 06</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">FUGITIVE HUNTER: WAR ON TERROR</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2003</span><span class="g-chip">ENCORE</span></div><div class="game-meta g-extra">DEV. BLACK OPS ENTERTAINMENT · METACRITIC 35 · GAMESPOT 3,4 · IGN 3,3</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL FPS QUE SE CONVIERTE EN JUEGO DE PELEA SIN AVISAR</span>Un shooter en primera persona que, cuando por fin alcanzas al fugitivo, cambia a un juego de pelea uno contra uno. GameSpot le puso 3,4 y dijo que era 'imposible de recomendar'.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · CINCO AÑOS DE DESARROLLO Y CAMBIO DE EDITORA</h4><div class="n-line">Metacritic 35 en PS2. Aparece en TheGamer (#19 de 25 peores de PS2) y Twinfinite (#8 de 10). GameSpot lo metio en su lista de los 10 juegos mas terriblemente malos de 2004 (por su salida en Europa o PC; por confirmar el año exacto de la lista).</div><div class="n-line">Lo hizo Black Ops Entertainment, el mismo estudio de Terminator 3 (#8), y salio el 18 de noviembre de 2003 en Norteamerica, una semana despues de Terminator. En Europa se llamo America's 10 Most Wanted. El desarrollo empezo en 1998; Infogrames lo iba a publicar con la marca Atari en junio de 2003, lo solto, y Encore Software lo tomo en octubre de ese año.</div><div class="n-line">La premisa: eres Jake Seaver, agente de una fuerza especial ficticia, y persigues a los fugitivos mas buscados por Pakistan, Utah, el Caribe, Paris y Miami. Son once niveles, uno por fugitivo, mas un nivel de entrada. El ultimo nivel es en Afganistan.</div><div class="n-line">Lo que se juega: shooter en primera persona por los escenarios y, cuando alcanzas al objetivo, el juego cambia de golpe a una pelea uno contra uno en tercera persona para capturarlo. Esa mezcla es la firma del juego y lo que mas se recuerda.</div><div class="n-line">Las criticas: GameSpot 3,4 (Brad Shoemaker: ejecucion 'pesima', 'imposible de recomendar'); IGN 3,3; GameSpy 3 de 5, la nota mas amable. CNET Australia critico el sonido, la jugabilidad y los graficos, y dijo que la premisa era 'simplemente chocante'.</div><div class="n-line">Tema delicado: el juego usa una guerra real y personas reales como villanos. En camara el humor va solo al juego (el cambio de genero, los graficos, la pelea final), nunca a la guerra ni a sus victimas. Un nivel en Nueva York cerca de las Torres Gemelas se elimino despues del 11 de septiembre de 2001.</div><div class="n-line">Curiosidad: la version europea cambia musica y nombres de algunos villanos, y el manual europeo nombra a un personaje que no aparece en ningun juego. Tiene musica y cameos de So Solid Crew, un grupo de rap britanico.</div><div class="n-cue">RETO 30 SEG: llegar a una de las peleas de captura. CHISTE: 'pediste un FPS y te llego un juego de pelea... sin avisar, como el delivery equivocado'. Pasar a Tyson.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">8</span>
+    <div class="g-bg" style="background-image:url(img/ps2-top-peores/mike-tyson-heavyweight-boxing.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.709"><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.704"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><em>8</em></div><div class="g-th r" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></i><em>7</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/fugitive-hunter.png)"></i><em>6</em></div><div class="g-th cur" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/mike-tyson-heavyweight-boxing.png)"></i><em>5</em></div><div class="g-th f" style="--w:0.715"><em>4</em></div><div class="g-th f" style="--w:0.715"><em>3</em></div><div class="g-th f" style="--w:0.701"><em>2</em></div><div class="g-th f" style="--w:0.715"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>5</div><div class="game-price">NOTA 33</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:419px;--ar:0.7064">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-top-peores/mike-tyson-heavyweight-boxing.png" alt="" aria-hidden="true"><img src="img/ps2-top-peores/mike-tyson-heavyweight-boxing.png" alt="MIKE TYSON HEAVYWEIGHT BOXING box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 05</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">MIKE TYSON HEAVYWEIGHT BOXING</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2002</span><span class="g-chip">CODEMASTERS</span></div><div class="game-meta g-extra">DEV. ATOMIC PLANET · METACRITIC 33 · GAMESPOT 2,5 · IGN 2,6</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL KNOCKOUT... DEL QUE LO COMPRO</span>Secuela del Mike Tyson Boxing de PS1, con apretar botones como unica estrategia. GameSpot le puso 2,5 e IGN 2,6. Den of Geek lo llama quizas el peor juego de boxeo de la historia.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL PUNCH-OUT QUE NO FUE</h4><div class="n-line">Metacritic 33 en PS2 (37 en Xbox). Aparece en Den of Geek (#5 de 15 peores de PS2) y en la segunda lista de GamingBolt (15 mas terribles de PS2).</div><div class="n-line">Lo hizo Atomic Planet Entertainment, un estudio britanico, y lo publico Codemasters. Salio en Europa el 7 de junio de 2002 y en Norteamerica el 26 de junio de 2002; la version de Xbox llego en julio. Es la secuela de Mike Tyson Boxing (2000, PS1).</div><div class="n-line">Lo que se juega: boxeo con licencia, peleadores reales en la portada y un modo carrera de crear boxeador. Den of Geek explica el problema: gana el que aprieta botones mas rapido, no la estrategia ni el tiempo; y el modo carrera obliga a perder pelea tras pelea para subir las estadisticas.</div><div class="n-line">Las criticas: GameSpot 2,5, IGN 2,6, EGM 3,17, la revista oficial de PlayStation de EE. UU. 1 de 5 y Maxim 1 de 5. Matiz amable: Game Informer le dio 6,75 y Jeuxvideo 14 de 20; en Xbox TeamXbox llego a 7,7. No todos lo odiaron.</div><div class="n-line">Den of Geek recomienda, en vez de este, jugar Mike Tyson's Punch-Out!! de NES: el otro juego con su nombre, que es un clasico. Buen puente para la conversacion: el boxeo de NES vs el de PS2.</div><div class="n-line">Regla de humor: el chiste va al juego (botones, modo carrera), nunca a Mike Tyson como persona ni a su vida fuera del ring.</div><div class="n-cue">RETO 30 SEG: ganar un round apretando un solo boton. CHISTE: 'en NES Tyson era el jefe final... aqui el jefe final es el control'. Pasar al volleyball.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">9</span>
+    <div class="g-bg" style="background-image:url(img/ps2-top-peores/womens-volleyball-championship.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.709"><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.704"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><em>8</em></div><div class="g-th r" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></i><em>7</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/fugitive-hunter.png)"></i><em>6</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/mike-tyson-heavyweight-boxing.png)"></i><em>5</em></div><div class="g-th cur" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/womens-volleyball-championship.png)"></i><em>4</em></div><div class="g-th f" style="--w:0.715"><em>3</em></div><div class="g-th f" style="--w:0.701"><em>2</em></div><div class="g-th f" style="--w:0.715"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>4</div><div class="game-price">NOTA 32</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7143">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-top-peores/womens-volleyball-championship.png" alt="" aria-hidden="true"><img src="img/ps2-top-peores/womens-volleyball-championship.png" alt="WOMEN'S VOLLEYBALL CHAMPIONSHIP box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 04</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">WOMEN'S VOLLEYBALL CHAMPIONSHIP</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2008</span><span class="g-chip">AGETEC</span></div><div class="game-meta g-extra">METACRITIC 32 · PLAYSTATION MAGAZINE 4/10 · 2 CRITICAS DE 20/100</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL SAQUE QUE LLEGO TRES AÑOS TARDE</span>Un volleyball de bajo presupuesto que llego en 2008, cuando la PS2 ya iba de salida. Den of Geek lo pone #3 de los peores de la consola: 'no tiene literalmente nada que lo salve'.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL JUEGO DEL QUE NADIE SABE QUIEN LO HIZO</h4><div class="n-line">Metacritic 32 en PS2, con siete criticas, ninguna positiva. Aparece en Den of Geek (#3 de 15) y TheGamer (#21 de 25). Empata en 32 con Celebrity Deathmatch y queda un puesto arriba porque aparece en menos listas.</div><div class="n-line">Lo publico Agetec en Norteamerica en el verano de 2008 (Metacritic dice 29 de julio; Kotaku hablo de agosto: por confirmar el dia). El estudio que lo hizo no aparece en las fuentes que pudimos leer (por confirmar). Ojo: la PS3 ya llevaba un año y medio en tiendas.</div><div class="n-line">Lo que se juega: volleyball de interior de seleccion femenina, con harta estadistica. Una de las criticas de Metacritic rescata que simula bien el deporte con muchos numeros; el resto coincide en que es lento, feo y repetitivo.</div><div class="n-line">Las criticas: la revista oficial de PlayStation de EE. UU. le dio 40 de 100 y dijo que el deporte de nicho genero un juego de nicho sin el gancho de la version de playa. Otras dos resenas le dieron 20 de 100; una dijo que hasta los volleyball de 8 bits lo hacian mejor. Den of Geek: la inteligencia artificial pasa de tonta a imbatible y los relatores repiten unas diez frases.</div><div class="n-line">Den of Geek tambien se rie de la portada, que parece foto de banco de imagenes. Mostrarla en camara.</div><div class="n-line">Matiz: es un juego de presupuesto chico, y una de las resenas valora que le diera visibilidad a un deporte con poca difusion. El chiste va al juego, nunca a las deportistas.</div><div class="n-cue">RETO 30 SEG: ganar un punto contra la maquina. CHISTE: 'la pelota cruzo la red... pero el juego no cruzo a la siguiente generacion'. Pasar a Celebrity Deathmatch.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">10</span>
+    <div class="g-bg" style="background-image:url(img/ps2-top-peores/celebrity-deathmatch.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.709"><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.704"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><em>8</em></div><div class="g-th r" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></i><em>7</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/fugitive-hunter.png)"></i><em>6</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/mike-tyson-heavyweight-boxing.png)"></i><em>5</em></div><div class="g-th r" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/womens-volleyball-championship.png)"></i><em>4</em></div><div class="g-th cur" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/celebrity-deathmatch.png)"></i><em>3</em></div><div class="g-th f" style="--w:0.701"><em>2</em></div><div class="g-th f" style="--w:0.715"><em>1</em></div></div><div class="game-pos mg"><span class="hash">#</span>3</div><div class="game-price">NOTA 32</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7143">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-top-peores/celebrity-deathmatch.png" alt="" aria-hidden="true"><img src="img/ps2-top-peores/celebrity-deathmatch.png" alt="CELEBRITY DEATHMATCH box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">CELEBRITY DEATHMATCH</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2003</span><span class="g-chip">GOTHAM GAMES</span></div><div class="game-meta g-extra">DEV. BIG APE PRODUCTIONS · METACRITIC 32 · GAMESPOT 2,8 · GAMESPY 1/5</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO A LA PLASTILINA QUE NO ERA PLASTILINA</span>El programa de MTV de famosos de plastilina peleando, hecho juego cuando el programa ya no tenia capitulos nuevos. GameSpot le puso 2,8 y dijo que la jugabilidad era 'absolutamente horrida'.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA PELEA QUE SE GANA EN UN MINUTO</h4><div class="n-line">Metacritic 32 en PS2 (30 en PC, 36 en Xbox). Es de los mas nombrados del top: Den of Geek (#4), WatchMojo, SVG (en sus 5 peores) y Twinfinite (#6). Por eso, en el empate en 32, queda mas abajo que el volleyball.</div><div class="n-line">Lo hizo Big Ape Productions y lo publico Gotham Games (una marca de Take-Two), el 14 de octubre de 2003 en Norteamerica, para PS2, Xbox, PC y PS1. La version de GameCube se cancelo poco antes de salir por 'problemas de programacion'.</div><div class="n-line">Que era Celebrity Deathmatch: un programa de MTV (1998-2002) con famosos hechos de plastilina en stop motion que se peleaban en un ring hasta destrozarse. Den of Geek remata: el juego no parece de plastilina, y eso que los ClayFighter de los 90 si lo lograban.</div><div class="n-line">Lo que se juega: pelea 3D donde golpeas al rival hasta que su barra parpadea en rojo y aparece 'Kill!'; despues llenas el medidor de MTV (con burlas al publico) y lo rematas con un movimiento especial. Hay cajas con armas y mejoras. El elenco: Carmen Electra, Busta Rhymes, Jerry Springer, Marilyn Manson, Mr. T, Dennis Rodman y los integrantes de NSYNC, entre otros, mas monstruos como Frankenstein y el Hombre Lobo para desbloquear.</div><div class="n-line">Las criticas: GameSpot 2,8 (Alex Navarro: jugabilidad 'absolutamente horrida' y 'falta total de contenido que valga la pena'); Game Informer 2,75; GameSpy 1 de 5 (Matthew Freeman: 'muere de una muerte vacilante y sin gracia', con una inteligencia artificial 'idiota'); 1UP F. Den of Geek: la IA es tan tonta que cualquier pelea se gana en un minuto.</div><div class="n-line">Regla de humor: los famosos del juego son personas reales. El chiste va al juego (no parece plastilina, las peleas de un minuto), nunca a los famosos.</div><div class="n-cue">RETO 30 SEG: ganar una pelea completa en menos de un minuto, como dice Den of Geek. CHISTE: 'la plastilina se seca si la dejas al aire... este juego salio seco de fabrica'. Pasar a GoDai.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">11</span>
+    <div class="g-bg" style="background-image:url(img/ps2-top-peores/godai-elemental-force.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.709"><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.704"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><em>8</em></div><div class="g-th r" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></i><em>7</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/fugitive-hunter.png)"></i><em>6</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/mike-tyson-heavyweight-boxing.png)"></i><em>5</em></div><div class="g-th r" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/womens-volleyball-championship.png)"></i><em>4</em></div><div class="g-th r" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/celebrity-deathmatch.png)"></i><em>3</em></div><div class="g-th cur" style="--w:0.701"><i style="background-image:url(img/ps2-top-peores/godai-elemental-force.jpg)"></i><em>2</em></div><div class="g-th f" style="--w:0.715"><em>1</em></div></div><div class="game-pos mg"><span class="hash">#</span>2</div><div class="game-price">NOTA 27</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7000">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-top-peores/godai-elemental-force.jpg" alt="" aria-hidden="true"><img src="img/ps2-top-peores/godai-elemental-force.jpg" alt="GODAI: ELEMENTAL FORCE box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">GODAI: ELEMENTAL FORCE</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2002</span><span class="g-chip">3DO</span></div><div class="game-meta g-extra">DEV. 3DO · METACRITIC 27 · IGN 2,5 · GAMESPY 17%</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO AL NINJA QUE VUELA... DIRECTO AL SUELO</span>Un ninja que en vez de saltar planea por los aires con fuerza de voluntad, como en las peliculas de wuxia. La idea gustaba; jugarla no. IGN le puso 2,5 y GameSpot lo nomino a Peor Juego de PS2 del 2002.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL OTRO SOLDADITO DE 3DO</h4><div class="n-line">Metacritic 27 en PS2 (exclusivo de PS2). Aparece en cuatro listas: Twinfinite lo pone #1 de los peores de PS2, SVG #3 de 5, TheGamer #24 de 25 y la segunda lista de GamingBolt. GameSpot lo nomino a Peor Juego de PS2 del 2002; el premio se lo llevo, justamente, nuestro #1.</div><div class="n-line">Lo hizo y lo publico The 3DO Company, la misma de Army Men (#9). Salio el 21 de enero de 2002 en Norteamerica y en marzo en Europa; estaba anunciado para el otoño de 2001. Lo dirigio David Fruin y la musica es de Ashif Hakik.</div><div class="n-line">Lo que se juega: accion 3D con camaras fijas y foco en el combate cuerpo a cuerpo. Eres Hiro, un ninja que parte sin armas y va juntando espadas, cuchillos, lanzas y hachas asiaticas para hacer combos; puedes llevar dos armas de una mision a la siguiente. Tiene shurikens, bombas de humo y bolas de fuego. La firma: no saltas, planeas por fuerza de voluntad, al estilo de las peliculas de wire-fu, y al rodar para esquivar el juego se pone en camara lenta, como en Max Payne.</div><div class="n-line">Las criticas: EP Daily 1 de 10, GameSpy 17 de 100, IGN 2,5, GameSpot 3,3, revista oficial de PlayStation de EE. UU. 1,5 de 5. GamePro dijo que planear era 'un concepto inspirado', pero que ejecutarlo, como casi todos los movimientos, 'puede ser increiblemente irritante', y recomendo ver la pelicula The Swordsman II en vez de jugarlo.</div><div class="n-line">Ojo para el aire: GoDai ya era una nota baja en su epoca, y la PS2 de 2002 tenia al lado Devil May Cry (que esta en nuestro Top Mundial) como vara del genero. El contraste ayuda a entender la critica.</div><div class="n-line">Caja: NTSC USA, foto de la ficha de PriceCharting.</div><div class="n-cue">RETO 30 SEG: planear de una plataforma a otra sin caer. CHISTE: 'el ninja vuela con fuerza de voluntad... y a nosotros nos falto fuerza de voluntad para seguir'. Pasar al #1.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">12</span>
+    <div class="g-bg" style="background-image:url(img/ps2-top-peores/gravity-games-bike.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.709"><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.704"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><em>8</em></div><div class="g-th r" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></i><em>7</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/fugitive-hunter.png)"></i><em>6</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-top-peores/mike-tyson-heavyweight-boxing.png)"></i><em>5</em></div><div class="g-th r" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/womens-volleyball-championship.png)"></i><em>4</em></div><div class="g-th r" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/celebrity-deathmatch.png)"></i><em>3</em></div><div class="g-th r" style="--w:0.701"><i style="background-image:url(img/ps2-top-peores/godai-elemental-force.jpg)"></i><em>2</em></div><div class="g-th cur" style="--w:0.715"><i style="background-image:url(img/ps2-top-peores/gravity-games-bike.png)"></i><em>1</em></div></div><div class="game-pos mg"><span class="hash">#</span>1</div><div class="game-price">NOTA 24</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:418px;--ar:0.7129">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-top-peores/gravity-games-bike.png" alt="" aria-hidden="true"><img src="img/ps2-top-peores/gravity-games-bike.png" alt="GRAVITY GAMES BIKE: STREET VERT DIRT box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">GRAVITY GAMES BIKE: STREET VERT DIRT</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2002</span><span class="g-chip">MIDWAY</span></div><div class="game-meta g-extra">DEV. MIDWAY SAN DIEGO · METACRITIC 24 · GAMESPOT 1,7 · IGN 2/10</div></div>
+      <div class="game-why"><span class="lbl">▶ PREMIO A LA BICICLETA QUE SE QUEDA PEGADA EN TODO</span>La nota mas baja de toda la PS2 en Metacritic. Bicicletas BMX que se traban en los objetos y una camara que mira para cualquier lado. IGN lo comparo con el E.T. de Atari y GameSpot lo eligio Peor Juego de PS2 del 2002.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL ULTIMO LUGAR DE TODA LA LISTA</h4><div class="n-line">Metacritic 24 en PS2: es el ultimo juego de toda la lista de PS2 de Metacritic, la nota mas baja de la consola (lista leida el 2026-12-04). En Xbox le fue peor: 15. Aparece en Den of Geek (#2 de 15), SVG (#2 de 5) y GamingBolt. GameSpot le dio el premio a Peor Juego del 2002 en PS2 y tambien en Xbox.</div><div class="n-line">Lo hizo Midway Studios San Diego y lo publico Midway con su sello deportivo Midway Sports Asylum. Salio el 27 de junio de 2002 en PS2 y el 4 de septiembre en Xbox. Midway consiguio la licencia de los Gravity Games (un evento de deportes extremos de la epoca) en enero de 2000 y este fue el unico juego que saco con ella. La version de GameCube se cancelo.</div><div class="n-line">Lo curioso: en las vistas previas de IGN el sistema de trucos se veia fluido y elogiaban el diseño de niveles. En la E3 de 2002 ya criticaban los graficos y el ritmo lento. Tenia 21 corredores reales, como Dennis McCoy y Jamie Bestwick, y diez niveles grandes.</div><div class="n-line">Lo que se juega: BMX al estilo de Dave Mirra Freestyle BMX, con un boton para trucos y otro para modificarlos; cumples objetivos en cada nivel para abrir el siguiente. Detalle raro: repetir el mismo truco da siempre los mismos puntos, sin castigo.</div><div class="n-line">Las criticas: GameSpot 1,7 (Jeff Gerstmann lo llamo 'roto' y 'sin terminar'; al revisar la version de Xbox pregunto: '¿no lo habian cancelado?'); IGN 2 de 10 (Chris Roper lo comparo con el E.T. de Atari 2600); revista oficial de PlayStation de EE. UU. 0,5 de 5; Game Informer 2 de 10; GameSpy 20 de 100 ('tiende a hacerle honor a su nombre', por la gravedad). Den of Geek: 'nada funciona realmente en este juego' y 'la camara apunta a lo que quiere, que casi nunca es tu bicicleta'.</div><div class="n-line">Hilo con el canal: E.T. es el #1 de nuestro Top Peores de Atari 2600 y del especial de juegos de pelicula. Que IGN los compare es el puente perfecto para el cierre.</div><div class="n-line">Matiz amable: GameZone le dio 7 de 10 y elogio la musica, el tamaño de los niveles y la variedad de corredores.</div><div class="n-line">Caja: la imagen es la edicion australiana (PAL, clasificacion M15+); pendiente cambiarla por la NTSC USA.</div><div class="n-cue">RETO 30 SEG: hacer un grind sin quedar pegado en la baranda. CHISTE: 'se llama Gravity Games... y la gravedad gano todas las partidas'. Cierre: Coco redoble y pasar al analisis.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-mg">
+    <span class="slide-num">13</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><i style="background-image:url(img/ps2-top-peores/gravity-games-bike.png)"></i><i style="background-image:url(img/ps2-top-peores/godai-elemental-force.jpg)"></i><i style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></i><i style="background-image:url(img/ps2-top-peores/fugitive-hunter.png)"></i><i style="background-image:url(img/ps2-top-peores/mike-tyson-heavyweight-boxing.png)"></i><i style="background-image:url(img/ps2-top-peores/womens-volleyball-championship.png)"></i><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><i style="background-image:url(img/ps2-top-peores/celebrity-deathmatch.png)"></i></div>
+    <div class="hm-wrap"><div class="hm-head"><div class="pre">QUEDARON A UN PASO</div><div class="title">MENCIONES (DES)HONROSAS</div></div><div class="hm-grid"><div class="hm-card"><div class="tarrovision"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div></div></div></div><div class="tv-controls-bottom"></div></div><div class="hm-name">THE SOPRANOS: ROAD TO RESPECT</div><div class="hm-nota">NOTA 42</div></div><div class="hm-card"><div class="tarrovision"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div></div></div></div><div class="tv-controls-bottom"></div></div><div class="hm-name">PIMP MY RIDE</div><div class="hm-nota">NOTA 36</div></div><div class="hm-card"><div class="tarrovision"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div></div></div></div><div class="tv-controls-bottom"></div></div><div class="hm-name">CHARLIE AND THE CHOCOLATE FACTORY</div><div class="hm-nota">NOTA 35</div></div><div class="hm-card"><div class="tarrovision"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 04</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div></div></div></div><div class="tv-controls-bottom"></div></div><div class="hm-name">MCFARLANE'S EVIL PROPHECY</div><div class="hm-nota">NOTA 34</div></div><div class="hm-card"><div class="tarrovision"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 05</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div></div></div></div><div class="tv-controls-bottom"></div></div><div class="hm-name">FROGGER: THE GREAT QUEST</div><div class="hm-nota">NOTA 32</div></div><div class="hm-card"><div class="tarrovision"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 06</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div></div></div></div><div class="tv-controls-bottom"></div></div><div class="hm-name">TRIGGER MAN</div><div class="hm-nota">NOTA 32 · EN LA COLECCION</div></div></div></div>
+<aside class="notas"><h4>MENCIONES · RAPIDO, 10 SEGUNDOS CADA UNO</h4><div class="n-line">Pedido de Luis (2026-12-04): seis juegos que no entraron al top, mencionados al pasar, cada uno con su TarroVision para montar un clip corto. No se ordenan.</div><div class="n-line">Sopranos: Road to Respect (THQ, 2006; año por confirmar). Metacritic 42. Aparece en cuatro listas de peores, mas que varios del top, pero su nota es la mejor de todo el grupo: por eso queda en menciones. El juego de una serie premiadisima que no estuvo a la altura.</div><div class="n-line">Pimp My Ride (Activision, 2006; año por confirmar). Metacritic 36. El programa de MTV de tunear autos, hecho juego. Una sola lista de peores.</div><div class="n-line">Charlie and the Chocolate Factory (2005, juego de la pelicula; año por confirmar). Metacritic 35. Una sola lista de peores. Juego de pelicula, pero no estaba en el especial de los peores juegos de pelicula del canal.</div><div class="n-line">McFarlane's Evil Prophecy (Konami, 2004; año por confirmar). Metacritic 34. Pelea contra monstruos con figuras de Todd McFarlane, el de Spawn. Una sola lista de peores.</div><div class="n-line">Frogger: The Great Quest (Konami, 2001; año por confirmar). Metacritic 32. La rana de arcade convertida en plataformas 3D. Una sola lista de peores.</div><div class="n-line">Trigger Man (2004; editor y año por confirmar). Metacritic 32. No aparece en las listas que leimos, pero esta en la coleccion de Retrotarros: mostrarlo en mano. Es la mencion 'de la casa'.</div><div class="n-line">Cue: Coco elige cual de los seis le daria una segunda oportunidad.</div></aside>
+  </section>
+
+  <section class="slide g-nueva g-div g-cy">
+    <span class="slide-num">14</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><i style="background-image:url(img/ps2-top-peores/gravity-games-bike.png)"></i><i style="background-image:url(img/ps2-top-peores/godai-elemental-force.jpg)"></i><i style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></i><i style="background-image:url(img/ps2-top-peores/fugitive-hunter.png)"></i><i style="background-image:url(img/ps2-top-peores/mike-tyson-heavyweight-boxing.png)"></i><i style="background-image:url(img/ps2-top-peores/womens-volleyball-championship.png)"></i><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><i style="background-image:url(img/ps2-top-peores/celebrity-deathmatch.png)"></i></div>
+    <div class="divider">
+      <div class="pre cy">ANALISIS DEL TOP</div>
+      <div class="title cy">CUATRO DE 2002 Y DOBLETES</div>
+      <div class="sub">Cuatro de los diez salieron en 2002, en plena fiebre de la PS2. Hay dos de 3DO (Army Men y GoDai) y dos de Black Ops Entertainment (Terminator 3 y Fugitive Hunter), lanzados con una semana de diferencia. Y cuatro licencias: MTV, Los Simpson, Terminator y Tyson.</div>
+    </div>
+<aside class="notas"><h4>ANALISIS · HILOS QUE SE CIERRAN</h4><div class="n-line">Años: 2001 (Army Men), 2002 (Gravity Games, GoDai, Tyson y Simpsons), 2003 (Celebrity Deathmatch, Fugitive Hunter y Terminator 3), 2006 (25 to Life) y 2008 (Women's Volleyball). Casi todo cae en los primeros años, cuando cualquier cosa con licencia se vendia en la consola de moda.</div><div class="n-line">Hilo de 3DO: Army Men (#9) y GoDai (#2) son de la misma empresa, la de Trip Hawkins. Hilo de Black Ops Entertainment: Terminator 3 (#8) y Fugitive Hunter (#6), en noviembre de 2003, con una semana de diferencia.</div><div class="n-line">Hilo de los premios: GameSpot eligio a Gravity Games Bike (#1) como Peor Juego de PS2 del 2002 y dejo a GoDai (#2) entre los nominados. Nuestro top coincide con ese podio.</div><div class="n-line">Hilo de licencias: Celebrity Deathmatch (MTV), The Simpsons Skateboarding, Terminator 3 y Mike Tyson. Las licencias de cine mas famosas ya estan en el especial de juegos de pelicula.</div><div class="n-line">Matiz para no cargar la mano: la PS2 tiene la biblioteca mas grande de su generacion, y el Top Mundial lo prueba (GTA III, MGS2, God of War, Shadow of the Colossus). Varios de estos juegos tienen defensores: GameZone le dio 7 a Gravity Games, X-Play 3 de 5 a Simpsons y Game Informer 6,75 a Tyson.</div><div class="n-line">Las menciones (des)honrosas ya pasaron en la slide anterior. Otros que tambien aparecen en una lista y no se nombran: The Shield (36), American Idol (41) y Shadow the Hedgehog (45).</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-mg">
+    <span class="slide-num">15</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/ps2-top-peores/terminator-3.jpg)"></i><i style="background-image:url(img/ps2-top-peores/army-men-green-rogue.png)"></i><i style="background-image:url(img/ps2-top-peores/gravity-games-bike.png)"></i><i style="background-image:url(img/ps2-top-peores/godai-elemental-force.jpg)"></i><i style="background-image:url(img/ps2-top-peores/the-simpsons-skateboarding.png)"></i><i style="background-image:url(img/ps2-top-peores/fugitive-hunter.png)"></i><i style="background-image:url(img/ps2-top-peores/mike-tyson-heavyweight-boxing.png)"></i><i style="background-image:url(img/ps2-top-peores/womens-volleyball-championship.png)"></i><i style="background-image:url(img/ps2-top-peores/25-to-life.png)"></i><i style="background-image:url(img/ps2-top-peores/celebrity-deathmatch.png)"></i></div>
+    <div class="divider">
+      <div class="pre mg">GAME OVER</div>
+      <div class="title mg">INSERTA MONEDA PARA CONTINUAR</div>
+      <div class="sub">Coco cierra tocando el tema de Game Over en bateria. ¿Cual fue el peor juego de PS2 que te toco jugar? Cuentanos en los comentarios y suscribete a Retrotarros.</div>
+    </div>
+<aside class="notas"><h4>CIERRE · GAME OVER</h4><div class="n-line">Cierre con Coco: redoble de bateria y tema de Game Over. Gancho: preguntar quien tuvo alguno de estos en su PS2 (arrendado o regalado) y si aguanto mas de diez minutos.</div><div class="n-line">Si no se mostro en las menciones, cerrar con Trigger Man en mano: esta en la coleccion de Retrotarros.</div></aside>  </section>
+
+</div>
+
+<nav class="footer">
+  <button class="nav-btn" id="prevBtn">◀ ANTERIOR</button>
+  <div class="nav-center">
+    <div class="nav-counter" id="counter">01 / 14</div>
+    <div class="nav-progress"><div class="bar" id="bar"></div></div>
+  </div>
+  <div class="nav-hint"><kbd>←</kbd> <kbd>→</kbd> NAVEGAR · <kbd id="notasBtn" style="cursor:pointer" title="Mostrar/ocultar notas">N</kbd> NOTAS</div>
+  <button class="nav-btn" id="nextBtn">SIGUIENTE ▶</button>
+</nav>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+const counter = document.getElementById('counter');
+const bar = document.getElementById('bar');
+let current = 0;
+const total = slides.length;
+function pad(n) { return String(n).padStart(2, '0'); }
+function go(i) {
+  if (i < 0 || i >= total) return;
+  slides[current].classList.remove('active');
+  current = i;
+  slides[current].classList.add('active');
+  prevBtn.disabled = current === 0;
+  nextBtn.disabled = current === total - 1;
+  counter.textContent = pad(current + 1) + ' / ' + pad(total);
+  bar.style.width = ((current + 1) / total * 100) + '%';
+}
+prevBtn.addEventListener('click', () => go(current - 1));
+nextBtn.addEventListener('click', () => go(current + 1));
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); go(current + 1); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); go(current - 1); }
+  if (e.key === 'Home') { go(0); }
+  if (e.key === 'End') { go(total - 1); }
+  if (e.key === 'n' || e.key === 'N') { setRead(!document.body.classList.contains('read-mode')); }
+});
+function setRead(on) { document.body.classList.toggle('read-mode', on); }
+if (new URLSearchParams(location.search).get('notas') === '1') setRead(true);
+const notasBtn = document.getElementById('notasBtn');
+if (notasBtn) notasBtn.addEventListener('click', () => setRead(!document.body.classList.contains('read-mode')));
+const deckEl = document.getElementById('deck');
+deckEl.addEventListener('click', (e) => {
+  if (e.target.closest('.notas, button, a, kbd, input, textarea, select')) return;
+  const w = window.innerWidth;
+  if (e.clientX < w * 0.2) { go(current - 1); }
+  else if (e.clientX > w * 0.8) { go(current + 1); }
+});
+go(0);
+</script>
+
+</body>
+</html>

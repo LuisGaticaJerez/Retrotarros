@@ -6,6 +6,15 @@
 
 TarroDL, TarroStudio, TarroBot y TarroLauncher tienen repo propio en `D:\Recursos Retrotarros\TarroTools\` (ver la tabla en `CLAUDE.md` y `docs/tarrobot/plan-separacion-tarrobot-studio.md`). **Trabajo sobre una herramienta = sesión aparte en su repo.** Este repo es solo contenido. Quedan aquí `tarrobot.py`, `capture-slides.py` y `_studio_layout.py`. El sync `sync-tarrobot-to-drive.ps1` lleva solo datos; el panel se publica con `publicar-en-drive.ps1` de TarroStudio.
 
+## Pack de rankings de PS2 (2026-12-04): Top Peores, Top Precios y Joyas ocultas armados
+
+**Hecho (rama `claude/project-thread-uk9uxy`, PR a master; merge y syncs solo con el dale de Luis):** Luis pidió el pack de PS2 con el molde de Xbox 360 (el Top Mundial ya existía desde el 2026-10-22). Los tres van con gráfica nueva, caja alta, letra grande, pauta, discusión, kit y `.tarrobot.json`; tablero en `docs/arcos/ps2.md`.
+- `ps2-top-peores`: dos o más de siete listas de peores, orden por Metacritic PS2. #1 Gravity Games Bike (24). Slide de menciones (des)honrosas con seis TarroVision (decisión de Luis; la inserta el driver).
+- `ps2-top-precios`: PriceCharting CIB del 2026-12-04, #1 Kuon (USD 1.925), tres rarezas y grial compartido: GTA III (WATA 10.0) y Call of Duty: Finest Hour (WATA 9,8), sellados, USD 22.800 cada uno. **Luis decidió que el grial sea un juego, no hardware, y compartido si hay empate.**
+- `ps2-joyas-ocultas`: primer ranking con el **criterio nuevo de Joyas ocultas** (Luis, 2026-12-04, regla en `CLAUDE.md`: buena nota y pocas ventas o poca fama; los éxitos de ventas fuera). #1 Virtua Fighter 4 (94); entra Ico.
+
+**Falta:** (a) decisiones de Luis ya aplicadas el 2026-12-04; queda abierto solo lo marcado en las discusiones (Xenosaga lenticular en Precios, SSX y Sly 2 sin cifra de ventas en Joyas); (b) merge del PR y syncs (`sync-to-drive.ps1 -Episodios ps2-top-peores,ps2-top-precios,ps2-joyas-ocultas` y `sync-tarrobot-to-drive.ps1 -Rapido`); (c) las capturas se hicieron en la nube: regenerarlas en el PC antes del sync; (d) lo "por confirmar" de las pautas (ventas y premios de una sola fuente, nota de DOA2 Hardcore, venta del grial en Heritage). Drivers en `.cache/gen_ps2_*.py` + `.cache/ps2_pack_lib.py` (copia en `/mnt/project-files/rankings/ps2/` del proyecto).
+
 ## Pack de rankings de Xbox 360 (2026-12-02): armado el Top Mundial
 
 **Hecho (en la rama `claude/rankings-xbox360-1f80e3`, commit local, sin push, sin sync a Drive hasta el dale de Luis):** `xbox360-top-mundial` (HTML en `studio/rankings/top-mundial/`, 14 slides, gráfica nueva, letra grande para TV, caja alta, notas ocultas de 440 a 500 palabras por juego, 10 cajas), pauta, discusión, kit de YouTube, capturas y tablero del arco (`docs/arcos/xbox360.md`). Driver y notas en `.cache/gen_xbox360_top_mundial.py` (gitignored; copia en la carpeta de notas de la sesión).

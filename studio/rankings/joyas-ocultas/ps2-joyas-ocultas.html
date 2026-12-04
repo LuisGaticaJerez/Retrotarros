@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RETROTARROS · PS2 JOYAS OCULTAS</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+:root {
+  --mg: #FF2E88; --cy: #00E5FF; --ye: #FFD23F; --pu: #2D1B69;
+  --bo: #F5F0E8; --dk: #06030f; --card-bg: rgba(12, 6, 32, 0.92);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; overflow: hidden; background: var(--dk); font-family: 'Share Tech Mono', monospace; color: var(--bo); }
+body {
+  background-image:
+    radial-gradient(ellipse 100% 50% at 50% -5%, rgba(255,46,136,.12) 0%, transparent 65%),
+    repeating-linear-gradient(0deg, transparent 0px, transparent 39px, rgba(255,255,255,.014) 39px, rgba(255,255,255,.014) 40px),
+    repeating-linear-gradient(90deg, transparent 0px, transparent 39px, rgba(255,255,255,.014) 39px, rgba(255,255,255,.014) 40px);
+}
+header { position: fixed; top: 0; left: 0; right: 0; height: 56px; z-index: 200; background: rgba(6, 3, 15, 0.97); border-bottom: 2px solid var(--mg); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; }
+.hdr-logo { font-family: 'Orbitron'; font-weight: 900; font-size:23px; color: var(--mg); text-shadow: 0 0 14px rgba(255,46,136,.6); letter-spacing: 3px; }
+.hdr-tag { font-family: 'Share Tech Mono'; font-size:14px; color: var(--ye); letter-spacing: 3px; }
+.hdr-rec { display: flex; align-items: center; gap: 8px; font-family: 'Press Start 2P'; font-size:9px; color: var(--mg); }
+.dot { width: 10px; height: 10px; background: var(--mg); border-radius: 50%; animation: blink 1.2s ease-in-out infinite; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.15} }
+.deck { position: fixed; top: 56px; left: 0; right: 0; bottom: 64px; overflow: hidden; }
+.slide { position: absolute; inset: 0; padding: 28px 44px; overflow: hidden; opacity: 0; pointer-events: none; transition: opacity .22s; }
+.slide.active { opacity: 1; pointer-events: auto; }
+.slide-num { position: absolute; top: 16px; right: 24px; font-family: 'Press Start 2P'; font-size:10px; color: rgba(255,255,255,.22); letter-spacing: 2px; }
+.portada { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; height: 100%; }
+.portada .ep-tag { font-family: 'Press Start 2P'; font-size:13px; color: var(--cy); letter-spacing: 5px; margin-bottom: 22px; }
+.portada .ep-title { font-family: 'Orbitron'; font-weight: 900; font-size:71px; letter-spacing: 1.5px; line-height: 1.05; color: #fff; margin-bottom: 18px; max-width: 1100px; }
+.portada .ep-title .vs { color: var(--mg); text-shadow: 0 0 22px rgba(255,46,136,.55); }
+.portada .ep-sub { font-family: 'Share Tech Mono'; font-size:21px; color: var(--ye); letter-spacing: 4px; }
+.divider { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; height: 100%; }
+.divider .pre { font-family: 'Press Start 2P'; font-size:13px; letter-spacing: 6px; margin-bottom: 24px; }
+.divider .pre.cy { color: var(--cy); } .divider .pre.mg { color: var(--mg); }
+.divider .title { font-family: 'Orbitron'; font-weight: 900; font-size:90px; letter-spacing: 2px; line-height: 1; color: #fff; margin-bottom: 22px; }
+.divider .title.cy { color: var(--cy); text-shadow: 0 0 22px rgba(0,229,255,.5); }
+.divider .title.mg { color: var(--mg); text-shadow: 0 0 22px rgba(255,46,136,.55); }
+.divider .sub { font-family: 'Share Tech Mono'; font-size:21px; color: rgba(255,255,255,.7); letter-spacing: 2px; max-width: 800px; line-height: 1.6; }
+
+/* HIBRIDO */
+.slide-hybrid { display: grid; grid-template-rows: auto 1fr auto auto; height: 100%; gap: 14px; max-width: 1400px; margin: 0 auto; }
+.hybrid-head { display: flex; align-items: center; justify-content: space-between; }
+.game-pos { font-family: 'Orbitron'; font-weight: 900; font-size:74px; line-height: 1; letter-spacing: 1px; }
+.game-pos.cy { color: var(--cy); text-shadow: 0 0 20px rgba(0,229,255,.55); }
+.game-pos.mg { color: var(--mg); text-shadow: 0 0 20px rgba(255,46,136,.6); }
+.game-pos .hash { font-size:32px; color: rgba(255,255,255,.35); margin-right: 4px; }
+.game-block-label { font-family: 'Press Start 2P'; font-size:10px; letter-spacing: 3px; padding: 6px 12px; border: 1px solid; }
+.game-block-label.cy { color: var(--cy); border-color: var(--cy); }
+.game-block-label.mg { color: var(--mg); border-color: var(--mg); }
+.hybrid-body { display: grid; grid-template-columns: 38% 1fr; gap: 32px; align-items: center; justify-items: center; min-height: 0; }
+.cart-wrap { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; min-height: 0; }
+.cart { position: relative; width: min(100%, 380px); aspect-ratio: 5/4; max-height: 100%; background: linear-gradient(180deg, #1f1f24 0%, #0d0d12 100%); border-radius: 12px 12px 6px 6px; box-shadow: 0 0 0 2px rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08); }
+.cart::before { content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 78%; height: 14%; background: linear-gradient(180deg, #2a2a2f 0%, #1a1a1f 100%); border-radius: 0 0 6px 6px; box-shadow: inset 0 -1px 0 rgba(0,0,0,.6); z-index: 3; }
+.cart-img-wrap { position: absolute; inset: 14% 10% 10%; border-radius: 4px; overflow: hidden; background: var(--label-1, #2D1B69); box-shadow: inset 0 0 0 3px rgba(255,255,255,.07), inset 0 0 0 6px rgba(0,0,0,.25), 0 4px 14px rgba(0,0,0,.4); }
+.cart-img-wrap img { display: block; width: 100%; height: 100%; object-fit: contain; position: relative; z-index: 2; }
+.cart-img-wrap img.cart-img-bg { object-fit: cover; filter: blur(22px) brightness(0.55) saturate(1.2); transform: scale(1.1); z-index: 1; position: absolute; inset: 0; }
+.cart-fallback { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 18px; background: linear-gradient(135deg, var(--label-1, #2D1B69) 0%, var(--label-2, #4a2a99) 100%); text-align: center; }
+.cart-fallback::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 22%; background: linear-gradient(180deg, rgba(255,255,255,.16) 0%, transparent 100%); pointer-events: none; }
+.cart-fallback .title { font-family: 'Orbitron'; font-weight: 900; font-size: clamp(14px, 1.8vw, 22px); line-height: 1.05; color: #fff; letter-spacing: .5px; text-shadow: 0 2px 4px rgba(0,0,0,.5); z-index: 2; }
+.cart-fallback .sub { font-family: 'Press Start 2P'; font-size:9px; letter-spacing: 2px; color: rgba(255,255,255,.7); margin-top: 8px; z-index: 2; }
+.cart-console { position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); font-family: 'Press Start 2P'; font-size:8px; letter-spacing: 3px; color: rgba(255,255,255,.22); z-index: 4; }
+.lb-default { --label-1:#2D1B69; --label-2:#4a2a99; }
+.lb-mario   { --label-1:#a01818; --label-2:#d62828; }
+.lb-zelda   { --label-1:#1a4a1a; --label-2:#2f7a2f; }
+.lb-rpg     { --label-1:#5a1a8a; --label-2:#8a2fc4; }
+.lb-action  { --label-1:#a01818; --label-2:#d62828; }
+.lb-metroid { --label-1:#3a1a6b; --label-2:#5a2a9b; }
+.lb-yoshi   { --label-1:#1a6b3a; --label-2:#2f9b5a; }
+.lb-dkc     { --label-1:#7a3a1a; --label-2:#b85820; }
+.lb-eb      { --label-1:#c2872f; --label-2:#e8b04a; }
+.lb-kart    { --label-1:#c25c00; --label-2:#ff8a1f; }
+.lb-fox     { --label-1:#1a2a4a; --label-2:#3a5fa0; }
+
+.tv-wrap { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; min-height: 0; container-type: size; }
+.tarrovision { width: min(100cqh, 100cqw); height: min(100cqh, 100cqw); max-width: 100%; max-height: 100%; background: linear-gradient(180deg, #1a1a1f 0%, #0d0d12 100%); border-radius: 22px; padding: 18px 22px; box-shadow: 0 0 0 2px rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.08), inset 0 -2px 0 rgba(0,0,0,.4); display: grid; grid-template-rows: auto 1fr auto; gap: 10px; }
+.tv-controls-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 4px; }
+.tv-led { width: 9px; height: 9px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #ff8fb8 0%, var(--mg) 60%, #7a0030 100%); box-shadow: 0 0 10px rgba(255,46,136,.8), inset 0 0 2px rgba(0,0,0,.5); }
+.tv-brand { flex: 1; text-align: center; font-family: 'Press Start 2P'; font-size:12px; color: var(--ye); letter-spacing: 3px; text-shadow: 0 0 8px rgba(255,210,63,.4); }
+.tv-channel { font-family: 'Share Tech Mono'; font-size:13px; color: var(--cy); letter-spacing: 2px; padding: 3px 9px; border: 1px solid rgba(0,229,255,.4); background: rgba(0,229,255,.06); }
+.tv-screen { position: relative; background: #2a2a2f; border-radius: 12px; padding: 14px; box-shadow: inset 0 0 0 2px #3a3a3f, inset 0 0 14px rgba(0,0,0,.6); min-height: 0; }
+.tv-screen-inner { position: relative; width: 100%; height: 100%; background: #000; border-radius: 16px / 8px; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(255,255,255,.05), inset 0 0 40px rgba(0,0,0,.95); }
+.tv-screen-inner img, .tv-screen-inner video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tv-screen-inner::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(0,0,0,0) 0px, rgba(0,0,0,0) 2px, rgba(0,0,0,.18) 2px, rgba(0,0,0,.18) 3px); z-index: 3; mix-blend-mode: multiply; }
+.tv-screen-inner::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 110% 70% at 50% 0%, rgba(255,255,255,.08) 0%, transparent 55%), radial-gradient(ellipse 90% 50% at 50% 100%, rgba(0,229,255,.06) 0%, transparent 60%); z-index: 4; }
+.tv-noscreen { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 50%, rgba(45,27,105,.6) 0%, #000 80%), repeating-linear-gradient(0deg, #0a0a14 0px, #0a0a14 1px, #14142a 1px, #14142a 2px); color: rgba(255,255,255,.35); text-align: center; padding: 24px; z-index: 2; }
+.tv-noscreen .tv-noscreen-big { font-family: 'Press Start 2P'; font-size:16px; color: var(--mg); letter-spacing: 3px; margin-bottom: 10px; text-shadow: 0 0 12px rgba(255,46,136,.5); }
+.tv-noscreen .tv-noscreen-sub { font-family: 'Share Tech Mono'; font-size:13px; letter-spacing: 2px; color: rgba(0,229,255,.55); }
+.tv-controls-bottom { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 12px; padding: 2px 4px 0; }
+.tv-knob { width: 28px; height: 28px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #5a5a60 0%, #2a2a30 60%, #0a0a0e 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.15), inset 0 -2px 0 rgba(0,0,0,.4), 0 2px 4px rgba(0,0,0,.6); position: relative; }
+.tv-knob::after { content: ""; position: absolute; top: 5px; left: 50%; width: 2px; height: 9px; background: var(--ye); transform-origin: bottom center; transform: translateX(-50%) rotate(45deg); box-shadow: 0 0 4px rgba(255,210,63,.6); }
+.tv-knob.cy::after { background: var(--cy); box-shadow: 0 0 4px rgba(0,229,255,.6); transform: translateX(-50%) rotate(-30deg); }
+.tv-speaker { height: 22px; background: repeating-linear-gradient(90deg, #0a0a0e 0px, #0a0a0e 3px, #1a1a1f 3px, #1a1a1f 6px); border-radius: 4px; box-shadow: inset 0 1px 0 rgba(255,255,255,.05), inset 0 -1px 0 rgba(0,0,0,.6); }
+
+.hybrid-title { text-align: center; display: flex; flex-direction: column; gap: 4px; }
+.game-title { font-family: 'Orbitron'; font-weight: 900; font-size:30px; color: #fff; letter-spacing: 1px; line-height: 1.1; }
+.game-meta { font-family: 'Share Tech Mono'; font-size:14px; color: rgba(255,255,255,.5); letter-spacing: 2px; }
+.game-why { max-width: 1200px; margin: 0 auto; padding: 12px 22px; background: rgba(255,255,255,.04); border-left: 4px solid var(--ye); font-family: 'Share Tech Mono'; font-size:16.7px; line-height: 1.55; color: rgba(255,255,255,.86); text-align: left; }
+.game-why .lbl { display: block; font-family: 'Press Start 2P'; font-size:9px; color: var(--ye); letter-spacing: 2px; margin-bottom: 6px; }
+
+nav.footer { position: fixed; bottom: 0; left: 0; right: 0; height: 64px; background: rgba(6, 3, 15, 0.97); border-top: 2px solid var(--cy); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; z-index: 200; }
+.nav-btn { background: transparent; border: 2px solid var(--cy); color: var(--cy); font-family: 'Press Start 2P'; font-size:10px; padding: 10px 18px; letter-spacing: 2px; cursor: pointer; transition: all .15s; border-radius: 2px; }
+.nav-btn:hover:not(:disabled) { background: var(--cy); color: #000; }
+.nav-btn:disabled { opacity: .25; cursor: not-allowed; }
+.nav-center { display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 1; margin: 0 24px; }
+.nav-counter { font-family: 'Press Start 2P'; font-size:12px; color: var(--mg); letter-spacing: 3px; }
+.nav-progress { width: 100%; max-width: 480px; height: 4px; background: rgba(255,255,255,.08); border-radius: 2px; overflow: hidden; }
+.nav-progress .bar { height: 100%; background: linear-gradient(90deg, var(--mg), var(--cy)); width: 0; transition: width .25s; box-shadow: 0 0 8px rgba(255,46,136,.5); }
+.nav-hint { font-family: 'Share Tech Mono'; font-size:13px; color: rgba(255,255,255,.4); letter-spacing: 2px; }
+.nav-hint kbd { display: inline-block; padding: 2px 8px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 3px; font-family: 'Share Tech Mono'; font-size:13px; color: var(--ye); margin: 0 2px; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--dk); }
+::-webkit-scrollbar-thumb { background: var(--mg); border-radius: 3px; }
+</style>
+<style>
+.game-price{font-family:'Orbitron';font-weight:900;font-size:48px;line-height:1;color:var(--ye);text-shadow:3px 3px 0 #000, 0 0 26px rgba(255,210,63,.7);letter-spacing:1px;white-space:nowrap;border:3px solid var(--ye);padding:8px 18px;border-radius:6px;background:rgba(255,210,63,.07);align-self:flex-start}
+.notas{position:absolute;top:0;right:0;width:460px;height:100%;z-index:150;display:none;flex-direction:column;gap:10px;padding:26px 22px 30px;overflow-y:auto;background:linear-gradient(90deg,rgba(6,3,15,.55) 0%,rgba(6,3,15,.96) 26%);border-left:2px solid var(--ye);backdrop-filter:blur(2px)}
+body.read-mode .slide.active .notas{display:flex}
+.notas h4{font-family:'Press Start 2P';font-size:9px;color:var(--ye);letter-spacing:2px;margin-top:4px}
+.notas h4:first-child{margin-top:0}
+.notas .n-line{font-family:'Share Tech Mono';font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.92);border-left:3px solid var(--cy);padding:3px 0 3px 11px}
+.notas .n-cue{border-left-color:var(--mg);color:var(--ye)}
+.notas .n-cue b{color:#fff}
+.read-indicator{position:fixed;top:64px;right:16px;z-index:300;font-family:'Press Start 2P';font-size:8px;color:#000;background:var(--ye);padding:6px 10px;border-radius:3px;display:none;box-shadow:0 0 14px rgba(255,210,63,.5)}
+body.read-mode .read-indicator{display:block}
+.game-title{font-size:44px !important}
+.game-meta{font-size:19px !important}
+.game-why{font-size:26px !important;line-height:1.5 !important}
+.game-why .lbl{font-size:13px !important}
+.hybrid-body{display:contents}
+.slide-hybrid{max-width:1750px;grid-template-columns:40% 1fr;grid-template-rows:auto auto auto 1fr;grid-template-areas:"head head" "cart tv" "title tv" "why tv";gap:20px 44px}
+.hybrid-head{grid-area:head}
+.cart-wrap{grid-area:cart;align-self:start}
+.cart{width:min(100%,620px)}
+.tv-wrap{grid-area:tv;align-items:flex-start}
+.tarrovision{width:100%;height:100%;aspect-ratio:auto;max-width:100%;max-height:100%}
+.hybrid-title{grid-area:title;text-align:left;align-items:flex-start}
+.game-why{grid-area:why;max-width:none}
+.game-title{font-size:52px !important}
+.game-meta{font-size:24px !important;line-height:1.35 !important}
+.game-why{font-size:32px !important;line-height:1.4 !important}
+.game-why .lbl{font-size:19px !important;margin-bottom:10px !important;line-height:1.5 !important}
+.slide-hybrid{grid-template-columns:46% 1fr !important}
+.cart{width:min(100%,440px) !important}
+.divider .pre{font-size:22px !important;letter-spacing:5px !important}
+.divider .sub{font-size:34px !important;line-height:1.5 !important;max-width:1500px !important;letter-spacing:1px !important}
+.portada .ep-sub{font-size:34px !important}
+.slide-hybrid.box-alta{grid-template-columns:auto minmax(0,1fr) 51% !important;grid-template-rows:auto auto 1fr !important;grid-template-areas:"head head head" "cart title tv" "why why tv" !important;gap:26px 40px !important;max-width:1800px !important}
+.slide-hybrid.box-alta .cart-wrap{align-self:stretch !important;justify-content:flex-start !important;align-items:flex-start !important;height:auto !important;min-height:auto !important}
+.slide-hybrid.box-alta .cart{height:min(var(--bh),40vh) !important;max-height:var(--bh) !important;width:auto !important;aspect-ratio:var(--ar) !important;background:none !important;box-shadow:none !important;border-radius:0 !important}
+.slide-hybrid.box-alta .cart::before{display:none !important}
+.slide-hybrid.box-alta .cart-img-wrap{position:relative !important;inset:auto !important;width:100% !important;height:100% !important;background:none !important;box-shadow:none !important;overflow:visible !important}
+.slide-hybrid.box-alta .cart-img-wrap img.cart-img-bg{display:none !important}
+.slide-hybrid.box-alta .cart-img-wrap img:not(.cart-img-bg){width:100% !important;height:100% !important;object-fit:fill !important;border-radius:6px;box-shadow:0 0 0 2px var(--cy),0 0 34px rgba(0,229,255,.35),0 18px 40px rgba(0,0,0,.65)}
+.slide-hybrid.box-alta .cart-fallback{border-radius:6px;box-shadow:0 0 0 2px var(--cy),0 0 34px rgba(0,229,255,.35),0 18px 40px rgba(0,0,0,.65)}
+.slide-hybrid.box-alta .cart-console{position:absolute !important;top:100% !important;bottom:auto !important;left:0 !important;transform:none !important;margin-top:8px;font-size:11px !important;color:rgba(255,255,255,.45) !important}
+.slide-hybrid.box-alta .hybrid-title{align-self:center !important}
+.slide-hybrid.box-alta .game-why{align-self:stretch !important;display:flex !important;flex-direction:column !important;justify-content:center !important}
+.slide-hybrid.box-alta .game-title{font-size:48px !important;line-height:1.05 !important}
+.slide-hybrid.box-alta .game-meta{font-size:22px !important}
+.g-nueva{}
+.g-nueva .slide-num{z-index:3}
+.g-mos{position:absolute;inset:-20px;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr);filter:blur(10px) brightness(.35) saturate(1.2);z-index:0}
+.g-mos.tenue{filter:blur(12px) brightness(.24) saturate(1.2)}
+.g-mos i{display:block;background-size:cover;background-position:center}
+.g-mos i.g-lb{background:linear-gradient(135deg,var(--label-1,#2D1B69),var(--label-2,#4a2a99))}
+.slide.g-nueva .portada,.slide.g-nueva .divider{position:relative;z-index:2}
+.slide.g-nueva .portada{text-shadow:0 0 30px #000,0 0 10px #000}
+.slide.g-div{display:flex;align-items:center;justify-content:center}
+.slide.g-div .divider{height:auto;width:min(1500px,78%);padding:48px 64px;background:rgba(6,3,15,.72);border:3px solid;border-radius:14px}
+.slide.g-div.g-cy .divider{border-color:var(--cy);box-shadow:0 0 40px rgba(0,229,255,.3)}
+.slide.g-div.g-mg .divider{border-color:var(--mg);box-shadow:0 0 40px rgba(255,46,136,.3)}
+.g-bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(22px) brightness(.3) saturate(1.3);z-index:0}
+.g-bg.g-lb{background:linear-gradient(135deg,var(--label-1,#2D1B69),var(--label-2,#4a2a99));filter:blur(22px) brightness(.45)}
+.slide.g-nueva .slide-hybrid{position:relative;z-index:2}
+.g-chips{display:flex;flex-wrap:wrap;gap:10px}
+.g-extra{margin-top:6px}
+.g-chip{font-family:'Orbitron';font-weight:700;font-size:22px;letter-spacing:1px;padding:6px 14px;border:2px solid rgba(0,229,255,.7);border-radius:6px;color:var(--cy);background:rgba(6,3,15,.55)}
+.g-chip.y{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 16px rgba(255,210,63,.5)}
+.slide.g-nueva .hybrid-head{position:relative}
+.slide.g-nueva .hybrid-head .game-pos{max-width:360px}
+.g-barra{position:absolute;left:50%;top:50%;transform:translate(calc(-50% + var(--dx,0px)),-50%);display:flex;align-items:center;gap:6px;z-index:5}
+.g-th{position:relative;height:var(--u);width:calc(var(--u)*var(--w));flex:none;border:2px solid rgba(0,229,255,.75);border-radius:4px;overflow:hidden;background:#0c0720}
+.g-th i{position:absolute;inset:0;background-size:cover;background-position:center}
+.g-th em{position:absolute;left:4px;bottom:0;font-style:normal;font-family:'Orbitron';font-weight:900;font-size:19px;color:#fff;text-shadow:0 0 4px #000,0 0 4px #000}
+.g-th.f{border-color:rgba(255,255,255,.2)}
+.g-th.f em{color:rgba(255,255,255,.45)}
+.g-th.cur{border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.8)}
+.g-th.cur em{color:var(--ye)}
+.g-pip{width:var(--u);height:var(--u);flex:none;display:flex;align-items:center;justify-content:center;border:2px solid rgba(0,229,255,.75);background:rgba(0,229,255,.18);border-radius:4px;font-family:'Orbitron';font-weight:900;font-size:16px;color:#fff}
+.g-pip.f{border-color:rgba(255,255,255,.2);background:transparent;color:rgba(255,255,255,.35)}
+.g-pip.rr{border-color:rgba(255,46,136,.8);color:var(--mg);background:transparent}
+.g-pip.gg{border-color:rgba(255,210,63,.85);color:var(--ye);background:transparent}
+.g-pip.cur{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.8)}
+.g-sep{width:3px;height:30px;flex:none;margin:0 6px;background:rgba(255,255,255,.28)}
+</style>
+<script id="g-fit">
+(function(){function fit(){document.querySelectorAll('.slide-hybrid.box-alta .game-why,.slide-hybrid.box-ancha .game-why').forEach(function(w){var h=w.closest('.slide-hybrid'),fs=40;w.style.setProperty('font-size',fs+'px','important');while(fs>32&&w.getBoundingClientRect().bottom>h.getBoundingClientRect().bottom+1){fs--;w.style.setProperty('font-size',fs+'px','important');}});}
+window.addEventListener('load',fit);window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();
+</script>
+</head>
+<body>
+<div class="read-indicator">● MODO LECTURA (N)</div>
+
+
+<header>
+  <div class="hdr-logo">RETROTARROS</div>
+  <div class="hdr-tag">SONY PLAYSTATION 2 · JOYAS OCULTAS</div>
+  <div class="hdr-rec"><div class="dot"></div>EN VIVO</div>
+</header>
+
+<div class="deck" id="deck">
+
+  <section class="slide active g-nueva">
+    <span class="slide-num">01</span>
+    <div class="g-mos"><i style="background-image:url(img/ps2-joyas-ocultas/ssx.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/twisted-metal-black.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/sly-2.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/dead-or-alive-2-hardcore.jpg)"></i><i style="background-image:url(img/ps2-joyas-ocultas/klonoa-2.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/ico.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/virtua-fighter-4.png)"></i></div>
+    <div class="portada">
+      <div class="ep-tag">GENERACION 6 · RANKING DE CALIDAD, SIN PRECIOS</div>
+      <div class="ep-title">JOYAS OCULTAS <span class="vs">PS2</span></div>
+      <div class="ep-sub">DIEZ JUEGOS QUE LA CRITICA AMO Y QUE CASI NADIE COMPRO</div>
+    </div>
+<aside class="notas"><h4>INTRO · DE QUE VA</h4><div class="n-line">Ultimo ranking del pack de PS2 (Top Mundial, Top Peores, Top Precios y este). Ranking de calidad: no hay precios.</div><div class="n-line">Criterio nuevo (Luis, 2026-12-04), que vale desde ahora para todas las Joyas ocultas: un seguidor pregunto si las joyas eran de verdad ocultas o solo los que no cupieron en el top 10. Por eso aqui entran juegos con nota alta que VENDIERON POCO o son POCO CONOCIDOS; los exitos de millones de copias quedan fuera aunque tengan mejor nota. Se dice al aire: es la respuesta a ese comentario.</div><div class="n-line">Por eso no estan Jak and Daxter (2 millones solo en EE. UU.), Ratchet &amp; Clank: Up Your Arsenal (3,2 millones), Guitar Hero II (3,1 millones), Ace Combat 04 (2,64 millones) ni Persona 4 (una saga enorme hoy). Si alguien los extraña en los comentarios, esa es la respuesta.</div><div class="n-line">Dentro de la lista se ordena por la nota Metacritic de la version de PS2 (pesa mas la critica); en los empates sube el que vendio menos. Ninguno esta en el Top Mundial de PS2. Ico si entra aunque sea del mismo equipo que Shadow of the Colossus: 'si es bueno, no importa el estudio' (Luis).</div><div class="n-line">En la coleccion de Retrotarros: Twisted Metal: Black (#5, completo) y Sly 2 (#7), mas el primer Sly. Mostrarlos en mano.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-ye">
+    <span class="slide-num">02</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/ps2-joyas-ocultas/ssx.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/twisted-metal-black.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/sly-2.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/dead-or-alive-2-hardcore.jpg)"></i><i style="background-image:url(img/ps2-joyas-ocultas/klonoa-2.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/ico.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/virtua-fighter-4.png)"></i></div>
+    <div class="divider">
+      <div class="pre ye">NO SON LOS FAMOSOS</div>
+      <div class="title ye">BUENOS Y POCO VENDIDOS</div>
+      <div class="sub">Nada de los que vendieron millones. Estos diez tuvieron entre 86 y 94 en Metacritic para PS2, vendieron poco o casi nadie los nombra. Uno por franquicia. Empezamos desde el #10.</div>
+    </div>
+<aside class="notas"><h4>EL CRITERIO · PARA DECIRLO EN CAMARA</h4><div class="n-line">Que decir: 'Nos preguntaron si las joyas ocultas eran de verdad ocultas. Esta vez la regla es clara: buena nota, pero pocas ventas o poca fama. Los que vendieron millones, como Jak o Ratchet, no entran aunque sean buenisimos'.</div><div class="n-line">Despues: 'Entre ellos manda la nota de la critica en Metacritic para la version de PS2, de 86 a 94. Cuando empatan, sube el que vendio menos'.</div><div class="n-line">Tono: siempre a favor del juego. La critica de la epoca va solo en las notas.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">03</span>
+    <div class="g-bg" style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th cur" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><em>10</em></div><div class="g-th f" style="--w:0.705"><em>9</em></div><div class="g-th f" style="--w:0.705"><em>8</em></div><div class="g-th f" style="--w:0.705"><em>7</em></div><div class="g-th f" style="--w:0.705"><em>6</em></div><div class="g-th f" style="--w:0.705"><em>5</em></div><div class="g-th f" style="--w:0.682"><em>4</em></div><div class="g-th f" style="--w:0.705"><em>3</em></div><div class="g-th f" style="--w:0.705"><em>2</em></div><div class="g-th f" style="--w:0.705"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>10</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:419px;--ar:0.7064">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-joyas-ocultas/beyond-good-evil.png" alt="" aria-hidden="true"><img src="img/ps2-joyas-ocultas/beyond-good-evil.png" alt="BEYOND GOOD & EVIL box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 10</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">BEYOND GOOD & EVIL</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2003</span><span class="g-chip">UBISOFT MONTPELLIER</span></div><div class="game-meta g-extra">METACRITIC 86</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Jade, fotoperiodista y espia, destapa una conspiracion en el planeta Hillys con su camara como arma principal. Lo creo Michel Ancel, el de Rayman. 86 en Metacritic y hoy es un juego de culto.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA CAMARA COMO ARMA</h4><div class="n-line">Fuente: Metacritic 86 para PS2 (lista legacy de Metacritic de PS2, leida el 2026-12-04). Salio el 11 de noviembre de 2003 en Norteamerica para PS2 (tambien en GameCube, Xbox y PC). Lo hizo Ubisoft Montpellier, con direccion de Michel Ancel, el creador de Rayman.</div><div class="n-line">Por que es joya oculta (criterio nuevo de Luis, 2026-12-04): fue un fracaso comercial en su lanzamiento; las tiendas lo rebajaron hasta en un 80 %. Con los años junto un culto que lo pone entre los mejores juegos de la historia (Wikipedia).</div><div class="n-line">La historia: en Hillys, un planeta minero, los alienigenas DomZ atacan y el ejercito de los Alpha Sections dice proteger a la gente. Jade, fotoperiodista y experta en artes marciales, se une a la resistencia IRIS y descubre que la dictadura esta metida en la invasion. La acompaña Pey'j, su tio, un cerdo mecanico.</div><div class="n-line">Como se juega: aventura en tercera persona con sigilo y puzzles. Jade pelea con un baston y discos, y usa la camara para juntar pruebas fotograficas de la conspiracion (y para fotografiar animales a cambio de plata). Le das ordenes a los compañeros controlados por la consola, y mas adelante viajas en aerodeslizador y en nave espacial.</div><div class="n-line">Curiosidades: el diseño de Jade se habria inspirado en la esposa de Ancel. La musica es de Christophe Heral. En 2024 salio la edicion del 20 aniversario.</div><div class="n-line">La secuela: Beyond Good and Evil 2 se anuncio en 2008 como precuela y su desarrollo es de los mas largos de la industria (seguia en preproduccion en 2022, segun Wikipedia; por confirmar el estado actual).</div><div class="n-line">Lo que critico la prensa en su momento (solo para la conversacion): el combate y algunos problemas tecnicos.</div><div class="n-cue">Cue Coco: ¿lo conocias? Es el ejemplo de manual del juego que nadie compro y todos recomiendan. Transicion a Psychonauts.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">04</span>
+    <div class="g-bg" style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><em>10</em></div><div class="g-th cur" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><em>9</em></div><div class="g-th f" style="--w:0.705"><em>8</em></div><div class="g-th f" style="--w:0.705"><em>7</em></div><div class="g-th f" style="--w:0.705"><em>6</em></div><div class="g-th f" style="--w:0.705"><em>5</em></div><div class="g-th f" style="--w:0.682"><em>4</em></div><div class="g-th f" style="--w:0.705"><em>3</em></div><div class="g-th f" style="--w:0.705"><em>2</em></div><div class="g-th f" style="--w:0.705"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>9</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:419px;--ar:0.7064">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-joyas-ocultas/psychonauts.png" alt="" aria-hidden="true"><img src="img/ps2-joyas-ocultas/psychonauts.png" alt="PSYCHONAUTS box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 09</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">PSYCHONAUTS</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2005</span><span class="g-chip">DOUBLE FINE / MAJESCO</span></div><div class="game-meta g-extra">METACRITIC 86</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Raz se cuela en un campamento de verano para psiquicos y entra literalmente en la mente de los demas, un nivel distinto por cabeza. Lo escribio Tim Schafer y gano el BAFTA a mejor guion.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · UN NIVEL DENTRO DE CADA CABEZA</h4><div class="n-line">Fuente: Metacritic 86 para PS2 (lista legacy de Metacritic de PS2). Salio en PS2 el 21 de junio de 2005 en Norteamerica (en Xbox y PC el 19 de abril). Lo hizo Double Fine, el estudio que fundo Tim Schafer al dejar LucasArts (el de Monkey Island y Grim Fandango), y lo publico Majesco despues de que Microsoft soltara la exclusividad en 2004.</div><div class="n-line">Por que es joya oculta: se enviaron menos de 100 mil copias en Norteamerica a fines de 2005, contando todas las versiones, y Majesco dejo los juegos grandes de consola despues de eso. Recien con las versiones digitales llego a casi 1,7 millones (diciembre de 2015).</div><div class="n-line">La historia: Razputin, Raz, un niño que se escapo del circo, se mete al campamento de verano Whispering Rock para psiquicos, porque quiere ser Psychonaut, un agente psiquico. Ahi descubre un plan siniestro que solo el puede frenar.</div><div class="n-line">Como se juega: plataformas 3D con aventura. Raz gana poderes psiquicos (telequinesis, levitacion, invisibilidad, pirokinesis) con la historia, subiendo de rango o con puntas de flecha escondidas. La firma del juego: entras a la mente de otros personajes, cada una es un nivel con su propio estilo visual, y los ayudas a vencer sus miedos y traumas, casi siempre con un jefe al final.</div><div class="n-line">Premios: mejor juego original de E3 2005, BAFTA 2006 a mejor guion y mejor guion en los Game Developers Choice Awards.</div><div class="n-line">Curiosidades: el nivel de La Conspiracion del Lechero (Milkman Conspiracy) nacio de una frase dicha en una cena del estudio. En una idea temprana Raz era un avestruz loco. Desarrollo de cuatro años y medio, con un presupuesto reportado de 11,5 millones de dolares.</div><div class="n-line">Segunda vida: Psychonauts 2 se financio con micromecenazgo (Fig) y salio el 25 de agosto de 2021.</div><div class="n-line">Lo que critico la prensa en su momento (solo para la conversacion): un comienzo lento y un nivel final muy dificil.</div><div class="n-cue">Cue Coco: ¿en la mente de quien te meterias? Transicion a Dark Cloud 2.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">05</span>
+    <div class="g-bg" style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><em>9</em></div><div class="g-th cur" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></i><em>8</em></div><div class="g-th f" style="--w:0.705"><em>7</em></div><div class="g-th f" style="--w:0.705"><em>6</em></div><div class="g-th f" style="--w:0.705"><em>5</em></div><div class="g-th f" style="--w:0.682"><em>4</em></div><div class="g-th f" style="--w:0.705"><em>3</em></div><div class="g-th f" style="--w:0.705"><em>2</em></div><div class="g-th f" style="--w:0.705"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>8</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:419px;--ar:0.7064">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-joyas-ocultas/dark-cloud-2.png" alt="" aria-hidden="true"><img src="img/ps2-joyas-ocultas/dark-cloud-2.png" alt="DARK CLOUD 2 box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 08</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">DARK CLOUD 2</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2003</span><span class="g-chip">LEVEL-5 / SONY</span></div><div class="game-meta g-extra">METACRITIC 87</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>RPG de accion donde no sube el personaje sino el arma, y entre calabozo y calabozo reconstruyes el mundo pieza por pieza. Mejor juego de PS2 de 2003 para GameSpot y 87 en Metacritic.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · ARMAS QUE CRECEN Y PUEBLOS QUE SE ARMAN</h4><div class="n-line">Fuente: Metacritic 87 (ficha legacy de Metacritic de PS2, 41 reseñas). En Japon se llama Dark Chronicle y salio en 2002; en ingles llego en 2003 (fecha NA exacta por confirmar). Lo hizo Level-5, el estudio de Akihiro Hino (despues Professor Layton, Ni no Kuni e Inazuma Eleven), y lo publico Sony.</div><div class="n-line">Por que es joya oculta: vendio 235.917 copias en Japon a fines de 2002; no hay cifra de Norteamerica en Wikipedia. Nunca tuvo tercera parte: Hino explico que la licencia la comparten con Sony, asi que Level-5 no puede hacerla sola.</div><div class="n-line">La historia: Max, un niño del presente, y Monica, una princesa de cien años en el futuro, usan piedras que viajan en el tiempo para cambiar el pasado y frenar al Emperador Griffon, que quiere destruir el mundo.</div><div class="n-line">Como se juega: pelea en tiempo real en calabozos que se generan al azar. La firma: el que sube de nivel es el arma, no el personaje; las armas se fusionan con objetos (SynthSpheres) y van evolucionando. El Georama: con las Geostones reconstruyes pueblos, como un juego de construir ciudades, y lo que haces en el presente cambia el futuro.</div><div class="n-line">Mas cosas: pesca, inventos a partir de fotos que sacas con la camara y un minijuego de golf llamado spheda.</div><div class="n-line">Premios: GameSpot lo eligio Mejor Juego de PS2 de 2003. Nominado a un premio D.I.C.E. y a un BAFTA.</div><div class="n-line">Grafica en cel shading (Level-5 le decia 'tonal rendering'). Musica de Tomohito Nishiura. Volvio en PS4 como emulado en enero de 2016.</div><div class="n-line">Lo que critico la prensa (solo para la conversacion): la historia y la repeticion de la parte final.</div><div class="n-cue">Cue Coco: ¿preferias subir de nivel al personaje o al arma? Transicion a Sly 2, que esta en la coleccion.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">06</span>
+    <div class="g-bg" style="background-image:url(img/ps2-joyas-ocultas/sly-2.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></i><em>8</em></div><div class="g-th cur" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/sly-2.png)"></i><em>7</em></div><div class="g-th f" style="--w:0.705"><em>6</em></div><div class="g-th f" style="--w:0.705"><em>5</em></div><div class="g-th f" style="--w:0.682"><em>4</em></div><div class="g-th f" style="--w:0.705"><em>3</em></div><div class="g-th f" style="--w:0.705"><em>2</em></div><div class="g-th f" style="--w:0.705"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>7</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:418px;--ar:0.7033">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-joyas-ocultas/sly-2.png" alt="" aria-hidden="true"><img src="img/ps2-joyas-ocultas/sly-2.png" alt="SLY 2: BAND OF THIEVES box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 07</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">SLY 2: BAND OF THIEVES</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2004</span><span class="g-chip">SUCKER PUNCH / SONY</span></div><div class="game-meta g-extra">METACRITIC 88 · EN LA COLECCION</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Un mapache ladron, una tortuga genio y un hipopotamo forzudo planifican golpes como en una pelicula de atracos, con dibujos estilo caricatura de los setenta. 88 en Metacritic. Esta en la coleccion de Retrotarros.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA BANDA DE LADRONES</h4><div class="n-line">Fuente: Metacritic 88 para PS2 (ficha legacy de Metacritic, 64 reseñas). Salio el 14 de septiembre de 2004 en Norteamerica. Lo hizo Sucker Punch (el estudio que despues hizo inFAMOUS y Ghost of Tsushima) y lo publico Sony.</div><div class="n-line">EN LA COLECCION de Retrotarros: Sly 2: Band of Thieves y tambien el primero, Sly Cooper and the Thievius Raccoonus. Mostrarlos en mano.</div><div class="n-line">Por que es joya oculta: Sly siempre vivio a la sombra de Jak y Ratchet, las otras dos mascotas de plataformas de Sony en PS2. VGChartz estima 1,81 millones en el mundo (0,88 en Norteamerica y 0,69 en Europa); es una estimacion, no cifra oficial de Sony. Bajo el umbral de 2 millones del criterio.</div><div class="n-line">La historia: Sly Cooper y su banda persiguen a la Klaww Gang, que se robo las piezas de Clockwerk, el villano del primer juego (un buho mecanico).</div><div class="n-line">Como se juega: puedes jugar con los tres de la banda, cada uno con lo suyo: Sly es sigiloso y roba, Bentley (la tortuga) hackea y pone bombas, Murray (el hipopotamo) pega fuerte. Cada mundo es un mapa abierto con misiones que arman un golpe grande al final. Hay barra de vida (en el primero te mataban de un toque) y compras mejoras en la tienda ThiefNet.</div><div class="n-line">Dura el doble que el primero, con cinco mundos y un jefe de la Klaww Gang en cada uno. El estilo grafico en cel shading se inspira en Batman: La Serie Animada y en los dibujos de los sabados de los setenta.</div><div class="n-line">Premios: AIAS a Juego Infantil de Consola del Año y segundo lugar de GameSpot a mejor plataformas de 2004. Volvio en The Sly Collection (PS3, 2010) y en PS4 y PS5 en 2024.</div><div class="n-cue">Cue Coco: mostrar los dos Sly de la coleccion. ¿Quien eras, Sly, Bentley o Murray? Transicion a Ico.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">07</span>
+    <div class="g-bg" style="background-image:url(img/ps2-joyas-ocultas/ico.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></i><em>8</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/sly-2.png)"></i><em>7</em></div><div class="g-th cur" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/ico.png)"></i><em>6</em></div><div class="g-th f" style="--w:0.705"><em>5</em></div><div class="g-th f" style="--w:0.682"><em>4</em></div><div class="g-th f" style="--w:0.705"><em>3</em></div><div class="g-th f" style="--w:0.705"><em>2</em></div><div class="g-th f" style="--w:0.705"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>6</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:419px;--ar:0.7064">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-joyas-ocultas/ico.png" alt="" aria-hidden="true"><img src="img/ps2-joyas-ocultas/ico.png" alt="ICO box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 06</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">ICO</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2001</span><span class="g-chip">TEAM ICO / SONY</span></div><div class="game-meta g-extra">METACRITIC 90</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Un niño con cuernos y una niña que solo se salva si la llevas de la mano, en un castillo inmenso y casi en silencio. 90 en Metacritic, tres premios de la industria... y apenas 700 mil copias en el mundo.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · DE LA MANO POR EL CASTILLO</h4><div class="n-line">Fuente: Metacritic 90 (Wikipedia y ficha de Metacritic de PS2). Salio en Norteamerica el 25 de septiembre de 2001, antes que en Japon (diciembre de 2001) y Europa (marzo de 2002). Lo hizo Sony Computer Entertainment Japan, el equipo que despues se conocio como Team Ico, con direccion y diseño de Fumito Ueda.</div><div class="n-line">Decision de Luis (2026-12-04): entra aunque sea del mismo equipo que Shadow of the Colossus (#10 del Top Mundial de PS2): 'si es bueno, no importa que sea del mismo estudio'. Ademas hay una reseña de Shadow of the Colossus en camino: buen hilo para mencionarla.</div><div class="n-line">Por que es joya oculta: vendio poco, cerca de 700 mil copias en el mundo hasta 2009. Ueda lo atribuyo a la poca publicidad y a que no tenia indicadores en pantalla, lo que lo hacia ver poco atractivo en las fotos. Y la portada de Norteamerica, que no uso el arte inspirado en De Chirico que queria Ueda, suele salir en las listas de peores portadas.</div><div class="n-line">La historia: Ico nacio con cuernos y por eso lo encierran en un sarcofago de piedra, como sacrificio, en un castillo abandonado. Escapa y encuentra a Yorda, una niña prisionera, y los dos intentan salir juntos.</div><div class="n-line">Como se juega: proteges a Yorda de criaturas de sombra, la ayudas a cruzar obstaculos y resuelves puzzles del castillo. La firma: la tomas de la mano para llevarla mas rapido; todo el peso emocional del juego esta en ese gesto. Se guarda sentandose juntos en unos bancos.</div><div class="n-line">Premios e influencia: tres premios Game Developers Choice y dos Interactive Achievement Awards. Se le atribuye haber popularizado la iluminacion 'bloom' e inspiro a The Last of Us y Prince of Persia: Las Arenas del Tiempo. El banco de guardado inspiro a No More Heroes.</div><div class="n-line">Segunda vida: remasterizado en HD para PS3 en 2011, en la Ico &amp; Shadow of the Colossus Collection.</div><div class="n-cue">Cue Coco: ¿lo jugaste antes o despues de Shadow of the Colossus? Mostrar en la TarroVision a Ico y Yorda de la mano. Transicion a Twisted Metal: Black.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">08</span>
+    <div class="g-bg" style="background-image:url(img/ps2-joyas-ocultas/twisted-metal-black.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></i><em>8</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/sly-2.png)"></i><em>7</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/ico.png)"></i><em>6</em></div><div class="g-th cur" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/twisted-metal-black.png)"></i><em>5</em></div><div class="g-th f" style="--w:0.682"><em>4</em></div><div class="g-th f" style="--w:0.705"><em>3</em></div><div class="g-th f" style="--w:0.705"><em>2</em></div><div class="g-th f" style="--w:0.705"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>5</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:419px;--ar:0.7064">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-joyas-ocultas/twisted-metal-black.png" alt="" aria-hidden="true"><img src="img/ps2-joyas-ocultas/twisted-metal-black.png" alt="TWISTED METAL: BLACK box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 05</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">TWISTED METAL: BLACK</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2001</span><span class="g-chip">INCOG INC. / SONY</span></div><div class="game-meta g-extra">METACRITIC 91 · EN LA COLECCION</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Combate de autos en arenas que se destruyen, con internos de un manicomio y el torneo de Calypso. 91 en Metacritic y el Twisted Metal mejor criticado. Esta en la coleccion de Retrotarros.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL TORNEO DE CALYPSO</h4><div class="n-line">Fuente: Metacritic 91 (pagina legacy de Metacritic de PS2). Salio en Norteamerica el 19 de junio de 2001. Lo hizo Incog Inc. Entertainment, con direccion y diseño de David Jaffe (que despues dirigio God of War, #5 del Top Mundial de PS2), y lo publico Sony.</div><div class="n-line">EN LA COLECCION de Retrotarros: la edicion Twisted Metal: Black &amp; Twisted Metal: Black Online, completa (CIB). Mostrarla en mano.</div><div class="n-line">La historia: Calypso, un personaje misterioso, organiza un torneo entre los internos de un manicomio. Cada piloto tiene su propia historia, oscura y con final propio. La critica destaco ese tono, muy distinto al de los Twisted Metal de PS1.</div><div class="n-line">Como se juega: arenas cerradas con autos armados hasta los dientes. Tienes dos vidas por nivel y la salud se recarga solo en algunas estaciones. Cada vehiculo cambia velocidad por blindaje y tiene un arma especial que se recarga sola (la de Sweet Tooth, el payaso del camion de helados, es la mas famosa). Con la barra de energia haces movimientos especiales: saltar, congelar al rival, escudo, invisibilidad y minas. Casi todo el escenario se puede romper.</div><div class="n-line">Modos: historia, desafio y resistencia para un jugador; pantalla dividida para dos a cuatro; e historia cooperativa para dos.</div><div class="n-line">Twisted Metal: Black Online: una version solo multijugador por internet que Sony regalo por correo. La edicion de la coleccion trae las dos.</div><div class="n-line">Ventas: 950 mil copias y 31 millones de dolares en Estados Unidos a julio de 2006; salio despues en la linea Greatest Hits. En 2015 llego a PS4. Estaba planeada una secuela, Harbor City, que se cancelo.</div><div class="n-line">Lo que critico la prensa en su momento (solo para la conversacion): dificultad dispareja y controles muy parecidos a los anteriores.</div><div class="n-line">Por que esta olvidado: salio el mismo año que GTA III y Halo, que se llevaron los premios. La saga quedo como recuerdo de PS1.</div><div class="n-cue">Cue Coco: mostrar la caja de la coleccion. ¿Quien era tu piloto? Transicion: de los autos a los puños, con DOA2.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">09</span>
+    <div class="g-bg" style="background-image:url(img/ps2-joyas-ocultas/dead-or-alive-2-hardcore.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></i><em>8</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/sly-2.png)"></i><em>7</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/ico.png)"></i><em>6</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/twisted-metal-black.png)"></i><em>5</em></div><div class="g-th cur" style="--w:0.682"><i style="background-image:url(img/ps2-joyas-ocultas/dead-or-alive-2-hardcore.jpg)"></i><em>4</em></div><div class="g-th f" style="--w:0.705"><em>3</em></div><div class="g-th f" style="--w:0.705"><em>2</em></div><div class="g-th f" style="--w:0.705"><em>1</em></div></div><div class="game-pos cy"><span class="hash">#</span>4</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.6810">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-joyas-ocultas/dead-or-alive-2-hardcore.jpg" alt="" aria-hidden="true"><img src="img/ps2-joyas-ocultas/dead-or-alive-2-hardcore.jpg" alt="DEAD OR ALIVE 2: HARDCORE box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 04</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">DEAD OR ALIVE 2: HARDCORE</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2000</span><span class="g-chip">TEAM NINJA / TECMO</span></div><div class="game-meta g-extra">METACRITIC 91</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Pelea rapida con peleas en pareja y escenarios de varios pisos: botas al rival por un borde y la pelea sigue abajo. Estuvo en el lanzamiento de la PS2 en America y saco 91 en Metacritic.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA PELEA QUE SE CAE AL PISO DE ABAJO</h4><div class="n-line">Fuente: Metacritic 91 para la version PS2 segun Wikipedia (la pagina de Metacritic del juego no se pudo abrir desde esta sesion; confirmar antes de decirlo en camara). IGN 8,7, GameSpot 8,9 y Next Generation 5 de 5. Salio el 26 de octubre de 2000 en Norteamerica (el articulo tambien dice 25), como juego de lanzamiento de la PS2. Lo hizo Team Ninja, con direccion y produccion de Tomonobu Itagaki, y lo publico Tecmo.</div><div class="n-line">Que agrego Hardcore: tomo la segunda actualizacion japonesa de Dreamcast y le sumo personajes, ocho escenarios mas, trajes extra, una galeria y voces en ingles por primera vez en la saga. Todo, incluidas las escenas, corre a 60 cuadros por segundo.</div><div class="n-line">Como se juega: pelea en 3D rapida, con un sistema de llaves y contraataques: si adivinas el golpe del rival y aprietas atras o adelante con guardia, lo contraatacas; si fallas, quedas expuesto. Es piedra, papel o tijera a toda velocidad.</div><div class="n-line">La firma: los escenarios de varios pisos. Botas al rival por un borde o una ventana, cae al nivel de abajo con mucho daño (sin KO directo) y la pelea sigue alla. Wikipedia le da el credito de popularizar la idea. Y el Tag Battle: peleas en pareja, con cambio instantaneo de peleador y llaves de a dos, con cualquier combinacion.</div><div class="n-line">Premios: AIAS a mejor juego de pelea de consola, e IGN lo eligio mejor juego de pelea de PS2 del 2000. Las versiones de PS2 sumaron mas de un millon de copias.</div><div class="n-line">Anecdota: la version japonesa de PS2 (marzo de 2000, para el lanzamiento alla) se hizo a la rapida; Itagaki tuvo unos dos meses y salio con fallas. Hardcore es la version corregida que llego a America. Y si metias el disco de Hardcore en Monster Rancher 4, podias sacar a Kasumi como monstruo.</div><div class="n-line">Lo que critico la prensa (solo para la conversacion): el doblaje en ingles.</div><div class="n-line">Hilo del top: DOA2 Hardcore y SSX (#2) salieron el mismo dia, como juegos de lanzamiento de la PS2 en America.</div><div class="n-line">Caja: NTSC USA, foto de la ficha de PriceCharting en resolucion baja (163 x 239). Libretro no tiene la caja de Hardcore.</div><div class="n-cue">Cue Coco: ¿botaste a alguien por la ventana en DOA? Mostrar en la TarroVision una caida de piso. Transicion a Klonoa.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">10</span>
+    <div class="g-bg" style="background-image:url(img/ps2-joyas-ocultas/klonoa-2.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></i><em>8</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/sly-2.png)"></i><em>7</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/ico.png)"></i><em>6</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/twisted-metal-black.png)"></i><em>5</em></div><div class="g-th r" style="--w:0.682"><i style="background-image:url(img/ps2-joyas-ocultas/dead-or-alive-2-hardcore.jpg)"></i><em>4</em></div><div class="g-th cur" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/klonoa-2.png)"></i><em>3</em></div><div class="g-th f" style="--w:0.705"><em>2</em></div><div class="g-th f" style="--w:0.705"><em>1</em></div></div><div class="game-pos mg"><span class="hash">#</span>3</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:419px;--ar:0.7064">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-joyas-ocultas/klonoa-2.png" alt="" aria-hidden="true"><img src="img/ps2-joyas-ocultas/klonoa-2.png" alt="KLONOA 2: LUNATEA'S VEIL box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">KLONOA 2: LUNATEA'S VEIL</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2001</span><span class="g-chip">NAMCO</span></div><div class="game-meta g-extra">METACRITIC 91</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Plataformas de camino en 2D dentro de un mundo en 3D: Klonoa atrapa enemigos con su anillo de viento y los usa para saltar mas alto. 91 en Metacritic y mejor plataformas de PS2 de 2001 para GameSpy.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL VIAJERO DE LOS SUEÑOS</h4><div class="n-line">Fuente: Metacritic 91 (pagina legacy de Metacritic de PS2; la lista marca el 25 de julio de 2001, por confirmar si es la fecha de Norteamerica). Lo hizo Namco y lo publico Namco Hometek en Norteamerica. Es la secuela de Klonoa: Door to Phantomile, de PS1.</div><div class="n-line">La historia: Klonoa es un Viajero de los Sueños que cae en Lunatea, un mundo de cuatro reinos. Ayuda a Lolo, una sacerdotisa en entrenamiento, y a Popka a salvarlo, y en el camino aparece un quinto reino escondido, Hyuponia, el Reino de la Tristeza. La rival es Leorina.</div><div class="n-line">Como se juega: el camino es en 2D (avanzas a la izquierda o la derecha), pero el mundo esta dibujado en 3D y la camara gira con el recorrido. Klonoa dispara una Wind Bullet que atrapa enemigos; con un enemigo en las manos puedes lanzarlo o usarlo para un doble salto. Los puzzles salen de eso: que enemigo agarrar y donde tirarlo.</div><div class="n-line">Variedad: niveles de plataformas, niveles en tabla deslizandose a toda velocidad y jefes que se vencen lanzandoles enemigos u objetos.</div><div class="n-line">Premio: GameSpy lo eligio mejor juego de plataformas de PS2 de 2001.</div><div class="n-line">Ventas: vendio poco. En Japon hizo 133.401 copias en 2001 (puesto 85 del año). Es el ejemplo perfecto de joya oculta: la critica lo amo y casi nadie lo compro.</div><div class="n-line">Musica: ocho compositores. La banda sonora salio en dos discos solo en Japon (2002). Material para Coco.</div><div class="n-line">Segunda vida: volvio en el Klonoa Phantasy Reverie Series, el 8 de julio de 2022, para varias consolas. Se hablo de una version de Wii, pero nunca se hizo (el remake de Wii fue del primero).</div><div class="n-cue">Cue Coco: ¿conocias a Klonoa? Si no, mejor: es la pregunta del episodio. Transicion: el podio, con SSX.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">11</span>
+    <div class="g-bg" style="background-image:url(img/ps2-joyas-ocultas/ssx.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></i><em>8</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/sly-2.png)"></i><em>7</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/ico.png)"></i><em>6</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/twisted-metal-black.png)"></i><em>5</em></div><div class="g-th r" style="--w:0.682"><i style="background-image:url(img/ps2-joyas-ocultas/dead-or-alive-2-hardcore.jpg)"></i><em>4</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/klonoa-2.png)"></i><em>3</em></div><div class="g-th cur" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/ssx.png)"></i><em>2</em></div><div class="g-th f" style="--w:0.705"><em>1</em></div></div><div class="game-pos mg"><span class="hash">#</span>2</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:419px;--ar:0.7064">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-joyas-ocultas/ssx.png" alt="" aria-hidden="true"><img src="img/ps2-joyas-ocultas/ssx.png" alt="SSX box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">SSX</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2000</span><span class="g-chip">EA CANADA / EA SPORTS BIG</span></div><div class="game-meta g-extra">METACRITIC 93</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Snowboard arcade: cada truco llena la barra de turbo, asi que en las carreras tambien hay que lucirse. Estuvo en el lanzamiento de la PS2 en America, saco 93 en Metacritic y gano cinco premios AIAS.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL INVENTOR DEL BOARDERCROSS</h4><div class="n-line">Fuente: Metacritic 93 (pagina legacy de Metacritic de PS2). Salio el 26 de octubre de 2000 en Norteamerica, como juego de lanzamiento de la PS2. Lo hizo EA Canada y lo publico EA Sports Big. Es el primero de la saga.</div><div class="n-line">El origen: el productor ejecutivo, Steve Rechtschaffner, invento el boardercross, la prueba de snowboard en la que varios corredores bajan juntos por una pista con saltos (hoy es olimpica). SSX es esa idea hecha videojuego.</div><div class="n-line">Como se juega: eliges corredor y pista, y compites en carrera o en exhibicion de trucos. La clave es que los trucos llenan la barra de turbo, que te hace mas rapido: en la carrera tambien conviene lucirse. Hay modo libre para recorrer las pistas.</div><div class="n-line">Personajes: ocho corredores. Mac, Moby, Elise y Kaori desde el principio; Jurgen, JP, Zoe y Hiro se ganan con medallas de oro.</div><div class="n-line">La musica cambia de intensidad segun como te va, y la critica lo destaco. La pista mas celebrada es Tokyo Megaplex: IGN la llamo 'un festival de luces, color y uno de los niveles mejor diseñados'.</div><div class="n-line">Desarrollo: empezo en Dreamcast y se paso a PS2 cuando EA corto con Sega. Presupuesto estimado: 8 millones de dolares.</div><div class="n-line">Premios: cinco AIAS, entre ellos Juego de Deportes de Consola y Juego de Consola del Año, mas premios de EGM, GameSpot, IGN y la revista oficial de PlayStation.</div><div class="n-line">Ventas: no hay cifra oficial publicada (ni EA ni Wikipedia la dan). El dato duro que hay: segun Guinness, el juego de snowboard mas vendido de PS2 es SSX Tricky, con 1,73 millones a 2013, asi que el SSX original vendio menos que eso, bajo el umbral de 2 millones del criterio.</div><div class="n-line">Por que esta olvidado: SSX Tricky (2001) y SSX 3 (2003, tambien con 93) son los que la gente recuerda, y el primero quedo como 'el del lanzamiento'. Una entrada por franquicia: elegimos el original porque abrio todo.</div><div class="n-line">Hilo del top: SSX y DOA2 Hardcore (#4) salieron el mismo dia, el lanzamiento de la PS2 en America.</div><div class="n-cue">Cue Coco: ¿Tricky, el 3 o el primero? Pista de Tokyo Megaplex en la TarroVision. Transicion al #1: Virtua Fighter 4.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">12</span>
+    <div class="g-bg" style="background-image:url(img/ps2-joyas-ocultas/virtua-fighter-4.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:72px;--dx:0px"><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><em>10</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><em>9</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></i><em>8</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/sly-2.png)"></i><em>7</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/ico.png)"></i><em>6</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/twisted-metal-black.png)"></i><em>5</em></div><div class="g-th r" style="--w:0.682"><i style="background-image:url(img/ps2-joyas-ocultas/dead-or-alive-2-hardcore.jpg)"></i><em>4</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/klonoa-2.png)"></i><em>3</em></div><div class="g-th r" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/ssx.png)"></i><em>2</em></div><div class="g-th cur" style="--w:0.705"><i style="background-image:url(img/ps2-joyas-ocultas/virtua-fighter-4.png)"></i><em>1</em></div></div><div class="game-pos mg"><span class="hash">#</span>1</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:419px;--ar:0.7064">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/ps2-joyas-ocultas/virtua-fighter-4.png" alt="" aria-hidden="true"><img src="img/ps2-joyas-ocultas/virtua-fighter-4.png" alt="VIRTUA FIGHTER 4 box art"></div>
+          <div class="cart-console">PLAYSTATION 2</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">VIRTUA FIGHTER 4</div><div class="game-meta g-chips"><span class="g-chip">PLAYSTATION 2</span><span class="g-chip y">2002</span><span class="g-chip">SEGA AM2 / SEGA</span></div><div class="game-meta g-extra">METACRITIC 94</div></div>
+      <div class="game-why"><span class="lbl">▶ EL MEJOR CRITICADO</span>El juego de pelea de arcade de Sega llego a la PS2 casi identico a la maquina. 94 en Metacritic, la nota mas alta de esta lista, y Game Informer le puso 9,75 de 10.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · DEL ARCADE AL LIVING</h4><div class="n-line">Fuente: Metacritic 94 para PS2 (pagina legacy de Metacritic, leida el 2026-12-04). Ojo: Wikipedia da 94 en el texto pero 93 en su tabla (y 94 para Evolution); si alguien lo discute, la fuente es la pagina de Metacritic. Game Informer 9,75 de 10.</div><div class="n-line">Origen: salio primero en arcade, el 8 de agosto de 2001, en la placa NAOMI 2 de Sega. Lo hizo Sega AM2, con Yu Suzuki como productor (el creador de la saga y de Shenmue) y Daichi Katagiri como codirector. La version de PS2 salio el 31 de enero de 2002 en Japon y el 17 de marzo de 2002 en Norteamerica.</div><div class="n-line">Contexto: en 2001 Sega dejo de fabricar consolas despues del Dreamcast y empezo a publicar en las de la competencia (por confirmar la fecha exacta antes de decirla). Que Virtua Fighter, la saga insignia de Sega, saliera en una PlayStation fue una noticia en si.</div><div class="n-line">Como se juega: pelea en 3D con tres botones (golpe, patada y guardia) y un sistema muy tecnico: cada personaje tiene un estilo de arte marcial real y los combates premian la lectura del rival mas que los combos largos. Personajes nuevos: Vanessa Lewis, una kickboxer con dos estilos que se cambian, y Lei-Fei, un monje shaolin que pasa de una postura a otra.</div><div class="n-line">Ventas: 500 mil copias el primer fin de semana en Japon, el juego de Sega que mas rapido vendio en esa generacion. 541.973 en Japon a fines de 2002 y mas de 1,5 millones en el mundo a junio de 2002.</div><div class="n-line">Evolution (2003): una version mejorada con dos personajes nuevos, Goh Hinogami y Brad Burns, ajustes al resto y el modo Quest, un torneo por los arcades. Es otra edicion del mismo juego: no tiene entrada aparte.</div><div class="n-line">Por que es joya oculta: en Latinoamerica la PS2 era de Tekken y de Mortal Kombat, y Virtua Fighter nunca tuvo esa fama aqui, aunque sea la mejor nota de pelea de la consola (criterio editorial; no hay dato duro de ventas en la region).</div><div class="n-cue">Cue Coco: ¿jugaste Virtua Fighter en los arcades de aca? Cerrar el top: 'la mejor nota de esta lista es un juego de pelea que casi nadie tuvo'.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-mg">
+    <span class="slide-num">13</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/ps2-joyas-ocultas/ssx.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/twisted-metal-black.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/sly-2.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/dead-or-alive-2-hardcore.jpg)"></i><i style="background-image:url(img/ps2-joyas-ocultas/klonoa-2.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/ico.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/virtua-fighter-4.png)"></i></div>
+    <div class="divider">
+      <div class="pre mg">ANALISIS DEL TOP</div>
+      <div class="title mg">LA CRITICA LOS AMO, LAS TIENDAS NO</div>
+      <div class="sub">Pelea, snowboard, plataformas, autos, aventura y rol, entre 86 y 94 en Metacritic. Varios fueron fracasos en tiendas: Psychonauts no llego a 100 mil copias en su año y Beyond Good & Evil se rebajo hasta 80 %. Hoy casi todos son de culto.</div>
+    </div>
+<aside class="notas"><h4>ANALISIS · HILOS QUE SE CIERRAN</h4><div class="n-line">Años (NA): 2000 (SSX y DOA2 Hardcore, el mismo dia, 26 de octubre, lanzamiento de la PS2), 2001 (Twisted Metal: Black, Klonoa 2 e Ico), 2002 (Virtua Fighter 4), 2003 (Dark Cloud 2 y Beyond Good &amp; Evil), 2004 (Sly 2) y 2005 (Psychonauts).</div><div class="n-line">Generos: dos de pelea (VF4 y DOA2), tres de plataformas (Klonoa 2, Sly 2 y Psychonauts), deportes (SSX), combate de autos (Twisted Metal), aventura (Ico y Beyond Good &amp; Evil) y rol de accion (Dark Cloud 2).</div><div class="n-line">Hilo de las ventas: Ico unas 700 mil en el mundo a 2009, Klonoa 2 unas 133 mil en Japon en 2001, Psychonauts menos de 100 mil en Norteamerica a fines de 2005, Dark Cloud 2 unas 236 mil en Japon en 2002. Beyond Good &amp; Evil fue fracaso al salir. Todo segun Wikipedia: cruzar antes de decirlo en cifras.</div><div class="n-line">Hilo de estudios: David Jaffe dirigio Twisted Metal: Black y despues God of War (#5 del Top Mundial). El equipo de Ico hizo Shadow of the Colossus (#10 del Top Mundial). Sucker Punch (Sly) despues hizo Ghost of Tsushima, y Level-5 (Dark Cloud) Professor Layton.</div><div class="n-line">Hilo de la coleccion: Twisted Metal: Black (completo) y Sly 2 estan en la coleccion de Retrotarros, igual que el primer Sly.</div><div class="n-line">Quedaron fuera por el criterio nuevo (exitos de ventas): Jak and Daxter, Ratchet &amp; Clank: Up Your Arsenal, Guitar Hero II, Ace Combat 04 y Persona 4. Por franquicia: SSX 3 (93).</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-cy">
+    <span class="slide-num">14</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/ps2-joyas-ocultas/ssx.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/twisted-metal-black.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/beyond-good-evil.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/sly-2.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/dead-or-alive-2-hardcore.jpg)"></i><i style="background-image:url(img/ps2-joyas-ocultas/klonoa-2.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/psychonauts.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/dark-cloud-2.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/ico.png)"></i><i style="background-image:url(img/ps2-joyas-ocultas/virtua-fighter-4.png)"></i></div>
+    <div class="divider">
+      <div class="pre cy">TU TURNO</div>
+      <div class="title cy">¿CUAL AGREGARIAS?</div>
+      <div class="sub">¿Cual es tu joya olvidada de PS2, de esas que casi nadie tuvo? Cuentanos en los comentarios. Coco cierra tocando en bateria. Suscribete a Retrotarros.</div>
+    </div>
+<aside class="notas"><h4>CIERRE · TU TURNO</h4><div class="n-line">Cierre con Coco: un tema en bateria (sugerencia: algo de Ico o de Psychonauts).</div><div class="n-line">Pregunta para comentarios: ¿cual agregarias? Agradecer al seguidor que pregunto por el criterio: esta lista es la respuesta.</div></aside>  </section>
+
+</div>
+
+<nav class="footer">
+  <button class="nav-btn" id="prevBtn">◀ ANTERIOR</button>
+  <div class="nav-center">
+    <div class="nav-counter" id="counter">01 / 14</div>
+    <div class="nav-progress"><div class="bar" id="bar"></div></div>
+  </div>
+  <div class="nav-hint"><kbd>←</kbd> <kbd>→</kbd> NAVEGAR · <kbd id="notasBtn" style="cursor:pointer" title="Mostrar/ocultar notas">N</kbd> NOTAS</div>
+  <button class="nav-btn" id="nextBtn">SIGUIENTE ▶</button>
+</nav>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+const counter = document.getElementById('counter');
+const bar = document.getElementById('bar');
+let current = 0;
+const total = slides.length;
+function pad(n) { return String(n).padStart(2, '0'); }
+function go(i) {
+  if (i < 0 || i >= total) return;
+  slides[current].classList.remove('active');
+  current = i;
+  slides[current].classList.add('active');
+  prevBtn.disabled = current === 0;
+  nextBtn.disabled = current === total - 1;
+  counter.textContent = pad(current + 1) + ' / ' + pad(total);
+  bar.style.width = ((current + 1) / total * 100) + '%';
+}
+prevBtn.addEventListener('click', () => go(current - 1));
+nextBtn.addEventListener('click', () => go(current + 1));
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); go(current + 1); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); go(current - 1); }
+  if (e.key === 'Home') { go(0); }
+  if (e.key === 'End') { go(total - 1); }
+  if (e.key === 'n' || e.key === 'N') { setRead(!document.body.classList.contains('read-mode')); }
+});
+function setRead(on) { document.body.classList.toggle('read-mode', on); }
+if (new URLSearchParams(location.search).get('notas') === '1') setRead(true);
+const notasBtn = document.getElementById('notasBtn');
+if (notasBtn) notasBtn.addEventListener('click', () => setRead(!document.body.classList.contains('read-mode')));
+const deckEl = document.getElementById('deck');
+deckEl.addEventListener('click', (e) => {
+  if (e.target.closest('.notas, button, a, kbd, input, textarea, select')) return;
+  const w = window.innerWidth;
+  if (e.clientX < w * 0.2) { go(current - 1); }
+  else if (e.clientX > w * 0.8) { go(current + 1); }
+});
+go(0);
+</script>
+
+</body>
+</html>
