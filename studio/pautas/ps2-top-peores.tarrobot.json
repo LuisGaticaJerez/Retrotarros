@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "slug": "ps2-top-peores",
+  "episodio": "Top 10 PS2 los peores juegos",
+  "creado": "2026-12-04",
+  "actualizado": "2026-12-04",
+  "voz": "es-CL-CatalinaNeural",
+  "pitch": "+12Hz",
+  "rate": "+0%",
+  "top": 10,
+  "datos": [
+    {
+      "id": "ps2-top-peores-1",
+      "tema": "Gravity Games Bike: Street Vert Dirt",
+      "texto": "Gravity Games Bike, de Midway, dos mil dos. La nota más baja de toda la PlayStation 2 en Metacritic: veinticuatro. Bicicletas que se quedan pegadas en todo, y una cámara que mira para cualquier lado. IGN lo comparó con el E.T. de Atari, y GameSpot lo eligió peor juego de PS2 del año.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2002,
+      "editor": "Midway",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Se llama Gravity Games... y la gravedad ganó todas las partidas."
+    },
+    {
+      "id": "ps2-top-peores-2",
+      "tema": "GoDai: Elemental Force",
+      "texto": "GoDai, Elemental Force, de 3DO, dos mil dos. Un ninja que en vez de saltar, planea con fuerza de voluntad. La idea era buena... jugarla, no tanto. Metacritic, veintisiete. IGN le puso dos coma cinco de diez.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2002,
+      "editor": "3DO",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El ninja vuela con fuerza de voluntad... y a nosotros nos faltó para seguir."
+    },
+    {
+      "id": "ps2-top-peores-3",
+      "tema": "Celebrity Deathmatch",
+      "texto": "Celebrity Deathmatch, dos mil tres. El programa de MTV de famosos de plastilina... hecho juego, pero sin plastilina. Metacritic, treinta y dos. GameSpot dijo que la jugabilidad era absolutamente hórrida, y cualquier pelea se gana en un minuto.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2003,
+      "editor": "Gotham Games",
+      "fuente": "pauta-manual",
+      "reaccion_short": "La plastilina se seca al aire... este juego salió seco de fábrica."
+    },
+    {
+      "id": "ps2-top-peores-4",
+      "tema": "Women's Volleyball Championship",
+      "texto": "Women's Volleyball Championship, de Agetec, dos mil ocho. Llegó cuando la PS2 ya iba de salida. Metacritic, treinta y dos, sin ninguna crítica positiva. Den of Geek dice que no tiene literalmente nada que lo salve.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2008,
+      "editor": "Agetec",
+      "fuente": "pauta-manual",
+      "reaccion_short": "La pelota cruzó la red... pero el juego no cruzó de generación."
+    },
+    {
+      "id": "ps2-top-peores-5",
+      "tema": "Mike Tyson Heavyweight Boxing",
+      "texto": "Mike Tyson Heavyweight Boxing, de Codemasters, dos mil dos. Aquí la única estrategia es apretar botones. Metacritic, treinta y tres. GameSpot le puso dos coma cinco, y Den of Geek lo llama quizás el peor juego de boxeo de la historia.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2002,
+      "editor": "Codemasters",
+      "fuente": "pauta-manual",
+      "reaccion_short": "En NES Tyson era el jefe final... aquí el jefe final es el control."
+    },
+    {
+      "id": "ps2-top-peores-6",
+      "tema": "Fugitive Hunter: War on Terror",
+      "texto": "Fugitive Hunter, de Encore, dos mil tres. Un shooter en primera persona que, cuando alcanzas al fugitivo, se convierte en juego de pelea sin avisar. Metacritic, treinta y cinco. GameSpot dijo que era imposible de recomendar.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2003,
+      "editor": "Encore",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Pediste un shooter y te llegó un juego de pelea, como el delivery equivocado."
+    },
+    {
+      "id": "ps2-top-peores-7",
+      "tema": "The Simpsons Skateboarding",
+      "texto": "The Simpsons Skateboarding, de EA, dos mil dos. Springfield convertido en skatepark, con las voces originales de la serie. Metacritic, treinta y ocho. Game Informer le puso uno de diez, y Kent Brockman anuncia cada truco... cada uno.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2002,
+      "editor": "EA",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Intentarlo es el primer paso hacia el fracaso... y EA le hizo caso a Homero."
+    },
+    {
+      "id": "ps2-top-peores-8",
+      "tema": "Terminator 3: Rise of the Machines",
+      "texto": "Terminator tres, de Atari, dos mil tres. Schwarzenegger prestó su voz y su cara. Metacritic, treinta y ocho. Eurogamer le puso uno de diez, y Game Revolution lo llamó una catástrofe monumental.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2003,
+      "editor": "Atari",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Dijo I'll be back... y la crítica le contestó: no, gracias."
+    },
+    {
+      "id": "ps2-top-peores-9",
+      "tema": "Army Men: Green Rogue",
+      "texto": "Army Men, Green Rogue, de 3DO, dos mil uno. Soldaditos de plástico verde en los primeros meses de la PS2. Metacritic, treinta y nueve. Game Informer le puso uno de diez, y los tres críticos de EGM, dos de diez cada uno.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2001,
+      "editor": "3DO",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El soldadito es de plástico... igual que la jugabilidad."
+    },
+    {
+      "id": "ps2-top-peores-10",
+      "tema": "25 to Life",
+      "texto": "Veinticinco to Life, de Eidos, dos mil seis. Policías contra pandilleros, con online para dieciséis jugadores. Metacritic, treinta y nueve. IGN le puso tres de diez, y la crítica solo salvó el multijugador.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2006,
+      "editor": "Eidos",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El título es la condena... y la condena era jugarlo."
+    }
+  ]
+}
