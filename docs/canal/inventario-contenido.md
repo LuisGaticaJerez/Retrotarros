@@ -70,7 +70,7 @@
 
 > **Verificación con la API de YouTube: 2026-12-04** (103 publicados + 0 programados). Desde la
 > última vez se publicó la reseña de Gears of War (Xbox 360), el jue 3 dic, 20:30. Nada programado.
-> Siguen en el estudio las reseñas ya publicadas Commandos y Gears of War (pendientes de retiro).
+> Se retiraron del estudio las reseñas Commandos y Gears of War (con el dale de Luis).
 
 > **Consolidación completa contra el disco: 2026-11-22** (estudio/ y docs/ revisados archivo por archivo,
 > más `data/youtube/estado-canal.json` del 2026-11-20). Correcciones: Rankings 42 armados / 21 de backlog
@@ -129,6 +129,8 @@ superadas, playlist muerta, no cuentan como activo). **Colecciones** (4 de 4 pub
 
 Tras la publicación, esos HTML y kits se retiran del estudio como el resto de lo ya publicado (regla de 2026-10-09). Qué se retira, qué se exceptúa (rankings y reforges), pendientes y registro: `docs/canal/retiro-publicados.md`.
 
+**Retiro del estudio 2026-12-04:** se retiraron las reseñas Commandos y Gears of War (HTML, capturas, imágenes, kit y carpetas del Drive). Las tramas de `data/resenas/trama.json` se conservan.
+
 **Retiro del estudio 2026-11-30:** se retiraron las reseñas Diablo y Metal Slug y el ranking PS1 Joyas ocultas (HTML, capturas, imágenes, kit, discusión y pauta, y las carpetas y `.docx` del Drive). Las tramas de `data/resenas/trama.json` se conservan.
 
 **Retiro del estudio 2026-11-23:** se retiró el ranking Dreamcast Top Mundial (HTML, capturas, imágenes, kit, pauta y carpeta y `.docx` del Drive).
@@ -176,7 +178,7 @@ Precios, GameCube Top Mundial, PS1 Top Mundial (dom 18 oct), N64 Top Peores (dom
 
 ### 1.3 Backlog armado — listo para programar, sin fecha (71)
 
-**Reseñas (27) — consolidado 2026-12-04 contra `studio/resenas/` (29 HTML, de los cuales Commandos y Gears of War ya se publicaron y esperan retiro; todas con slide LA TRAMA salvo The Sims, que se omite por decisión de Luis):** Age of Empires II (PC), Aladdin, Altered Beast, Counter-Strike (PC), Crash Bandicoot, Earthbound, Earthworm Jim, Fatal Fury, Halo: Combat Evolved (Xbox), JoJo's Bizarre Adventure (pedida), Kingdom Hearts (PS2), Kirby Super Star, A Link to the Past, Sonic the Hedgehog, Sonic the Hedgehog 2, Star Fox, The Sims (PC), más las 4 armadas el 2026-12-02 sin grabar (World of Warcraft pedida, The House of the Dead de arcade con póster, The Lost Vikings y Heroes of the Storm pedida). Más **7 reseñas de juegos de origen arcade armadas el 2026-11-22**, con el póster oficial del arcade como imagen principal y gráfica nueva (PR 30 a 36, ya en master y en Drive, sin grabar): Tumble Pop (arcade 1991, port Game Boy), Snow Bros., Michael Jackson's Moonwalker (arcade y Mega Drive, 1990), Bubble Bobble (arcade 1986), Double Dragon (arcade 1987) y Captain Commando (la séptima de la tanda, Metal Slug, se publicó el 26 nov). Tumble Pop, Moonwalker y Captain Commando tienen aún el "Sigue con" por elegir al publicar; a las siete les falta `proxima` tras grabar. Ya publicadas: Gears of War y Commandos (aún sin retirar del estudio). Ya publicadas y retiradas del estudio: Diablo, Metal Slug, Contra, Final Fight, The Witcher, Yoshi's Island, Ocarina of Time, Need for Speed: Underground 2, Mighty Morphin Power Rangers, Metal Warriors, Melee, Montezuma's Revenge, International Superstar Soccer y God of War (PS2).
+**Reseñas (27) — consolidado 2026-12-04 contra `studio/resenas/` (27 HTML; todas con slide LA TRAMA salvo The Sims, que se omite por decisión de Luis):** Age of Empires II (PC), Aladdin, Altered Beast, Counter-Strike (PC), Crash Bandicoot, Earthbound, Earthworm Jim, Fatal Fury, Halo: Combat Evolved (Xbox), JoJo's Bizarre Adventure (pedida), Kingdom Hearts (PS2), Kirby Super Star, A Link to the Past, Sonic the Hedgehog, Sonic the Hedgehog 2, Star Fox, The Sims (PC), más las 4 armadas el 2026-12-02 sin grabar (World of Warcraft pedida, The House of the Dead de arcade con póster, The Lost Vikings y Heroes of the Storm pedida). Más **7 reseñas de juegos de origen arcade armadas el 2026-11-22**, con el póster oficial del arcade como imagen principal y gráfica nueva (PR 30 a 36, ya en master y en Drive, sin grabar): Tumble Pop (arcade 1991, port Game Boy), Snow Bros., Michael Jackson's Moonwalker (arcade y Mega Drive, 1990), Bubble Bobble (arcade 1986), Double Dragon (arcade 1987) y Captain Commando (la séptima de la tanda, Metal Slug, se publicó el 26 nov). Tumble Pop, Moonwalker y Captain Commando tienen aún el "Sigue con" por elegir al publicar; a las siete les falta `proxima` tras grabar. Ya publicadas y retiradas del estudio: Gears of War, Commandos, Diablo, Metal Slug, Contra, Final Fight, The Witcher, Yoshi's Island, Ocarina of Time, Need for Speed: Underground 2, Mighty Morphin Power Rangers, Metal Warriors, Melee, Montezuma's Revenge, International Superstar Soccer y God of War (PS2).
 
 **Rankings (20) — consolidado 2026-11-30 contra `studio/rankings/` (Dreamcast Top Mundial y PS1 Joyas ocultas ya se publicaron y se retiraron):**
 - **Top Mundial (4):** Atari 8-bit, PS2, Saturn y Xbox.

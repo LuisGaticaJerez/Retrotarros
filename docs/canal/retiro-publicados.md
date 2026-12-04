@@ -36,9 +36,9 @@ Los demás rankings publicados (Master System Top Mundial y Top Precios, Mega Dr
 3. Mostrarle a Luis la lista con el nombre exacto de cada uno y preguntar si los retira.
 4. Con su dale: borrar HTML, capturas, imágenes, kit y discusión (repo y Drive), commitear y anotar el retiro en el registro de abajo y en la sección 1.1 del inventario.
 
-## Pendientes de retiro (al 2026-11-17)
+## Pendientes de retiro (al 2026-12-04)
 
-Reseña Commandos: Behind Enemy Lines (publicada el 2026-12-01): HTML, capturas, imágenes, kit y carpeta del Drive. Espera el dale de Luis. Lo publicado antes que no entra al reforge se retiró el 2026-11-17.
+Ninguno.
 
 ## Registro de retiros hechos
 
@@ -52,5 +52,6 @@ Reseña Commandos: Behind Enemy Lines (publicada el 2026-12-01): HTML, capturas,
 | 2026-11-20 | Reseñas The Witcher (pedida) y Final Fight: HTML, capturas, imágenes propias (caja y portada), kit de YouTube y carpetas del Drive. Se conservaron las cajas compartidas de las colecciones y del Top Precios SNES |
 | 2026-11-23 | Ranking Dreamcast Top Mundial (publicado dom 22 nov): HTML, capturas, imágenes, kit, pauta y carpeta y `.docx` del Drive |
 | 2026-11-30 | Reseñas Diablo y Metal Slug y ranking PS1 Joyas ocultas (publicados el 24, 26 y 30 nov): HTML, capturas, imágenes, kit, discusión y pauta, y carpetas y `.docx` del Drive. Las tramas de `data/resenas/trama.json` se conservan |
+| 2026-12-04 | Reseñas Commandos: Behind Enemy Lines y Gears of War (publicadas el 1 y 3 dic): HTML, capturas, imágenes, kit y carpetas del Drive. Las tramas de `data/resenas/trama.json` se conservan |
 
 Cada retiro nuevo suma una fila aquí.
