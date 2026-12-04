@@ -12,111 +12,127 @@ Documento de trabajo · Luis Balbrigame & Coco
 
 ## Proposito de esta pauta
 
-Tercer ranking del pack de PS2 pedido por Luis el 2026-12-04 (despues de `ps2-top-peores` y `ps2-top-precios`; el `ps2-top-mundial` ya existia). Mismo molde que `xbox360-joyas-ocultas`: `scripts/top_deck.py`, grafica nueva, caja alta, letra grande para TV, sin precios.
+Cuarto ranking del pack de PS2 pedido por Luis el 2026-12-04 (con `ps2-top-peores` y `ps2-top-precios`; el `ps2-top-mundial` ya existia). Mismo molde que `xbox360-joyas-ocultas`: `scripts/top_deck.py`, grafica nueva, caja alta, letra grande para TV, sin precios. **Primer ranking con el criterio nuevo de joyas ocultas (Luis, 2026-12-04): nota alta y pocas ventas o poca fama.**
 
 ---
 
 ## Reglas del formato
 
-1. **Orden por la nota Metacritic de la version PS2** (paginas legacy de Metacritic de cada juego, leidas el 2026-12-04). **Pesa mas la critica que el olvido** (Luis, 2026-10-20): el olvido solo desempata.
-2. **Desempates:** en 91, Klonoa 2 (#4, vendio poco) > DOA2 Hardcore (#5) > Twisted Metal: Black (#6, 950 mil en EE. UU.) > Ratchet: Up Your Arsenal (#7, 3,2 millones); en 90, Persona 4 (#8, llego tarde a la PS2) > Jak and Daxter (#9, 2 millones en EE. UU.). Criterio: sube el que menos vendio o menos se recuerda (editorial, discutible).
-3. **Una entrada por franquicia, solo juegos con venta normal en NTSC USA, sin deportes anuales.** Ninguno esta en el Top Mundial de PS2 ni es de sus franquicias. Ico (90) queda fuera por ser del mismo equipo y la misma linea que Shadow of the Colossus (#10 del Top Mundial; ademas hay una reseña de SotC en curso).
+1. **Criterio nuevo (Luis, 2026-12-04, regla para todas las Joyas ocultas):** entran juegos con nota alta que vendieron poco o son poco conocidos. Los exitos de ventas (del orden de 2 millones de copias o mas, o sagas masivas) quedan fuera aunque tengan mejor nota. Nace de un comentario de un seguidor que pregunto si las joyas eran de verdad ocultas o solo los que no cupieron en el top 10.
+2. **Dentro de la lista, orden por la nota Metacritic de la version PS2.** En los empates sube el que vendio menos (en 91: Klonoa 2 #3 > DOA2 #4 > Twisted Metal: Black #5; en 86: Psychonauts #9 > Beyond Good & Evil #10).
+3. **Una entrada por franquicia, solo juegos con venta normal en NTSC USA, sin deportes anuales.** Nada del Top Mundial de PS2. Ico entra aunque sea del equipo de Shadow of the Colossus (Luis: 'si es bueno, no importa que sea del mismo estudio').
 4. **Tono:** siempre positivo, vendiendo el juego. La critica dura vive solo en las notas.
-5. **Cierre:** Coco toca en bateria; gancho con Guitar Hero II.
+5. **Fuera por el criterio nuevo:** Jak and Daxter (90, 2 millones en EE. UU.), Ratchet & Clank: Up Your Arsenal (91, 3,2 millones), Guitar Hero II (92, 3,1 millones), Ace Combat 04 (89, 2,64 millones) y Persona 4 (90, saga masiva hoy).
 
 ---
 
 ## El ranking
 
-| # | Juego | Año NA | Dev / Editor | Metacritic PS2 | NA |
-|---|---|---|---|---|---|
-| 10 | Ace Combat 04: Shattered Skies | 2001 | Namco | 89 | 23 oct 2001 |
-| 9 | Jak And Daxter: The Precursor Legacy | 2001 | Naughty Dog / Sony | 90 | 4 dic 2001 |
-| 8 | Shin Megami Tensei: Persona 4 | 2008 | Atlus | 90 | 9 dic 2008 |
-| 7 | Ratchet & Clank: Up Your Arsenal | 2004 | Insomniac / Sony | 91 | 2 nov 2004 |
-| 6 | Twisted Metal: Black | 2001 | Incog Inc. / Sony | 91 | 19 jun 2001 |
-| 5 | Dead Or Alive 2: Hardcore | 2000 | Team Ninja / Tecmo | 91 | 26 oct 2000 |
-| 4 | Klonoa 2: Lunatea'S Veil | 2001 | Namco | 91 | 2001 (Metacritic: 25 jul, por confirmar) |
-| 3 | Guitar Hero Ii | 2006 | Harmonix / RedOctane | 92 | 7 nov 2006 |
-| 2 | Ssx | 2000 | EA Canada / EA Sports Big | 93 | 26 oct 2000 |
-| 1 | Virtua Fighter 4 | 2002 | Sega AM2 / Sega | 94 | 17 mar 2002 |
+| # | Juego | Año NA | Dev / Editor | Metacritic PS2 | NA | Ventas (Wikipedia) |
+|---|---|---|---|---|---|---|
+| 10 | Beyond Good & Evil | 2003 | Ubisoft Montpellier | 86 | 11 nov 2003 | fracaso al salir (rebajas de hasta 80 %) |
+| 9 | Psychonauts | 2005 | Double Fine / Majesco | 86 | 21 jun 2005 (PS2) | menos de 100 mil en NA a fines de 2005 |
+| 8 | Dark Cloud 2 | 2003 | Level-5 / Sony | 87 | 2003 (fecha NA por confirmar) | 235.917 en Japon (2002) |
+| 7 | Sly 2: Band Of Thieves | 2004 | Sucker Punch / Sony | 88 | 14 sep 2004 | sin cifra (a la sombra de Jak y Ratchet) |
+| 6 | Ico | 2001 | Team Ico / Sony | 90 | 25 sep 2001 | unas 700 mil en el mundo (2009) |
+| 5 | Twisted Metal: Black | 2001 | Incog Inc. / Sony | 91 | 19 jun 2001 | 950 mil en EE. UU. (2006) |
+| 4 | Dead Or Alive 2: Hardcore | 2000 | Team Ninja / Tecmo | 91 | 26 oct 2000 | PS2: mas de 1 millon sumando versiones |
+| 3 | Klonoa 2: Lunatea'S Veil | 2001 | Namco | 91 | 2001 (Metacritic: 25 jul, por confirmar) | 133.401 en Japon (2001) |
+| 2 | Ssx | 2000 | EA Canada / EA Sports Big | 93 | 26 oct 2000 | sin cifra en Wikipedia |
+| 1 | Virtua Fighter 4 | 2002 | Sega AM2 / Sega | 94 | 17 mar 2002 | mas de 1,5 millones (jun 2002); poca fama en Latinoamerica |
 
 ---
 
 ## Ficha de cada juego (lo que hay detras del slide)
 
-### #10 — Ace Combat 04: Shattered Skies (2001, NAMCO)
+### #10 — Beyond Good & Evil (2003, UBISOFT MONTPELLIER)
 
-**En pantalla:** Combate aereo arcade con una historia de guerra contada por un niño que crecio entre los pilotos enemigos. 89 en Metacritic, IGN 9,1 y el Ace Combat mas vendido durante casi veinte años.
+**En pantalla:** Jade, fotoperiodista y espia, destapa una conspiracion en el planeta Hillys con su camara como arma principal. Lo creo Michel Ancel, el de Rayman. 86 en Metacritic y hoy es un juego de culto.
 
-**Meta:** PLAYSTATION 2 · 2001 · NAMCO · METACRITIC 89
+**Meta:** PLAYSTATION 2 · 2003 · UBISOFT MONTPELLIER · METACRITIC 86
 
-- Fuentes: Metacritic (pagina PS2), Wikipedia (Ace Combat 04: Shattered Skies)
-- Fuente: Metacritic 89 para PS2 (pagina legacy de Metacritic, leida el 2026-12-04). IGN 9,1, GameSpot 8,8 y Famitsu 33 de 40 con su premio Gold Hall of Fame (Wikipedia; cruzar antes de decirlo). Lo hizo Namco y lo publico Namco Hometek en Norteamerica, el 23 de octubre de 2001: se cumplen 25 años este año.
-- La historia: en el mundo ficticio de Strangereal (asi se llama el universo de la saga), el pais de Erusea invade el continente de Usea en 2003 y se apodera de Stonehenge, una bateria de cañones de riel gigantes que derriba cualquier avion. La coalicion ISAF responde, y tu eres Mobius 1, el piloto que encabeza el contraataque.
-- Lo especial del relato: no lo cuenta el heroe. Lo cuenta un niño cuya familia murio en la guerra y que termina viviendo cerca del Escuadron Amarillo, la elite enemiga. Años despues, ya adulto, le escribe una carta a Mobius 1 sobre Yellow 13, el as rival. Es de las historias mas recordadas de la saga.
-- Como se juega: combate aereo arcade, no simulador. 18 misiones de historia, 21 aviones para desbloquear y un modo versus a pantalla dividida. La dificultad cambia cuantos enemigos aparecen, que tan bien vuelan y cuanto daño hacen. La firma de la saga: cargar decenas de misiles (mas de lo que un avion real puede llevar) y aun asi tener que elegir bien a quien disparar.
-- Ventas: 2,64 millones de copias en el mundo para 2008, el Ace Combat mas vendido hasta que Ace Combat 7 lo supero (Wikipedia da 2019 y 2021 en distintas partes del articulo; no decir el año).
-- Musica: Keiki Kobayashi es uno de los cuatro compositores, junto con Tetsukazu Nakanishi (director de sonido), Hiroshi Okubo y Katsuro Tajima. Mezcla rock, orquesta y sintetizador. Material para Coco.
-- En la coleccion de Retrotarros esta Ace Combat 5: The Unsung War, la secuela directa de PS2 (Metacritic 84 en la ficha de GameEye). Se puede mostrar en mano como 'el hermano que si tenemos'.
-- Por que esta olvidado: la saga de aviones nunca fue masiva en Latinoamerica y en 2001 la PS2 tenia a GTA III y Metal Gear Solid 2 acaparando todo (los dos ya estan en el Top Mundial de PS2). Es criterio editorial, sin dato duro.
+- Fuentes: Metacritic (lista PS2), Wikipedia (Beyond Good & Evil)
+- Fuente: Metacritic 86 para PS2 (lista legacy de Metacritic de PS2, leida el 2026-12-04). Salio el 11 de noviembre de 2003 en Norteamerica para PS2 (tambien en GameCube, Xbox y PC). Lo hizo Ubisoft Montpellier, con direccion de Michel Ancel, el creador de Rayman.
+- Por que es joya oculta (criterio nuevo de Luis, 2026-12-04): fue un fracaso comercial en su lanzamiento; las tiendas lo rebajaron hasta en un 80 %. Con los años junto un culto que lo pone entre los mejores juegos de la historia (Wikipedia).
+- La historia: en Hillys, un planeta minero, los alienigenas DomZ atacan y el ejercito de los Alpha Sections dice proteger a la gente. Jade, fotoperiodista y experta en artes marciales, se une a la resistencia IRIS y descubre que la dictadura esta metida en la invasion. La acompaña Pey'j, su tio, un cerdo mecanico.
+- Como se juega: aventura en tercera persona con sigilo y puzzles. Jade pelea con un baston y discos, y usa la camara para juntar pruebas fotograficas de la conspiracion (y para fotografiar animales a cambio de plata). Le das ordenes a los compañeros controlados por la consola, y mas adelante viajas en aerodeslizador y en nave espacial.
+- Curiosidades: el diseño de Jade se habria inspirado en la esposa de Ancel. La musica es de Christophe Heral. En 2024 salio la edicion del 20 aniversario.
+- La secuela: Beyond Good and Evil 2 se anuncio en 2008 como precuela y su desarrollo es de los mas largos de la industria (seguia en preproduccion en 2022, segun Wikipedia; por confirmar el estado actual).
+- Lo que critico la prensa en su momento (solo para la conversacion): el combate y algunos problemas tecnicos.
 
-*Cue:* Cue Coco: ¿alguna vez jugaste uno de aviones y te gusto? Mostrar Ace Combat 5 de la coleccion. Transicion: del cielo al barro con Jak.
+*Cue:* Cue Coco: ¿lo conocias? Es el ejemplo de manual del juego que nadie compro y todos recomiendan. Transicion a Psychonauts.
 
-### #9 — Jak And Daxter: The Precursor Legacy (2001, NAUGHTY DOG / SONY)
+### #9 — Psychonauts (2005, DOUBLE FINE / MAJESCO)
 
-**En pantalla:** Antes de Uncharted, Naughty Dog hizo un mundo de plataformas en 3D sin pantallas de carga entre zonas. 90 en Metacritic y mas de dos millones de copias solo en Estados Unidos.
+**En pantalla:** Raz se cuela en un campamento de verano para psiquicos y entra literalmente en la mente de los demas, un nivel distinto por cabeza. Lo escribio Tim Schafer y gano el BAFTA a mejor guion.
 
-**Meta:** PLAYSTATION 2 · 2001 · NAUGHTY DOG / SONY · METACRITIC 90
+**Meta:** PLAYSTATION 2 · 2005 · DOUBLE FINE / MAJESCO · METACRITIC 86
 
-- Fuentes: Metacritic (pagina PS2), Wikipedia (Jak and Daxter: The Precursor Legacy)
-- Fuente: Metacritic 90 (pagina legacy de Metacritic de PS2). Salio en Norteamerica el 4 de diciembre de 2001 (se adelanto una semana, estaba para el 11): hoy, 4 de diciembre de 2026, cumple justo 25 años. Lo hizo Naughty Dog y lo publico Sony.
-- La historia: Daxter cae en un pozo de eco oscuro y queda convertido en ottsel, un bicho mitad nutria y mitad comadreja. Jak sale a buscar la forma de devolverlo a la normalidad, y el viaje termina en una pelea para frenar a Gol Acheron, un sabio que se paso al lado oscuro.
-- Como se juega: plataformas en 3D con un mundo abierto y conectado. Juntas Power Cells (celdas de energia) para abrir el camino y Precursor Orbs, que sirven de moneda. Jak salta, golpea y gira; Daxter no pelea, pero habla todo el tiempo y es el alivio comico.
-- La firma tecnica: no hay pantallas de carga entre una zona y otra. Puedes ver a lo lejos el lugar al que vas a ir y caminar hasta alla sin cortes. La critica lo destaco como un hito tecnico de la PS2. Para lograrlo Naughty Dog invento su propio lenguaje de programacion, GOAL (Game Oriented Assembly Lisp), que permitia cambiar el codigo con el juego corriendo.
-- Curiosidades: el desarrollo empezo en 1998, mientras el estudio terminaba Crash Team Racing, y Sony compro Naughty Dog en plena produccion. Daxter gano el premio a Personaje Original del Año en los Game Developers Choice Awards de 2002.
-- Ventas: mas de un millon de copias en el mundo en 2002 y 2,01 millones solo en Estados Unidos a diciembre de 2007 (Wikipedia; cruzar antes de decirlo).
-- Lo que critico la prensa en su momento (solo para la conversacion, nunca en pantalla): pocos jefes, una historia simple y una duracion corta, de 10 a 15 horas.
-- Por que esta en joyas ocultas: la saga es conocida, pero el primer juego quedo tapado por Jak II (2003), que cambio a un tono oscuro con pistolas, y despues por Uncharted, que se llevo toda la fama del estudio. Este punto es discutible: ver la discusion.
+- Fuentes: Metacritic (lista PS2), Wikipedia (Psychonauts)
+- Fuente: Metacritic 86 para PS2 (lista legacy de Metacritic de PS2). Salio en PS2 el 21 de junio de 2005 en Norteamerica (en Xbox y PC el 19 de abril). Lo hizo Double Fine, el estudio que fundo Tim Schafer al dejar LucasArts (el de Monkey Island y Grim Fandango), y lo publico Majesco despues de que Microsoft soltara la exclusividad en 2004.
+- Por que es joya oculta: se enviaron menos de 100 mil copias en Norteamerica a fines de 2005, contando todas las versiones, y Majesco dejo los juegos grandes de consola despues de eso. Recien con las versiones digitales llego a casi 1,7 millones (diciembre de 2015).
+- La historia: Razputin, Raz, un niño que se escapo del circo, se mete al campamento de verano Whispering Rock para psiquicos, porque quiere ser Psychonaut, un agente psiquico. Ahi descubre un plan siniestro que solo el puede frenar.
+- Como se juega: plataformas 3D con aventura. Raz gana poderes psiquicos (telequinesis, levitacion, invisibilidad, pirokinesis) con la historia, subiendo de rango o con puntas de flecha escondidas. La firma del juego: entras a la mente de otros personajes, cada una es un nivel con su propio estilo visual, y los ayudas a vencer sus miedos y traumas, casi siempre con un jefe al final.
+- Premios: mejor juego original de E3 2005, BAFTA 2006 a mejor guion y mejor guion en los Game Developers Choice Awards.
+- Curiosidades: el nivel de La Conspiracion del Lechero (Milkman Conspiracy) nacio de una frase dicha en una cena del estudio. En una idea temprana Raz era un avestruz loco. Desarrollo de cuatro años y medio, con un presupuesto reportado de 11,5 millones de dolares.
+- Segunda vida: Psychonauts 2 se financio con micromecenazgo (Fig) y salio el 25 de agosto de 2021.
+- Lo que critico la prensa en su momento (solo para la conversacion): un comienzo lento y un nivel final muy dificil.
 
-*Cue:* Cue Coco: ¿jugaste el primero o te subiste con Jak II? Hacer el chiste: 'el pobre Daxter se pasa todo el juego hablando y no hace nada... como el que mira jugar'. Transicion a Persona 4.
+*Cue:* Cue Coco: ¿en la mente de quien te meterias? Transicion a Dark Cloud 2.
 
-### #8 — Shin Megami Tensei: Persona 4 (2008, ATLUS)
+### #8 — Dark Cloud 2 (2003, LEVEL-5 / SONY)
 
-**En pantalla:** Un año de colegio en el pueblo de Inaba: amistades de dia y misterio dentro de la tele de noche. Salio en Norteamerica en diciembre de 2008, cuando ya estaba la PS3, y saco 90 en Metacritic.
+**En pantalla:** RPG de accion donde no sube el personaje sino el arma, y entre calabozo y calabozo reconstruyes el mundo pieza por pieza. Mejor juego de PS2 de 2003 para GameSpot y 87 en Metacritic.
 
-**Meta:** PLAYSTATION 2 · 2008 · ATLUS · METACRITIC 90
+**Meta:** PLAYSTATION 2 · 2003 · LEVEL-5 / SONY · METACRITIC 87
 
-- Fuentes: Metacritic (pagina PS2), Wikipedia (Persona 4)
-- Fuente: Metacritic 90 para PS2 (pagina legacy de Metacritic). Lo hizo y lo publico Atlus. Salio el 10 de julio de 2008 en Japon y el 9 de diciembre de 2008 en Norteamerica: fue uno de los ultimos grandes exclusivos de la PS2, dos años despues del lanzamiento de la PS3. Direccion de Katsura Hashino, arte de Shigenori Soejima y musica de Shoji Meguro.
-- La historia: 2011, Inaba, un pueblo tranquilo del campo japones. El protagonista llega transferido a vivir con su tio, que es detective, justo cuando empiezan a aparecer cuerpos colgando de antenas de television. Con sus amigos descubre el Mundo de la TV, un lugar con niebla lleno de Shadows, y que pueden invocar Personas para pelear.
-- Como se juega: mezcla RPG de calabozos con simulador de vida escolar. Cada dia se divide en momentos (tarde, noche) y el clima y el dia de la semana deciden que puedes hacer: estudiar, trabajar, salir con amigos o entrar a la tele. Los Social Links son las amistades, cada una ligada a un arcano del tarot: si las fortaleces, las Personas que fusionas salen mas poderosas.
-- El combate es por turnos. Si le pegas a la debilidad de un enemigo lo botas al suelo y ganas otro turno; con todos los enemigos en el suelo viene el All-Out Attack, el ataque de todo el grupo. Las Personas se fusionan en la Velvet Room.
-- El reloj que apura: cuando llueve varios dias seguidos llega la niebla, y si no rescataste a la victima atrapada antes de eso, el juego termina. Esa presion le da ritmo al calendario.
-- Ventas: 193 mil copias la primera semana en Japon y 358.899 en total en PS2 en Japon. La version Golden (PS Vita, 2012, y despues PC, Switch, PS4 y Xbox) supero los 2,5 millones entre Vita y PC. Hay un remake anunciado, Persona 4 Revival, para el 18 de febrero de 2027 (Wikipedia; por confirmar la fecha).
-- Curiosidad: Inaba esta inspirado en un pueblo de las afueras del monte Fuji, y el equipo lo hizo comun a proposito, para que el misterio contrastara con lo cotidiano.
-- Por que esta en joyas ocultas: la saga hoy es enorme, pero la version de PS2 casi no se vio. Llego tarde, cuando todos ya miraban la PS3, y la mayoria lo conocio despues por Golden. Discutible: ver la discusion.
+- Fuentes: Metacritic (ficha PS2), Wikipedia (Dark Cloud 2)
+- Fuente: Metacritic 87 (ficha legacy de Metacritic de PS2, 41 reseñas). En Japon se llama Dark Chronicle y salio en 2002; en ingles llego en 2003 (fecha NA exacta por confirmar). Lo hizo Level-5, el estudio de Akihiro Hino (despues Professor Layton, Ni no Kuni e Inazuma Eleven), y lo publico Sony.
+- Por que es joya oculta: vendio 235.917 copias en Japon a fines de 2002; no hay cifra de Norteamerica en Wikipedia. Nunca tuvo tercera parte: Hino explico que la licencia la comparten con Sony, asi que Level-5 no puede hacerla sola.
+- La historia: Max, un niño del presente, y Monica, una princesa de cien años en el futuro, usan piedras que viajan en el tiempo para cambiar el pasado y frenar al Emperador Griffon, que quiere destruir el mundo.
+- Como se juega: pelea en tiempo real en calabozos que se generan al azar. La firma: el que sube de nivel es el arma, no el personaje; las armas se fusionan con objetos (SynthSpheres) y van evolucionando. El Georama: con las Geostones reconstruyes pueblos, como un juego de construir ciudades, y lo que haces en el presente cambia el futuro.
+- Mas cosas: pesca, inventos a partir de fotos que sacas con la camara y un minijuego de golf llamado spheda.
+- Premios: GameSpot lo eligio Mejor Juego de PS2 de 2003. Nominado a un premio D.I.C.E. y a un BAFTA.
+- Grafica en cel shading (Level-5 le decia 'tonal rendering'). Musica de Tomohito Nishiura. Volvio en PS4 como emulado en enero de 2016.
+- Lo que critico la prensa (solo para la conversacion): la historia y la repeticion de la parte final.
 
-*Cue:* Cue Coco: preguntar si alguna vez jugo un RPG que te pide ir al colegio y aprobar los examenes. Transicion: del colegio al espacio, con Ratchet.
+*Cue:* Cue Coco: ¿preferias subir de nivel al personaje o al arma? Transicion a Sly 2, que esta en la coleccion.
 
-### #7 — Ratchet & Clank: Up Your Arsenal (2004, INSOMNIAC / SONY)
+### #7 — Sly 2: Band Of Thieves (2004, SUCKER PUNCH / SONY)
 
-**En pantalla:** Veinte armas que suben hasta ocho niveles, historietas del Capitan Qwark y el primer online de la saga, para ocho jugadores. 91 en Metacritic y el mejor juego de plataformas de 2004 para GameSpot.
+**En pantalla:** Un mapache ladron, una tortuga genio y un hipopotamo forzudo planifican golpes como en una pelicula de atracos, con dibujos estilo caricatura de los setenta. 88 en Metacritic. Esta en la coleccion de Retrotarros.
 
-**Meta:** PLAYSTATION 2 · 2004 · INSOMNIAC / SONY · METACRITIC 91
+**Meta:** PLAYSTATION 2 · 2004 · SUCKER PUNCH / SONY · METACRITIC 88 · EN LA COLECCION
 
-- Fuentes: Metacritic (pagina PS2), Wikipedia (Ratchet & Clank: Up Your Arsenal)
-- Fuente: Metacritic 91 (pagina legacy de Metacritic de PS2). Salio en Norteamerica el 2 de noviembre de 2004; en Europa se llamo Ratchet & Clank 3. Lo hizo Insomniac Games y lo publico Sony. Es la tercera entrega de la saga.
-- La historia: el Doctor Nefarious, un robot que odia a todo lo que este vivo, quiere convertir a los seres organicos en robots. Ratchet y Clank se unen a la Q-Force del Capitan Qwark, el superheroe mas vanidoso y cobarde de la galaxia, para frenarlo.
-- Como se juega: shooter en tercera persona con plataformas. Hay 20 armas y 10 aparatos; cada arma sube hasta ocho niveles con el uso (en el juego anterior eran cuatro), asi que el arsenal cambia todo el tiempo. Las armas absurdas son la firma de la saga.
-- Los Vid Comics: niveles en 2D de scroll lateral protagonizados por Qwark, como una historieta jugable dentro del juego.
-- Primer online de la saga: hasta ocho jugadores en Deathmatch, Captura la Bandera y Asedio, por el adaptador de red de la PS2.
-- Premios y ventas: GameSpot lo eligio mejor juego de plataformas de 2004 e IGN lo puso #18 de los 25 mejores de PS2. Mas de 1,15 millones de copias en Estados Unidos y mas de 3,2 millones en el mundo a junio de 2007 (Wikipedia; cruzar antes de decirlo).
-- Por que esta en joyas ocultas: de la trilogia de PS2, el que mas se recuerda es el primero, y la saga despues renacio en PS3, PS4 y PS5. Up Your Arsenal es la mejor nota de la trilogia y quedo en medio. Discutible: ver la discusion.
+- Fuentes: Metacritic (ficha PS2), Wikipedia (Sly 2: Band of Thieves), coleccion GameEye
+- Fuente: Metacritic 88 para PS2 (ficha legacy de Metacritic, 64 reseñas). Salio el 14 de septiembre de 2004 en Norteamerica. Lo hizo Sucker Punch (el estudio que despues hizo inFAMOUS y Ghost of Tsushima) y lo publico Sony.
+- EN LA COLECCION de Retrotarros: Sly 2: Band of Thieves y tambien el primero, Sly Cooper and the Thievius Raccoonus. Mostrarlos en mano.
+- Por que es joya oculta: Sly siempre vivio a la sombra de Jak y Ratchet, las otras dos mascotas de plataformas de Sony en PS2. Wikipedia no da cifras de ventas.
+- La historia: Sly Cooper y su banda persiguen a la Klaww Gang, que se robo las piezas de Clockwerk, el villano del primer juego (un buho mecanico).
+- Como se juega: puedes jugar con los tres de la banda, cada uno con lo suyo: Sly es sigiloso y roba, Bentley (la tortuga) hackea y pone bombas, Murray (el hipopotamo) pega fuerte. Cada mundo es un mapa abierto con misiones que arman un golpe grande al final. Hay barra de vida (en el primero te mataban de un toque) y compras mejoras en la tienda ThiefNet.
+- Dura el doble que el primero, con cinco mundos y un jefe de la Klaww Gang en cada uno. El estilo grafico en cel shading se inspira en Batman: La Serie Animada y en los dibujos de los sabados de los setenta.
+- Premios: AIAS a Juego Infantil de Consola del Año y segundo lugar de GameSpot a mejor plataformas de 2004. Volvio en The Sly Collection (PS3, 2010) y en PS4 y PS5 en 2024.
 
-*Cue:* Cue Coco: ¿cual era tu arma favorita de Ratchet? Mostrar un Vid Comic de Qwark en la TarroVision. Transicion a Twisted Metal.
+*Cue:* Cue Coco: mostrar los dos Sly de la coleccion. ¿Quien eras, Sly, Bentley o Murray? Transicion a Ico.
 
-### #6 — Twisted Metal: Black (2001, INCOG INC. / SONY)
+### #6 — Ico (2001, TEAM ICO / SONY)
+
+**En pantalla:** Un niño con cuernos y una niña que solo se salva si la llevas de la mano, en un castillo inmenso y casi en silencio. 90 en Metacritic, tres premios de la industria... y apenas 700 mil copias en el mundo.
+
+**Meta:** PLAYSTATION 2 · 2001 · TEAM ICO / SONY · METACRITIC 90
+
+- Fuentes: Metacritic (PS2), Wikipedia (Ico)
+- Fuente: Metacritic 90 (Wikipedia y ficha de Metacritic de PS2). Salio en Norteamerica el 25 de septiembre de 2001, antes que en Japon (diciembre de 2001) y Europa (marzo de 2002). Lo hizo Sony Computer Entertainment Japan, el equipo que despues se conocio como Team Ico, con direccion y diseño de Fumito Ueda.
+- Decision de Luis (2026-12-04): entra aunque sea del mismo equipo que Shadow of the Colossus (#10 del Top Mundial de PS2): 'si es bueno, no importa que sea del mismo estudio'. Ademas hay una reseña de Shadow of the Colossus en camino: buen hilo para mencionarla.
+- Por que es joya oculta: vendio poco, cerca de 700 mil copias en el mundo hasta 2009. Ueda lo atribuyo a la poca publicidad y a que no tenia indicadores en pantalla, lo que lo hacia ver poco atractivo en las fotos. Y la portada de Norteamerica, que no uso el arte inspirado en De Chirico que queria Ueda, suele salir en las listas de peores portadas.
+- La historia: Ico nacio con cuernos y por eso lo encierran en un sarcofago de piedra, como sacrificio, en un castillo abandonado. Escapa y encuentra a Yorda, una niña prisionera, y los dos intentan salir juntos.
+- Como se juega: proteges a Yorda de criaturas de sombra, la ayudas a cruzar obstaculos y resuelves puzzles del castillo. La firma: la tomas de la mano para llevarla mas rapido; todo el peso emocional del juego esta en ese gesto. Se guarda sentandose juntos en unos bancos.
+- Premios e influencia: tres premios Game Developers Choice y dos Interactive Achievement Awards. Se le atribuye haber popularizado la iluminacion 'bloom' e inspiro a The Last of Us y Prince of Persia: Las Arenas del Tiempo. El banco de guardado inspiro a No More Heroes.
+- Segunda vida: remasterizado en HD para PS3 en 2011, en la Ico & Shadow of the Colossus Collection.
+
+*Cue:* Cue Coco: ¿lo jugaste antes o despues de Shadow of the Colossus? Mostrar en la TarroVision a Ico y Yorda de la mano. Transicion a Twisted Metal: Black.
+
+### #5 — Twisted Metal: Black (2001, INCOG INC. / SONY)
 
 **En pantalla:** Combate de autos en arenas que se destruyen, con internos de un manicomio y el torneo de Calypso. 91 en Metacritic y el Twisted Metal mejor criticado. Esta en la coleccion de Retrotarros.
 
@@ -135,7 +151,7 @@ Tercer ranking del pack de PS2 pedido por Luis el 2026-12-04 (despues de `ps2-to
 
 *Cue:* Cue Coco: mostrar la caja de la coleccion. ¿Quien era tu piloto? Transicion: de los autos a los puños, con DOA2.
 
-### #5 — Dead Or Alive 2: Hardcore (2000, TEAM NINJA / TECMO)
+### #4 — Dead Or Alive 2: Hardcore (2000, TEAM NINJA / TECMO)
 
 **En pantalla:** Pelea rapida con peleas en pareja y escenarios de varios pisos: botas al rival por un borde y la pelea sigue abajo. Estuvo en el lanzamiento de la PS2 en America y saco 91 en Metacritic.
 
@@ -154,7 +170,7 @@ Tercer ranking del pack de PS2 pedido por Luis el 2026-12-04 (despues de `ps2-to
 
 *Cue:* Cue Coco: ¿botaste a alguien por la ventana en DOA? Mostrar en la TarroVision una caida de piso. Transicion a Klonoa.
 
-### #4 — Klonoa 2: Lunatea'S Veil (2001, NAMCO)
+### #3 — Klonoa 2: Lunatea'S Veil (2001, NAMCO)
 
 **En pantalla:** Plataformas de camino en 2D dentro de un mundo en 3D: Klonoa atrapa enemigos con su anillo de viento y los usa para saltar mas alto. 91 en Metacritic y mejor plataformas de PS2 de 2001 para GameSpy.
 
@@ -170,24 +186,7 @@ Tercer ranking del pack de PS2 pedido por Luis el 2026-12-04 (despues de `ps2-to
 - Musica: ocho compositores. La banda sonora salio en dos discos solo en Japon (2002). Material para Coco.
 - Segunda vida: volvio en el Klonoa Phantasy Reverie Series, el 8 de julio de 2022, para varias consolas. Se hablo de una version de Wii, pero nunca se hizo (el remake de Wii fue del primero).
 
-*Cue:* Cue Coco: ¿conocias a Klonoa? Si no, mejor: es la pregunta del episodio. Transicion: el podio, con Guitar Hero II.
-
-### #3 — Guitar Hero Ii (2006, HARMONIX / REDOCTANE)
-
-**En pantalla:** Guitarra de plastico, 64 canciones y un modo practica que baja la velocidad sin cortar el tema. 92 en Metacritic, IGN 9,5 y mejor juego musical de 2006 para IGN.
-
-**Meta:** PLAYSTATION 2 · 2006 · HARMONIX / REDOCTANE · METACRITIC 92
-
-- Fuentes: Metacritic (pagina PS2), Wikipedia (Guitar Hero II), coleccion GameEye
-- Fuente: Metacritic 92 para PS2 (pagina legacy de Metacritic). Salio en Norteamerica el 7 de noviembre de 2006, en un paquete con una guitarra Gibson SG roja cereza. Lo hizo Harmonix y lo publico RedOctane (la version de Xbox 360 la publico Activision).
-- Como se juega: tocas las notas que bajan por la pantalla con los cinco botones de colores y la palanca de rasgueo. Esta entrega mejoro los hammer-ons y pull-offs (notas que se tocan sin rasguear), sumo acordes de tres notas que dan el triple de puntos y estreno el modo practica, que baja la velocidad y deja seguir aunque te equivoques. En cooperativo uno toca la guitarra principal y el otro el bajo o la ritmica.
-- Las canciones: 64 temas (40 con licencia y 24 de bonus).
-- Premios y ventas: E3 2006 Game Critics Award a mejor juego de salon e IGN lo eligio mejor juego musical de 2006. La version de PS2 fue la segunda mas vendida de diciembre de 2006 y el juego llego a 3,1 millones de copias al 1 de diciembre de 2007.
-- En la coleccion de Retrotarros esta Guitar Hero III: Legends of Rock para PS2. Se puede mostrar en mano.
-- Ojo de criterio: las Joyas ocultas de Xbox 360 tienen a Rock Band 3 (#1), tambien de Harmonix. Es otra consola y otra saga, pero se puede hilar al aire.
-- Por que esta en joyas ocultas: la saga Guitar Hero es conocida, pero se recuerda por el III y los de banda completa. El II, el mejor criticado de la saga en PS2, quedo en medio. Discutible: ver la discusion.
-
-*Cue:* Cue Coco (clave del episodio): ¿cuanto se parece tocar Guitar Hero a tocar de verdad? Coco como baterista tiene la palabra. Transicion a SSX.
+*Cue:* Cue Coco: ¿conocias a Klonoa? Si no, mejor: es la pregunta del episodio. Transicion: el podio, con SSX.
 
 ### #2 — Ssx (2000, EA CANADA / EA SPORTS BIG)
 
@@ -204,7 +203,7 @@ Tercer ranking del pack de PS2 pedido por Luis el 2026-12-04 (despues de `ps2-to
 - Desarrollo: empezo en Dreamcast y se paso a PS2 cuando EA corto con Sega. Presupuesto estimado: 8 millones de dolares.
 - Premios: cinco AIAS, entre ellos Juego de Deportes de Consola y Juego de Consola del Año, mas premios de EGM, GameSpot, IGN y la revista oficial de PlayStation.
 - Por que esta olvidado: SSX Tricky (2001) y SSX 3 (2003, tambien con 93) son los que la gente recuerda, y el primero quedo como 'el del lanzamiento'. Una entrada por franquicia: elegimos el original porque abrio todo.
-- Hilo del top: SSX y DOA2 Hardcore (#5) salieron el mismo dia, el lanzamiento de la PS2 en America.
+- Hilo del top: SSX y DOA2 Hardcore (#4) salieron el mismo dia, el lanzamiento de la PS2 en America.
 
 *Cue:* Cue Coco: ¿Tricky, el 3 o el primero? Pista de Tokyo Megaplex en la TarroVision. Transicion al #1: Virtua Fighter 4.
 
@@ -229,15 +228,14 @@ Tercer ranking del pack de PS2 pedido por Luis el 2026-12-04 (despues de `ps2-to
 
 ## Metodologia y limites
 
-- **Notas:** Metacritic de la version PS2 desde la pagina legacy de cada juego (`legacy.prod.metacritic.com/game/playstation-2/<juego>`, 2026-12-04). Excepcion: DOA2 Hardcore (91) viene de Wikipedia porque su pagina no se pudo abrir; confirmar antes de grabar.
-- **Datos de cada juego:** articulo de Wikipedia de cada uno (una sola fuente para ventas, premios y anecdotas: cruzar antes de decirlas en camara). Lo que no esta en Wikipedia va marcado como criterio editorial o por confirmar.
+- **Notas:** Metacritic de la version PS2 desde las paginas legacy (`legacy.prod.metacritic.com`, fichas y lista de PS2, 2026-12-04). Excepcion: DOA2 Hardcore (91) viene de Wikipedia porque su pagina no se pudo abrir; confirmar antes de grabar.
+- **Ventas y datos:** articulo de Wikipedia de cada juego (una sola fuente: cruzar antes de decir cifras en camara). SSX y Sly 2 no tienen cifra de ventas en Wikipedia: entran por poca fama, criterio editorial.
 - **Cajas:** Libretro Thumbnails (NTSC USA, 512 px de ancho), revisadas en mosaico. DOA2 Hardcore es la foto de la ficha de PriceCharting (163 x 239, baja; Libretro no la tiene).
-- **Que tan oculto es oculto:** Jak, Ratchet, Guitar Hero II y Persona 4 son de sagas conocidas. Entran por nota y porque esta entrega puntual quedo tapada (por secuelas, remakes o por llegar tarde). Ver la discusion para el cambio por reservas.
 
 ## Analisis del top (cierre)
 
-- Años: 2000 (SSX, DOA2), 2001 (TMB, Klonoa 2, AC04, Jak), 2002 (VF4), 2004 (R&C UYA), 2006 (GH2), 2008 (P4).
-- Hilos: dos juegos del lanzamiento de la PS2 en America el mismo dia; AC04 y Jak cumplen 25 años; Jaffe de Twisted Metal a God of War; Twisted Metal: Black en la coleccion.
+- Años: 2000 (SSX, DOA2), 2001 (TMB, Klonoa 2, Ico), 2002 (VF4), 2003 (Dark Cloud 2, BG&E), 2004 (Sly 2), 2005 (Psychonauts).
+- Hilos: fracasos de tienda que hoy son de culto; dos juegos del lanzamiento de la PS2 en America el mismo dia; Jaffe de Twisted Metal a God of War; el equipo de Ico y Shadow of the Colossus; Twisted Metal: Black y Sly 2 en la coleccion.
 
 ---
 

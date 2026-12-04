@@ -6,48 +6,50 @@
 
 ## En una frase
 
-Diez juegos de PS2 que la crítica puso entre 89 y 94 en Metacritic y que hoy casi nadie nombra. Ranking de calidad, sin precios: manda la nota y el olvido solo desempata (regla de Luis del 2026-10-20).
+Diez juegos de PS2 que la crítica puso entre 86 y 94 en Metacritic pero que **vendieron poco o casi nadie conoce**. Es el primer ranking con el criterio nuevo de joyas ocultas que decidió Luis el 2026-12-04.
+
+## El criterio nuevo (decisión de Luis, 2026-12-04)
+
+Un seguidor preguntó si las joyas ocultas eran de verdad ocultas o solo los que no cupieron en el top 10. Desde ahora, en todas las Joyas ocultas:
+
+- Entran juegos con **buena nota y pocas ventas o poca fama**.
+- Los **éxitos de ventas** (del orden de 2 millones de copias o más, o sagas masivas) **quedan fuera aunque tengan mejor nota**.
+- Dentro de la lista manda la nota de la crítica; en los empates sube el que vendió menos.
+- Ser del mismo estudio que un juego de otro ranking no importa: "si es bueno, no importa" (por eso entra Ico).
+
+Por este criterio salieron de la versión anterior Jak and Daxter (2 millones solo en EE. UU.), Ratchet & Clank: Up Your Arsenal (3,2 millones), Guitar Hero II (3,1 millones), Ace Combat 04 (2,64 millones) y Persona 4 (saga masiva hoy). Conviene decirlo al aire: es la respuesta al comentario.
 
 ## El top de un vistazo
 
-| # | Juego | Metacritic PS2 | Año NA |
-|---|-------|---------------|--------|
-| 10 | Ace Combat 04: Shattered Skies | 89 | 2001 |
-| 9 | Jak and Daxter: The Precursor Legacy | 90 | 2001 |
-| 8 | Persona 4 | 90 | 2008 |
-| 7 | Ratchet & Clank: Up Your Arsenal | 91 | 2004 |
-| 6 | Twisted Metal: Black (en la colección) | 91 | 2001 |
-| 5 | Dead or Alive 2: Hardcore | 91 | 2000 |
-| 4 | Klonoa 2: Lunatea's Veil | 91 | 2001 |
-| 3 | Guitar Hero II | 92 | 2006 |
-| 2 | SSX | 93 | 2000 |
-| 1 | Virtua Fighter 4 | 94 | 2002 |
+| # | Juego | Metacritic PS2 | Año NA | Por qué es oculto |
+|---|-------|---------------|--------|-------------------|
+| 10 | Beyond Good & Evil | 86 | 2003 | Fracasó al salir; las tiendas lo rebajaron hasta 80 % |
+| 9 | Psychonauts | 86 | 2005 | Menos de 100 mil copias en Norteamérica en su año |
+| 8 | Dark Cloud 2 | 87 | 2003 | Unas 236 mil en Japón; nunca tuvo tercera parte |
+| 7 | Sly 2: Band of Thieves (en la colección) | 88 | 2004 | A la sombra de Jak y Ratchet |
+| 6 | Ico | 90 | 2001 | Unas 700 mil copias en el mundo |
+| 5 | Twisted Metal: Black (en la colección) | 91 | 2001 | 950 mil en EE. UU.; la saga quedó como recuerdo de PS1 |
+| 4 | Dead or Alive 2: Hardcore | 91 | 2000 | Tapado por Tekken en la PS2 |
+| 3 | Klonoa 2: Lunatea's Veil | 91 | 2001 | 133 mil en Japón; casi nadie lo conoce aquí |
+| 2 | SSX | 93 | 2000 | Lo taparon sus secuelas Tricky y SSX 3 |
+| 1 | Virtua Fighter 4 | 94 | 2002 | En Latinoamérica la PS2 era de Tekken y Mortal Kombat |
 
-El gancho: **la mejor nota de la lista es un juego de pelea de Sega que en Latinoamérica casi nadie tuvo**, porque aquí la PS2 era de Tekken y Mortal Kombat. Y dos de los diez (SSX y DOA2) estuvieron en el lanzamiento de la PS2 en América, el mismo día.
+El gancho: **la crítica los amó y las tiendas no.** Varios fueron fracasos comerciales que hoy son de culto.
 
-## Decisiones mías, a confirmar con ustedes
+## Lo que queda por revisar
 
-1. **Ico queda fuera.** Tiene 90 y es la joya oculta de manual, pero es del mismo equipo y la misma línea que Shadow of the Colossus, que ya está en el Top Mundial de PS2 (y hay una reseña de SotC en camino). Entró Ace Combat 04 (89) en su lugar. Si prefieren tener a Ico, sale Ace Combat.
-2. **¿Qué tan oculto es oculto?** Jak, Ratchet, Guitar Hero II y Persona 4 son de sagas conocidas. Los dejé porque tienen la nota y porque esta entrega puntual quedó tapada (Jak II y Uncharted, la trilogía de Ratchet y sus remakes, Guitar Hero III, Persona 4 Golden). Si quieren una lista más "nadie la conoce", el reemplazo por nota sería Dragon Quest VIII (89), Silent Hill 2 (89) y Sly 2 (88, que está en la colección). Silent Hill ya aparece en el Top Precios con Shattered Memories, pero son rankings distintos.
-3. **Desempates.** En 91 hay cuatro y en 90 hay dos. Ordené subiendo al que menos vendió o menos se recuerda: Klonoa 2 (vendió poquísimo) > DOA2 > Twisted Metal: Black > Ratchet (3,2 millones); Persona 4 (llegó tarde a la PS2) > Jak (2 millones solo en EE. UU.). Es criterio editorial.
-4. **SSX original y no SSX 3.** Los dos tienen 93. Uno por franquicia: elegí el primero porque abrió la saga y estuvo en el lanzamiento.
-5. **DOA2 Hardcore:** su nota (91) sale de Wikipedia; la página de Metacritic no abrió desde aquí. Hay que confirmarla antes de grabar. Su caja es NTSC USA pero en resolución baja (163 x 239).
+1. **SSX y Sly 2 no tienen cifra de ventas en Wikipedia.** Entran por poca fama, que es criterio editorial. Si alguno les parece demasiado conocido, el siguiente por nota con pocas ventas sería Katamari Damacy (86).
+2. **DOA2 Hardcore:** su nota (91) sale de Wikipedia; la página de Metacritic no abrió desde aquí. Hay que confirmarla antes de grabar. Su caja es NTSC USA pero en resolución baja (163 x 239).
+3. **Las cifras de ventas** vienen todas de Wikipedia: cruzarlas antes de decirlas en cámara.
 
 ## Preguntas guía para antes de grabar
 
-- Coco, como baterista: ¿cuánto se parece Guitar Hero a tocar de verdad?
+- ¿Alguno tuvo uno de estos en su momento? Es la pregunta del episodio.
+- Ico y Shadow of the Colossus son del mismo equipo: ¿cuál jugaron primero?
+- Coco, ¿Sly, Bentley o Murray?
 - ¿Alguien jugó Virtua Fighter en los arcades de aquí, o era todo Tekken?
-- ¿Klonoa? Si ninguno de los dos lo conocía, mejor: es la pregunta del episodio.
-- ¿SSX, Tricky o el 3? ¿Cuál era su corredor?
-- Jak and Daxter cumple justo 25 años el 4 de diciembre de 2026, y Ace Combat 04 en octubre: ¿lo usamos como gancho si el video sale cerca?
 
 ## Para mostrar en mano
 
 - **Twisted Metal: Black** (completo, con Black Online).
-- **Ace Combat 5** y **Guitar Hero III**, los parientes de dos de la lista.
-
-## Lo que falta cerrar
-
-- Confirmar la nota de DOA2 Hardcore en Metacritic.
-- Cruzar con una segunda fuente las cifras de ventas y premios que van en las notas (todas vienen de Wikipedia).
-- Elegir el tema de batería del cierre (gancho natural: algo de Guitar Hero II).
+- **Sly 2** y el primer **Sly Cooper**.

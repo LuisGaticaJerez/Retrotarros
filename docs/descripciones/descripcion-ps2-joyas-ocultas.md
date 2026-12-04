@@ -8,35 +8,35 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 
 ## Títulos sugeridos (elegir uno)
 
-1. **10 juegos de PS2 muy buenos que casi nadie recuerda** — 50 chars. (Recomendado)
-2. **PS2 joyas ocultas: los que la crítica amó y nadie nombra** — 57 chars.
-3. **Los mejores juegos de PS2 que no son GTA ni God of War** — 54 chars.
+1. **10 juegos de PS2 buenísimos que casi nadie compró** — 49 chars. (Recomendado)
+2. **PS2 joyas ocultas: la crítica los amó, las tiendas no** — 54 chars.
+3. **Los mejores juegos de PS2 que no vendieron nada** — 48 chars.
 
 ---
 
 ## Descripción (copiar/pegar)
 
 ```
-GTA III, Metal Gear Solid 2 y God of War los conoce todo el mundo. Pero la PlayStation 2 tuvo juegos que la crítica puso muy arriba y que hoy casi nadie nombra 🎮 Estos son diez que merecían más reconocimiento.
+Nos preguntaron si nuestras joyas ocultas eran de verdad ocultas. Esta vez la regla es clara: juegos de PlayStation 2 con gran nota de la crítica, pero que vendieron poco o que casi nadie conoce 🎮 Nada de los que vendieron millones.
 
-Del #10 al #1: Ace Combat 04: Shattered Skies, Jak and Daxter, Persona 4, Ratchet & Clank: Up Your Arsenal, Twisted Metal: Black, Dead or Alive 2: Hardcore, Klonoa 2, Guitar Hero II, SSX y Virtua Fighter 4. Todos con notas de 89 a 94 en Metacritic para la versión de PS2. El orden pesa primero la crítica y el olvido solo desempata. Un juego por franquicia y nada que ya esté en nuestro Top Mundial de PS2.
+Del #10 al #1: Beyond Good & Evil, Psychonauts, Dark Cloud 2, Sly 2: Band of Thieves, Ico, Twisted Metal: Black, Dead or Alive 2: Hardcore, Klonoa 2, SSX y Virtua Fighter 4. Todos con notas de 86 a 94 en Metacritic para la versión de PS2. Entre ellos manda la crítica, y cuando empatan sube el que vendió menos. Un juego por franquicia y nada que ya esté en nuestro Top Mundial de PS2.
 
-Hay de todo: pelea, snowboard, ritmo, plataformas, autos, aviones y rol. Dos de ellos estuvieron en el lanzamiento de la PS2 en América, el mismo día. Y uno está en la colección de Retrotarros 📀
+Hay fracasos de tienda que hoy son de culto, dos juegos del lanzamiento de la PS2 en América y dos que están en la colección de Retrotarros 📀
 
-¿Cuál es tu joya olvidada de la PS2? ¿Cuál faltó en la lista? Cuéntanos en los comentarios 👇
+¿Cuál es tu joya olvidada de la PS2, de esas que casi nadie tuvo? Cuéntanos en los comentarios 👇
 
 🔔 Suscríbete a RETROTARROS para más rankings y nostalgia retro.
 
 00:00 Intro
-00:45 El criterio: buenos y olvidados
-01:30 #10 Ace Combat 04: Shattered Skies
-03:30 #9 Jak and Daxter: The Precursor Legacy
-05:30 #8 Persona 4
-07:30 #7 Ratchet & Clank: Up Your Arsenal
-09:30 #6 Twisted Metal: Black
-11:30 #5 Dead or Alive 2: Hardcore
-13:30 #4 Klonoa 2: Lunatea's Veil
-15:30 #3 Guitar Hero II
+00:45 El criterio: buenos y poco vendidos
+01:30 #10 Beyond Good & Evil
+03:30 #9 Psychonauts
+05:30 #8 Dark Cloud 2
+07:30 #7 Sly 2: Band of Thieves
+09:30 #6 Ico
+11:30 #5 Twisted Metal: Black
+13:30 #4 Dead or Alive 2: Hardcore
+15:30 #3 Klonoa 2: Lunatea's Veil
 17:30 #2 SSX
 19:30 #1 Virtua Fighter 4
 21:30 Análisis del top
@@ -58,7 +58,7 @@ Sigue la receta de `docs/canal/guia-youtube-viral.md` sección 4 (rankings de ca
 ## Tags YouTube (keywords)
 
 ```
-juegos de ps2 olvidados, joyas ocultas ps2, mejores juegos de ps2, juegos de ps2 infravalorados, virtua fighter 4, ssx ps2, guitar hero 2, klonoa 2, dead or alive 2 hardcore, twisted metal black, ratchet and clank 3, persona 4 ps2, jak and daxter, ace combat 04, top 10 ps2, playstation 2, retrogaming, juegos retro, retrotarros
+juegos de ps2 olvidados, joyas ocultas ps2, juegos de ps2 que nadie compro, juegos de ps2 infravalorados, virtua fighter 4, ssx ps2, klonoa 2, dead or alive 2 hardcore, twisted metal black, ico ps2, sly 2, dark cloud 2, psychonauts, beyond good and evil, top 10 ps2, playstation 2, retrogaming, juegos retro, retrotarros
 ```
 
 ---
@@ -66,13 +66,13 @@ juegos de ps2 olvidados, joyas ocultas ps2, mejores juegos de ps2, juegos de ps2
 ## Comentario fijado (copiar/pegar)
 
 ```
-¿Cuál es tu joya olvidada de la PS2? ¿Cuál de estos diez ya conocías? Cuéntanos en los comentarios.
+¿Cuál es tu joya olvidada de la PS2? ¿Cuál de estos diez tuviste en tu casa? Cuéntanos en los comentarios.
 ```
 
 ## Post para redes (TikTok / IG / X)
 
 ```
-Un héroe de orejas largas que dispara viento, un payaso en un camión de helados y una guitarra de plástico. Diez juegos de PS2 que la crítica amó y casi nadie nombra. ¿Cuál es tu joya olvidada?
+Un niño con cuernos, un mapache ladrón y una fotoperiodista contra una dictadura. Diez juegos de PS2 que la crítica amó y casi nadie compró. ¿Cuál es tu joya olvidada?
 
 Video completo en el canal.
 

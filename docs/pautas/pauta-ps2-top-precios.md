@@ -47,7 +47,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 | R | Ratchet: Deadlocked (Beta Publica) | 2005 | Sony | USD 110 | No-retail |
 | R | Gran Turismo 4 (Beta Online) | 2006 | Polyphony Digital | USD 293 | No-retail |
 | R | 50 Cent: Bulletproof (Chaleco Promocional) | 2005 | Vivendi Universal | USD 1.086 | No-retail |
-| Grial | Grand Theft Auto Iii (Sellado Wata 10) | 2001 | Rockstar Games | USD 22.800 | Sellado graduado |
+| Grial | Gta Iii Y Call Of Duty: Finest Hour (Sellados) | 2001 | Rockstar / Activision | USD 22.800 | Sellado graduado |
 
 ---
 
@@ -257,21 +257,22 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 *Cue:* CIERRE: 'el unico chaleco antibalas que no te protege de pagar mil dolares'.
 
-### SANTO GRIAL — Grand Theft Auto Iii (Sellado Wata 10) (2001, ROCKSTAR GAMES)
+### SANTO GRIAL — Gta Iii Y Call Of Duty: Finest Hour (Sellados) (2001, ROCKSTAR / ACTIVISION)
 
-**En pantalla:** No es el disco que tenias en la casa: es una copia sellada y calificada con nota perfecta, 10 de 10. Se remato en Heritage a comienzos de 2023 por 22.800 dolares. Es nuestro #1 del Top Mundial de PS2... y ahora el santo grial.
+**En pantalla:** Grial compartido: dos copias selladas y calificadas se remataron en Heritage en el mismo precio, 22.800 dolares cada una. GTA III con nota perfecta, 10 de 10, y Call of Duty: Finest Hour con 9,8. No son los discos que tenias en la casa.
 
-**Meta:** PLAYSTATION 2 · 2001 · ROCKSTAR GAMES · COPIA SELLADA · GRADUADA WATA 10.0 A++ · HERITAGE AUCTIONS
+**Meta:** PLAYSTATION 2 · 2001 · ROCKSTAR / ACTIVISION · GRIAL COMPARTIDO · COPIAS SELLADAS Y GRADUADAS · HERITAGE AUCTIONS
 
-- Fuentes: LoveToKnow (ventas de Heritage); PriceCharting (GTA III suelto y completo); Wikipedia (Grand Theft Auto III)
-- Precio: USD 22.800 en Heritage Auctions, a comienzos de 2023, por una copia sellada graduada WATA 10.0 A++. Fuente: LoveToKnow (cita a Heritage en la imagen). Por confirmar en la pagina del lote de Heritage, que no se pudo abrir sin cuenta. Es mas de diez veces el Kuon (#1 del retail).
-- ACLARAR EN CAMARA (regla del canal): no es el GTA III comun. Uno suelto vale 8 dolares y completo 15 (PriceCharting). Lo que se paga es una copia que nunca se abrio, con la caja calificada como perfecta por WATA, en pleno boom de juegos graduados que partio en 2020-2021. Si tienes uno en la casa, no eres millonario.
-- Empate a confirmar: la misma nota de LoveToKnow dice que un Call of Duty: Finest Hour sellado WATA 9,8 tambien se vendio en 22.800 dolares. Elegimos GTA III por ser el #1 de nuestro Top Mundial de PS2 y el que cambio la consola.
-- GTA III salio el 23 de octubre de 2001 en Norteamerica, tres semanas atrasado por los atentados del 11 de septiembre. Rockstar cambio el color de los autos de policia, la ruta de un avion, saco una mision y algunos dialogos, y cambio la portada (la original se uso en Europa). Metacritic 97, empatado con Tony Hawk's Pro Skater 3 como el mas alto de la PS2. Vendio 11,6 millones de copias en PS2.
+- Fuentes: LoveToKnow (ventas de Heritage); PriceCharting (GTA III suelto y completo); Wikipedia (Grand Theft Auto III); caja de Call of Duty de Libretro (NTSC USA)
+- Decision de Luis (2026-12-04): si tienen el mismo precio, van los dos. Por eso el grial es compartido.
+- Precio: USD 22.800 cada uno, ventas de Heritage Auctions a comienzos de 2023. GTA III sellado WATA 10.0 A++ y Call of Duty: Finest Hour sellado WATA 9,8. Fuente: LoveToKnow (cita a Heritage). Por confirmar en las paginas de los lotes de Heritage, que no se pudieron abrir sin cuenta. Cada uno vale mas de diez veces el Kuon (#1 del retail).
+- ACLARAR EN CAMARA (regla del canal): no son los juegos comunes. GTA III suelto vale 8 dolares y completo 15 (PriceCharting). Lo que se paga es una copia que nunca se abrio, con la caja calificada por WATA, en pleno boom de juegos graduados que partio en 2020-2021. Si tienes uno en la casa, no eres millonario.
+- GTA III: salio el 23 de octubre de 2001 en Norteamerica, tres semanas atrasado por los atentados del 11 de septiembre. Rockstar cambio el color de los autos de policia, la ruta de un avion, saco una mision y algunos dialogos, y cambio la portada (la original se uso en Europa). Metacritic 97, empatado con Tony Hawk's Pro Skater 3 como el mas alto de la PS2. Vendio 11,6 millones de copias en PS2. Es el #1 de nuestro Top Mundial de PS2.
+- Call of Duty: Finest Hour: el primer Call of Duty hecho para consolas, de Spark Unlimited y Activision, en noviembre de 2004 (por confirmar la fecha exacta). Segunda Guerra Mundial con tres campañas: sovietica, britanica y estadounidense. Lo curioso: es un juego que se vendio mucho y se consigue barato suelto; el precio es solo por la copia sellada y su nota.
 - Otras ventas graduadas de PS2 en la misma nota: God of War WATA 9,8 en 16.800, Futurama (#9) WATA 9,8 en 10.200 y Final Fantasy X WATA 9,8 en 9.600 dolares.
 - GTA: Vice City y San Andreas estan en la coleccion de Retrotarros (sueltos): se pueden mostrar en mano para el contraste.
 
-*Cue:* MOSTRAR: Vice City y San Andreas de la coleccion. CIERRE: 'el mismo juego que arrendabas en el videoclub... sellado vale como un auto'.
+*Cue:* MOSTRAR: Vice City y San Andreas de la coleccion. CIERRE: 'los mismos juegos que arrendabas en el videoclub... sellados valen como un auto'.
 
 ---
 
@@ -281,14 +282,14 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - **Trampa del listado:** juegos con solo precio CIB pueden no aparecer en el listado. No se encontro ninguno sobre USD 385 al revisar los conocidos de tirada corta; queda como limite del metodo.
 - **Banco de reservas (retail):** Silent Hill 3 (348, misma franquicia que el #4), Coraline (335), Chulip (300, del mismo estudio de Rule of Rose), Robot Alchemic Drive (294), Xenosaga III normal (266), The Guy Game (255), GTA Stories Double Pack (244, es un pack), Steambot Chronicles (243), Gitaroo Man (235), Samurai Western (235).
 - **Fuera de rarezas:** Battlefield 2: Modern Combat disco demo online (USD 141, una sola venta, de una version alfa); quedaria cuarta rareza si se quiere.
-- **Decisiones a confirmar con Luis:** (1) el grial: GTA III sellado WATA 10 (repite el #1 del Top Mundial, pero como copia graduada) o Call of Duty: Finest Hour sellado WATA 9,8, que segun la misma fuente se vendio en lo mismo; (2) Xenosaga III lenticular en el retail o en rarezas; (3) Bully CE: precio con mucha dispersion (400 a 984).
+- **Decisiones a confirmar con Luis:** (1) grial resuelto por Luis el 2026-12-04: compartido entre GTA III sellado WATA 10 y Call of Duty: Finest Hour sellado WATA 9,8, porque se vendieron en lo mismo; (2) Xenosaga III lenticular en el retail o en rarezas; (3) Bully CE: precio con mucha dispersion (400 a 984).
 - **Cajas:** fotos de producto de las fichas de PriceCharting (NTSC USA), salvo .hack//Quarantine (Libretro, NTSC USA, mejor resolucion). Bully CE es una foto chica (278 x 360). Ratchet y Gran Turismo 4 son fotos del disco de beta. Verificadas en mosaico.
 
 ## Analisis del top (cierre)
 
 - Top retail: cinco de terror en el top cinco; editoras chicas (Agetec, Atlus, DreamCatcher); juegos tardios (Shattered Memories 2010, Xenosaga III 2006).
 - Rarezas: dos betas de online (Ratchet y Gran Turismo 4) y un promocional (50 Cent).
-- Grial: GTA III, el #1 del Top Mundial, vale 15 dolares completo y 22.800 sellado con nota perfecta.
+- Grial compartido: GTA III (el #1 del Top Mundial, 15 dolares completo y 22.800 sellado con nota perfecta) y Call of Duty: Finest Hour (22.800 sellado con 9,8).
 
 ---
 

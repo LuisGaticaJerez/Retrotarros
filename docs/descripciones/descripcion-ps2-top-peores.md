@@ -37,8 +37,9 @@ Hay un skate de Los Simpson donde Kent Brockman anuncia cada truco, un Terminato
 15:30 #3 Celebrity Deathmatch
 17:30 #2 GoDai: Elemental Force
 19:30 #1 Gravity Games Bike: Street Vert Dirt
-21:30 Cuatro de 2002 y dobletes
-23:00 Game Over
+21:30 Menciones (des)honrosas
+22:30 Cuatro de 2002 y dobletes
+23:30 Game Over
 
 Sigue con: [REDACTAR: video sugerido al publicar, el de más horas del mismo formato]
 Todos los rankings: https://www.youtube.com/playlist?list=PLxIei0FC8bmC8znDZZNJTC0ft4ZNJZFYz
@@ -87,7 +88,7 @@ Video completo en el canal.
 - **Capítulos:** timestamps estimados sobre estructura de 22-26 min. Ajustar al corte real (primero en 00:00, mínimo 3 capítulos de 10 s o más).
 - **Miniatura sugerida:** collage de las cajas de Gravity Games Bike, The Simpsons Skateboarding y Terminator 3 + texto "LOS 10 PEORES · PS2" + TarroBot con cara de sospecha (`studio/branding/tarrobot/expresiones/sospecha.png`).
 - Fuente de datos: `docs/pautas/pauta-ps2-top-peores.md` y `docs/discusiones/discusion-ps2-top-peores.md`.
-- Antes de subir: resolver con Luis las decisiones abiertas de la discusión (filtro de dos listas y Sopranos, juegos de película fuera, juegos solo de Europa fuera, empates, cajas no NTSC) y, si cambia el top, ajustar títulos, descripción, capítulos y tags.
+- Antes de subir: resolver con Luis las decisiones abiertas de la discusión (juegos de película fuera, juegos solo de Europa fuera, empates, cajas no NTSC) y, si cambia el top, ajustar títulos, descripción, capítulos y tags.
 
 ---
 

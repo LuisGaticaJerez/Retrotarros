@@ -6,7 +6,7 @@
 
 ## En una frase
 
-Los juegos de PS2 más caros hoy (copia completa, edición de Estados Unidos, PriceCharting del 2026-12-04): un top 10 de tienda, tres rarezas que nunca se vendieron y un santo grial que es un juego, no una consola (decisión de Luis del 2026-12-04).
+Los juegos de PS2 más caros hoy (copia completa, edición de Estados Unidos, PriceCharting del 2026-12-04): un top 10 de tienda, tres rarezas que nunca se vendieron y un santo grial compartido entre dos juegos, no una consola (decisión de Luis del 2026-12-04).
 
 ## El top de un vistazo
 
@@ -25,13 +25,13 @@ Los juegos de PS2 más caros hoy (copia completa, edición de Estados Unidos, Pr
 | R | Ratchet: Deadlocked (beta pública, disco suelto) | USD 110 |
 | R | Gran Turismo 4 (beta online, disco suelto) | USD 293 |
 | R | 50 Cent: Bulletproof (chaleco promocional) | USD 1.086 |
-| ★ | Grand Theft Auto III sellado, WATA 10.0 | USD 22.800 |
+| ★ | GTA III (WATA 10.0) y Call of Duty: Finest Hour (WATA 9,8), sellados, grial compartido | USD 22.800 cada uno |
 
 El gancho del episodio: **todo el top cinco es de terror**, y el más caro (Kuon) es de FromSoftware, los de Dark Souls, cinco años antes de Demon's Souls.
 
 ## Decisiones mías, a confirmar con ustedes
 
-1. **El grial.** Según una nota de LoveToKnow que cita ventas de Heritage, dos copias selladas se vendieron en 22.800 dólares: GTA III con nota perfecta (WATA 10) y Call of Duty: Finest Hour (WATA 9,8). Elegí **GTA III** porque es el #1 de nuestro Top Mundial y cierra el arco: el mismo juego vale 15 dólares completo y 22.800 sellado. Si prefieren no repetir juego entre rankings, va Call of Duty.
+1. **Resuelto por Luis (2026-12-04): grial compartido.** Las dos copias selladas que se vendieron en 22.800 dólares van juntas en el mismo slide: GTA III con nota perfecta (WATA 10) y Call of Duty: Finest Hour (WATA 9,8). Las dos cajas salen lado a lado.
 2. **Xenosaga III con portada lenticular.** La dejé en el top de tienda (#8). Los avisos de venta dicen que fue edición de preventa o exclusiva de Best Buy; si fue solo de preventa, debería pasar a rarezas y entraría Silent Hill 3 o Coraline.
 3. **Un solo Silent Hill.** Silent Hill 3 (USD 348) queda fuera por la regla de una entrada por franquicia del pack.
 4. **Precios de las rarezas.** Tienen una o dos ventas registradas, así que usé la venta real (el disco suelto en las dos betas). Se dice "se ha vendido en", no "vale".

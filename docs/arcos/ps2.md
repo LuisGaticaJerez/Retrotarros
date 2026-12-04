@@ -11,7 +11,7 @@
 - **Episodios planeados:** el pack de rankings completo (Top Mundial, Top Peores, Top Precios y Joyas ocultas).
 - **Cerrados:** 4, todos armados y sin grabar (Top Mundial el 2026-10-22; los otros tres el 2026-12-04, pedidos por Luis como pack con el molde de Xbox 360).
 - **Objetivo narrativo:** abrir el arco con la crítica y, después, el mercado y los formatos de nicho.
-- **Colección de Retrotarros en PS2:** revisada el 2026-12-04 para el pack. Aparece en pantalla Twisted Metal: Black (Joyas #6, completo); en notas, Trigger Man (Peores), Ace Combat 5 y Guitar Hero III (Joyas).
+- **Colección de Retrotarros en PS2:** revisada el 2026-12-04 para el pack. En pantalla: Twisted Metal: Black (Joyas #5, completo), Sly 2 (Joyas #7) y Trigger Man (menciones del Top Peores).
 
 ---
 
@@ -42,15 +42,15 @@ Los juegos que quedaron fuera del Top Mundial por criterio de legado, con nota a
 
 ### 3. Top Peores — armado (2026-12-04)
 
-Entran los juegos que aparecen en dos o más de siete listas de peores de PS2 de la prensa, ordenados por Metacritic PS2. #1 Gravity Games Bike (24), #10 25 to Life (39). Fuera: los juegos de película del especial `retro-peliculas-peores` y los que solo salieron en Europa. Primer reserva: The Sopranos (42, cuatro listas). Dos cajas no son NTSC USA (ver discusión).
+Entran los juegos que aparecen en dos o más de siete listas de peores de PS2 de la prensa, ordenados por Metacritic PS2. #1 Gravity Games Bike (24), #10 25 to Life (39). Fuera: los juegos de película del especial `retro-peliculas-peores` y los que solo salieron en Europa. Sin banca (Luis, 2026-12-04): seis que quedaron fuera van en una slide de menciones (des)honrosas con seis TarroVision (Sopranos, Pimp My Ride, Charlie and the Chocolate Factory, Evil Prophecy, Frogger: The Great Quest y Trigger Man). Dos cajas no son NTSC USA (ver discusión).
 
 ### 4. Top Precios — armado (2026-12-04)
 
-Top retail con PriceCharting CIB del 2026-12-04: #1 Kuon (USD 1.925), todo el top cinco es de terror. Rarezas: dos betas y el chaleco promocional de 50 Cent. **Luis decidió (2026-12-04) que el grial sea solo un juego, no hardware**: GTA III sellado WATA 10.0 (USD 22.800, venta de Heritage, por confirmar; alternativa Call of Duty: Finest Hour con el mismo precio).
+Top retail con PriceCharting CIB del 2026-12-04: #1 Kuon (USD 1.925), todo el top cinco es de terror. Rarezas: dos betas y el chaleco promocional de 50 Cent. **Luis decidió (2026-12-04) que el grial sea solo un juego, no hardware, y compartido si hay empate**: GTA III sellado WATA 10.0 y Call of Duty: Finest Hour sellado WATA 9,8, USD 22.800 cada uno (ventas de Heritage, por confirmar).
 
 ### 5. Joyas ocultas — armado (2026-12-04)
 
-Sale de los candidatos de la decisión 2. Orden por Metacritic PS2 y el olvido desempata: #1 Virtua Fighter 4 (94), SSX (93), Guitar Hero II (92), Klonoa 2, DOA2 Hardcore, Twisted Metal: Black y Ratchet: Up Your Arsenal (91), Persona 4 y Jak and Daxter (90), Ace Combat 04 (89). Guitar Hero (91) y SSX 3 fuera por franquicia; Ico (90) fuera por ser de la línea de Shadow of the Colossus (Top Mundial), a confirmar con Luis.
+Primer ranking con el criterio nuevo de Luis (2026-12-04, regla en `CLAUDE.md`): buena nota y **pocas ventas o poca fama**; los éxitos de ventas quedan fuera. Orden por Metacritic PS2 y, en empates, sube el que vendió menos: #1 Virtua Fighter 4 (94), SSX (93), Klonoa 2, DOA2 Hardcore y Twisted Metal: Black (91), Ico (90), Sly 2 (88), Dark Cloud 2 (87), Psychonauts y Beyond Good & Evil (86). Fuera por éxitos de ventas: Jak and Daxter, Ratchet: Up Your Arsenal, Guitar Hero II, Ace Combat 04 y Persona 4. Ico entra aunque sea del equipo de Shadow of the Colossus (Luis: "si es bueno, no importa").
 
 ---
 

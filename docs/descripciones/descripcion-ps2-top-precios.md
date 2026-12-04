@@ -19,7 +19,7 @@ La PlayStation 2 vendió millones de consolas 💿 y por eso casi todos sus jueg
 
 Hay un juego de terror de FromSoftware, los de Dark Souls, hecho cinco años antes de Demon's Souls; un orfanato inglés que asustó a los políticos de Europa con una polémica falsa; una chica y su perro encerrados en un castillo; un Silent Hill que te psicoanaliza; un Bully que venía en un casillero; y el capítulo perdido de Futurama.
 
-¿Cómo lo armamos? Precio aproximado de la copia completa, con caja y manual, edición de Estados Unidos, según PriceCharting (diciembre de 2026). Primero lo que se vendió en tiendas; después las rarezas: discos de prueba y piezas promocionales. Y al final el grial, que es un juego y no una consola. No es consejo de inversión 😉
+¿Cómo lo armamos? Precio aproximado de la copia completa, con caja y manual, edición de Estados Unidos, según PriceCharting (diciembre de 2026). Primero lo que se vendió en tiendas; después las rarezas: discos de prueba y piezas promocionales. Y al final el grial, compartido por dos juegos sellados que se vendieron en lo mismo. No es consejo de inversión 😉
 
 ¿Tienes alguno de estos guardado en el cajón? Cuéntanos en los comentarios 👇
 
@@ -38,7 +38,7 @@ Hay un juego de terror de FromSoftware, los de Dark Souls, hecho cinco años ant
 13:30 #2 Rule of Rose (~$1.125)
 15:30 #1 Kuon (~$1.925)
 17:30 Rarezas: betas y un chaleco antibalas
-21:00 Santo grial
+21:00 Santo grial compartido
 23:00 El terror cotiza
 
 Sigue con: [REDACTAR: video sugerido al publicar, el de más horas del mismo formato]
@@ -71,7 +71,7 @@ juegos de ps2 mas caros, juegos caros playstation 2, top 10 juegos mas caros ps2
 ## Post para redes (TikTok / IG / X)
 
 ```
-El juego de tienda más caro de la PS2 es de terror y lo hicieron los creadores de Dark Souls. Y el santo grial es un GTA III sellado que se vendió en 22.800 dólares. ¿Tienes alguno guardado?
+El juego de tienda más caro de la PS2 es de terror y lo hicieron los creadores de Dark Souls. Y el santo grial es doble: un GTA III y un Call of Duty sellados, 22.800 dólares cada uno. ¿Tienes alguno guardado?
 
 Video completo en el canal.
 
@@ -86,8 +86,8 @@ Video completo en el canal.
 ## Notas de producción
 
 - **Capítulos:** timestamps estimados sobre 24-26 min. Ajustar al corte real (primero en 00:00).
-- **Miniatura sugerida:** las cajas de Kuon y Rule of Rose + la del GTA III con un sello "SELLADO" + texto "USD 22.800" en amarillo + TarroBot con cara de asombro.
-- **Antes de subir:** confirmar el precio del grial en Heritage (o decirlo como "según se reportó") y resolver las decisiones de la discusión (grial GTA III o Call of Duty, Xenosaga lenticular). Si cambia algo, ajustar capítulos y tags.
+- **Miniatura sugerida:** las cajas de Kuon y Rule of Rose + las del GTA III y Call of Duty con un sello "SELLADO" + texto "USD 22.800" en amarillo + TarroBot con cara de asombro.
+- **Antes de subir:** confirmar el precio del grial en Heritage (o decirlo como "según se reportó") y resolver la decisión pendiente de la discusión (Xenosaga lenticular). Si cambia algo, ajustar capítulos y tags.
 - Fuente de datos: `docs/pautas/pauta-ps2-top-precios.md` y `docs/discusiones/discusion-ps2-top-precios.md`.
 
 ---

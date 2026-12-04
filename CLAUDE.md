@@ -457,6 +457,18 @@ Para no escribir HTML a mano, hay dos generadores que clonan el CSS/JS canónico
 - Driver one-off por episodio en `.cache/gen_<slug>.py` (gitignored). El generador (`scripts/*.py`) sí se commitea.
 - Box art para sagas: `scripts/fetch_boxart_wiki.py` (Wikipedia REST summary → `studio/img/<slug>/`).
 
+### REGLA — Joyas ocultas: de verdad ocultas (obligatoria) — Luis 2026-12-04
+
+Un seguidor preguntó si las "joyas ocultas" eran de verdad ocultas o solo los que no cupieron en el top 10. Desde el pack de PS2, toda Joyas ocultas nueva usa este filtro:
+
+- Entran juegos con **buena nota de la crítica que vendieron poco o son poco conocidos**. Los **éxitos de ventas** (del orden de 2 millones de copias o más, o de sagas masivas) **quedan fuera aunque tengan mejor nota**.
+- Dentro de la lista sigue mandando la nota (pesa más la crítica); en los empates sube el que vendió menos.
+- Ser del mismo estudio o equipo que un juego de otro ranking no excluye: "si es bueno, no importa".
+- La pauta anota las ventas de cada juego, y al aire se nombra a los famosos que quedaron fuera por este filtro.
+- Las Joyas ocultas ya grabadas o publicadas no se tocan (mismo corolario que las reseñas).
+
+Otras dos decisiones del mismo pack, para los próximos: en el **Top Peores** no hay banca, pero hasta seis juegos que quedan fuera pueden ir en una slide de **menciones (des)honrosas** con seis TarroVision; en el **Top Precios**, si dos piezas empatan en el precio récord, el **grial es compartido** (detalle en `docs/modus-operandi/flujo-rankings.md`).
+
 ### REGLA — Letra grande para TV en los rankings (obligatoria) — Luis 2026-10-09
 
 Los rankings (Top Mundial, Top Precios, Top Peores) se ven en una TV desde lejos: el veredicto, el "por qué" de cada juego y los textos de los divisores/portada se leían muy chicos. Quedó corregido en los 49 decks y **no se vuelve atrás**:

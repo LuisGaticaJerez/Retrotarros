@@ -12,7 +12,7 @@
     {
       "id": "ps2-joyas-ocultas-1",
       "tema": "Virtua Fighter 4",
-      "texto": "Virtua Fighter cuatro, de Sega, dos mil dos. El juego de pelea de arcade de Sega llegó a la PlayStation dos casi idéntico a la máquina. Noventa y cuatro en Metacritic, la nota más alta de esta lista, y medio millón de copias en Japón el primer fin de semana.",
+      "texto": "Virtua Fighter cuatro, de Sega, dos mil dos. El juego de pelea de arcade de Sega llegó a la PlayStation dos casi idéntico a la máquina. Noventa y cuatro en Metacritic, la nota más alta de esta lista, y aquí casi nadie lo tuvo.",
       "estado": "talking",
       "consola": "PlayStation 2",
       "ano": 2002,
@@ -23,7 +23,7 @@
     {
       "id": "ps2-joyas-ocultas-2",
       "tema": "SSX",
-      "texto": "SSX, de E A, dos mil. Snowboard arcade del lanzamiento de la PlayStation dos. Cada truco llena el turbo, así que en la carrera también hay que lucirse. Noventa y tres en Metacritic y cinco premios de la academia.",
+      "texto": "SSX, de E A, dos mil. Snowboard arcade del lanzamiento de la PlayStation dos. Cada truco llena el turbo, así que en la carrera también hay que lucirse. Noventa y tres en Metacritic.",
       "estado": "talking",
       "consola": "PlayStation 2",
       "ano": 2000,
@@ -33,19 +33,8 @@
     },
     {
       "id": "ps2-joyas-ocultas-3",
-      "tema": "Guitar Hero II",
-      "texto": "Guitar Hero dos, de Harmonix, dos mil seis. Guitarra de plástico, sesenta y cuatro canciones y un modo práctica que baja la velocidad sin cortar el tema. Noventa y dos en Metacritic.",
-      "estado": "talking",
-      "consola": "PlayStation 2",
-      "ano": 2006,
-      "editor": "RedOctane",
-      "fuente": "pauta-manual",
-      "reaccion_short": "Cinco botones de colores... y uno ya se siente estrella de rock."
-    },
-    {
-      "id": "ps2-joyas-ocultas-4",
       "tema": "Klonoa 2: Lunatea's Veil",
-      "texto": "Klonoa dos, de Namco, dos mil uno. Klonoa atrapa enemigos con su anillo de viento y los usa para saltar más alto. Noventa y uno en Metacritic... y vendió poquísimo. La joya oculta por excelencia.",
+      "texto": "Klonoa dos, de Namco, dos mil uno. Klonoa atrapa enemigos con su anillo de viento y los usa para saltar más alto. Noventa y uno en Metacritic... y vendió poquísimo.",
       "estado": "talking",
       "consola": "PlayStation 2",
       "ano": 2001,
@@ -54,7 +43,7 @@
       "reaccion_short": "La crítica lo amó... y casi nadie lo compró. Clásico."
     },
     {
-      "id": "ps2-joyas-ocultas-5",
+      "id": "ps2-joyas-ocultas-4",
       "tema": "Dead or Alive 2: Hardcore",
       "texto": "Dead or Alive dos, Hardcore, de Tecmo, dos mil. Peleas en pareja y escenarios de varios pisos: botas al rival por la ventana y la pelea sigue abajo. Estuvo en el lanzamiento de la PS dos en América.",
       "estado": "talking",
@@ -65,7 +54,7 @@
       "reaccion_short": "Lo botaste por la ventana... y la pelea siguió en el primer piso."
     },
     {
-      "id": "ps2-joyas-ocultas-6",
+      "id": "ps2-joyas-ocultas-5",
       "tema": "Twisted Metal: Black",
       "texto": "Twisted Metal Black, dos mil uno. Combate de autos en arenas que se destruyen, con los internos de un manicomio. Noventa y uno en Metacritic. Y está en la colección de Retrotarros.",
       "estado": "talking",
@@ -76,48 +65,59 @@
       "reaccion_short": "El payaso del camión de helados... el menos tierno de todos."
     },
     {
+      "id": "ps2-joyas-ocultas-6",
+      "tema": "Ico",
+      "texto": "Ico, de Fumito Ueda, dos mil uno. Un niño con cuernos y una niña que solo se salva si la llevas de la mano. Noventa en Metacritic... y apenas setecientas mil copias en todo el mundo.",
+      "estado": "talking",
+      "consola": "PlayStation 2",
+      "ano": 2001,
+      "editor": "Sony",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Toda la historia cabe en un gesto: tomarse de la mano."
+    },
+    {
       "id": "ps2-joyas-ocultas-7",
-      "tema": "Ratchet & Clank: Up Your Arsenal",
-      "texto": "Ratchet and Clank, Up Your Arsenal, de Insomniac, dos mil cuatro. Veinte armas que suben hasta ocho niveles y el primer online de la saga. Noventa y uno en Metacritic.",
+      "tema": "Sly 2: Band of Thieves",
+      "texto": "Sly dos, de Sucker Punch, dos mil cuatro. Un mapache ladrón, una tortuga genio y un hipopótamo forzudo planificando golpes. Ochenta y ocho en Metacritic, y está en la colección de Retrotarros.",
       "estado": "talking",
       "consola": "PlayStation 2",
       "ano": 2004,
       "editor": "Sony",
       "fuente": "pauta-manual",
-      "reaccion_short": "Veinte armas... y el Capitán Qwark igual se esconde detrás tuyo."
+      "reaccion_short": "El mapache roba de todo... menos la fama, que se la llevó Jak."
     },
     {
       "id": "ps2-joyas-ocultas-8",
-      "tema": "Persona 4",
-      "texto": "Persona cuatro, de Atlus, dos mil ocho. Un año de colegio en el pueblo de Inaba: amistades de día y misterio dentro de la tele de noche. Llegó cuando ya estaba la PS tres. Noventa en Metacritic.",
+      "tema": "Dark Cloud 2",
+      "texto": "Dark Cloud dos, de Level cinco, dos mil tres. Aquí no sube de nivel el personaje, sube el arma, y entre calabozos reconstruyes el mundo. GameSpot lo eligió el mejor juego de PS dos de dos mil tres.",
       "estado": "talking",
       "consola": "PlayStation 2",
-      "ano": 2008,
-      "editor": "Atlus",
+      "ano": 2003,
+      "editor": "Sony",
       "fuente": "pauta-manual",
-      "reaccion_short": "Un juego que te pide aprobar los exámenes... y salvar el mundo."
+      "reaccion_short": "Tu espada crece más rápido que tú. Así es la vida."
     },
     {
       "id": "ps2-joyas-ocultas-9",
-      "tema": "Jak and Daxter: The Precursor Legacy",
-      "texto": "Jak and Daxter, de Naughty Dog, dos mil uno. Un mundo de plataformas en tres D sin pantallas de carga entre zonas. Noventa en Metacritic, y hoy cumple veinticinco años.",
+      "tema": "Psychonauts",
+      "texto": "Psychonauts, de Tim Schafer, dos mil cinco. Un campamento de verano para psíquicos, donde entras a la mente de los demás. Ganó el BAFTA a mejor guion... y no llegó a cien mil copias en su año.",
       "estado": "talking",
       "consola": "PlayStation 2",
-      "ano": 2001,
-      "editor": "Sony",
+      "ano": 2005,
+      "editor": "Majesco",
       "fuente": "pauta-manual",
-      "reaccion_short": "Daxter habla todo el juego y no pelea nunca... como el que mira jugar."
+      "reaccion_short": "Te metes en la cabeza de todos... menos en la de los compradores."
     },
     {
       "id": "ps2-joyas-ocultas-10",
-      "tema": "Ace Combat 04: Shattered Skies",
-      "texto": "Ace Combat cero cuatro, de Namco, dos mil uno. Combate aéreo arcade con una historia de guerra contada por un niño. Ochenta y nueve en Metacritic y el Ace Combat más vendido por casi veinte años.",
+      "tema": "Beyond Good & Evil",
+      "texto": "Beyond Good and Evil, de Michel Ancel, dos mil tres. Jade, fotoperiodista, destapa una conspiración con su cámara. Fracasó en tiendas y hoy es un juego de culto.",
       "estado": "talking",
       "consola": "PlayStation 2",
-      "ano": 2001,
-      "editor": "Namco",
+      "ano": 2003,
+      "editor": "Ubisoft",
       "fuente": "pauta-manual",
-      "reaccion_short": "Cuarenta misiles en un avión... la física se fue de vacaciones."
+      "reaccion_short": "Una cámara contra una dictadura... y ganó la cámara."
     }
   ]
 }
