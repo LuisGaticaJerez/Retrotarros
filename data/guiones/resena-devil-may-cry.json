@@ -15,6 +15,9 @@
     "Vamos a la ficha. Devil May Cry salio en 2001, solo para PlayStation 2. Primero en Japon en agosto, despues en Norteamerica en octubre y en Europa en diciembre.",
     "No tuvo version arcade, nacio directo en la consola. Pero tiene mucho de arcade: cada mision te pone nota, y te dan ganas de repetirla para sacar una mejor.",
     "Lo hizo Capcom, y lo dirigio Hideki Kamiya, que venia de dirigir Resident Evil 2.",
+    "Adentro de Capcom lo armo un equipo que se hacia llamar Team Little Devils, en el Production Studio 4. El productor fue Hiroyuki Kobayashi, y el guion lo escribieron Kamiya y Noboru Sugimura.",
+    "En ingles, Dante tiene la voz de Drew Coombs, Trish la de Sara Lafleur y Mundus la de Tony Daniels.",
+    "Y nunca dejo de volver: salio en la HD Collection para PS3 y Xbox 360 en 2012, despues para PS4, Xbox One y PC en 2018, y en version suelta para Nintendo Switch en 2019.",
     "El original no esta en la coleccion de Retrotarros. Lo que si tenemos de la saga es Devil May Cry 3, la Special Edition de PS2.",
     "[Mostrar Devil May Cry 3 a camara]"
    ]
@@ -26,7 +29,8 @@
     "Kamiya armo un prototipo con un protagonista con poderes sobrehumanos y mucha accion. Tan rapido y tan acrobatico, que ya no parecia terror.",
     "Shinji Mikami, el creador de Resident Evil, lo vio y le dijo que eso no calzaba con la saga, que mejor lo hiciera un juego aparte. Y asi nacio Devil May Cry, mientras Resident Evil 4 tuvo que empezar de cero.",
     "Y la mecanica mas famosa del juego nacio de un error. Probando Onimusha, otro juego de Capcom, Kamiya descubrio que podia mantener a los enemigos en el aire a espadazos. De ahi salieron los malabares con espada y balas.",
-    "[PAUSA: improvisa con el bug de Onimusha o tu primera vez con el juego]",
+    "Piensen en eso: un error en un juego de samurais termino siendo la firma de toda una saga.",
+    "Y Resident Evil 4, el que si salio, todavia paso por varias versiones mas antes de llegar en 2005. O sea, Devil May Cry es, de alguna forma, el primer Resident Evil 4 que existio.",
     "Hasta los nombres tienen historia: la obra se inspira libremente en la Divina Comedia. Dante, Trish, por Beatriz, y Vergil, por Virgilio."
    ]
   },
@@ -35,6 +39,7 @@
    "guion": [
     "Vamos con la historia.",
     "Dante es hijo de Sparda, un caballero demonio que hace dos mil años se rebelo contra los suyos para proteger a los humanos, y de una mujer humana. Mitad demonio, mitad humano.",
+    "Sparda encerro a Mundus para proteger a los humanos. Y Dante heredo su sangre... y su espada.",
     "Tiene una agencia de cazadores de demonios, y un dia aparece en su local una mujer misteriosa, Trish, que se parece demasiado a su madre.",
     "Ella le cuenta que Mundus, el emperador demonio que destruyo a su familia, esta por volver. Y lo lleva a la isla Mallet.",
     "[PAUSA: mostrar la llegada al castillo en la TarroVision]",
@@ -50,6 +55,8 @@
     "Ahora lo comparamos consigo mismo. A la izquierda, el original de PlayStation 2. A la derecha, la HD Collection, que salio en 2012 y despues en PS4, Xbox One y PC.",
     "Es el mismo juego, en alta definicion y a sesenta cuadros por segundo. Asi que la comparacion es pura tecnica: texturas, resolucion y fluidez.",
     "[PAUSA: dejar correr el gameplay de las dos versiones y comentar]",
+    "Y si quieren mostrar lo que si tenemos, esta Devil May Cry 3, de 2005. Es una precuela: cuenta la historia de Dante y su hermano Vergil antes del primero.",
+    "Y sumo los estilos de combate: Trickster, Swordmaster, Gunslinger y Royal Guard, cada uno con su forma de pelear.",
     "¿Ustedes con cual se quedan? ¿La PS2 en la tele de tubo o el HD?"
    ]
   },
@@ -63,9 +70,11 @@
     "Mientras peleas, el juego te evalua. Si no repites el mismo golpe y no te pegan, el medidor de estilo sube: Dull, Cool, Bravo, Absolute... hasta Stylish. Si te llega un golpe, se cae.",
     "Despues esta el Devil Trigger, una barra que se llena atacando y provocando a los enemigos. Al activarlo, Dante se transforma en demonio: pega mas fuerte, aguanta mas y recupera vida de a poco.",
     "Las armas cambian todo: la espada Force Edge, la espada electrica Alastor, los guanteletes de fuego Ifrit, y las pistolas Ebony e Ivory, ademas de escopeta y lanzagranadas.",
+    "Y la espada crece con la historia: la Force Edge, en un momento del juego, se transforma en la espada de Sparda. Y el Devil Trigger cambia segun el arma que tengas equipada.",
     "Para avanzar juntas orbes rojos, que son la moneda del juego. Con ellos compras movimientos nuevos y objetos en estatuas repartidas por el castillo. Y hay misiones secretas que te dan mejoras permanentes.",
+    "Tambien hay orbes azules, que suben tu barra de vida. Buscarlos te obliga a explorar cada rincon del castillo.",
     "Al final de cada mision te ponen nota, de la D a la S, segun el tiempo, los orbes, el estilo y el daño que recibiste. Ahi esta su alma arcade: repetir para sacar la S.",
-    "Y si lo terminas, se abren dificultades mas altas: Hard, y despues Dante Must Die, donde ya ni el Devil Trigger te cura.",
+    "Terminar en Normal abre el Hard, y terminar el Hard abre Dante Must Die. Y para que se hagan una idea: un jugador experto lo termina en unas dos horas. La gracia esta en dominarlo.",
     "[PAUSA: ¿llegaron alguna vez a Stylish? Improvisa con tu experiencia]"
    ]
   },
@@ -74,9 +83,11 @@
    "guion": [
     "Vamos a los graficos y el sonido.",
     "El gran personaje visual es el castillo de la isla Mallet: arquitectura gotica, estatuas, vitrales. Todavia impone.",
+    "Las cinematicas se hicieron casi todas con el mismo motor del juego, con algunas en video pregrabado. Por eso pasas de la escena al combate sin que cambie la imagen.",
     "Y para 2001, Dante y los jefes eran de lo mejor que se veia en PlayStation 2, en el mismo año que Metal Gear Solid 2 y Final Fantasy X.",
     "[PAUSA: mostrar el castillo o una pelea con jefe]",
     "La musica es de Masami Ueda, que tambien compuso para Resident Evil, con Masato Kouda y Misao Senbongi.",
+    "Hay temas para nombrar, como 'Dante y Trish, Seeds of Love', y la musica de los jefes, que es pura adrenalina.",
     "Y tiene dos caras: para pelear, rock y musica industrial a todo volumen. Para explorar, coros, organo y ambientes goticos. El cambio de una a otra te dice cuando viene la accion.",
     "[PAUSA: dejar sonar un tema de pelea unos segundos]"
    ]
@@ -87,7 +98,9 @@
     "Llegamos al veredicto.",
     "Devil May Cry invento una forma de pelear. Combos, estilo y desafio que se sienten frescos hasta hoy.",
     "Abrio todo un genero, la accion con estilo, con herederos como Bayonetta, del mismo Kamiya, Ninja Gaiden y God of War. Y la saga sigue viva, hasta Devil May Cry 5 y la serie animada.",
-    "Nuestro veredicto: IMPRESCINDIBLE."
+    "Tiene un 94 en Metacritic en PS2, y vendio mas de tres millones de copias en total.",
+    "Nuestro veredicto: IMPRESCINDIBLE.",
+    "Y una pregunta para ustedes: ¿que nota de estilo sacaban? ¿Llegaron alguna vez a la S?"
    ]
   },
   "09": {
