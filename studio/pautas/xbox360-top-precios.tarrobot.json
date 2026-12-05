@@ -3,7 +3,7 @@
   "slug": "xbox360-top-precios",
   "episodio": "Top 10 Xbox 360 más caros (con rarezas y santo grial)",
   "creado": "2026-12-03",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-05",
   "voz": "es-CL-CatalinaNeural",
   "pitch": "+12Hz",
   "rate": "+0%",
@@ -130,7 +130,7 @@
       "precio_short": "CIB ~USD 153"
     },
     {
-      "id": "xbox360-top-precios-r1",
+      "id": "xbox360-top-precios-11",
       "tema": "Dead Rising 2 High Stakes Edition",
       "texto": "Rareza número uno. Dead Rising dos, edición High Stakes, de Capcom, dos mil diez. Se vendía solo en la tienda en línea de Capcom, a noventa dólares, con un set de póker y una entrada al torneo.",
       "estado": "wow",
@@ -142,7 +142,7 @@
       "precio_short": "CIB ~USD 203"
     },
     {
-      "id": "xbox360-top-precios-r2",
+      "id": "xbox360-top-precios-12",
       "tema": "Kingdoms of Amalur: Reckoning Signature Edition",
       "texto": "Rareza número dos. Kingdoms of Amalur: Reckoning, edición Signature, de Electronic Arts, dos mil doce. Firmada por sus creadores, en preventa en línea y, según Game Informer, de solo trescientas unidades. El estudio cerró meses después.",
       "estado": "wow",
@@ -154,9 +154,9 @@
       "precio_short": "CIB ~USD 414"
     },
     {
-      "id": "xbox360-top-precios-r3",
+      "id": "xbox360-top-precios-13",
       "tema": "Dead Space Ultra Limited Edition",
-      "texto": "Rareza número tres. Dead Space, edición Ultra Limited, de Electronic Arts, dos mil ocho. Solo mil copias, vendidas únicamente en la tienda en línea de EA. Costaba unos ciento cincuenta dólares; hoy supera los ochocientos.",
+      "texto": "Y el santo grial. Dead Space, edición Ultra Limited, de Electronic Arts, dos mil ocho. Solo mil copias, vendidas únicamente en la tienda en línea de EA. Costaba unos ciento cincuenta dólares; hoy supera los ochocientos, y tiene un récord Guinness.",
       "estado": "wow",
       "consola": "Xbox 360",
       "ano": 2008,
@@ -164,18 +164,6 @@
       "fuente": "pauta-manual",
       "reaccion_short": "¡Mil copias, en una nave donde nadie te escucha gritar... pero todos escuchan la billetera!",
       "precio_short": "CIB ~USD 800"
-    },
-    {
-      "id": "xbox360-top-precios-g",
-      "tema": "Xbox 360 Simpsons Console",
-      "texto": "El santo grial. La Xbox 360 Simpsons: una consola Pro amarilla que Microsoft y Fox regalaron en dos mil siete para promocionar la película. Solo cien unidades, nunca se vendieron en tiendas. Vale más de veinte veces el número uno del retail.",
-      "estado": "wow",
-      "consola": "Xbox 360",
-      "ano": 2007,
-      "editor": "Microsoft",
-      "fuente": "pauta-manual",
-      "reaccion_short": "¡Lo más caro de la Xbox 360 no es un juego: es una consola amarilla que nunca se vendió!",
-      "precio_short": "CIB ~USD 13 mil"
     }
   ]
 }
