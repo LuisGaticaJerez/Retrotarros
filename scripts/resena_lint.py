@@ -150,6 +150,7 @@ def _sin_tildes(s: str) -> str:
 def _texto_bloque(bloque: dict) -> str:
     partes = [str(bloque.get("titulo") or ""), str(bloque.get("cue") or "")]
     partes += [str(t) for t in (bloque.get("lineas") or [])]
+    partes += [str(t) for t in (bloque.get("guion") or [])]
     return " ".join(partes)
 
 

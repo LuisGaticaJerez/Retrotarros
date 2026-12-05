@@ -54,6 +54,7 @@ from pathlib import Path
 
 import tarrovision as TV
 from resena_lint import ESCALA_VEREDICTO, formatear, revisar
+from resena_teleprompter import generar_teleprompter, tiene_guion
 
 REPO = Path(__file__).resolve().parent.parent
 
@@ -84,7 +85,12 @@ def _notas(bloque: dict | None, previo: str = "") -> str:
     titulo = _esc(bloque.get("titulo", "NOTAS"))
     lineas = "".join(f'<div class="n-line">{_esc(t)}</div>' for t in bloque.get("lineas", []))
     cue = f'<div class="n-cue">{_esc(bloque["cue"])}</div>' if bloque.get("cue") else ""
-    cuerpo = f"<h4>{titulo}</h4>{lineas}{cue}" if bloque else ""
+    # `guion` (opcional): lo que se lee textual. Va arriba y separado de los apuntes (`lineas`).
+    guion = "".join(f'<div class="n-line">{_esc(t)}</div>' for t in bloque.get("guion") or [])
+    if guion:
+        guion = f'<div class="n-guion"><h4>GUION</h4>{guion}</div>'
+        titulo = f"APUNTES · {titulo}"
+    cuerpo = f"{guion}<h4>{titulo}</h4>{lineas}{cue}" if bloque else ""
     return f'<aside class="notas">{previo}{cuerpo}</aside>'
 
 
@@ -651,6 +657,12 @@ CSS_NUEVA = """
 .cp-meta{font-family:'Share Tech Mono';font-size:22px;color:rgba(255,255,255,.75);margin-top:8px}
 """
 
+# CSS del bloque GUION en el panel de notas: solo cuando alguna nota trae `guion`.
+CSS_GUION = """
+.notas .n-guion{border:2px solid var(--mg);background:rgba(255,46,136,.1);border-radius:4px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.notas .n-guion .n-line{border-left-color:var(--mg);color:#fff;font-size:18px}
+"""
+
 # CSS de la slide LA TRAMA: solo se agrega cuando el DATA trae `trama`.
 CSS_TRAMA = """
 .trama{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:38px;padding:0 70px}
@@ -736,7 +748,7 @@ def _con_trama_externa(data: dict, out_slug: str) -> dict:
     return nuevo
 
 
-def generar_resena(data: dict, out_slug: str, lint: bool = True) -> Path:
+def generar_resena(data: dict, out_slug: str, lint: bool = True, teleprompter: bool = True) -> Path:
     """Genera studio/resenas/<out_slug>.html. Corre scripts/resena_lint.py antes de
     escribir: los errores lanzan ValueError (no se escribe nada), los avisos se
     imprimen. `lint=False` o la variable de entorno RESENA_LINT=off lo saltan
@@ -800,6 +812,8 @@ def generar_resena(data: dict, out_slug: str, lint: bool = True) -> Path:
         css += CSS_POR_CONFIRMAR
     if data.get("en_coleccion") == "familia" and data.get("familia_texto"):
         css += CSS_FAMILIA
+    if tiene_guion(data):
+        css += CSS_GUION
     html = (
         '<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1.0">'
@@ -822,6 +836,11 @@ def generar_resena(data: dict, out_slug: str, lint: bool = True) -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / f"{out_slug}.html"
     out.write_text(html, encoding="utf-8")
+    # Vista teleprompter (prueba 2026-12-05): solo si algun bloque de notas trae `guion`.
+    if teleprompter:
+        tp = generar_teleprompter(data, out_slug)
+        if tp:
+            print(f"TELEPROMPTER: {tp}")
     if data.get("por_confirmar"):
         print("POR CONFIRMAR ANTES DE GRABAR:")
         for t in data["por_confirmar"]:
