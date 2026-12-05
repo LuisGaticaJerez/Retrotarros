@@ -6,7 +6,8 @@
    "guion": [
     "¿Te acuerdas de las tardes en pantalla dividida, con el Warthog volcado y alguien gritando por la escopeta?",
     "Hoy en la reseña retrotarristica: Halo: Combat Evolved.",
-    "El juego que le dio una razon de existir a la Xbox. Y un dato para partir: Halo no iba a ser un shooter, ni un juego de Xbox. Empezo como un juego de estrategia en tiempo real."
+    "El juego que le dio una razon de existir a la Xbox. Y un dato para partir: Halo no iba a ser un shooter, ni un juego de Xbox. Empezo como un juego de estrategia en tiempo real.",
+    "Hoy vamos a ver como se hizo, contra el reloj, como se juega, y por que tantos lo seguimos recordando con un control de Xbox en la mano."
    ]
   },
   "02": {
@@ -27,12 +28,18 @@
    "minutos": 3,
    "guion": [
     "Para entenderlo hay que volver a 1997. Bungie venia de Marathon y de la saga Myth, y empezo un juego de estrategia en tiempo real.",
+    "En la epoca de Myth, Bungie tenia unas quince personas en Chicago. Y Halo partio con muy poca gente: al comienzo, los unicos artistas eran Robert McLees y Marcus Lehto.",
     "Pero le pusieron una camara pegada a las unidades, y se dieron cuenta de que era mas divertido manejar el vehiculo uno mismo. Paso a tercera persona, y de ahi, a primera persona.",
     "En 1999, Steve Jobs lo presento en el Macworld. Era un juego pensado para Mac y PC.",
+    "Y en el E3 de 2000 todavia se mostraba como un juego en tercera persona. El salto a primera persona vino despues.",
     "Y el proyecto paso por varios nombres antes de llamarse Halo. Uno fue Armor, que cambiaron por aburrido. Otro fue Monkey Nuts, que cambiaron porque a Jason Jones, uno de los jefes del estudio, le daba verguenza decirselo a su mama. Y otro fue Blam.",
     "En junio de 2000, Microsoft compro Bungie, y Halo se transformo en el juego estrella de la Xbox.",
     "Bungie venia con problemas de plata. Un error en Myth II les habia costado ochocientos mil dolares en recuperar copias. La compra se anuncio el 19 de junio de 2000, y las sagas Myth y Oni quedaron en manos de Take-Two.",
     "A Bungie le quedaron unos nueve meses para cerrar un juego que todavia no tenia forma. Tuvieron que cortar cosas: adios al mundo abierto, un nivel completo se reemplazo por una cinematica, y el multijugador en linea se descarto porque Xbox Live aun no existia.",
+    "Ocho meses antes de salir, segun conto Alex Seropian, uno de los fundadores, tenian mas una idea de juego que un juego. Tuvieron que juntar tres equipos y cancelar otros proyectos.",
+    "Y el multijugador se boto y se rehizo desde cero solo cuatro meses antes del lanzamiento. Hubo gente que dormia en la oficina esos ultimos meses.",
+    "Y una historia buenisima: cuatro semanas antes de salir, uno de los diseñadores decidio sacar el tanque, porque no estaba listo. Otro diseñador, Paul Bertone, no estuvo de acuerdo, fue a hablar con los artistas y animadores, y lo terminaron en una semana y media. Sin esa pelea, el Scorpion no estaria en el juego.",
+    "La historia tambien se armo a pedazos. Joseph Staten, el guionista, decia que su trabajo era ponerle 'cinta adhesiva narrativa' a los huecos del guion.",
     "Y aun asi, ese juego hecho contra el reloj termino cambiando los shooters en consola."
    ]
   },
@@ -42,12 +49,14 @@
     "Vamos con la historia.",
     "Siglo veintiseis. La humanidad esta en guerra con el Covenant, una alianza de razas alienigenas que nos considera una ofensa a sus dioses.",
     "Y la Pillar of Autumn viene escapando de la destruccion de Reach, un planeta clave para la humanidad.",
+    "Y la historia del juego no partio en el juego: unas semanas antes salio la novela The Fall of Reach, de Eric Nylund, que cuenta como se formo Master Chief y que pasa justo antes de la primera mision. Nylund la escribio en siete semanas, y vendio cerca de doscientas mil copias.",
     "Una nave humana, la Pillar of Autumn, escapa de una batalla perdida. A bordo va Master Chief, un supersoldado Spartan. Y la nave se topa con algo enorme: un mundo artificial con forma de anillo. Halo.",
     "[PAUSA: mostrar la llegada al anillo en la TarroVision]",
     "El capitan le encarga a Master Chief una mision: llevarse a Cortana, la inteligencia artificial de la nave, para que el Covenant no descubra donde esta la Tierra.",
     "Y algo bien bonito del juego: Master Chief casi no habla. La voz de la aventura la pone Cortana, y esa dupla es parte de su encanto.",
     "En el anillo hay selvas, montañas y ruinas antiguas. Y a mitad del juego aparece un enemigo nuevo que cambia el tono por completo. No vamos a contar mas.",
     "Y en el camino aparece un personaje que todos recuerdan: 343 Guilty Spark, un pequeño robot flotante que cuida el anillo y tiene sus propios planes.",
+    "Y hay niveles que se volvieron leyenda, como The Silent Cartographer, la cuarta mision: una isla del anillo donde desembarcas en la playa y bajas hasta lo mas profundo de una instalacion. En el desarrollo se llamaba simplemente B30.",
     "[PAUSA: si quieren comentar el giro del anillo o los Flood, avisar antes de spoilers (apuntes)]"
    ]
   },
@@ -79,9 +88,13 @@
     "Y los enemigos tienen personalidad: los Grunts arrancan si matas a su lider, los Elites tienen escudo, los Jackals se cubren con un escudo en el brazo y los Hunters son unas murallas blindadas.",
     "Y despues aparecen los Flood, unos parasitos, y los Sentinels, unos robots voladores. Y ojo con los marines: pelean con ganas a tu lado, pero si le disparas a demasiados, se ponen en tu contra.",
     "Y algo que hizo posible todo esto: Jaime Griesemer, uno de los diseñadores, escribio codigo que adivina lo que quieres hacer y te ayuda a apuntar y moverte sin que se note. Ademas, el juego interpreta lo que hiciste con el control para que el resultado sea el movimiento que querias.",
+    "Y de Halo salio una frase famosa: los treinta segundos de diversion. Jaime Griesemer conto despues que lo malinterpretaron. La idea no era repetir treinta segundos entretenidos, sino que ningun tramo de treinta segundos se repite: cambian el lugar, las armas, los vehiculos y los enemigos.",
+    "Lo explicaba como ciclos dentro de ciclos: tres segundos de disparo, dentro de treinta segundos de pelea, dentro de tres minutos de mision.",
+    "Y otra cosa fina: Halo no tiene dificultad que se ajusta sola. Los enemigos te presionan mas si entras a lo loco, y retroceden cuando te cubres para recuperar el escudo. Esta todo afinado a mano.",
     "En esa epoca los shooters en consola eran raros, y esa fue una de las claves para que Halo se sintiera natural con un control.",
     "Y el multijugador: la campaña completa en cooperativo en pantalla dividida, y cinco modos competitivos que podias ajustar, para entre dos y dieciseis jugadores. Hasta cuatro en una sola consola, y mas conectando hasta cuatro Xbox con cable, lo que se llamaba System Link.",
     "No habia bots ni Xbox Live todavia. Asi que para jugar de a muchos habia que juntarse de verdad, con las consolas y las teles en la misma casa.",
+    "Para llegar a los dieciseis jugadores habia que armar una LAN: varias Xbox, varias teles y mucha gente en la misma casa. Asi nacieron muchas de las tardes que hoy recordamos.",
     "[PAUSA: improvisa con sus recuerdos de pantalla dividida o de LAN]"
    ]
   },
@@ -108,8 +121,12 @@
     "Llegamos al veredicto.",
     "Halo es de esos juegos que cambiaron la receta: el escudo que se recarga, las dos armas, los vehiculos y la campaña en cooperativo. Medio mundo los copio despues.",
     "Tiene un 97 en Metacritic, se llevo el premio a juego del año en los D.I.C.E. de 2002 y le dio a la Xbox su razon de existir.",
+    "Las notas lo dicen todo: 10 de 10 en Edge, 9,7 en GameSpot e IGN, 9,5 en Game Informer.",
+    "Y en los premios de la academia de videojuegos de Estados Unidos se llevo juego del año, y tambien el Golden Joystick al juego de Xbox de 2002.",
     "Gano mas de cuarenta premios. Edge lo llamo el juego de lanzamiento mas importante de cualquier consola, y GameSpot dijo que solo por la campaña valia la pena comprar una Xbox.",
     "Vendio un millon de copias en unos cinco meses, mas rapido que cualquier juego de esa generacion hasta entonces. Y en los dos primeros meses, mas de la mitad de las Xbox se vendian junto a Halo.",
+    "Llego a tres millones en julio de 2003, y a mas de seis millones en total para noviembre de 2005, sumando versiones. Fue el segundo juego mas vendido de la Xbox.",
+    "Y dejo herencia hasta en lo absurdo: en 2010, Ed Fries, que habia sido ejecutivo de juegos en Microsoft, hizo una version para Atari 2600: Halo 2600.",
     "Y dejo herencia: nacieron los terminos 'clon de Halo' y 'asesino de Halo', inspiro la serie Red vs. Blue, y en 2017 entro al salon de la fama de los videojuegos del Strong Museum.",
     "Nuestro veredicto: IMPRESCINDIBLE."
    ]
@@ -121,5 +138,10 @@
     "Si te gusto la reseña, suscribete y activa la campana. Nos vemos en la proxima."
    ]
   }
- }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Halo:_Combat_Evolved",
+  "https://www.gamesradar.com/original-halo-devs-reveal-how-much-had-to-be-sacrificed-to-create-the-iconic-shooter-we-shipped-at-least-one-level-we-shouldnt-have",
+  "https://www.engadget.com/2011-07-14-half-minute-halo-an-interview-with-jaime-griesemer.html"
+ ]
 }
