@@ -41,6 +41,20 @@ def test_marcas_igual_a_slides_del_deck():
     assert 'class="apuntes siempre"' in html            # sin guion, los apuntes se ven igual
 
 
+def test_minutos_pausas_y_miniaturas():
+    d = _con_guion()
+    d["notas"]["portada"]["guion"].append("[PAUSA: mostrar gameplay]")
+    d["notas"]["portada"]["guion"].append("[Mostrar el cartucho]")
+    d["notas"]["ficha"]["minutos"] = 2.5
+    secs = T.secciones(d)
+    assert secs[1]["min"] == 2.5 and secs[0]["min"] == T.MINUTOS["portada"]
+    with tempfile.TemporaryDirectory() as tmp:
+        html = T.generar_teleprompter(d, "x", Path(tmp)).read_text(encoding="utf-8")
+    assert html.count('class="cue pausa"') == 1 and html.count('class="cue"') == 1
+    assert "META 2:30 MIN" in html
+    assert html.count('class="mini"') == len(secs) and 'id="pAhora"' in html and 'id="pSigue"' in html
+
+
 def test_numeracion_con_pedido_y_trama():
     d = _con_guion()
     d["pedido"] = {"img": "x.png"}
