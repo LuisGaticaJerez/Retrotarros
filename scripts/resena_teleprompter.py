@@ -123,12 +123,21 @@ def generar_teleprompter(data: dict, out_slug: str, out_dir: Path | None = None)
     si ningun bloque de notas trae `guion`."""
     if not tiene_guion(data):
         return None
-    secs = secciones(data)
-    pc = data.get("por_confirmar") or []
+    destino = Path(out_dir) if out_dir else OUT_DIR
+    return renderizar(secciones(data), data.get("juego", ""), out_slug,
+                      data.get("por_confirmar") or [], destino / f"{out_slug}-teleprompter.html")
+
+
+def renderizar(secs: list[dict], titulo: str, slug: str, por_confirmar: list[str], out: Path) -> Path:
+    """Arma el HTML del teleprompter. Cada seccion: num, titulo, pantalla, min y bloque
+    ({guion, lineas, cue}). Lo usan las reseñas (desde el DATA) y teleprompter.py (desde
+    el HTML de cualquier deck)."""
+    pc = por_confirmar or []
     pc_html = ("<div class=\"pc apuntes\"><b>POR CONFIRMAR ANTES DE GRABAR</b><ul>"
                + "".join(f"<li>{_esc(t)}</li>" for t in pc) + "</ul></div>") if pc else ""
     cuerpo = "".join(_seccion_html(s) for s in secs)
-    juego = _esc(data.get("juego", "")).upper()
+    juego = _esc(titulo).upper()
+    palabras = sum(len(t.split()) for s in secs for t in s["bloque"].get("guion") or [] if not str(t).startswith("["))
     html = (
         '<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1.0">'
@@ -137,7 +146,7 @@ def generar_teleprompter(data: dict, out_slug: str, out_dir: Path | None = None)
         '<main id="texto">'
         f'<header class="top"><div class="logo">RETROTARROS · TELEPROMPTER</div>'
         f'<h1>{juego}</h1><div class="meta">{len(secs)} slides · meta total {round(sum(x["min"] for x in secs))} min'
-        f' · guion leido unos {max(1, round(_minutos(data)))} min, el resto se improvisa · ESPACIO para partir</div>'
+        f' · guion leido unos {max(1, round(palabras / 150))} min, el resto se improvisa · ESPACIO para partir</div>'
         f'{pc_html}</header>'
         f'{cuerpo}'
         '<div class="fin">FIN · Buen corte</div></main>'
@@ -151,11 +160,10 @@ def generar_teleprompter(data: dict, out_slug: str, out_dir: Path | None = None)
         '<span id="hTiempo"></span><span id="hVel"></span><span id="hLetra"></span><span id="hModo"></span></div>'
         '<div class="ayuda" id="ayuda">ESPACIO/toque partir-pausar · ↑↓ velocidad · ←→ slide · + − letra · '
         'A apuntes · M espejo · F pantalla completa · INICIO volver · T reiniciar reloj · H ocultar ayuda</div>'
-        f'<script>const SLUG={json.dumps(out_slug)};{SCRIPT}</script></body></html>'
+        f'<script>const SLUG={json.dumps(slug)};{SCRIPT}</script></body></html>'
     )
-    destino = Path(out_dir) if out_dir else OUT_DIR
-    destino.mkdir(parents=True, exist_ok=True)
-    out = destino / f"{out_slug}-teleprompter.html"
+    out = Path(out)
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(html, encoding="utf-8")
     return out
 
@@ -218,10 +226,11 @@ body.espejo .panel{right:auto;left:0;transform:scaleX(-1);border-left:none;borde
 .hud{position:fixed;left:0;right:0;bottom:0;z-index:10;display:flex;gap:26px;justify-content:center;padding:10px;
   font-family:'Share Tech Mono';font-size:20px;color:var(--cy);background:rgba(6,3,15,.92);border-top:1px solid rgba(0,229,255,.3)}
 #hEstado{color:var(--ye)}
-.ayuda{position:fixed;left:0;right:0;bottom:46px;z-index:10;text-align:center;font-family:'Share Tech Mono';font-size:16px;
-  color:rgba(245,240,232,.6);padding:6px;background:rgba(6,3,15,.92)}
+.ayuda{position:fixed;left:0;right:0;bottom:46px;z-index:40;text-align:center;font-family:'Share Tech Mono';font-size:16px;
+  color:rgba(245,240,232,.6);padding:6px;background:#06030f}
 body.sin-ayuda .ayuda{display:none}
-body.corriendo .hud,body.corriendo .ayuda{opacity:.3}
+body.corriendo .hud{opacity:.3}
+body.corriendo .ayuda{display:none}
 @media (max-width:900px){:root{--panel:0px}.panel{display:none}main{width:100vw}.guia{width:100vw}}
 """
 
