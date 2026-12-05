@@ -100,6 +100,22 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Y ahora, trucos y tecnicas. Y Shadow of the Colossus tiene secretos que la comunidad fue destapando de a poco.",
+    "Primero, aguanta y provoca. El error mas comun es querer apuñalar mientras el coloso se sacude. La tecnica es la contraria: apretar el agarre, esperar que se calme, y recien ahi cargar la espada.",
+    "Y si el coloso se aleja y no te hace caso, una flecha basta para llamarle la atencion. Vuelve directo hacia ti, y eso te da la oportunidad de subirte.",
+    "[PAUSA: mostrar en la TarroVision una flecha provocando al coloso]",
+    "Segundo, el contrarreloj. Cuando terminas el juego, puedes volver a pelear con cada coloso contra el tiempo, rezando frente a su estatua en el templo.",
+    "Y cada dos colosos que le ganas al reloj, te dan un premio: una flecha silbadora para distraerlos, mascaras que pegan mas fuerte, una piedra que encuentra lagartijas, un Agro blanco, y hasta una capa que te hace invisible para los colosos.",
+    "Y en la dificultad dificil, mas premios: un arpon de trueno, una espada que brilla en la oscuridad, y hasta un paracaidas para las caidas grandes.",
+    "Tercero, el secreto mas lindo: el jardin escondido. Arriba del templo hay un jardin que no aparece en ninguna parte del juego.",
+    "Para llegar necesitas el agarre casi al maximo, comiendo colas de lagartija por todo el mapa, y escalar por la enredadera hasta la cima. Y ahi arriba hay un jardin con arboles y la fruta de los muertos, que te baja la vida: solo para los que quieren mas desafio.",
+    "Y ese jardin se fue pasando de boca en boca entre los jugadores, como pasaba con los secretos de antes.",
+    "[PAUSA: preguntarle a Coco si alguna vez llego al jardin]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Vamos a los graficos y el sonido.",
@@ -117,7 +133,7 @@
     "[PAUSA: dejar sonar el cambio de musica al subirse a un coloso]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "Llegamos al veredicto.",
@@ -131,7 +147,7 @@
     "Nuestro veredicto: IMPRESCINDIBLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿cual es tu coloso favorito, o el que mas te costo?",
@@ -142,6 +158,10 @@
  "fuentes": [
   "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus",
   "https://glitterberri.com/extended-developer-interview/making-of-the-colossi/",
-  "https://vandal.elespanol.com/noticia/1350791009/los-fans-de-shadow-of-the-colossus-han-buscado-durante-decadas-un-secreto-y-fumito-ueda-agradece-su-pasion/"
+  "https://vandal.elespanol.com/noticia/1350791009/los-fans-de-shadow-of-the-colossus-han-buscado-durante-decadas-un-secreto-y-fumito-ueda-agradece-su-pasion/",
+  "https://rpgsite.net/feature/6723-shadow-of-the-colossus-guide-full-walkthrough-for-all-colossus-battles-plus-tips-tricks-unlocks",
+  "https://www.gamepressure.com/shadow-of-the-colossus/time-attacks/z3a94e",
+  "https://psu.com/news/shadow-of-the-colossus-secrets",
+  "https://teamico.fandom.com/wiki/Shrine_of_Worship"
  ]
 }

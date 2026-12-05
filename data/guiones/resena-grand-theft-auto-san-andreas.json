@@ -108,6 +108,22 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Y ahora, la seccion de trucos y tecnicas. Y San Andreas tiene de los mas famosos de la historia.",
+    "Primero, la mision del tren. Todos la conocemos: Big Smoke arriba del tren, los Vagos disparando, y la frase que se volvio meme: All you had to do was follow the damn train, CJ.",
+    "Por años la gente sufrio esa mision. Y en 2021 se hizo viral la solucion mas simple: no ir pegado al tren. Si vas al lado, Smoke no alcanza a apuntarle a los enemigos de arriba. Si lo sigues de lejos, Smoke los baja solo.",
+    "[PAUSA: mostrar la mision del tren en la TarroVision]",
+    "Segundo, los trabajos que te hacen mas fuerte. Las misiones secundarias no eran solo para ganar plata.",
+    "Si completas los doce niveles de paramedico, la vida maxima de CJ sube de cien a ciento cincuenta. Con los de bombero, CJ queda inmune al fuego. Con vigilante, el blindaje maximo sube a ciento cincuenta. Y si robas diez mil dolares en casas, ganas estamina infinita para correr.",
+    "Asi, las misiones dificiles del final se vuelven mucho mas llevaderas. Es la forma honesta de hacerte fuerte.",
+    "Y tercero, el clasico: HESOYAM. Si jugaste en PC, lo escribiste alguna vez. Vida llena, blindaje y doscientos cincuenta mil dolares.",
+    "Y en PlayStation 2 era una secuencia de botones que muchos se sabian de memoria: R1, R2, L1, equis, y despues izquierda, abajo, derecha, arriba, dos veces.",
+    "No es un error del juego: son codigos que dejo el propio equipo de Rockstar. Y eran parte de la cultura del patio del colegio: el que se sabia mas codigos, mandaba.",
+    "[PAUSA: preguntarle a Coco cual era su codigo favorito]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Vamos a los graficos y el sonido.",
@@ -124,7 +140,7 @@
     "[PAUSA: dejar sonar el tema del menu o tu radio favorita unos segundos]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "Llegamos al veredicto.",
@@ -141,7 +157,7 @@
     "¿Y ustedes? ¿Quien llego a Las Venturas sin usar ninguna clave?"
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿cual era la clave que te sabias de memoria? ¿Y que mision te hizo sufrir mas? Todos estamos pensando en la del avioncito a control remoto.",
@@ -152,6 +168,12 @@
  "fuentes": [
   "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas",
   "https://rollingstone.com/culture/rs-gaming/grand-theft-auto-san-andreas-20-year-retrospective-1235143587",
-  "https://gamesradar.com/gta-san-andreas-breaks-all-known-records"
+  "https://gamesradar.com/gta-san-andreas-breaks-all-known-records",
+  "https://www.gamesradar.com/the-infamous-gta-san-andreas-train-mission-has-a-simple-solution",
+  "https://sportskeeda.com/gta/gta-san-andreas-alternate-guide-following-train",
+  "https://www.gta-sanandreas.com/guides/rewards",
+  "https://sportskeeda.com/gta/5-great-vehicle-mission-rewards-gta-san-andreas",
+  "https://www.pcgamer.com/games/grand-theft-auto/san-andreas-cheats/",
+  "https://gta.fandom.com/wiki/Cheats_in_GTA_San_Andreas"
  ]
 }

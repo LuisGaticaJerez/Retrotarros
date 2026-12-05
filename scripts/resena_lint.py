@@ -42,7 +42,22 @@ _TILDES = re.compile("[áéíóúüÁÉÍÓÚÜ]")
 
 def _bloques_notas(data: dict) -> tuple[str, ...]:
     """Bloques de notas esperados: los de siempre y, si la reseña trae slide de trama, `trama`."""
-    return BLOQUES_NOTAS + (("trama",) if data.get("trama") else ())
+    return (BLOQUES_NOTAS + (("trama",) if data.get("trama") else ())
+            + (("trucos",) if data.get("trucos") else ()))
+
+
+def _errores_trucos(data: dict) -> list[str]:
+    """data['trucos']: exactamente 3 pares [titulo, texto] (slide TRUCOS Y TECNICAS)."""
+    t = data.get("trucos")
+    if t is None:
+        return []
+    n = len(t) if isinstance(t, (list, tuple)) else -1
+    if n != 3:
+        return [f"trucos debe tener 3 elementos (tiene {n})"]
+    if not all(isinstance(v, (list, tuple)) and len(v) >= 2
+               and all(isinstance(x, str) and x.strip() for x in v[:2]) for v in t):
+        return ["trucos: cada elemento debe ser [titulo, texto] con dos textos no vacios"]
+    return []
 
 
 def _errores_trama(data: dict) -> list[str]:
@@ -119,6 +134,7 @@ def revisar(data: dict, out_slug: str) -> tuple[list[str], list[str]]:
             errores.append("jugabilidad_vinetas: cada elemento debe ser [titulo, texto] con dos textos no vacios")
 
     errores += _errores_trama(data)
+    errores += _errores_trucos(data)
 
     # la marca puede ir en el titulo del bloque o en una de sus lineas; con slide de trama
     # tambien vale en las notas de esa slide
@@ -163,6 +179,11 @@ def _textos_nuevos(data: dict) -> list[tuple[str, str]]:
         for i, v in enumerate(vinetas):
             if isinstance(v, (list, tuple)):
                 pares += [(f"jugabilidad_vinetas[{i}]", t) for t in v[:2] if isinstance(t, str)]
+    trucos = data.get("trucos")
+    if isinstance(trucos, (list, tuple)):
+        for i, v in enumerate(trucos):
+            if isinstance(v, (list, tuple)):
+                pares += [(f"trucos[{i}]", x) for x in v[:2] if isinstance(x, str)]
     t = data.get("trama")
     if isinstance(t, dict):
         for k in ("titulo", "premisa"):
@@ -218,6 +239,8 @@ def _avisos(data: dict) -> list[str]:
             avisos.append("grafica nueva con varias plataformas y falta el campo plataformas (chips sin año)")
         if not data.get("trama") and not data.get("sin_trama"):
             avisos.append("grafica nueva sin slide LA TRAMA (es estandar desde 2026-11-30): agrega `trama` al DATA o una entrada en data/resenas/trama.json; si el juego no tiene trama, avisale a Luis y marca sin_trama=True solo con su ok")
+        if not data.get("trucos") and not data.get("sin_trucos"):
+            avisos.append("grafica nueva sin slide TRUCOS Y TECNICAS (estandar desde 2026-12-05): agrega `trucos` al DATA o una entrada en data/resenas/trucos.json; si el juego no tiene trucos que valgan la pena, avisale a Luis y marca sin_trucos solo con su ok")
 
     lineas_ficha = " ".join(_lineas(data, "ficha")).lower()
     if "·" in str(data.get("consola") or "") and "primer" not in lineas_ficha:

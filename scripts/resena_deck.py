@@ -29,6 +29,8 @@ un pedido de la comunidad -- ver 00 PEDIDO):
                        nombre se escribe encima en la edicion posterior, nunca
                        se hardcodea en el HTML/capture.
   05 TARROVISION 1  - jugabilidad hoy (gameplay placeholder + dato).
+  05b TRUCOS        - (opcional, `trucos` en el DATA o data/resenas/trucos.json) TRUCOS Y
+                       TECNICAS: TarroVision + 3 viñetas. Va justo despues de jugabilidad.
   06 TARROVISION 2  - graficos/sonido hoy (gameplay placeholder + dato).
   07 VEREDICTO      - etiqueta cualitativa grande + resumen.
   08 CIERRE         - suscribete + campana. NUNCA bateria.
@@ -357,10 +359,10 @@ def _tv(ch: int, v: str = "clasica") -> str:
     )
 
 
-def _vinetas(data: dict) -> str:
+def _vinetas(data: dict, campo: str = "jugabilidad_vinetas") -> str:
     """Tres viñetas numeradas (grafica nueva). Vacio si no hay exactamente 3 pares [titulo, texto]
     bien formados: en ese caso la slide conserva el bloque de texto."""
-    v = data.get("jugabilidad_vinetas")
+    v = data.get(campo)
     if not isinstance(v, (list, tuple)) or len(v) != 3:
         return ""
     filas = []
@@ -417,6 +419,14 @@ def _slide_tarrovision(num: int, titulo: str, ch: int, dato: str, notas_bloque, 
         f'{_notas(notas_bloque)}'
         '</section>'
     )
+
+
+def _slide_trucos(num: int, ch: int, data: dict) -> str:
+    """Slide TRUCOS Y TECNICAS (Luis 2026-12-05): al final del bloque de gameplay, justo despues de
+    JUGABILIDAD HOY. Misma forma que esa slide: TarroVision para mostrar el truco y tres viñetas
+    [titulo, texto] de data['trucos'] (tecnicas que la comunidad fue descubriendo, no abuso de bugs)."""
+    return _slide_tarrovision(num, "TRUCOS Y TECNICAS", ch, "", data.get("notas", {}).get("trucos"), data,
+                              reemplazo=_vinetas(data, "trucos"))
 
 
 def _slide_tarrovision_dual(num: int, ch_a: int, ch_b: int, notas_bloque, data: dict) -> str:
@@ -748,12 +758,42 @@ def _con_trama_externa(data: dict, out_slug: str) -> dict:
     return nuevo
 
 
+TRUCOS_JSON = REPO / "data" / "resenas" / "trucos.json"
+
+
+def _con_trucos_externos(data: dict, out_slug: str) -> dict:
+    """Igual que la trama: si el DATA no trae `trucos` y data/resenas/trucos.json tiene una entrada
+    para este slug, devuelve una copia del DATA con esos trucos y sus notas (notas.trucos). Una entrada
+    con `sin_trucos` marca la reseña como sin slide (con el visto bueno de Luis)."""
+    if data.get("trucos") or data.get("sin_trucos") or not TRUCOS_JSON.exists():
+        return data
+    import json
+    entrada = json.loads(TRUCOS_JSON.read_text(encoding="utf-8")).get(out_slug)
+    if not entrada:
+        return data
+    nuevo = dict(data)
+    if entrada.get("sin_trucos"):
+        nuevo["sin_trucos"] = entrada["sin_trucos"]
+        return nuevo
+    nuevo["trucos"] = entrada["trucos"]
+    notas = dict(entrada.get("notas") or {})
+    # Reseñas con el guion dentro de las notas (driver con `guion`, ej. GoldenEye): el guion de la
+    # slide tambien va ahi. Las demas lo llevan en data/guiones/<slug>.json (aplicar_trucos.py).
+    if entrada.get("guion") and any((b or {}).get("guion") for b in (data.get("notas") or {}).values()):
+        notas["guion"] = entrada["guion"]
+        notas["minutos"] = entrada.get("minutos", 2.5)
+    if notas:
+        nuevo["notas"] = {**(data.get("notas") or {}), "trucos": notas}
+    return nuevo
+
+
 def generar_resena(data: dict, out_slug: str, lint: bool = True, teleprompter: bool = True) -> Path:
     """Genera studio/resenas/<out_slug>.html. Corre scripts/resena_lint.py antes de
     escribir: los errores lanzan ValueError (no se escribe nada), los avisos se
     imprimen. `lint=False` o la variable de entorno RESENA_LINT=off lo saltan
     (solo para excepciones historicas)."""
     data = _con_trama_externa(data, out_slug)
+    data = _con_trucos_externos(data, out_slug)
     if lint and os.environ.get("RESENA_LINT", "").lower() != "off":
         errores, avisos = revisar(data, out_slug)
         if errores or avisos:
@@ -793,6 +833,10 @@ def generar_resena(data: dict, out_slug: str, lint: bool = True, teleprompter: b
         reemplazo=_vinetas(data) if _nueva(data) else ""))
     num += 1
     ch += 1
+    if data.get("trucos"):
+        slides.append(_slide_trucos(num, ch, data))
+        num += 1
+        ch += 1
     slides.append(_slide_tarrovision(
         num, "GRAFICOS Y SONIDO HOY", ch, data["audiovisual_dato"], data.get("notas", {}).get("audiovisual"), data,
         extra=_compositor(data) if _nueva(data) else ""))

@@ -103,6 +103,21 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Y ahora, trucos y tecnicas. En Kingdom Hearts, varios de los secretos mas importantes estan en los primeros diez minutos, y casi nadie se daba cuenta.",
+    "Primero, las preguntas de la isla. Al comienzo, Tidus, Wakka y Selphie te hacen preguntas que parecen de conversacion nomas: que quieres de la vida, que es lo que mas te importa, a que le tienes miedo.",
+    "Pero esas respuestas deciden que tan rapido subes de nivel. Hay tres caminos. Con Amanecer subes rapido al principio y mas lento al final. Con Mediodia es parejo. Y con Noche cuesta mas al comienzo, pero llegar al nivel cien te pide menos experiencia en total.",
+    "Y lo facil para recordarlo: todas primeras respuestas, Amanecer; todas segundas, Mediodia; todas terceras, Noche.",
+    "[PAUSA: mostrar las preguntas de la isla en la TarroVision]",
+    "Segundo, la espada, el escudo y el baston. En el sueño del comienzo eliges un arma y entregas otra. Y eso no es decorativo: cambia tus atributos de partida, el orden en que Sora aprende sus habilidades y que sube cuando subes de nivel.",
+    "La espada es para pegar fuerte, el escudo para aguantar, y el baston para la magia. Y lo bueno es que ninguna eleccion te deja afuera de nada: solo cambia tu forma de jugar.",
+    "Tercero, enseñale a Donald a curar. Es un chiste de toda la comunidad: Donald nunca te cura cuando lo necesitas.",
+    "Pero hay solucion. En el menu Personalizar puedes cambiar como se comporta cada compañero. Lo pones en defensivo, o en manual, y le subes la frecuencia a la magia de curacion y a las pociones. Y de repente, Donald es otro pato.",
+    "[PAUSA: preguntarle a Coco que respondio en la isla, si se acuerda]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Vamos a los graficos y el sonido.",
@@ -120,7 +135,7 @@
     "[PAUSA: dejar sonar Simple and Clean unos segundos]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "Llegamos al veredicto.",
@@ -133,7 +148,7 @@
     "Nuestro veredicto: JUEGAZO."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿cual era tu mundo de Disney favorito? ¿Y a quien querias ver en el siguiente juego?",
@@ -145,6 +160,10 @@
   "https://en.wikipedia.org/wiki/Kingdom_Hearts_(video_game)",
   "https://www.gamesradar.com/the-making-of-kingdom-hearts",
   "https://www.thegamer.com/kingdom-hearts-facts-trivia/",
-  "https://www.engadget.com/2009/07/08/nomura-the-kingdom-hearts-keyblade-was-originally-a-chainsaw/"
+  "https://www.engadget.com/2009/07/08/nomura-the-kingdom-hearts-keyblade-was-originally-a-chainsaw/",
+  "https://www.thegamer.com/kingdom-hearts-questions-guide/",
+  "https://destinyislands.com/walkthroughs/kh-fm/dive-to-the-heart",
+  "https://www.khwiki.com/Party",
+  "https://www.supercheats.com/playstation2/kingdom-hearts/32646/quick-leveling-in-destiny-isla/"
  ]
 }

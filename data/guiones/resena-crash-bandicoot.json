@@ -111,6 +111,22 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Y ahora, la seccion que mas nos piden: trucos y tecnicas para pasar Crash. Y este juego era dificil, asi que la comunidad se las ingenio harto.",
+    "Primero, mira la sombra. En los niveles donde corres hacia el fondo, calcular la distancia en 3D engaña, y muchas vidas se pierden por caer medio paso antes o despues.",
+    "La tecnica es fijarse en la sombra de Crash: donde esta la sombra, ahi vas a caer. En niveles como The High Road, con tablas que faltan o se rompen, eso es la diferencia entre llegar y caerse al vacio.",
+    "Segundo, el truco mas famoso del juego: las cuerdas del puente. En Road to Nowhere y en The High Road hay puentes colgantes largos, con tablas sueltas y enemigos.",
+    "Y los jugadores descubrieron que puedes subirte a las cuerdas de los costados y caminar por ellas, como equilibrista, esquivando las tablas rotas.",
+    "[PAUSA: mostrar en la TarroVision a Crash caminando por la cuerda del puente]",
+    "Y no pierdes nada: las cajas estan en las islas del camino, asi que igual puedes sacar el nivel completo. Ojo que muchos dicen que no era una idea de los desarrolladores, pero funciona desde el original de 1996 y sigue funcionando en la N. Sane Trilogy.",
+    "Tercero, el bonus como punto de control. Cuando juntas tres fichas y entras al portal de la ronda de bonus, el nivel te deja un checkpoint justo ahi. Y si mueres adentro del bonus, no pierdes vida.",
+    "Asi que el bonus no es solo un premio: es un respiro y un seguro para el resto del nivel.",
+    "Y un par de tecnicas cortas: a los nativos con escudo naranja, mejor saltarles encima en vez de girar. Y en The High Road, las tortugas sirven de trampolin para cruzar los saltos largos.",
+    "[PAUSA: preguntarle a Coco que nivel le costo mas]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Vamos a los graficos y el sonido.",
@@ -130,7 +146,7 @@
     "[PAUSA: dejar sonar la musica de un nivel unos segundos]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "Llegamos al veredicto.",
@@ -144,7 +160,7 @@
     "Y una pregunta: ¿donde lo jugaron por primera vez? ¿En su casa, donde un amigo, en un local de arriendo o en un disco demo?"
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios si lo jugaste en la PlayStation original o en la N. Sane Trilogy.",
@@ -157,6 +173,10 @@
   "https://all-things-andy-gavin.com/tag/pt_crash_history/",
   "https://www.rollingstone.com/culture/culture-news/crash-bandicoot-at-20-an-oral-history-127814/",
   "https://gamesradar.com/the-making-of-crash-bandicoot-25th-anniversary",
-  "https://shacknews.com/article/126523/playstation-pioneer-crash-bandicoot-25-years-later"
+  "https://shacknews.com/article/126523/playstation-pioneer-crash-bandicoot-25-years-later",
+  "https://strategywiki.org/wiki/Crash_Bandicoot/The_High_Road",
+  "https://www.supercheats.com/crash-bandicoot/walkthrough/level-hints-tips",
+  "https://www.gamerevolution.com/features/339031-crash-bandicoot-n-sane-trilogy-high-road-glitch",
+  "https://www.gamepressure.com/crash-bandicoot-n-sane-trilogy/general-advice/z49eae"
  ]
 }
