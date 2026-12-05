@@ -1,0 +1,147 @@
+{
+ "titulo": "Age of Empires II",
+ "slides": {
+  "01": {
+   "minutos": 1,
+   "guion": [
+    "Si pasaste por un cyber a fines de los noventa, seguro te acuerdas de ese sonido: un monje levantando los brazos y diciendo... wololo.",
+    "Hoy en la reseña retrotarristica: Age of Empires II, The Age of Kings.",
+    "La Edad Media en tiempo real, que se jugo en todos los cybers y en todas las LAN. Y un dato para partir: este juego existe gracias a una expansion improvisada, porque a sus creadores no les alcanzo el tiempo.",
+    "Hoy vamos a ver como se hizo, como se juega, y por que, veinticinco años despues, todavia hay gente jugandolo en linea todos los dias."
+   ]
+  },
+  "02": {
+   "minutos": 2,
+   "guion": [
+    "Vamos a la ficha. Age of Empires II salio para PC con Windows en 1999. La fecha que mas se cita es fines de septiembre, y en octubre ya era el juego de PC mas vendido de Estados Unidos.",
+    "No tuvo version arcade: nacio directo en el computador de la casa. Despues llego a Mac, y a PlayStation 2, en un port que hizo Konami, en 2001 en Europa y en 2002 en Japon.",
+    "Y hubo hasta un spin-off para Nintendo DS en 2006, y una version para celulares.",
+    "Lo hizo Ensemble Studios, un estudio de Dallas, y lo publico Microsoft. Eran unas cuarenta a cincuenta personas, y trabajaron dos años.",
+    "En el 2000 llego la expansion The Conquerors, con cinco civilizaciones nuevas: aztecas, mayas, hunos, coreanos y españoles.",
+    "Y el juego nunca murio: tuvo una HD Edition en 2013, y en noviembre de 2019 la Definitive Edition, en 4K y con todo el contenido anterior.",
+    "Ojo, que este no esta en la coleccion de Retrotarros. Es un juego de PC, y no lo tenemos en fisico."
+   ]
+  },
+  "03": {
+   "minutos": 3,
+   "guion": [
+    "Para entenderlo hay que volver a 1997. El primer Age of Empires habia sido un exito: unos tres millones de copias. Y antes de terminarlo, Ensemble ya tenia contrato con Microsoft para una secuela.",
+    "Si el primero era la antiguedad, el paso logico era la Edad Media.",
+    "El plan era hacerlo en un año, reutilizando el motor del primero, el Genie. Pero a los pocos meses se dieron cuenta de que no les iba a alcanzar para la calidad que querian. Asi que pidieron otro año.",
+    "Y para no dejar a Microsoft sin juego para la Navidad de 1998, hicieron una expansion del primero: Rise of Rome. Esa fue la expansion improvisada que salvo a Age of Kings.",
+    "Y el equipo se entusiasmo de mas. En la lista de deseos habia comercio fuera del mapa, recursos renovables, diplomacia, religion... El propio equipo reconocio despues que el diseño estaba perdiendo el foco.",
+    "Asi que hicieron lo dificil: volvieron a la base del primer juego y cortaron funciones. Uno de ellos lo describio como matar a sus propios hijos.",
+    "[PAUSA: improvisa con tus recuerdos del primer Age of Empires]",
+    "Una de las grandes quejas del primero era como se movian las unidades: se atascaban, se perdian. Para el dos rehicieron todo: armaron tres sistemas para calcular caminos y dos de obstaculos, y llegaron a tener cinco personas trabajando solo en eso.",
+    "Tambien sumaron las formaciones automaticas: las unidades fuertes adelante y las debiles protegidas atras.",
+    "Y para equilibrar las civilizaciones contrataron como testers a jugadores muy buenos del primer juego. Su trabajo era jugar todos los dias, buscar estrategias que rompieran el juego y avisar que pueblo estaba muy fuerte o muy debil.",
+    "Bruce Shelley, uno de los diseñadores, cuenta una anecdota buenisima: un compañero, Chris Van Doren, estaba convencido de que los vikingos estaban pasados. Y le dijo: voy a jugar con los vikingos cada vez que juguemos, hasta que me demuestres que se les puede ganar.",
+    "Y con los arqueros paso algo parecido: durante un tiempo estuvieron demasiado fuertes, y los tuvieron que bajar un poco.",
+    "Hasta el tutorial se penso para todo publico: la idea era que hasta alguien que casi no habia usado un mouse pudiera aprender a jugar.",
+    "Y la inteligencia artificial tiene su historia. La armo Mario Grimani con un sistema de reglas, y el diseñador Sandy Petersen dirigio los guiones. Los ponian a pelear entre ellos, y se quedaban con los que ganaban. Y algo que los fans siempre agradecieron: la computadora no hace trampa, no recibe recursos extra.",
+    "Hasta el horario era ordenado: sabian que iban a trabajar de mas al final, y lo planificaron. De diez de la mañana a medianoche entre semana, los miercoles hasta las siete, y los fines de semana libres.",
+    "Y tuvieron sus dolores de cabeza: versiones sin terminar se filtraron por internet, a veces con solo una o dos semanas de atraso respecto de la ultima version del equipo. Se vendian copias piratas en Hong Kong, Singapur y Corea, y hasta en eBay.",
+    "Y se cuenta que un tester dejo los trucos activados en su version por mas de un mes sin darse cuenta. O sea, probaba el juego con recursos infinitos, y nadie lo noto.",
+    "Y la expectativa era enorme: el primer juego, sumando la expansion Rise of Rome, andaba cerca de los cuatro millones de copias."
+   ]
+  },
+  "04": {
+   "minutos": 3.5,
+   "guion": [
+    "Vamos con la historia, que aqui no es una sola.",
+    "Age of Kings tiene cinco campañas historicas, cada una con un lider real y sus guerras. Cada una se presenta con un narrador, y los escenarios son batallas que de verdad ocurrieron.",
+    "La primera es la de William Wallace, con los celtas, y funciona como tutorial: aprendes a jugar mientras peleas la independencia de Escocia contra Inglaterra, con batallas como Stirling y Falkirk.",
+    "Despues viene Juana de Arco, con los francos contra los britanos, en la ultima etapa de la Guerra de los Cien Años. Escenarios como La Doncella de Orleans o El Asedio de Paris.",
+    "[PAUSA: mostrar una cinematica o un escenario de Juana de Arco en la TarroVision]",
+    "En estas dos primeras controlas una unidad que es el heroe. Wallace o Juana estan en el campo de batalla, y si mueren, pierdes.",
+    "La tercera es Saladino, con los sarracenos, defendiendo Tierra Santa de los cruzados. Con asedios como el de Jerusalen.",
+    "La cuarta, Genghis Khan, con los mongoles: seis escenarios que van desde la union de las tribus hasta la conquista de media Eurasia.",
+    "Y la quinta, Federico Barbarroja, con los teutones: unir a los pueblos alemanes y despues defender el Sacro Imperio.",
+    "En estas ultimas ya no manejas al lider: recibes ordenes de una especie de espiritu guia que te va contando la historia.",
+    "Y van de menor a mayor dificultad: Wallace es la mas facil, y Saladino y Barbarroja, las mas duras.",
+    "Un dato para no confundirse: Atila, Montezuma y El Cid no estan en este juego. Llegaron con la expansion The Conquerors, en el 2000.",
+    "[PAUSA: si quieren comentar como terminan Juana de Arco o Barbarroja, avisar spoiler antes (apuntes)]"
+   ]
+  },
+  "05": {
+   "minutos": 2.5,
+   "guion": [
+    "Ahora lo comparamos consigo mismo. A la izquierda, el original de 1999. A la derecha, la Definitive Edition de 2019.",
+    "Es el mismo juego, con graficos en 4K y todo el contenido que salio en veinte años.",
+    "El camino tuvo escalas. En 2013 salio la HD Edition, que hizo Hidden Path con Matt Pritchard, uno de los programadores originales. Esa cambio poco, y por eso recibio criticas mixtas.",
+    "La Definitive la hicieron Forgotten Empires, Tantalus Media y Wicked Witch Software, y trajo todas las expansiones juntas.",
+    "Ademas de los graficos, la Definitive sumo civilizaciones y campañas nuevas, y le agrego zoom a la camara. Pero la base, las edades, los recursos y las unidades, se mantuvo intacta. Esa fue la clave: no cambiar lo que funcionaba.",
+    "Y es curioso: un juego que se diseño para un Pentium de 1999 hoy corre en 4K con zoom y con miles de unidades en pantalla, y la gente sigue jugando con la misma estrategia que aprendio en el cyber.",
+    "[PAUSA: dejar correr el gameplay de las dos versiones y comentar]",
+    "Y entre el relanzamiento de 2019 y la pandemia de 2020, el juego tuvo una segunda juventud. Un juego de 1999 que sigue llenando salas de multijugador.",
+    "¿Con cual se quedan? ¿Los graficos de 1999 o el 4K de 2019?"
+   ]
+  },
+  "06": {
+   "minutos": 5.5,
+   "guion": [
+    "Vamos a lo importante: como se juega.",
+    "Partes en la Edad Oscura con un centro urbano, unos pocos aldeanos y un explorador. Los aldeanos pueden ser hombres o mujeres, y no hay diferencia de habilidad entre ellos.",
+    "Tu trabajo es juntar recursos para avanzar de edad: de la Oscura a la Feudal, despues a la de los Castillos, y al final a la Imperial. Para pasar, necesitas ciertos edificios y pagar recursos. Y cada edad abre unidades, edificios y tecnologias nuevas. Son mil años de historia en una partida.",
+    "Los recursos son cuatro. Comida, que sale de la caza, las bayas, el ganado, las granjas y la pesca. Madera. Oro, de las minas, del comercio o de las reliquias. Y piedra, para castillos y murallas.",
+    "Y los aldeanos necesitan donde dejar lo que juntan: el centro urbano, el campamento minero, el molino o el aserradero. Si los pones lejos, pierdes tiempo caminando.",
+    "[PAUSA: mostrar a los aldeanos trabajando y el paso de edad]",
+    "Despues esta el comercio. Hay un mercado donde compras y vendes recursos, y los precios cambian con cada transaccion. Y puedes mandar carretas o barcos a comerciar con un aliado: mientras mas lejos, mas oro por viaje.",
+    "En el ejercito hay cinco tipos: infanteria, arqueros, caballeria, maquinas de asedio y barcos. Y funciona como piedra, papel o tijera. Los lanceros y piqueros, por ejemplo, tienen ventaja contra la caballeria. Nada gana a todo.",
+    "Las civilizaciones son trece, repartidas en cuatro estilos de arquitectura. Europa occidental: britanos, celtas y francos. Europa central: godos, teutones y vikingos. Medio Oriente: bizantinos, persas, sarracenos y turcos. Y Asia oriental: chinos, japoneses y mongoles.",
+    "Cada una tiene fortalezas, debilidades, bonos para el equipo y una o dos unidades unicas, muy poderosas. Y las unidades hablan en el idioma de su civilizacion.",
+    "Y trajo comodidades que hoy parecen obvias: un boton para encontrar a los aldeanos que estan sin hacer nada, y la campana del pueblo, que manda a todos a refugiarse en el centro urbano, el castillo o una torre. Y si metes arqueros adentro, disparan mas flechas.",
+    "Y los monjes. Curan a tus unidades, recogen reliquias que te dan oro en el monasterio... y convierten al enemigo. Ahi esta el famoso wololo.",
+    "Y un dato para los fans: el wololo no nacio en este juego. Viene del primer Age of Empires, donde los que convertian eran los sacerdotes. Cuando los convertia, la unidad enemiga cambiaba de color. En el dos los monjes heredaron el grito, y de ahi se hizo meme.",
+    "En internet, el wololo empezo a circular a mediados de los dos mil, con paginas de chistes y videos de diez minutos repitiendo el sonido, que juntaron mas de un millon de visitas.",
+    "Y hasta hoy le pone nombre a uno de los torneos mas grandes del juego: el Red Bull Wololo. Segun la organizacion, en 2026 la final se jugo nada menos que en el Royal Albert Hall de Londres.",
+    "Para ganar hay varias formas: aplastar al rival, construir una Maravilla y mantenerla en pie durante una cuenta regresiva, o juntar todas las reliquias del mapa por un tiempo.",
+    "Y habia modos para todos: mapa aleatorio, Deathmatch, donde todos parten con muchisimos recursos, y Regicidio, donde hay que matar al rey del otro. Hasta ocho jugadores, por internet o en LAN.",
+    "Y para los creativos, el editor de escenarios tuvo por primera vez disparadores, o triggers: podias armar tus propias historias, con eventos y condiciones.",
+    "[PAUSA: improvisa con tu civilizacion favorita o tus partidas en el cyber]"
+   ]
+  },
+  "07": {
+   "minutos": 4.5,
+   "guion": [
+    "Vamos a los graficos y el sonido.",
+    "Todo es en 2D, dibujado cuadro a cuadro, y aun asi impresionaba. Game Revolution dijo que era el juego de estrategia en 2D con mejor aspecto del momento.",
+    "Ensemble hizo un sistema de terreno nuevo: en el primero habia cuatro texturas y bordes hechos a mano. En el dos, los terrenos se mezclan solos, hay sombras para la altura, muchas mas texturas y agua transparente.",
+    "Y la escala: los castillos y las maravillas llenan la pantalla. Una revista inglesa dijo que algunos edificios eran tan grandes que te daba culpa quemarlos.",
+    "Y todo eso tenia que correr en un Pentium de ciento sesenta y seis megahertz, con treinta y dos megas de memoria. Las animaciones sumaban decenas de miles de cuadros.",
+    "[PAUSA: mostrar una ciudad grande o un castillo en la TarroVision]",
+    "El sonido le daba vida a todo. Los aldeanos hablan en su idioma, y eso le daba personalidad a cada pueblo. Eurogamer celebro que, en vez del tipico 'entendido' militar de otros juegos, los aldeanos se sentian como gente.",
+    "Y el sonido era cosa de familia: los hermanos Rippy. Chris Rippy, el de los efectos, conto que casi todas las voces del primer juego eran de el, en un idioma inventado, mezclando nombres, chistes internos, palabras sin sentido y frases en latin. La idea era que sonara a la epoca.",
+    "La musica la dirigio Stephen Rippy, que desde ahi se hizo cargo de toda la saga. Mezcla instrumentos de muchas culturas, cada civilizacion tiene su tema antes de la partida, y las campañas traen musica de la cultura de cada heroe.",
+    "[PAUSA: dejar sonar la musica del menu o de una partida unos segundos]"
+   ]
+  },
+  "08": {
+   "minutos": 2,
+   "guion": [
+    "Llegamos al veredicto.",
+    "Age of Empires II es estrategia clara y profunda, donde cada edad es una decision. Con campañas sobre personajes reales y un multijugador que no se ha detenido en veinticinco años.",
+    "Y los premios: GameSpot lo eligio juego de estrategia del año 1999, PC Gamer lo nombro el mejor de su tipo, y la academia de videojuegos de Estados Unidos le dio juego de computador del año.",
+    "Y vendio: dos millones de copias en tres meses, y numero uno en Estados Unidos, Japon, Reino Unido, Alemania, Francia, Australia y Corea del Sur. En Alemania paso las cuatrocientas mil copias en menos de seis meses.",
+    "Y su motor siguio vivo en otros juegos, como Star Wars Galactic Battlegrounds, y otros como Empire Earth tomaron sus ideas.",
+    "Nuestro veredicto: IMPRESCINDIBLE."
+   ]
+  },
+  "09": {
+   "minutos": 1,
+   "guion": [
+    "Cuentanos en los comentarios: ¿cual era tu civilizacion favorita? ¿Y alguna vez ganaste construyendo una Maravilla?",
+    "Si te gusto la reseña, suscribete y activa la campana. Nos vemos en la proxima."
+   ]
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Age_of_Empires_II",
+  "https://gamedeveloper.com/design/postmortem-ensemble-studio-s-age-of-empires-ii-age-of-kings",
+  "https://lifeandtimes.games/episodes/files/22",
+  "https://news.microsoft.com/source/1999/11/12/microsoft-age-of-empires-ii-the-age-of-kings-crowned-best-selling-pc-game/",
+  "https://shacknews.com/article/121405/a-bit-of-foolishness-an-oral-history-of-age-of-empires",
+  "https://knowyourmeme.com/memes/wololo",
+  "https://www.leedsconservatoire.ac.uk/about-us/news/songwriting-professor-supports-red-bull-wololo-at-royal-albert-hall/"
+ ]
+}

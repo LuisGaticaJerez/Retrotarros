@@ -1,0 +1,138 @@
+{
+ "titulo": "Counter-Strike",
+ "slides": {
+  "01": {
+   "minutos": 1,
+   "guion": [
+    "Si tuviste quince años a principios de los dos mil, seguro te acuerdas: el cyber lleno, los audifonos, alguien gritando que la bomba esta en la B... y el famoso: counter-terrorists win.",
+    "Hoy en la reseña retrotarristica: Counter-Strike.",
+    "Y el dato para partir: Counter-Strike no nacio en una gran empresa. Nacio de dos fans que se conocieron por internet, en un chat, y que armaron un mod gratis. Y termino siendo uno de los juegos mas jugados del mundo.",
+    "Hoy vamos a ver como paso eso, como se juega, y por que, veinticinco años despues, todavia se sigue jugando."
+   ]
+  },
+  "02": {
+   "minutos": 2,
+   "guion": [
+    "La ficha. Counter-Strike nacio en PC, con Windows, como un mod de Half-Life. La primera beta salio en junio de 1999.",
+    "En abril de 2000, Valve anuncio que se asociaba con el equipo, y la version de tienda se termino en noviembre de 2000. La publico Sierra Studios.",
+    "Y salio con el titulo Half-Life: Counter-Strike. Segun conto Jess Cliffe, uno de los creadores, era porque el juego todavia no tenia identidad propia.",
+    "No tuvo version arcade: nacio directo en el computador, como mod. Despues llego a Xbox, con juego en linea por Xbox Live, y en 2013 a Mac y Linux. Y en 2004 llegaron Condition Zero y Counter-Strike: Source.",
+    "Y ojo con un dato: el Counter-Strike 1.6, el que todos recordamos, es de septiembre de 2003. Llego junto con Steam. La version anterior, la 1.5, fue la ultima antes de Steam.",
+    "Y el paso a Steam tuvo su anecdota: la beta publica abrio el 16 de enero de 2003, y ese mismo dia tuvieron que cerrar las inscripciones, porque a los servidores de Steam no les alcanzo el ancho de banda. La version final y Steam salieron juntos el 12 de septiembre de 2003.",
+    "Lo crearon Minh Le y Jess Cliffe, y lo termino de hacer y publicar Valve. Es un shooter tactico multijugador.",
+    "No esta en la coleccion de Retrotarros: es un juego de PC y no lo tenemos en fisico. Pero en algun cyber de Chile seguro que lo tuvimos instalado."
+   ]
+  },
+  "03": {
+   "minutos": 3,
+   "guion": [
+    "Para entenderlo hay que conocer a Minh Le, al que le decian Gooseman. Era estudiante de computacion en Canada y ya habia hecho mods: uno de Navy SEALs para Quake, y trabajo en Action Quake 2.",
+    "Queria hacer uno propio, y eligio el motor de Half-Life, que se llama GoldSrc. Su inspiracion era Rainbow Six: algo tactico, realista, de equipos.",
+    "Por IRC, uno de los chats de esa epoca, conocio a Jess Cliffe, que le armo el sitio web y se encargo de la comunidad.",
+    "Y el nombre tiene su historia. Salio de una conversacion por ICQ el 15 de marzo de 1999. Antes probaron nombres como Counter Force, Terror Force y hasta Frag Heads. Afortunadamente se quedaron con Counter-Strike.",
+    "La pagina junto diez mil visitas en dos semanas y media, sin que el juego existiera todavia.",
+    "Y algunas armas se eligieron por peliculas: Ronin, Air Force One, El Perfecto Asesino. Querian que se vieran como en el cine.",
+    "[PAUSA: improvisa con tus recuerdos del cyber y de la primera vez que lo jugaste]",
+    "Antes de la primera beta se filtro una version, y eso apuro el lanzamiento. Despues vinieron varias betas seguidas, y en la beta cuatro aparecio la bomba, que se transformo en el modo mas jugado.",
+    "La beta uno salio el 18 de junio de 1999, y era chiquitita: nueve armas, cuatro mapas, un solo modelo de personaje por bando, y solo el modo de rescate de rehenes.",
+    "Y la comunidad opinaba de todo. En la beta tres sacaron el conteo de bajas de la tabla de puntajes, para que la gente jugara en equipo y no por su numero. Fue tan polemico que lo tuvieron que devolver.",
+    "Y hubo experimentos locos: la beta siete, de agosto de 2000, trajo vehiculos que se podian manejar.",
+    "Solo en las betas, el juego ya juntaba mas de doscientos cuarenta y cinco mil jugadores.",
+    "Valve se intereso cuando el mod ya era un exito. Ayudo con la beta cinco a traves de Barking Dog Studios, donde trabajaba Minh Le, y a principios de 2000 compro la propiedad intelectual. Le y Cliffe se fueron a trabajar a Valve.",
+    "Y para la version de tienda hubo un cambio curioso: por temas legales, las armas dejaron de llamarse con sus nombres reales y pasaron a tener nombres inventados.",
+    "Y Gabe Newell, el jefe de Valve, ha dicho que Counter-Strike ayudo a vender Half-Life: mucha gente se compraba Half-Life solo para jugar el mod.",
+    "Y hay un dato historico: Counter-Strike fue el primer juego hecho por fans que se vendio en tiendas. Un mod que se transformo en producto.",
+    "Las ventas fueron creciendo solas: doscientas cincuenta mil copias en julio de 2001, un millon trescientas mil en octubre de 2002, y para 2004 ya habia generado unos setenta y cinco millones de dolares, con unos dos millones de jugadores."
+   ]
+  },
+  "04": {
+   "minutos": 3.5,
+   "guion": [
+    "Aqui, mas que una trama, hay una premisa. Counter-Strike no tiene historia ni campaña ni protagonista.",
+    "Son dos equipos. De un lado, los terroristas. Del otro, los antiterroristas, o counter-terrorists. Y se enfrentan ronda tras ronda por un objetivo.",
+    "Cada bando tiene cuatro modelos de personaje, inspirados en grupos reales y ficticios. Del lado antiterrorista, por ejemplo, el SEAL Team 6, el SAS britanico, el GSG-9 aleman y el GIGN frances. Del lado terrorista, el Phoenix Connexion, que es el mas antiguo, y los Arctic Avengers, entre otros.",
+    "Y el objetivo depende del mapa. Si el mapa empieza con de, hay que plantar o desactivar una bomba, en el punto A o en el punto B. Si empieza con cs, hay que rescatar rehenes. Y si empieza con as, hay que escoltar a un VIP.",
+    "Hubo un cuarto modo, de escape, donde los terroristas tenian que huir del mapa. Pero se retiro.",
+    "[PAUSA: mostrar una ronda de Dust2 o de Office en la TarroVision]",
+    "Y hay un protagonista que no es una persona: los mapas. Y el rey es Dust2.",
+    "Lo hizo David Johnston, un ingles que tenia dieciseis años cuando publico el primer Dust, y bromeaba con que deberia haber estado estudiando para sus examenes del colegio.",
+    "Y el primer Dust se volvio tan popular que, segun Johnston, hacia 2006 tenia en cualquier momento unos diez mil jugadores conectados. Cerca del cinco por ciento de todos los que jugaban en linea.",
+    "Despues hizo una segunda parte, que primero llamo Dust 3, porque no creia que estuviera a la altura. Al final quedo como Dust2, y salio en marzo de 2001, con la version 1.1.",
+    "Su idea era que tuviera todo en comun con Dust, sin ser Dust. Tiene dos puntos de bomba, y tres pasillos clave: el medio, el largo de la A y los tuneles de la B. Y el largo de la A existe porque, segun Johnston, se le acabo el espacio en el motor.",
+    "Jess Cliffe conto que el ambiente polvoriento esta inspirado en Marruecos. Y Dust2 esta en todos los Counter-Strike que han salido. Johnston nunca trabajo en Valve, y en su trabajo lo apodaron Dave Dust.",
+    "Y la campaña con historia, Condition Zero Deleted Scenes, es otro juego. Este es pura competencia."
+   ]
+  },
+  "05": {
+   "minutos": 2.5,
+   "guion": [
+    "La comparativa, y el debate eterno de los cybers: Counter-Strike 1.6 contra Counter-Strike Source.",
+    "A la izquierda, 1.6, de 2003. A la derecha, Source, de 2004, el remake que uso el motor de Half-Life 2.",
+    "Source trajo mejores graficos, sombras, y fisica: los barriles y las cajas se mueven cuando les disparas.",
+    "Pero mucha gente se quedo en 1.6, por como se sentia el movimiento y como respondian las armas. Era el juego que conocian de memoria.",
+    "[PAUSA: dejar correr el gameplay de las dos versiones y comparar]",
+    "Y la version de Xbox tiene lo suyo: la hicieron Ritual Entertainment y Turtle Rock, salio en noviembre de 2003, traia bots que se comportaban de manera mas humana y juego en linea por Xbox Live. Vendio un millon y medio de copias. Y aunque Xbox Live original se apago en 2010, hoy se puede volver a jugar en linea gracias a servidores de fans.",
+    "Asi que la pregunta para ustedes: ¿1.6 o Source? ¿En cual se criaron?"
+   ]
+  },
+  "06": {
+   "minutos": 5.5,
+   "guion": [
+    "Vamos a como se juega. Es un shooter por rondas.",
+    "Cada jugador parte con ochocientos dolares, un cuchillo y una pistola: la USP para los antiterroristas, y la Glock para los terroristas.",
+    "Antes de que parta la ronda hay unos segundos para comprar, en la zona de compra: armas, chaleco, casco, granadas y, para los antiterroristas, el kit de desactivacion.",
+    "Y la economia es la clave. Ganar una ronda te da tres mil quinientos dolares, perderla, mil quinientos. Cada baja, trescientos. Y el tope son dieciseis mil.",
+    "Si matas a un compañero o a un rehen, te multan. Y eso te obliga a pensar: ¿compro todo ahora o ahorro esta ronda para comprar bien la siguiente? Eso se llama ronda eco, y hasta hoy es parte del juego profesional.",
+    "[PAUSA: mostrar la pantalla de compra y una ronda de inicio]",
+    "Y lo mas importante: no hay reaparicion. Si te matan, pasas a mirar a tu equipo hasta la siguiente ronda. Por eso cada decision pesa, y por eso en el cyber todos se gritaban: cuidado por la izquierda, estan en la B.",
+    "Las armas van en categorias: el cuchillo, la pistola, y el arma principal, que puede ser rifle, escopeta, subfusil o ametralladora. Solo llevas una de cada tipo, y las granadas van aparte: explosiva, cegadora y de humo.",
+    "En pantalla tienes un radar con tus compañeros, la plata, la vida, la armadura y el reloj. Y arriba a la derecha, los avisos de quien mato a quien.",
+    "En el modo bomba, los terroristas tienen que plantarla en el punto A o el B, y los antiterroristas tienen que impedirlo o desactivarla. Y si tienes el kit, la desactivas en la mitad del tiempo.",
+    "En el modo VIP, uno de los antiterroristas es el VIP: tiene doscientos de armadura, pero solo puede usar pistola, y su equipo lo tiene que llevar hasta la salida.",
+    "Y la radio: con un par de teclas mandabas mensajes como cubranme, enemigo a la vista o sector despejado. Era la forma de coordinarse antes de que todos tuvieran microfono.",
+    "Y lo social: los servidores eran de la comunidad. Cada cyber, cada grupo de amigos, tenia el suyo, con sus mapas y sus reglas.",
+    "[PAUSA: improvisa con tu mapa favorito y tus mejores jugadas]"
+   ]
+  },
+  "07": {
+   "minutos": 4.5,
+   "guion": [
+    "Graficos y sonido.",
+    "El motor es el de Half-Life, GoldSrc, que a su vez venia del motor de Quake. Y aun asi, la prensa destaco los mapas, con texturas imaginativas y efectos de luz dramaticos.",
+    "Lo importante es que los mapas se leen bien: sabes donde estas, de donde viene el peligro, y donde esconderte. Eso es diseño puro.",
+    "Minh Le dedicaba unas cuarenta horas a cada modelo de jugador. Y las armas se diseñaron para que sonaran y se sintieran bien. Como el no tenia acceso a armas reales, algunas animaciones las tuvo que imaginar.",
+    "[PAUSA: mostrar Dust2 u Office en la TarroVision]",
+    "Y el sonido es inolvidable. GameSpot dijo que los efectos de las armas eran tan realistas que dispararlas se sentia visceral. IGN coincidio.",
+    "Y los sonidos se usan para jugar: escuchar los pasos del enemigo, el clic del cargador, el pitido de la bomba, que se acelera cuando va a explotar.",
+    "Y las frases: fire in the hole, the bomb has been planted, terrorists win. Frases que se volvieron parte del idioma de los cybers en todo el mundo, incluido Chile.",
+    "[PAUSA: dejar sonar el pitido de la bomba y una frase de radio]"
+   ]
+  },
+  "08": {
+   "minutos": 2,
+   "guion": [
+    "El veredicto.",
+    "Counter-Strike es un shooter tactico donde cada ronda cuenta, nacido de dos fans, y convertido en uno de los juegos mas jugados de la historia.",
+    "En 2000 lo eligieron juego del año en accion o en linea varias revistas, gano el premio a mejor multijugador de los Game Developer Spotlight Awards de 2001, y GameSpot lo metio en su lista de los mejores juegos de todos los tiempos en 2003.",
+    "Tras el lanzamiento llego a mas de setecientos mil jugadores en mas de siete mil servidores. Y hasta 2008 vendio unos cuatro millones doscientas mil copias en tienda, mas que cualquier otro juego de Valve, salvo Half-Life.",
+    "Y la competencia: el primer gran torneo fue en abril de 2001 en Dallas, con cuarenta y ocho equipos. Y desde ahi nunca paro. Hoy Counter-Strike 2 sigue siendo de los juegos competitivos mas grandes del mundo.",
+    "A ese torneo de Dallas fueron mas de ochocientas personas. Y en 2003, la Esports World Convention ya repartia cien mil dolares en premios entre treinta y siete equipos. Counter-Strike fue uno de los juegos que hicieron nacer los deportes electronicos.",
+    "Nuestro veredicto: IMPRESCINDIBLE."
+   ]
+  },
+  "09": {
+   "minutos": 1,
+   "guion": [
+    "Cuentanos en los comentarios: ¿Dust2, Inferno u Office? ¿Y en que cyber lo jugabas?",
+    "Si te gusto la reseña, suscribete y activa la campana. Nos vemos en la proxima."
+   ]
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Counter-Strike_(video_game)",
+  "https://en.wikipedia.org/wiki/Dust_II",
+  "https://www.pcgamer.com/community-heroes-dave-johnston-for-de_dust",
+  "https://counterstrike.fandom.com/wiki/Counter-Strike",
+  "https://www.engadget.com/2006-01-02-the-making-of-dust.html"
+ ]
+}
