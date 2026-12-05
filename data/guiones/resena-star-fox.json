@@ -1,0 +1,121 @@
+{
+ "titulo": "Star Fox",
+ "slides": {
+  "01": {
+   "minutos": 1,
+   "guion": [
+    "Hoy en la reseña retrotarristica: Star Fox. El juego que metio un procesador de graficos dentro del cartucho, antes de que las consolas los trajeran de fabrica.",
+    "Y el dato para partir: el chip Super FX corria a 10,74 megahertz, dentro del cartucho, y le daba a la Super Nintendo un poder que la consola sola no tenia: poligonos en tres dimensiones en tiempo real.",
+    "Star Fox no esta en la coleccion de Retrotarros. Lo jugamos en otra copia para esta reseña, y lo decimos tal cual."
+   ]
+  },
+  "02": {
+   "minutos": 2,
+   "guion": [
+    "La ficha. Star Fox salio solo para Super Nintendo: el 21 de febrero de 1993 en Japon, el 23 de marzo en Norteamerica, y en junio en Europa.",
+    "Y en Europa se llamo Starwing. ¿Por que? Porque Star Fox se parecia mucho al nombre de una empresa alemana, StarVox.",
+    "No tuvo version arcade ni salio en otra consola de la epoca. Nacio y vivio en la Super Nintendo.",
+    "Lo hicieron Nintendo EAD y Argonaut Software, un estudio britanico. Lo dirigio Katsuya Eguchi, Shigeru Miyamoto fue productor y diseñador, Takaya Imamura diseño los personajes, y Hajime Hirasawa compuso la musica. Y los programadores fueron Dylan Cuthbert, Giles Goddard y Krister Wombell.",
+    "Fue de los primeros cartuchos con el chip Super FX: un coprocesador adicional dentro del cartucho, que no es parte de la consola.",
+    "Y la secuela, Star Fox 2, se termino en 1995, pero Nintendo la guardo. Recien salio oficialmente en 2017, en la Super Nintendo Classic Mini.",
+    "¿Y por que la guardaron? Miyamoto lo explico: Star Fox 2 necesitaba el Super FX 2, con el doble de memoria, y eso subia el precio del cartucho. Y en 1996 ya venia la Nintendo 64. Asi que el precio y el momento no calzaban, y prefirieron empezar un Star Fox nuevo para la Nintendo 64.",
+    "Y Miyamoto aclaro que no fue porque el juego estuviera mal: no es que lo hayan probado y le pusieran mala nota. Y uno de los del equipo, Watanabe, conto que quedo en shock con la cancelacion."
+   ]
+  },
+  "03": {
+   "minutos": 3,
+   "guion": [
+    "Para entenderlo hay que ir a comienzos de los noventa. Miyamoto queria un juego completo con poligonos en la Super Nintendo. Y el equipo de hardware le dijo que era imposible: la Super Nintendo no es una consola de poligonos.",
+    "Pero Miyamoto conocia a Argonaut, una empresa britanica que hacia juegos con poligonos para computadores. Y penso que esa tecnologia se podia adaptar.",
+    "Argonaut primero hizo un prototipo en la NES, al que llamaron NESGlider, inspirado en su juego Starglider. Despues lo pasaron a la Super Nintendo.",
+    "Y Jez San, el jefe de Argonaut, le dijo a Nintendo que para hacer 3D de verdad la consola necesitaba hardware propio. Asi que contrato diseñadores de chips, y despues de unos dos años de trabajo nacio el Super FX.",
+    "[PAUSA: improvisa con lo que era ver 3D en una consola en 1993]",
+    "Y la gracia del cartucho: como la Super Nintendo usaba cartuchos, se le podia meter un chip al juego, y asi mejorar la consola sin cambiarla. El equipo bromeaba que la Super Nintendo era solo una caja para sostener el chip.",
+    "Y Miyamoto diseñaba pensando en ese limite: revisaba antes cuantos vertices cabian en pantalla, hacia muchos edificios cuadrados o triangulares, y los enemigos planos y con pocos poligonos.",
+    "Y se aposto fuerte: Nintendo gasto unos quince millones de dolares en publicidad, y hasta hizo una competencia, el Super Star Fox Weekend, en unas dos mil tiendas de Estados Unidos, en 1993. El ganador se llevo quince mil dolares.",
+    "Y el cartucho de esa competencia despues se vendio por la revista Nintendo Power. Hoy es una pieza muy buscada."
+   ]
+  },
+  "04": {
+   "minutos": 3.5,
+   "guion": [
+    "La trama, sin spoilers.",
+    "El sistema Lylat esta en guerra. Andross, un cientifico exiliado al planeta Venom por experimentar con armas prohibidas, ataca Corneria, el planeta natal de Fox.",
+    "Y para defenderlo llaman al equipo Star Fox: Fox McCloud, el lider, y sus compañeros Falco, Peppy y Slippy, todos pilotos de naves Arwing.",
+    "Fox es hijo de James McCloud, un ex piloto del equipo, que desaparecio investigando a Andross. Ese trasfondo se cuenta sobre todo en el manual y en las secuelas.",
+    "[PAUSA: mostrar al equipo despegando en la TarroVision]",
+    "Y los personajes son animales, por una idea de Miyamoto. Imamura primero penso en humanos, pero Miyamoto propuso animales. Fox es un zorro por el santuario Fushimi Inari, cerca de la sede de Nintendo en Kioto, que esta lleno de estatuas de zorros. Y los arcos que atraviesas volando se inspiraron en los miles de portones rojos de ese santuario.",
+    "Y hay un dato buenisimo: Imamura conto que las caras del equipo se inspiraron en gente de Nintendo. Fox se parece a Miyamoto. Falco se basa en Watanabe, que tenia la nariz como un pico. Peppy es el director, Eguchi, por su boca de liebre. Y Slippy se basa en el planificador Yoichi Yamada.",
+    "Y Andross, segun Imamura, era su jefe de ese entonces. Y no quiso decir mas.",
+    "El recorrido pasa por planetas, estaciones espaciales y flotas enemigas, hasta Venom. Y al final te espera Andross. No contamos como.",
+    "Y los pilotos te hablan por radio mientras peleas. Eso crea la sensacion de estar en un equipo de verdad."
+   ]
+  },
+  "05": {
+   "minutos": 2.5,
+   "guion": [
+    "La comparativa. Star Fox salio solo en Super Nintendo, asi que comparamos la Super Nintendo sola contra la Super Nintendo con el chip Super FX.",
+    "La consola sola hacia graficos en 2D, o efectos que simulaban profundidad, como el famoso Modo 7 de F-Zero o Mario Kart: un plano que rota y se escala.",
+    "Con el chip, el cartucho dibuja poligonos en tres dimensiones en tiempo real: naves, edificios y jefes que giran y se mueven en el espacio.",
+    "[PAUSA: mostrar un juego en Modo 7 y Star Fox lado a lado]",
+    "Es el mismo hardware base, pero el cartucho le agrega un coprocesador. La diferencia visual es uno de los saltos tecnologicos mas grandes dentro de una misma consola en los noventa.",
+    "Y el chip abrio camino: despues vinieron otros juegos con Super FX, como Stunt Race FX, y Yoshi's Island con una version mejorada del chip.",
+    "Y Miyamoto lo dijo: cuando vio lo que se podia hacer con modelos en 3D en Star Fox, supo que se podia hacer mucho mas. Esa idea termino en Super Mario 64."
+   ]
+  },
+  "06": {
+   "minutos": 5.5,
+   "guion": [
+    "Vamos a como se juega.",
+    "Es un shooter sobre rieles: tu nave avanza sola por el nivel, y tu mueves la Arwing por la pantalla, disparas y esquivas. Puedes jugar con camara detras de la nave o desde la cabina.",
+    "Tienes propulsores para acelerar y retrocohetes para frenar. Y bombas para limpiar la pantalla.",
+    "La nave tiene una barra de escudo: cada golpe la baja. Y ojo con las alas: si rozas obstaculos o el suelo muchas veces, se rompen. Eso cambia como se maneja la nave y te impide mejorar tus armas.",
+    "[PAUSA: mostrar a la Arwing perdiendo un ala]",
+    "Al empezar eliges una de tres rutas por el sistema Lylat, cada una con su dificultad y sus niveles propios. Todas parten en Corneria y terminan en Venom. Asi que el juego cambia segun la ruta que elijas.",
+    "Y tus compañeros vuelan contigo: Peppy, Slippy y Falco. A veces te piden ayuda porque tienen un enemigo encima. Si los ignoras, pueden recibir daño o caer. Y si uno cae, no vuelve por el resto del juego. Asi que proteger al equipo es parte de la mision.",
+    "Eso si, en las peleas contra jefes estas solo. Ahi el equipo no te acompaña.",
+    "Y la famosa frase de hacer un giro de barril, el do a barrel roll que se volvio meme, ojo: esa es de Star Fox 64, de 1997. Pero el equipo que la hizo famosa nacio aca.",
+    "Y hay secretos. Rutas y caminos ocultos que premian explorar y romper objetivos especificos, algo poco comun en los shooters de la epoca.",
+    "Y el secreto mas famoso: Out of This Dimension, un nivel escondido muy raro, con aviones de papel. Miyamoto conto que primero pensaron en grullas de papel, pero tenian demasiados vertices, asi que quedaron aviones de papel.",
+    "[PAUSA: mostrar Out of This Dimension en la TarroVision]",
+    "Y los jefes son enormes para la epoca: naves y robots en 3D que se arman y se desarman frente a ti."
+   ]
+  },
+  "07": {
+   "minutos": 4.5,
+   "guion": [
+    "Graficos y sonido.",
+    "Los poligonos planos y sin texturas son la firma de su epoca. Fue la primera vez que Nintendo mostro 3D real en una consola casera, y verlo hoy es ver el comienzo de todo lo que vino despues.",
+    "Y la direccion de arte sostiene la identidad: el diseño de la Arwing, que Miyamoto inspiro en los X-Wing de Star Wars, y una paleta de color distinta para cada planeta.",
+    "Y el suelo se hacia con un patron que se desplazaba. Uno de los programadores conto que no podian hacer mucho mas que un degradado simple. Y con eso armaron mundos completos.",
+    "[PAUSA: mostrar Corneria en la TarroVision]",
+    "La musica es de Hajime Hirasawa: temas orquestales, epicos, de aventura espacial. El tema de Corneria es de los mas recordados de la Super Nintendo.",
+    "Y las voces del equipo son un balbuceo, sonidos que imitan una conversacion. Pero con los textos en pantalla, se entiende todo.",
+    "[PAUSA: dejar sonar el tema de Corneria]",
+    "Y la portada tiene su historia: Miyamoto uso marionetas fotografiadas para el arte de la caja. Y para un video promocional, la empresa Shirogumi hizo marionetas grandes, que despues se destruyeron."
+   ]
+  },
+  "08": {
+   "minutos": 2,
+   "guion": [
+    "El veredicto.",
+    "Como pieza de historia tecnologica es enorme: fue la puerta de entrada de Nintendo al 3D. Y sin Star Fox, no hay Star Fox 64 ni Super Mario 64 como los conocemos.",
+    "Y fue un exito: lidero las ventas de Famitsu en febrero y marzo de 1993, Nintendo vendio mas de un millon setecientas mil copias en Japon y Estados Unidos a fines de marzo, el lanzamiento mas rapido de Norteamerica hasta ese momento, y paso los cuatro millones en el mundo. Y Electronic Gaming Monthly lo eligio el mejor shooter de 1993.",
+    "Y no fue solo en Estados Unidos: en el Reino Unido llego al primer lugar de ventas en junio de 1993, y en Japon vendio trescientas veinticinco mil copias a fin de ese año.",
+    "Vale la pena tenerlo por lo que representa: un cartucho que cambio lo que una consola podia hacer.",
+    "Nuestro veredicto: COLECCIONABLE."
+   ]
+  },
+  "09": {
+   "minutos": 1,
+   "guion": [
+    "Cuentanos en los comentarios: ¿te acuerdas del do a barrel roll? ¿Y cual ruta elegias?",
+    "Si te gusto la reseña, suscribete y activa la campana para no perderte la proxima. Nos vemos."
+   ]
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)",
+  "https://www.nintendo.com/en-gb/News/2017/September/Nintendo-Classic-Mini-SNES-developer-interview-Volume-1-Star-Fox-Star-Fox-2-1273086.html"
+ ]
+}

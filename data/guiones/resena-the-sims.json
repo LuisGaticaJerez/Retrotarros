@@ -1,0 +1,117 @@
+{
+ "titulo": "The Sims",
+ "slides": {
+  "01": {
+   "minutos": 1,
+   "guion": [
+    "Hoy en la reseña retrotarristica: The Sims. La casa de muñecas virtual que casi nadie creia que iba a vender.",
+    "Y el dato para partir: un grupo de prueba reacciono mal a la idea, y en Maxis dudaban de que se pudiera vender un juego sin objetivo. Termino siendo el juego de PC mas vendido de su momento.",
+    "En Latinoamerica muchos lo conocen como Los Sims. El titulo oficial es The Sims, y en Japon se llamo SimPeople.",
+    "The Sims original no esta en la coleccion de Retrotarros. De la familia si tenemos MySims Kingdom, de Nintendo DS.",
+    "[Mostrar MySims Kingdom en camara]",
+    "Y ojo, que MySims es otro juego, mas para niños, con personajes cabezones. Pero es de la misma familia."
+   ]
+  },
+  "02": {
+   "minutos": 2,
+   "guion": [
+    "La ficha. The Sims salio para PC el 4 de febrero de 2000 en Norteamerica, y el 11 de febrero en Europa. Lo hizo Maxis y lo publico Electronic Arts.",
+    "En julio de 2000 llego a Mac, de la mano de Aspyr, y en 2003 a Linux.",
+    "Y en 2003 llego a las consolas: PlayStation 2 en enero, y GameCube y Xbox en marzo.",
+    "No tuvo version arcade: nacio directo en PC, como parte de la linea Sim que habia partido con SimCity en 1989.",
+    "Y tuvo siete expansiones entre 2000 y 2003: Livin' Large, House Party, Hot Date, Vacation, Unleashed, Superstar y Makin' Magic. Despues vinieron ediciones que las juntaban, y en enero de 2025 la Legacy Collection, con todas las expansiones, para Windows 10 y 11."
+   ]
+  },
+  "03": {
+   "minutos": 4,
+   "guion": [
+    "Para entenderlo hay que conocer a Will Wright, el creador de SimCity. En 1991, Wright perdio su casa en el gran incendio de las colinas de Oakland, en California. Y esa experiencia, rehacer una vida y un hogar desde cero, termino en este juego.",
+    "La idea partio despues de SimAnt, de 1991. Wright queria simular personas con la misma elegancia con que SimAnt simulaba hormigas.",
+    "El primer nombre del proyecto fue Dollhouse, casa de muñecas. Y se inspiro en un libro de arquitectura de 1977, A Pattern Language, y despues en Understanding Comics, de Scott McCloud.",
+    "[PAUSA: improvisa con lo que era SimCity en los noventa]",
+    "Pero en Maxis casi nadie creia en el. Se cuenta que el director de la empresa en ese tiempo dijo: ¿una casa de muñecas? Eso es para niñitas. Y los grupos de prueba, a los que se lo mostraron fueron adolescentes hombres, y no les gusto.",
+    "Asi que Wright le cambio el nombre a Project X, y lo describia como un simulador tactico domestico, para que sonara mas serio. Y se desarrollaba en segundo plano, mientras el equipo hacia SimCity 2000 y SimCopter.",
+    "Segun el libro Building SimCity, de Chaim Gingold, Maxis cancelo el proyecto varias veces. A fines de 1996 lo cancelaron. Y Jim Mackraz, jefe de tecnologia de Maxis, lo mantuvo vivo moviendo fondos en silencio y reclutando programadores. Uno de ellos, Jamie Doornbos, llego prestado y termino como programador lider.",
+    "Y en 1997 Electronic Arts compro Maxis, y a la nueva directiva si le gusto el proyecto. Asi The Sims sobrevivio.",
+    "Y en la feria E3 de 1999, la demo mostro a dos personajes mujeres besandose en un matrimonio. Despues de eso, el equipo cambio el sistema de relaciones para que la orientacion de cada Sim dependiera de lo que hiciera el jugador. Para el año 2000, eso era muy adelantado.",
+    "Y una curiosidad: empezo como un simulador de arquitectura. Pero las pruebas mostraron que lo que enganchaba era la vida social de los personajes. Y la hija de Wright, Cassidy, que jugaba los prototipos, lo ayudo a convencerse de dejar de lado la eficiencia arquitectonica.",
+    "Wright lo describio como una satira de la cultura de consumo de Estados Unidos. Y se nota: tus Sims son mas felices con una buena cama, una tele grande y un refrigerador lleno.",
+    "Y no hay una historia lineal: es un sandbox. Un barrio vecino a SimCity, donde cada familia elige su casa, parte con veinte mil simoleones, y construye su propia historia. Un trabajo, amigos, romance, hijos, o puras travesuras. Cada jugador cuenta una trama distinta."
+   ]
+  },
+  "04": {
+   "minutos": 2.5,
+   "guion": [
+    "La comparativa: la version original de PC, de 2000, contra las de consola, de 2003.",
+    "Es el mismo juego, con distinta forma de jugarlo: el mouse y el teclado en el escritorio, o el control en el sillon.",
+    "Las versiones de consola incorporaron algunas funciones de expansiones posteriores del PC, y menus pensados para el control.",
+    "[PAUSA: mostrar la misma casa en PC y en consola]",
+    "Y la critica las recibio bien: en GameRankings, el PC tiene noventa por ciento, la GameCube ochenta y seis, la Xbox ochenta y dos, y la PlayStation 2 ochenta y uno.",
+    "Y si lo que buscan es jugar de a dos en el sillon, eso llego con la secuela de consola, The Sims Bustin' Out.",
+    "¿Ustedes donde lo jugaron? ¿Mouse y teclado en el escritorio, o control en el sillon?"
+   ]
+  },
+  "05": {
+   "minutos": 6.5,
+   "guion": [
+    "Vamos a como se juega.",
+    "Controlas a los Sims con el mouse: haces clic en un objeto o en otro Sim, y eliges una accion del menu. Las acciones se van sumando en una cola, y puedes cancelarlas o cambiarles el orden.",
+    "Y los Sims tienen libre albedrio: si los dejas solos, hacen cosas por su cuenta. Comen, duermen, ven tele. Pero no pagan las cuentas ni buscan trabajo si no se lo ordenas.",
+    "Y un dato buenisimo: Will Wright conto que la inteligencia de los Sims originales era casi demasiado buena. Casi cualquier cosa que hacia el jugador era peor que dejarlos en piloto automatico.",
+    "[PAUSA: mostrar a un Sim decidiendo solo que hacer]",
+    "Cada Sim tiene ocho necesidades: hambre, comodidad, higiene, vejiga, energia, diversion, vida social, y el ambiente de la pieza. Cada una va de menos cien a mas cien, y juntas definen el animo del Sim.",
+    "Si una se descuida mucho, hay consecuencias. Un Sim puede morir, y queda una urna o una lapida. Un integrante puede irse de la casa despues de una pelea. Un niño con malas notas puede terminar en la escuela militar. Y si descuidas a un bebe, llegan los servicios sociales.",
+    "Despues estan las habilidades: cocina, mecanica, carisma, cuerpo, logica y creatividad. Se entrenan con libros, en el gimnasio, pintando o conversando. Y abren ascensos en el trabajo, en carreras como la militar, la politica, los negocios o la musica.",
+    "Y la vida en el trabajo depende de tu animo y de tus amigos: para subir en algunas carreras necesitas una red de amistades. Asi que hay que darse tiempo para todo.",
+    "[PAUSA: mostrar el auto que pasa a buscar al Sim para el trabajo]",
+    "Y el modo construir y comprar, que para muchos era el juego de verdad: construyes sobre una cuadricula, con muros y cercas que pueden ir en diagonal, y compras entre mas de ciento cincuenta objetos, en ocho categorias.",
+    "Cada familia parte con veinte mil simoleones, sin importar cuantos sean. Asi que una familia grande parte apretada, y alguien soltero puede gastarlo todo en una tele.",
+    "El barrio original es una sola pantalla con lotes. Y las expansiones fueron sumando salidas a la ciudad, vacaciones, mascotas, fama y magia.",
+    "Y fue un juego que atrajo a un publico nuevo: Will Wright dijo que casi el sesenta por ciento de los jugadores eran mujeres. Algo muy raro para un juego de PC en el año 2000.",
+    "Y la comunidad: Maxis lanzo herramientas para crear objetos y personajes antes que el juego, y eso hizo nacer una comunidad enorme de creadores.",
+    "Y las expansiones cambiaban el juego completo: con Hot Date los Sims salian por primera vez de la casa, a un centro de la ciudad. Con Unleashed llegaron las mascotas. Y con Makin' Magic, la magia. Cada una era casi un juego nuevo.",
+    "[PAUSA: improvisa con la travesura mas recordada, como sacar la escalera de la piscina]"
+   ]
+  },
+  "06": {
+   "minutos": 5,
+   "guion": [
+    "Graficos y sonido.",
+    "Los Sims son personajes en 3D sobre casas dibujadas en 2D, vistas en diagonal desde arriba. Se ven simples, pero muy expresivos. Y por eso envejecieron bien.",
+    "Y la marca mas famosa: el diamante verde sobre la cabeza, que te dice cual Sim estas controlando.",
+    "[PAUSA: mostrar el barrio y una casa en la TarroVision]",
+    "Y hablan Simlish, un idioma inventado, hecho casi todo de balbuceos y sonidos sin sentido. Pero se entiende perfecto si estan felices, enojados o enamorados. Y el humor sale de ahi.",
+    "La musica es de Jerry Martin, Marc Russo, Kirk Casey y Dix Bruce, con el pianista de jazz John Burr en los temas del modo construir. El disco trae treinta y siete pistas, y en 2007 salieron quince como banda sonora oficial.",
+    "Y esa musica de piano mientras construyes la casa es de las mas recordadas de los juegos de PC. La revista Vice la elogio, sobre todo la del modo construir.",
+    "[PAUSA: dejar sonar un tema del modo construir]",
+    "Y los premios: GameSpot lo eligio juego del año 2000, gano juego del año en los Interactive Achievement Awards y en los Game Developers Choice Awards.",
+    "Y llego hasta los museos: en 2012 fue uno de los catorce juegos que el Museo de Arte Moderno de Nueva York incorporo a su coleccion, y en 2016 entro al Salon de la Fama de los videojuegos."
+   ]
+  },
+  "07": {
+   "minutos": 2.5,
+   "guion": [
+    "El veredicto.",
+    "Hay que jugarlo por haber inventado el simulador de vida: cuidar a tu familia, armar la casa, y contar tus propias historias.",
+    "Y los numeros lo respaldan: Metacritic le da noventa y dos. Fue el juego de computador mas vendido de Estados Unidos en 2000, con un millon setecientas setenta mil copias, y de nuevo en 2001. Y en 2002 supero a Myst como el juego de PC mas vendido de la historia, con mas de seis millones trescientas mil copias.",
+    "Y con las expansiones, para 2004 sumaba cuarenta y un millones de unidades. Y la franquicia completa le ha dejado a EA mas de cinco mil millones de dolares.",
+    "Y siguio con The Sims 2, en 2004; The Sims 3, en 2009; y The Sims 4, en 2014. Todo partio aca, con una casa de muñecas que casi nadie queria hacer.",
+    "Y hubo un experimento en linea, The Sims Online, que salio en 2002 y cerro en 2008. Y The Sims 4 se volvio gratis en 2022.",
+    "Y las listas lo siguen recordando: la revista Time lo puso en su lista de los mejores juegos de la historia en 2016, y el diario The Guardian lo ubico en el puesto diecisiete de la suya en 2019.",
+    "Nuestro veredicto: IMPRESCINDIBLE."
+   ]
+  },
+  "08": {
+   "minutos": 1,
+   "guion": [
+    "Cuentanos en los comentarios: ¿cual fue tu primera travesura con los Sims? ¿Y que casa construiste?",
+    "Si te gusto la reseña, suscribete y activa la campana para no perderte la proxima. Nos vemos."
+   ]
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/The_Sims_(video_game)",
+  "https://www.pcgamer.com/games/the-sims/maxis-had-canceled-the-sims-in-the-90s-but-it-was-saved-by-an-unlikely-hero-electronic-arts",
+  "https://www.pcgamer.com/games/the-sims/will-wright-says-the-original-sims-ai-was-actually-too-good-almost-anything-the-player-did-was-worse-than-the-sims-running-on-autopilot"
+ ]
+}
