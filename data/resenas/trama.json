@@ -91,7 +91,7 @@
   },
   "resena-crash-bandicoot": {
     "trama": {
-      "premisa": "Un bandicut mutado por un cientifico loco escapa de su laboratorio y debe rescatar a su novia antes de que ella sufra el mismo experimento.",
+      "premisa": "Un bandicoot mutado por un cientifico loco escapa de su laboratorio y debe rescatar a su novia antes de que ella sufra el mismo experimento.",
       "actos": [
         [
           "EL MUNDO",
@@ -109,7 +109,7 @@
       "personajes": [
         [
           "CRASH",
-          "el bandicut rebelde"
+          "el bandicoot rebelde"
         ],
         [
           "TAWNA",
