@@ -1,0 +1,338 @@
+{
+ "resena-goldeneye-007": {
+  "trucos": [
+   [
+    "TRUCOS POR TIEMPO",
+    "Gana cada mision bajo el tiempo meta y desbloquea un truco"
+   ],
+   [
+    "CORRER EN DIAGONAL",
+    "Adelante mas desplazamiento lateral: Bond va mas rapido"
+   ],
+   [
+    "DOS CONTROLES",
+    "Un control en cada mano: doble analogo en 1997"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Trucos por tiempo (oficiales, no son bugs): Facility en 00 Agent bajo 2:05 da Invencibilidad. Dam en Secret Agent bajo 2:40 da Modo Paintball. Runway en Agent bajo 5:00 da Modo DK (cabezas y brazos gigantes). Silo en Agent bajo 3:00 da Modo Turbo. Control en Secret Agent bajo 10:00 da Municion Infinita. Archives en 00 Agent bajo 1:20 da Invisibilidad. Egypt en 00 Agent bajo 6:00 da Todas las Armas.",
+    "Los trucos de terminar sin tiempo: Golden Gun al pasar Egypt, Laser al pasar Aztec, Magnum al pasar Cradle.",
+    "Modo 007: al terminar todo en 00 Agent se abre un modo donde ajustas la vida, la punteria y la reaccion de los enemigos. Buen dato para cerrar la slide.",
+    "Correr en diagonal: los speedrunners llegan a la velocidad maxima combinando avanzar con desplazarse de lado (strafe). Lo usa toda la comunidad de The Elite, el sitio de records del juego desde fines de los 90.",
+    "Dos controles: hay 8 estilos de control y 4 usan dos controles: Plenty, Galore, Domino y Goodhead (nombres de chicas Bond). Un control mueve y el otro apunta, como un doble analogo moderno. David Doak, del equipo, dijo que sabian que dos palancas darian un control mas suave.",
+    "Bonus del doble control: con Domino puedes disparar durante algunas escenas de cierre de mision, cosa que con un control no se puede.",
+    "Ojo: esta slide es de trucos y tecnicas, no de bugs. Si sale el tema de los glitches famosos (el brazo de Bond como arma, el emulador de ZX Spectrum escondido), mencionarlos como curiosidad y seguir."
+   ],
+   "cue": "Mostrar en la TarroVision el menu de trucos o una mision contra el reloj."
+  },
+  "guion": [
+   "Y ahora, la seccion que mas nos piden: trucos y tecnicas. Cosas que la comunidad fue descubriendo con los años para pasar GoldenEye mejor y mas rapido.",
+   "Primero, los trucos por tiempo. Esto no es un codigo escondido ni un error del juego: es un premio. Cada mision tiene un tiempo meta, y si la terminas por debajo de ese tiempo, en la dificultad que pide, desbloqueas un truco.",
+   "Los mas famosos: terminar Facility en 00 Agent en menos de dos minutos y cinco segundos te da invencibilidad. Dam en Secret Agent, bajo dos minutos cuarenta, te da el modo paintball. Y Runway en Agent, bajo cinco minutos, el modo DK, con cabezas y brazos gigantes.",
+   "Y eso convirtio cada mision en una carrera. Mucha gente volvio a jugar el mismo nivel decenas de veces, buscando la ruta perfecta.",
+   "[PAUSA: mostrar el menu de trucos o una corrida contra el reloj en la TarroVision]",
+   "Segundo, correr en diagonal. Si avanzas y al mismo tiempo te desplazas hacia el lado, Bond se mueve mas rapido que corriendo derecho. Los speedrunners lo usan en todas las misiones para llegar a la velocidad maxima.",
+   "Y es lo que permite bajar esos tiempos meta. Sin esa tecnica, varios de los trucos mas dificiles son casi imposibles.",
+   "Tercero, un secreto que mucha gente nunca vio: GoldenEye se podia jugar con dos controles a la vez. En las opciones hay ocho estilos de control, y cuatro usan dos mandos: Plenty, Galore, Domino y Goodhead, todos nombres de chicas Bond.",
+   "Tomas un control en cada mano: uno mueve a Bond y el otro apunta. O sea, doble analogo, como un control moderno, pero en 1997.",
+   "Y el equipo de Rare lo sabia. David Doak, uno de los diseñadores, conto que tenian claro que dos palancas darian un control mas suave.",
+   "[PAUSA: preguntarle a Coco si alguna vez lo probo con dos controles]",
+   "Y el premio final para los mas dedicados: si terminas todo en 00 Agent, se abre el modo 007, donde tu eliges cuanta vida, punteria y reflejos tienen los enemigos. GoldenEye a tu medida."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.videogameschronicle.com/guide/goldeneye-007-cheat-codes-how-to-unlock-all-guns-paintball-mode-and-more/",
+   "https://wiki.the-elite.net/wiki/Speed_strafing",
+   "https://speedrun.com/goldeneye_007_xbox_and_nso/guides/mk9pc",
+   "https://www.thegamer.com/15-awesome-things-you-had-no-idea-you-could-do-in-goldeneye-007/",
+   "https://timeextension.com/news/2022/12/poll-did-you-know-that-goldeneye-had-a-dual-analogue-control-option-on-n64"
+  ]
+ },
+ "resena-crash-bandicoot": {
+  "trucos": [
+   [
+    "MIRA LA SOMBRA",
+    "En los saltos hacia el fondo, la sombra te dice donde caes"
+   ],
+   [
+    "LAS CUERDAS DEL PUENTE",
+    "En Road to Nowhere se camina por la baranda, no por las tablas"
+   ],
+   [
+    "EL BONUS ES CHECKPOINT",
+    "Entrar a la ronda de bonus guarda tu avance en el nivel"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "La sombra: en los niveles hacia el fondo la profundidad engaña. Las guias (StrategyWiki, nivel The High Road) recomiendan mirar la sombra de Crash para saber donde vas a caer. Clave en The High Road y Road to Nowhere, con tablas que faltan o estan podridas.",
+    "Las cuerdas: en los puentes colgantes de Road to Nowhere y The High Road puedes subirte a las cuerdas de los costados y caminar por ellas, esquivando las tablas rotas. Las cajas estan en las islas del camino, asi que igual sacas el 100 por ciento. Funciona en el original de 1996 y en la N. Sane Trilogy.",
+    "Ser honestos: varias guias lo llaman un truco no previsto por los desarrolladores. No rompe el juego ni lo salta, solo cambia por donde caminas. Si sale la pregunta, decirlo asi.",
+    "El bonus: al entrar al portal de una ronda de bonus (fichas de Tawna, Brio o Cortex) el nivel queda con un punto de control ahi. Y morir dentro del bonus no te quita vidas.",
+    "Mas tecnicas: en The Great Gate a los nativos con escudo naranja conviene saltarles encima en vez de girar. En The High Road las tortugas sirven de trampolin para los saltos largos.",
+    "Vidas extra: en The Lost City, saltando sobre las cajas de metal del comienzo, sale una vida (dato de SuperCheats)."
+   ],
+   "cue": "Mostrar el puente de Road to Nowhere caminando por la cuerda."
+  },
+  "guion": [
+   "Y ahora, la seccion que mas nos piden: trucos y tecnicas para pasar Crash. Y este juego era dificil, asi que la comunidad se las ingenio harto.",
+   "Primero, mira la sombra. En los niveles donde corres hacia el fondo, calcular la distancia en 3D engaña, y muchas vidas se pierden por caer medio paso antes o despues.",
+   "La tecnica es fijarse en la sombra de Crash: donde esta la sombra, ahi vas a caer. En niveles como The High Road, con tablas que faltan o se rompen, eso es la diferencia entre llegar y caerse al vacio.",
+   "Segundo, el truco mas famoso del juego: las cuerdas del puente. En Road to Nowhere y en The High Road hay puentes colgantes largos, con tablas sueltas y enemigos.",
+   "Y los jugadores descubrieron que puedes subirte a las cuerdas de los costados y caminar por ellas, como equilibrista, esquivando las tablas rotas.",
+   "[PAUSA: mostrar en la TarroVision a Crash caminando por la cuerda del puente]",
+   "Y no pierdes nada: las cajas estan en las islas del camino, asi que igual puedes sacar el nivel completo. Ojo que muchos dicen que no era una idea de los desarrolladores, pero funciona desde el original de 1996 y sigue funcionando en la N. Sane Trilogy.",
+   "Tercero, el bonus como punto de control. Cuando juntas tres fichas y entras al portal de la ronda de bonus, el nivel te deja un checkpoint justo ahi. Y si mueres adentro del bonus, no pierdes vida.",
+   "Asi que el bonus no es solo un premio: es un respiro y un seguro para el resto del nivel.",
+   "Y un par de tecnicas cortas: a los nativos con escudo naranja, mejor saltarles encima en vez de girar. Y en The High Road, las tortugas sirven de trampolin para cruzar los saltos largos.",
+   "[PAUSA: preguntarle a Coco que nivel le costo mas]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://strategywiki.org/wiki/Crash_Bandicoot/The_High_Road",
+   "https://www.supercheats.com/crash-bandicoot/walkthrough/level-hints-tips",
+   "https://www.gamerevolution.com/features/339031-crash-bandicoot-n-sane-trilogy-high-road-glitch",
+   "https://www.gamepressure.com/crash-bandicoot-n-sane-trilogy/general-advice/z49eae"
+  ]
+ },
+ "resena-devil-may-cry": {
+  "trucos": [
+   [
+    "ESCOPETA A LA MASCARA",
+    "Las tijeras caen de un disparo justo despues de su ataque"
+   ],
+   [
+    "LA CAMARA TE AYUDA",
+    "Lo que no esta en cuadro casi no te ataca: usala con grupos"
+   ],
+   [
+    "CANCELA LA ANIMACION",
+    "Mover la palanca tras un corte te deja listo mas rapido"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Escopeta a la mascara: a los Sin Scissors (las tijeras flotantes con mascara) un escopetazo a la mascara justo despues de que atacan los liquida de un tiro (TV Tropes). Los Blades caen con un ataque de espada hacia abajo desde el aire.",
+    "La camara fija: los enemigos que no se ven en pantalla en general no atacan, aunque un ataque que ya partio igual llega. Los jugadores usan los cambios de camara para separar grupos (guia de TrueAchievements de la HD Collection).",
+    "Cancelar animaciones: mover la palanca justo despues de un corte se salta la animacion de guardar la espada; moverse tambien corta la recarga de la escopeta. Es tecnica de jugadores avanzados para no quedar vendido.",
+    "Mas: no usar el modo Automatico (elige combos al azar y te deja expuesto). Comprar habilidades antes que orbes azules o morados: mejores ataques matan mas rapido. Provocar llena el Devil Trigger.",
+    "Para los fans: en la mision 17 se puede usar Air Raid de Alastor para volar sobre las plataformas que dependen de la luz. Y el Phantom opcional de las misiones 4 y 7 se puede evitar corriendo a la puerta mas cercana.",
+    "Regla de estilo de la comunidad: no repetir un golpe hasta haber metido otros dos entremedio."
+   ],
+   "cue": "Mostrar un escopetazo a las tijeras o un cambio de camara en plena pelea."
+  },
+  "guion": [
+   "Y ahora, trucos y tecnicas. Devil May Cry era exigente, y la comunidad fue sacando su manual con los años.",
+   "Primero, la escopeta a la mascara. Las tijeras flotantes, los Sin Scissors, son de los enemigos mas molestos. Pero tienen un punto debil: justo despues de atacar, si les das un escopetazo a la mascara, caen de un solo disparo.",
+   "Y los Blades, esos lagartos con cuchillas, caen con un golpe de espada hacia abajo desde el aire. Conocer a cada enemigo es medio juego ganado.",
+   "[PAUSA: mostrar el escopetazo a las tijeras en la TarroVision]",
+   "Segundo, la camara como aliada. Como la camara es fija en cada sala, los enemigos que quedan fuera de cuadro casi no te atacan. Un ataque que ya partio igual te llega, pero el resto espera.",
+   "Asi que los jugadores aprendieron a moverse para que la camara cambie y separar a los grupos. Lo que parecia una limitacion, termino siendo una herramienta.",
+   "Tercero, cancelar la animacion. Despues de un corte, Dante guarda la espada, y en ese momento queda vendido. Pero si mueves la palanca justo despues del golpe, te saltas esa animacion y quedas listo para lo que venga.",
+   "Y lo mismo con la escopeta: moverte corta la recarga. Son detalles chicos, pero en una pelea dificil hacen toda la diferencia.",
+   "Y un consejo de los que juegan en las dificultades altas: no uses el modo automatico, porque elige combos al azar. Y gasta tus orbes primero en habilidades nuevas: un ataque mejor mata mas rapido que una barra de vida mas larga.",
+   "[PAUSA: preguntarle a Coco que jefe le costo mas, y como lo paso]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/DevilMayCry1",
+   "https://www.trueachievements.com/game/Devil-May-Cry-HD-Collection/walkthrough/2"
+  ]
+ },
+ "resena-grand-theft-auto-san-andreas": {
+  "trucos": [
+   [
+    "SIGUE EL TREN DE LEJOS",
+    "Si vas pegado al tren, Big Smoke no puede apuntar"
+   ],
+   [
+    "TRABAJOS QUE TE MEJORAN",
+    "Paramedico, bombero y vigilante dejan a CJ mas fuerte"
+   ],
+   [
+    "HESOYAM",
+    "El codigo clasico: vida, blindaje y plata al tiro"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Wrong Side of the Tracks (la mision del tren, la de 'All you had to do was follow the damn train, CJ'): la solucion simple es seguir el tren a distancia, no pegado. Si vas al lado, Big Smoke no alcanza a dispararle a los Vagos de arriba. Lo viralizo un usuario de Reddit en 2021 (GamesRadar, 1 de noviembre de 2021).",
+    "Misiones secundarias con premio: Paramedico nivel 12 sube la vida maxima de 100 a 150. Bombero nivel 12 deja a CJ inmune al fuego a pie. Vigilante nivel 12 sube el blindaje maximo a 150. Robos: juntar 10 mil dolares en total da estamina infinita. Taxi: 50 pasajeros y todos los taxis traen nitro y salto.",
+    "Gimnasios: vencer al entrenador de Los Santos da boxeo; el de San Fierro, kung fu; el de Las Venturas, muay thai.",
+    "HESOYAM en PC: vida, blindaje y 250 mil dolares. En PS2: R1, R2, L1, X, izquierda, abajo, derecha, arriba, izquierda, abajo, derecha, arriba. Es un codigo de los desarrolladores, no un bug.",
+    "Otros codigos que todos recuerdan: el jetpack (ROCKETMAN en PC) y las armas. Ojo: en algunas versiones nuevas los codigos desactivan logros.",
+    "Ojo: en el guion se habla de los codigos con cariño, como parte de la epoca, sin recomendar abusar de ellos."
+   ],
+   "cue": "Mostrar la mision del tren o CJ escribiendo HESOYAM."
+  },
+  "guion": [
+   "Y ahora, la seccion de trucos y tecnicas. Y San Andreas tiene de los mas famosos de la historia.",
+   "Primero, la mision del tren. Todos la conocemos: Big Smoke arriba del tren, los Vagos disparando, y la frase que se volvio meme: All you had to do was follow the damn train, CJ.",
+   "Por años la gente sufrio esa mision. Y en 2021 se hizo viral la solucion mas simple: no ir pegado al tren. Si vas al lado, Smoke no alcanza a apuntarle a los enemigos de arriba. Si lo sigues de lejos, Smoke los baja solo.",
+   "[PAUSA: mostrar la mision del tren en la TarroVision]",
+   "Segundo, los trabajos que te hacen mas fuerte. Las misiones secundarias no eran solo para ganar plata.",
+   "Si completas los doce niveles de paramedico, la vida maxima de CJ sube de cien a ciento cincuenta. Con los de bombero, CJ queda inmune al fuego. Con vigilante, el blindaje maximo sube a ciento cincuenta. Y si robas diez mil dolares en casas, ganas estamina infinita para correr.",
+   "Asi, las misiones dificiles del final se vuelven mucho mas llevaderas. Es la forma honesta de hacerte fuerte.",
+   "Y tercero, el clasico: HESOYAM. Si jugaste en PC, lo escribiste alguna vez. Vida llena, blindaje y doscientos cincuenta mil dolares.",
+   "Y en PlayStation 2 era una secuencia de botones que muchos se sabian de memoria: R1, R2, L1, equis, y despues izquierda, abajo, derecha, arriba, dos veces.",
+   "No es un error del juego: son codigos que dejo el propio equipo de Rockstar. Y eran parte de la cultura del patio del colegio: el que se sabia mas codigos, mandaba.",
+   "[PAUSA: preguntarle a Coco cual era su codigo favorito]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.gamesradar.com/the-infamous-gta-san-andreas-train-mission-has-a-simple-solution",
+   "https://sportskeeda.com/gta/gta-san-andreas-alternate-guide-following-train",
+   "https://www.gta-sanandreas.com/guides/rewards",
+   "https://sportskeeda.com/gta/5-great-vehicle-mission-rewards-gta-san-andreas",
+   "https://www.pcgamer.com/games/grand-theft-auto/san-andreas-cheats/",
+   "https://gta.fandom.com/wiki/Cheats_in_GTA_San_Andreas"
+  ]
+ },
+ "resena-shadow-of-the-colossus": {
+  "trucos": [
+   [
+    "AGUANTA Y PROVOCA",
+    "No ataques mientras se sacude; con una flecha lo traes de vuelta"
+   ],
+   [
+    "CONTRARRELOJ",
+    "Al terminar el juego, ganarle al reloj da armas y capas nuevas"
+   ],
+   [
+    "EL JARDIN SECRETO",
+    "Con agarre casi al maximo se escala el templo hasta la cima"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Aguantar: cuando el coloso se sacude, la tecnica es apretar el agarre y esperar a que se detenga, no apuñalar durante la sacudida. Si el coloso se aleja, una flecha le llama la atencion y vuelve a atacarte (RPG Site).",
+    "Contrarreloj (Time Attack): se abre al terminar el juego, rezando frente a la estatua del coloso en el Templo. Premios en Normal: Flecha Silbadora (2), Capa de Fuerza (4), Mascara de Fuerza (6), Piedra de Lagartijas (8), Agro blanco (10), Mascara de Poder (12), Capa del Engaño, invisible para los colosos (14), Flecha Explosiva (16).",
+    "Premios en Dificil: Arpon de Trueno, Espada del Sol, Capa y Mascara del Chaman (menos daño), Mapa de los arboles de fruta, Tela de la Desesperacion (paracaidas), y al final la Espada de la Reina y nuevos Agro.",
+    "Jardin secreto: arriba del Templo de Adoracion hay un jardin. Se llega con el agarre casi al maximo (comiendo colas de lagartija de cola blanca) y subiendo por la enredadera. Ahi esta la Fruta de los Muertos: comerla baja vida y agarre, solo para quien quiere mas desafio.",
+    "Las lagartijas de cola blanca son 128 en total, igual que las frutas.",
+    "El jardin fue un secreto que los jugadores descubrieron y se paso de boca en boca: buen momento para preguntarle al otro si lo encontro."
+   ],
+   "cue": "Mostrar una flecha para provocar al coloso o la subida al jardin."
+  },
+  "guion": [
+   "Y ahora, trucos y tecnicas. Y Shadow of the Colossus tiene secretos que la comunidad fue destapando de a poco.",
+   "Primero, aguanta y provoca. El error mas comun es querer apuñalar mientras el coloso se sacude. La tecnica es la contraria: apretar el agarre, esperar que se calme, y recien ahi cargar la espada.",
+   "Y si el coloso se aleja y no te hace caso, una flecha basta para llamarle la atencion. Vuelve directo hacia ti, y eso te da la oportunidad de subirte.",
+   "[PAUSA: mostrar en la TarroVision una flecha provocando al coloso]",
+   "Segundo, el contrarreloj. Cuando terminas el juego, puedes volver a pelear con cada coloso contra el tiempo, rezando frente a su estatua en el templo.",
+   "Y cada dos colosos que le ganas al reloj, te dan un premio: una flecha silbadora para distraerlos, mascaras que pegan mas fuerte, una piedra que encuentra lagartijas, un Agro blanco, y hasta una capa que te hace invisible para los colosos.",
+   "Y en la dificultad dificil, mas premios: un arpon de trueno, una espada que brilla en la oscuridad, y hasta un paracaidas para las caidas grandes.",
+   "Tercero, el secreto mas lindo: el jardin escondido. Arriba del templo hay un jardin que no aparece en ninguna parte del juego.",
+   "Para llegar necesitas el agarre casi al maximo, comiendo colas de lagartija por todo el mapa, y escalar por la enredadera hasta la cima. Y ahi arriba hay un jardin con arboles y la fruta de los muertos, que te baja la vida: solo para los que quieren mas desafio.",
+   "Y ese jardin se fue pasando de boca en boca entre los jugadores, como pasaba con los secretos de antes.",
+   "[PAUSA: preguntarle a Coco si alguna vez llego al jardin]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://rpgsite.net/feature/6723-shadow-of-the-colossus-guide-full-walkthrough-for-all-colossus-battles-plus-tips-tricks-unlocks",
+   "https://www.gamepressure.com/shadow-of-the-colossus/time-attacks/z3a94e",
+   "https://psu.com/news/shadow-of-the-colossus-secrets",
+   "https://teamico.fandom.com/wiki/Shrine_of_Worship"
+  ]
+ },
+ "resena-kingdom-hearts": {
+  "trucos": [
+   [
+    "LAS PREGUNTAS DE LA ISLA",
+    "Lo que respondes en la isla decide que tan rapido subes de nivel"
+   ],
+   [
+    "ESPADA, ESCUDO O BASTON",
+    "Tu eleccion cambia el orden de las habilidades"
+   ],
+   [
+    "ENSEÑALE A DONALD A CURAR",
+    "En Personalizar ajustas cuando usa magia y pociones"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Las preguntas de Tidus, Wakka y Selphie en las Islas del Destino fijan la curva de experiencia: Amanecer (primeras 50 subidas faciles, despues mas lentas), Mediodia (pareja) o Noche (al principio mas lento, despues mas rapido y menos experiencia total hasta el nivel 100). No cambian los atributos.",
+    "Si respondes todo con la primera opcion sale Amanecer, todo segunda Mediodia, todo tercera Noche (TheGamer).",
+    "Espada, escudo o baston (en el sueño del comienzo): el arma que eliges y la que entregas cambian los atributos iniciales, el orden en que Sora aprende habilidades y que sube al subir de nivel. No cambian la velocidad de subida (eso lo deciden las preguntas). Ejemplo: quedarte con la espada y entregar el baston da Fuerza 6 y Defensa 2.",
+    "Ninguna eleccion te deja afuera de contenido: solo cambia como juegas.",
+    "Donald que no cura (meme clasico): en el menu Personalizar puedes poner a cada compañero en estilo Defensivo o Manual, y subir la frecuencia de magia defensiva y de pociones (Inmediatamente, Frecuentemente o Solo en emergencia). Fuente: KHWiki.",
+    "Truco extra de SuperCheats: en las Islas del Destino se gana experiencia peleando contra Selphie, Wakka, Tidus y Riku, esquivando y bloqueando sus ataques, antes de salir de la isla."
+   ],
+   "cue": "Mostrar las preguntas de la isla o el menu Personalizar."
+  },
+  "guion": [
+   "Y ahora, trucos y tecnicas. En Kingdom Hearts, varios de los secretos mas importantes estan en los primeros diez minutos, y casi nadie se daba cuenta.",
+   "Primero, las preguntas de la isla. Al comienzo, Tidus, Wakka y Selphie te hacen preguntas que parecen de conversacion nomas: que quieres de la vida, que es lo que mas te importa, a que le tienes miedo.",
+   "Pero esas respuestas deciden que tan rapido subes de nivel. Hay tres caminos. Con Amanecer subes rapido al principio y mas lento al final. Con Mediodia es parejo. Y con Noche cuesta mas al comienzo, pero llegar al nivel cien te pide menos experiencia en total.",
+   "Y lo facil para recordarlo: todas primeras respuestas, Amanecer; todas segundas, Mediodia; todas terceras, Noche.",
+   "[PAUSA: mostrar las preguntas de la isla en la TarroVision]",
+   "Segundo, la espada, el escudo y el baston. En el sueño del comienzo eliges un arma y entregas otra. Y eso no es decorativo: cambia tus atributos de partida, el orden en que Sora aprende sus habilidades y que sube cuando subes de nivel.",
+   "La espada es para pegar fuerte, el escudo para aguantar, y el baston para la magia. Y lo bueno es que ninguna eleccion te deja afuera de nada: solo cambia tu forma de jugar.",
+   "Tercero, enseñale a Donald a curar. Es un chiste de toda la comunidad: Donald nunca te cura cuando lo necesitas.",
+   "Pero hay solucion. En el menu Personalizar puedes cambiar como se comporta cada compañero. Lo pones en defensivo, o en manual, y le subes la frecuencia a la magia de curacion y a las pociones. Y de repente, Donald es otro pato.",
+   "[PAUSA: preguntarle a Coco que respondio en la isla, si se acuerda]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.thegamer.com/kingdom-hearts-questions-guide/",
+   "https://destinyislands.com/walkthroughs/kh-fm/dive-to-the-heart",
+   "https://www.khwiki.com/Party",
+   "https://www.supercheats.com/playstation2/kingdom-hearts/32646/quick-leveling-in-destiny-isla/"
+  ]
+ },
+ "resena-halo-combat-evolved": {
+  "trucos": [
+   [
+    "LA PISTOLA ES UN RIFLE",
+    "Mira de dos aumentos y tiro a la cabeza: un disparo, una baja"
+   ],
+   [
+    "HUNTER DE UN TIRO",
+    "Un balazo de pistola en la carne naranja de la espalda"
+   ],
+   [
+    "PLASMA Y PISTOLA",
+    "Con la pistola de plasma bajas el escudo y rematas a la cabeza"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "La pistola de Halo CE: Magnum con mira de 2 aumentos, cargador de 12 y 25 de daño por tiro. En campaña, un tiro a la cabeza expuesta mata de un disparo. En multijugador: tres tiros a la cabeza o cinco al cuerpo contra un rival con escudo completo (Halopedia).",
+    "Anecdota: Robert McLees, de Bungie, dijo que la pistola se comportaba mas como rifle que el propio rifle de asalto. Para Halo 2, Jaime Griesemer duplico los datos de la pistola y asi nacio el rifle de batalla.",
+    "Hunters: un solo tiro de pistola a la carne naranja expuesta (la espalda, o el frente cuando se abre) lo mata. Tecnica: esquivar hacia el lado su golpe y dispararle cuando queda expuesto. Tambien se le puede llevar a un borde y hacerlo caer esquivando su golpe (BadCyborg, sitio de tacticas de la comunidad Bungie.org).",
+    "A puro golpe: en Heroico, 11 culatazos al Hunter fuerte y 7 al debil.",
+    "Plasma y pistola: la pistola de plasma del Covenant gasta rapido el escudo de los Elites; despues se remata con un tiro a la cabeza. En Halo 2 la comunidad le puso nombre: el Noob Combo. Los disparos rapidos de plasma tambien aturden al Elite lo suficiente para un culatazo.",
+    "Ojo con los Sentinels: la pistola rinde poco contra ellos, ahi conviene otra arma."
+   ],
+   "cue": "Mostrar un Hunter cayendo de un tiro de pistola."
+  },
+  "guion": [
+   "Y ahora, trucos y tecnicas. Y en Halo, la comunidad tiene un arma de culto: la pistola.",
+   "Primero, la pistola es un rifle. En Halo Combat Evolved, la pistola tiene mira de dos aumentos, y en la campaña, un tiro a la cabeza descubierta es una baja inmediata.",
+   "Y tan buena era, que uno de los artistas de Bungie, Robert McLees, dijo que se comportaba mas como rifle que el propio rifle de asalto. Para Halo 2, el diseñador Jaime Griesemer tomo esos datos de la pistola y de ahi nacio el rifle de batalla.",
+   "[PAUSA: mostrar en la TarroVision tiros a la cabeza con la pistola]",
+   "Segundo, el Hunter de un tiro. Los Hunters son esas murallas blindadas que dan miedo la primera vez. Pero tienen la carne naranja expuesta en la espalda y en algunas partes del frente.",
+   "Y un solo balazo de pistola ahi, y el Hunter cae. La tecnica es esquivar hacia el lado cuando te va a golpear, rodearlo, y disparar justo cuando queda expuesto.",
+   "Y otro truco de los jugadores: si peleas cerca de un borde, puedes esquivar su golpe y dejar que el mismo Hunter se caiga al vacio.",
+   "Tercero, plasma y pistola. Los Elites tienen escudo de energia. Con la pistola de plasma del Covenant se lo bajas rapido, y despues cambias a tu pistola y rematas con un tiro a la cabeza.",
+   "Esa combinacion despues tuvo nombre en Halo 2, el famoso Noob Combo, pero ya funcionaba aca. Y los disparos de plasma aturden al Elite lo justo para pegarle un culatazo.",
+   "[PAUSA: preguntarle a Coco si jugaba con pistola o con rifle]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://halopedia.org/CE_Pistol",
+   "https://badcyborg.bungie.org/Halo/CombatTips/Hunters.html",
+   "https://www.halopedia.org/Type-25_plasma_pistol/Gameplay",
+   "https://www.halopedia.org/Noob_combo"
+  ]
+ }
+}

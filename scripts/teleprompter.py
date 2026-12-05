@@ -60,7 +60,7 @@ def _limpio(t: str) -> str:
 
 # Primera palabra de la cabecera de las notas -> nombre de la slide (reseñas y portadas).
 _NOMBRES = {"INTRO": "PORTADA", "PEDIDO": "EL PEDIDO", "FICHA": "FICHA TECNICA", "EPOCA": "CONTEXTO DE EPOCA",
-            "CONTEXTO": "CONTEXTO DE EPOCA", "JUGABILIDAD": "JUGABILIDAD HOY",
+            "CONTEXTO": "CONTEXTO DE EPOCA", "JUGABILIDAD": "JUGABILIDAD HOY", "TRUCOS": "TRUCOS Y TECNICAS",
             "AUDIOVISUAL": "GRAFICOS Y SONIDO HOY"}
 _PIPS = re.compile(r"(?:(?<!\S)(?:\d{1,2}|R|★)\s+){5,}")
 

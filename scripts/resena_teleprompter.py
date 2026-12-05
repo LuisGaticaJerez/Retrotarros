@@ -45,7 +45,7 @@ def _esc(s: str) -> str:
 # Meta de minutos por slide para una reseña de 20 a 30 minutos (Luis 2026-12-05: la trama
 # toma 3 minutos o mas; jugabilidad y graficos y sonido suman unos 10).
 MINUTOS = {"pedido": 1, "portada": 1, "ficha": 2, "contexto": 3, "trama": 3.5, "comparativa": 2.5,
-           "jugabilidad": 5.5, "audiovisual": 4.5, "veredicto": 2, "cierre": 1}
+           "jugabilidad": 5.5, "trucos": 2.5, "audiovisual": 4.5, "veredicto": 2, "cierre": 1}
 
 
 def tiene_guion(data: dict) -> bool:
@@ -69,6 +69,11 @@ def secciones(data: dict) -> list[dict]:
     orden += [
         ("comparativa", "COMPARATIVA", "Dos TarroVision con gameplay, sin texto"),
         ("jugabilidad", "JUGABILIDAD HOY", data.get("jugabilidad_dato", "")),
+    ]
+    if data.get("trucos"):
+        orden.append(("trucos", "TRUCOS Y TECNICAS",
+                      " · ".join(t[0] for t in data["trucos"] if isinstance(t, (list, tuple)) and t)))
+    orden += [
         ("audiovisual", "GRAFICOS Y SONIDO HOY", data.get("audiovisual_dato", "")),
         ("veredicto", "VEREDICTO", f'{data.get("veredicto_tag", "")} · {data.get("veredicto_resumen", "")}'),
         ("cierre", "CIERRE", "Suscribete y activa la campana"),
