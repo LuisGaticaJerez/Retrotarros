@@ -197,6 +197,13 @@ if (Test-Path $resenasDir) {
         }
         Copy-Item -Path $html.FullName -Destination $destDir -Force
         Write-Host "  HTML → $destDir\$($html.Name)" -ForegroundColor Cyan
+        # Teleprompter (prueba 2026-12-05): studio\resenas\teleprompter\<slug>-teleprompter.html
+        # va a la MISMA carpeta de la reseña en Drive, al lado del deck.
+        $srcTp = Join-Path $resenasDir "teleprompter\$slug-teleprompter.html"
+        if (Test-Path $srcTp) {
+            Copy-Item -Path $srcTp -Destination $destDir -Force
+            Write-Host "  TELEPROMPTER → $destDir\$slug-teleprompter.html" -ForegroundColor Cyan
+        }
         if (Test-Path $srcResenaImg) {
             $destResenaImg = Join-Path $destDir "img\resenas"
             if (-not (Test-Path $destResenaImg)) {
