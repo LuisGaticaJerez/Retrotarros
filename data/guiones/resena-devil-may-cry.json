@@ -6,7 +6,8 @@
    "guion": [
     "¿Te acuerdas de la primera vez que mantuviste a un enemigo en el aire a puros balazos? ¿O de la primera vez que te mato la araña de lava?",
     "Hoy en la reseña retrotarristica: Devil May Cry.",
-    "Un juego que empezo siendo Resident Evil 4... y que termino inventando una forma nueva de pelear."
+    "Un juego que empezo siendo Resident Evil 4... y que termino inventando una forma nueva de pelear.",
+    "Hoy vamos a ver como un proyecto de Resident Evil termino convertido en otra cosa, como se juega este clasico de la PlayStation 2, y por que todavia se le nombra cada vez que alguien habla de juegos de accion."
    ]
   },
   "02": {
@@ -16,6 +17,8 @@
     "No tuvo version arcade, nacio directo en la consola. Pero tiene mucho de arcade: cada mision te pone nota, y te dan ganas de repetirla para sacar una mejor.",
     "Lo hizo Capcom, y lo dirigio Hideki Kamiya, que venia de dirigir Resident Evil 2.",
     "Adentro de Capcom lo armo un equipo que se hacia llamar Team Little Devils, en el Production Studio 4. El productor fue Hiroyuki Kobayashi, y el guion lo escribieron Kamiya y Noboru Sugimura.",
+    "El arte fue de Makoto Tsuchibayashi, Yoshinori Matsushita y Sawaki Takeyasu.",
+    "Se dejo ver por primera vez en diciembre de 1999, y el nombre definitivo, Devil May Cry, se anuncio recien en noviembre de 2000.",
     "En ingles, Dante tiene la voz de Drew Coombs, Trish la de Sara Lafleur y Mundus la de Tony Daniels.",
     "Y nunca dejo de volver: salio en la HD Collection para PS3 y Xbox 360 en 2012, despues para PS4, Xbox One y PC en 2018, y en version suelta para Nintendo Switch en 2019.",
     "El original no esta en la coleccion de Retrotarros. Lo que si tenemos de la saga es Devil May Cry 3, la Special Edition de PS2.",
@@ -27,11 +30,26 @@
    "guion": [
     "Para entenderlo hay que volver a fines de 1999, cuando Capcom preparaba el salto de Resident Evil a la PlayStation 2.",
     "Kamiya armo un prototipo con un protagonista con poderes sobrehumanos y mucha accion. Tan rapido y tan acrobatico, que ya no parecia terror.",
+    "En el primer guion de Noboru Sugimura el protagonista ni siquiera se llamaba Dante. Era un tal Tony, un hombre invencible, con habilidades que se explicaban con biotecnologia, al estilo Resident Evil.",
+    "Y hubo otro cambio de fondo: los Resident Evil de la epoca usaban fondos prerenderizados, como fotos fijas. Pero Kamiya sentia que con esa camara el personaje no se veia lo bastante valiente. Asi que botaron los fondos fijos y pasaron a escenarios en 3D con camara dinamica.",
     "Shinji Mikami, el creador de Resident Evil, lo vio y le dijo que eso no calzaba con la saga, que mejor lo hiciera un juego aparte. Y asi nacio Devil May Cry, mientras Resident Evil 4 tuvo que empezar de cero.",
     "Y la mecanica mas famosa del juego nacio de un error. Probando Onimusha, otro juego de Capcom, Kamiya descubrio que podia mantener a los enemigos en el aire a espadazos. De ahi salieron los malabares con espada y balas.",
     "Piensen en eso: un error en un juego de samurais termino siendo la firma de toda una saga.",
+    "Y Kamiya tenia la cabeza en los arcades. El medidor de estilo, por ejemplo, se inspiro en esa escena de los locales de juegos, cuando la gente se juntaba atras de un jugador muy bueno a mirar como jugaba.",
+    "Y tomaron ideas de los juegos de pelea, llevadas al 3D: lanzar al enemigo al aire, los malabares, los combos aereos. Hasta el ataque Stinger, esa estocada hacia adelante, se describe como el equivalente en 3D a un Shoryuken de Street Fighter.",
+    "Varias revistas, como Retro Gamer y Eurogamer, nombran a Strider, el arcade de Capcom de 1989, como una influencia grande.",
+    "Y Kamiya lo dijo sin filtro: queria que la dificultad fuera un desafio para los que estaban acostumbrados a juegos livianos.",
     "Y Resident Evil 4, el que si salio, todavia paso por varias versiones mas antes de llegar en 2005. O sea, Devil May Cry es, de alguna forma, el primer Resident Evil 4 que existio.",
-    "Hasta los nombres tienen historia: la obra se inspira libremente en la Divina Comedia. Dante, Trish, por Beatriz, y Vergil, por Virgilio."
+    "Hasta los nombres tienen historia: la obra se inspira libremente en la Divina Comedia. Dante, Trish, por Beatriz, y Vergil, por Virgilio.",
+    "Y la personalidad de Dante salio de un manga: Cobra, de Buichi Terasawa. Kamiya decia que le gustaba esa sonrisita de Cobra, siempre confiado.",
+    "Y en una entrevista con Electronic Gaming Monthly sumo otra influencia: Joseph Joestar, de JoJo's Bizarre Adventure. Esa mezcla de chiste y valentia en medio del peligro viene de ahi.",
+    "Y de los dias de Resident Evil quedo un rastro: el alias de Dante, Tony Redgrave, viene de aquel primer protagonista, Tony.",
+    "Pidio un personaje vistoso, con un abrigo largo, y una cosa curiosa: que no fumara, pero que disfrutara la comida.",
+    "Y el rojo del abrigo no es casualidad: en Japon el rojo es el color tradicional del heroe.",
+    "Y para el castillo, el equipo viajo once dias por Inglaterra y España, sacando fotos de estatuas goticas, ladrillos y adoquines. Muchas de esas fotos terminaron como texturas del juego.",
+    "Ah, y lo de las misiones: el juego se ordeno por misiones recien hacia el final del desarrollo. Todo lo demas se diseño alrededor de las acrobacias y el combate de Dante.",
+    "Y segun cuentan los que lo hicieron, saltar ni siquiera estaba en los planes. Kamiya se oponia, el equipo lo convencio, y despues fue el mismo quien propuso el doble salto.",
+    "Hasta algunos enemigos y armas vienen del Resident Evil 4 que nunca fue: se dice que la escopeta salio de ahi, y que varios monstruos se rediseñaron. Las llamas de Phantom, por ejemplo, originalmente eran sangre."
    ]
   },
   "04": {
@@ -42,10 +60,14 @@
     "Sparda encerro a Mundus para proteger a los humanos. Y Dante heredo su sangre... y su espada.",
     "Tiene una agencia de cazadores de demonios, y un dia aparece en su local una mujer misteriosa, Trish, que se parece demasiado a su madre.",
     "Ella le cuenta que Mundus, el emperador demonio que destruyo a su familia, esta por volver. Y lo lleva a la isla Mallet.",
+    "Y la presentacion es de las mas recordadas: Trish entra a la agencia de Dante a la mala, rompiendo todo, y lo pone a prueba antes de contarle nada. Desde el primer minuto el juego te dice que tono va a tener.",
+    "El plan de Mundus es cruzar al mundo de los humanos desde la isla Mallet. Y ahi es donde Dante tiene que pararlo.",
     "[PAUSA: mostrar la llegada al castillo en la TarroVision]",
     "Ahi, en un castillo gotico de pesadilla, Dante enfrenta a Phantom, la araña de lava, a Griffon, a Nightmare, y a un caballero oscuro, Nelo Angelo, que aparece una y otra vez.",
+    "Y Dante no viene con todo desde el principio: en el castillo consigue la espada Alastor, los guanteletes Ifrit, y su espada, la Force Edge, termina transformandose en la espada de su padre.",
     "Pero lo que marco a una generacion fue el tono. Dante es chistoso, arrogante y cool, en medio de un lugar que da miedo. Esa mezcla no existia.",
     "Y el castillo guarda secretos sobre Trish y sobre la propia familia de Dante. No los vamos a contar por si alguien no lo ha jugado.",
+    "Y los villanos tienen voz propia: en ingles, Howard Jerome hizo a Griffon y David Keeley a Nelo Angelo.",
     "[PAUSA: si van a contar el spoiler, avisar antes (apuntes)]"
    ]
   },
@@ -66,6 +88,9 @@
     "Vamos a lo importante: como se juega.",
     "Es accion en tercera persona, en tiempo real, con la camara fija en cada sala, herencia directa de Resident Evil.",
     "Y la gracia es que Dante usa espada y pistolas en el mismo combo. Lanzas a un enemigo al aire con la espada... y lo mantienes arriba a balazos.",
+    "Y el control tiene un truco: al fijar a un enemigo con R1, la pelea queda casi como en un plano, igual que en un juego de pelea en 2D. Asi puedes meter direccion mas boton con precision, y salen los ataques especiales.",
+    "Y la espada y las pistolas van en botones separados. Por eso puedes mezclar golpes y disparos sin parar.",
+    "Los ataques aereos y los lanzamientos, ademas, tomaron ideas de juegos de pelea en 3D como Virtua Fighter y Tekken. Y si juegas con eso en mente, se nota: el enemigo es tu saco de boxeo, y el aire, tu cancha.",
     "[PAUSA: mostrar un combo con malabares en el aire]",
     "Mientras peleas, el juego te evalua. Si no repites el mismo golpe y no te pegan, el medidor de estilo sube: Dull, Cool, Bravo, Absolute... hasta Stylish. Si te llega un golpe, se cae.",
     "Despues esta el Devil Trigger, una barra que se llena atacando y provocando a los enemigos. Al activarlo, Dante se transforma en demonio: pega mas fuerte, aguanta mas y recupera vida de a poco.",
@@ -73,6 +98,7 @@
     "Y la espada crece con la historia: la Force Edge, en un momento del juego, se transforma en la espada de Sparda. Y el Devil Trigger cambia segun el arma que tengas equipada.",
     "Para avanzar juntas orbes rojos, que son la moneda del juego. Con ellos compras movimientos nuevos y objetos en estatuas repartidas por el castillo. Y hay misiones secretas que te dan mejoras permanentes.",
     "Tambien hay orbes azules, que suben tu barra de vida. Buscarlos te obliga a explorar cada rincon del castillo.",
+    "Las misiones secretas estan escondidas en rincones del castillo. Son desafios cortos y opcionales, y si los pasas, te dan mejoras permanentes.",
     "Al final de cada mision te ponen nota, de la D a la S, segun el tiempo, los orbes, el estilo y el daño que recibiste. Ahi esta su alma arcade: repetir para sacar la S.",
     "Terminar en Normal abre el Hard, y terminar el Hard abre Dante Must Die. Y para que se hagan una idea: un jugador experto lo termina en unas dos horas. La gracia esta en dominarlo.",
     "[PAUSA: ¿llegaron alguna vez a Stylish? Improvisa con tu experiencia]"
@@ -85,10 +111,13 @@
     "El gran personaje visual es el castillo de la isla Mallet: arquitectura gotica, estatuas, vitrales. Todavia impone.",
     "Las cinematicas se hicieron casi todas con el mismo motor del juego, con algunas en video pregrabado. Por eso pasas de la escena al combate sin que cambie la imagen.",
     "Y para 2001, Dante y los jefes eran de lo mejor que se veia en PlayStation 2, en el mismo año que Metal Gear Solid 2 y Final Fantasy X.",
+    "Las texturas, como les contamos, vienen de esas fotos reales de Inglaterra y España. Por eso las piedras y las estatuas tienen ese peso.",
     "[PAUSA: mostrar el castillo o una pelea con jefe]",
     "La musica es de Masami Ueda, que tambien compuso para Resident Evil, con Masato Kouda y Misao Senbongi.",
     "Hay temas para nombrar, como 'Dante y Trish, Seeds of Love', y la musica de los jefes, que es pura adrenalina.",
+    "La banda sonora salio a la venta en octubre de 2004, y hasta hoy se escucha harto entre los fans.",
     "Y tiene dos caras: para pelear, rock y musica industrial a todo volumen. Para explorar, coros, organo y ambientes goticos. El cambio de una a otra te dice cuando viene la accion.",
+    "Y una curiosidad para los que tenian PS2: si mirabas la partida guardada en el menu de la tarjeta de memoria, aparecia una Trish chiquitita en 3D. Si borrabas el archivo, movia la cabeza diciendo que no. Y si lo copiabas, celebraba bailando.",
     "[PAUSA: dejar sonar un tema de pelea unos segundos]"
    ]
   },
@@ -98,6 +127,10 @@
     "Llegamos al veredicto.",
     "Devil May Cry invento una forma de pelear. Combos, estilo y desafio que se sienten frescos hasta hoy.",
     "Abrio todo un genero, la accion con estilo, con herederos como Bayonetta, del mismo Kamiya, Ninja Gaiden y God of War. Y la saga sigue viva, hasta Devil May Cry 5 y la serie animada.",
+    "Kamiya hasta dijo que Bayonetta, de 2009, es una evolucion de lo que empezo aqui. Y en 2023 conto que le encantaria hacer un remake del primero.",
+    "Tambien hubo novelas, un anime, y despues un reinicio en 2013, DmC, hecho por Ninja Theory.",
+    "La critica de la epoca lo puso arriba: 9,6 en IGN, 9,5 en Game Informer, 9,1 en GameSpot y 9 en Eurogamer. En Famitsu saco nueves y ochos.",
+    "En Reino Unido gano el premio de oro de las ventas, por pasar las doscientas mil copias. Y en 2010 IGN lo puso entre los mejores cincuenta juegos de toda la PlayStation 2.",
     "Tiene un 94 en Metacritic en PS2, y vendio mas de tres millones de copias en total.",
     "Nuestro veredicto: IMPRESCINDIBLE.",
     "Y una pregunta para ustedes: ¿que nota de estilo sacaban? ¿Llegaron alguna vez a la S?"
@@ -110,5 +143,11 @@
     "Si te gusto la reseña, suscribete y activa la campana. Nos vemos en la proxima."
    ]
   }
- }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Devil_May_Cry_(video_game)",
+  "https://www.gog.com/blog/devil-may-cry/",
+  "https://vgfacts.com/game/devilmaycry",
+  "https://www.essentiallysports.com/esports-news-devil-may-cry-creator-was-strongly-influenced-by-these-two-japanese-comic-book-characters-while-creating-dante-jojo-s-bizarre-adventure"
+ ]
 }
