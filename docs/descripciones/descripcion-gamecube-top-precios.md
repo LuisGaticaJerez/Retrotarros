@@ -17,7 +17,7 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ```
 En GameCube lo caro tampoco es lo famoso: un juego de básquetbol con personajes de Disney cuesta hoy más de mil dólares completo, más que Metroid Prime y que Resident Evil 4 💰 Repasamos los 10 más caros en versión completa, NTSC USA, con precios de PriceCharting de octubre de 2026.
 
-Del piso al techo: Fire Emblem: Path of Radiance, Disney Sports Football, Zatch Bell! Mamodo Fury, Phantasy Star Online Plus, NCAA College Basketball 2K3, Resident Evil Code: Veronica X, Go! Go! Hypergrind, Gotcha Force, Cubivore y el trono: Disney Sports Basketball.
+Del piso al techo: Samurai Jack: The Shadow of Aku, Fire Emblem: Path of Radiance, Zatch Bell! Mamodo Fury, Phantasy Star Online Plus, NCAA College Basketball 2K3, Resident Evil Code: Veronica X, Go! Go! Hypergrind, Gotcha Force, Cubivore y el trono: Disney Sports Basketball.
 
 Después, las rarezas que nunca se vendieron en tiendas normales: el disco promocional de Zelda Collector's Edition, un disco de demos de kiosko y un Animal Crossing Not For Resale. Y el santo grial: Pokémon Box en caja grande, que en Norteamérica solo se vendía en el Pokémon Center de Nueva York y hoy ronda los 4.400 dólares.
 
@@ -29,8 +29,8 @@ Valores aproximados, fluctúan y nunca son consejo de inversión.
 
 00:00 Cold open
 00:30 Contexto: lo caro no es lo famoso
-01:30 #10 Fire Emblem: Path of Radiance (~$220)
-02:45 #9 Disney Sports Football (~$221)
+01:30 #10 Samurai Jack: The Shadow of Aku (~$220)
+02:45 #9 Fire Emblem: Path of Radiance (~$220)
 04:00 #8 Zatch Bell! Mamodo Fury (~$250)
 05:15 #7 Phantasy Star Online Plus (~$250)
 06:30 #6 NCAA College Basketball 2K3 (~$251)
