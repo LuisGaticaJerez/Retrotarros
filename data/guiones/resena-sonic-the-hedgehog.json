@@ -1,0 +1,125 @@
+{
+ "titulo": "Sonic the Hedgehog",
+ "slides": {
+  "01": {
+   "minutos": 1,
+   "guion": [
+    "Hoy en la reseña retrotarristica: Sonic the Hedgehog. El juego que Sega diseño para pelear de tu a tu con Mario.",
+    "Y el dato para partir: Sonic gano un concurso interno de diseño de personajes en Sega. Le gano a un conejo, a un armadillo y a un señor de bigote que despues se convirtio en el doctor Robotnik.",
+    "Sonic no esta en la coleccion de Retrotarros. Lo jugamos en otra copia para esta reseña, y lo decimos tal cual."
+   ]
+  },
+  "02": {
+   "minutos": 2,
+   "guion": [
+    "La ficha. Sonic the Hedgehog salio en 1991 para Mega Drive, o Genesis en Norteamerica. En Estados Unidos llego el 23 de junio de 1991, y ese dia se celebra hasta hoy como el cumpleaños de Sonic. Despues salio en Japon y en Europa, en un lanzamiento casi simultaneo.",
+    "No tuvo version arcade previa: nacio directo en el Mega Drive, su plataforma original.",
+    "Lo hizo el equipo que se llamo a si mismo Sonic Team: Yuji Naka en la programacion, Naoto Ohshima en el diseño del personaje, y Hirokazu Yasuhara como diseñador principal. Fueron siete personas: dos programadores, dos de sonido y tres diseñadores.",
+    "El desarrollo partio en abril de 1990 y duro unos catorce meses. Se termino en mayo de 1991. Y se cuenta que Ohshima, Naka y Yasuhara trabajaron diecinueve horas al dia durante varios meses.",
+    "Ese mismo año salio una version de 8 bits para Master System y Game Gear, que es otro juego. De eso hablamos en la comparativa."
+   ]
+  },
+  "03": {
+   "minutos": 3,
+   "guion": [
+    "Para entenderlo hay que hablar de la guerra de consolas. A fines de los ochenta, Nintendo dominaba todo con Mario. Y Sega tenia a Alex Kidd, que no alcanzaba para competir.",
+    "Asi que Hayao Nakayama, el presidente de Sega, queria un personaje tan iconico como Mickey Mouse. Y en 1990 le encargo a sus estudios internos crear una mascota.",
+    "Ohshima ya venia trabajando en una idea desde noviembre de 1989. Se propusieron canguros, ardillas, armadillos, y un conejo que tomaba cosas con las orejas, pero el conejo era muy complejo para el hardware.",
+    "Al final ganaron el erizo de Ohshima, y un hombre de bigote. Se cuenta que hasta hicieron una encuesta informal en el Central Park de Nueva York: el erizo salio primero, y el bigotudo segundo. El bigotudo se convirtio en el villano.",
+    "[PAUSA: improvisa con tu recuerdo de la pelea Sega contra Nintendo]",
+    "El nombre: primero era Mr. Needlemouse, algo asi como señor raton de agujas. Despues el equipo lo bautizo Sonic, para que el nombre dijera velocidad. Y su color azul es el azul de Sega.",
+    "Y las zapatillas rojas tienen historia: Ohshima conto que se inspiro en las botas con hebillas de Michael Jackson en la portada de Bad, y en los colores de Santa Claus, que para el era el personaje mas famoso del mundo.",
+    "Y hubo ideas que no pasaron: una banda de rock, colmillos de vampiro, y una novia humana llamada Madonna. Sega of America las saco para que el personaje fuera simple.",
+    "Y Sega of America tenia sus dudas: no estaban seguros de que el publico estadounidense entendiera que era un erizo, asi que suavizaron el personaje para occidente. Al principio, al Sonic Team no le gustaron esos cambios. Pero el resultado es el Sonic que todos conocemos.",
+    "Y la idea de la velocidad nacio de Mario. Naka conto que mientras mejor jugaba Super Mario Bros., mas queria pasar el primer nivel rapido, y no podia. Asi que penso en un juego rapido, pero controlable."
+   ]
+  },
+  "04": {
+   "minutos": 3.5,
+   "guion": [
+    "La trama, sin spoilers.",
+    "El doctor Robotnik, un cientifico, esta atrapando a los animales de la isla dentro de robots, para construir su imperio. Y ademas busca las Esmeraldas del Caos.",
+    "Sonic, un erizo azul, sale a detenerlo. Cada robot que rompe libera a un animalito, un conejo, una ardilla, un pajaro. Y al final de cada zona, libera a todos los de una capsula.",
+    "[PAUSA: mostrar a Sonic rompiendo un robot y el animal saliendo en la TarroVision]",
+    "Y un dato para no confundirse: en Japon el villano se llama Eggman, el hombre huevo. En occidente se llamo Robotnik. Se cuenta que su diseño se inspiro en Humpty Dumpty, el huevo de los cuentos.",
+    "El mundo son seis zonas, cada una con tres actos: Green Hill, Marble, Spring Yard, Labyrinth, Star Light y Scrap Brain. Y al final, una zona final, contra Robotnik.",
+    "Y Green Hill es la mas famosa de todas. Naka conto que se inspiro en California. Colinas verdes, palmeras, cascadas y ese suelo de cuadros que todos recuerdan.",
+    "Las Esmeraldas del Caos son la meta de los dos bandos. En el juego son seis, y se consiguen en etapas especiales. Si las juntas todas, ves el final completo. Si no, ves otro final.",
+    "La historia es un hilo liviano a proposito. La gracia es correr."
+   ]
+  },
+  "05": {
+   "minutos": 2.5,
+   "guion": [
+    "La comparativa: Mega Drive contra la version de 8 bits, de Master System y Game Gear.",
+    "Lo interesante es que son dos estudios distintos haciendo el mismo juego, con resultados muy distintos. La version de 8 bits la hizo Ancient, el estudio de Yuzo Koshiro.",
+    "Y no es un simple recorte: Ancient rediseño niveles casi completos. Green Hill se mantuvo como referencia, pero otras zonas son originales de la version de 8 bits.",
+    "Hay diferencias tecnicas: no tiene loops verticales, y si te golpean, los anillos no se pueden recoger de nuevo.",
+    "[PAUSA: mostrar Green Hill en las dos versiones]",
+    "Y la musica: Yuzo Koshiro rearreglo los temas de Masato Nakamura para el chip de 8 bits, y sumo temas propios. Asi que hay toda una banda sonora que muchos ni conocen.",
+    "Y en 2013 hubo dos versiones modernas: un remake para celulares de Christian Whitehead, con pantalla ancha y Tails y Knuckles para desbloquear, y una version 3D para la Nintendo 3DS.",
+    "¿Ustedes cual jugaron primero, la de Mega Drive o la de Master System?"
+   ]
+  },
+  "06": {
+   "minutos": 5.5,
+   "guion": [
+    "Vamos a como se juega.",
+    "La idea central es la velocidad: correr, enroscarse, y caer por rampas curvas con fluidez. Corres, saltas, y al saltar te enroscas en una bola que daña a los enemigos.",
+    "Y eso fue una solucion de diseño de Yasuhara: el juego usa un solo boton. Saltar es tu ataque. Simple para cualquiera.",
+    "Y la gran novedad: los anillos como vida. No hay barra de salud. Mientras tengas al menos un anillo, un golpe no te mata: pierdes los anillos, salen volando, y puedes recoger algunos de vuelta. Si te golpean sin anillos, pierdes una vida.",
+    "Y con cien anillos ganas una vida extra.",
+    "[PAUSA: mostrar a Sonic perdiendo los anillos y recogiendolos]",
+    "Las cajas con monitores te dan anillos, un escudo, zapatillas de velocidad, o invencibilidad por un rato, con su propia musica. Y los postes de control te guardan el avance.",
+    "Y las etapas especiales: si llegas al final del primer o segundo acto con cincuenta anillos o mas, aparece un anillo gigante. Si saltas dentro, entras a un laberinto que gira, donde tienes que llegar a la Esmeralda del Caos sin tocar las salidas.",
+    "Y en la etapa especial tambien hay premio por anillos: por cada cincuenta que juntes ahi, ganas un continue. Asi que el juego te premia siempre por arriesgarte a buscar anillos.",
+    "Ese giro del laberinto se consideraba imposible en el Mega Drive. Y Naka lo hizo.",
+    "[PAUSA: mostrar una etapa especial girando]",
+    "Y el truco tecnico de fondo: Naka desarrollo un algoritmo para que Sonic corriera sobre curvas y loops de forma suave. Nacio como una demo tecnica antes de que existiera un juego completo alrededor.",
+    "Y para la feria de juguetes de Tokio de junio de 1990, el juego apenas corria rapido en una pista un poco ondulada. Se cuenta que el equipo armo la demo para que pareciera mas terminada de lo que estaba.",
+    "Yasuhara diseño los niveles para dos tipos de jugador: el que solo quiere pasarlo bien, y el que busca desafio. Por eso mezclan partes para correr sin parar con obstaculos, plataformas que se mueven y trampas que te obligan a frenar y pensar.",
+    "Y cada tercer acto termina con Robotnik, que aparece con una maquina distinta en cada zona.",
+    "Y un dato para los fans: se planeo un modo para dos jugadores con pantalla dividida, pero no alcanzo a entrar. Naka conto que ese intento fue el punto de partida del modo para dos de Sonic 2.",
+    "[PAUSA: improvisa con tu zona mas dificil, Labyrinth o Scrap Brain]"
+   ]
+  },
+  "07": {
+   "minutos": 4.5,
+   "guion": [
+    "Graficos y sonido.",
+    "El Mega Drive tenia menos colores que el Super Nintendo, pero Sonic se diseño para lucir vibrante dentro de ese limite. Y hasta el tono de azul de Sonic se ajusto al final, para que resaltara contra los tonos de Green Hill.",
+    "Y el scroll es de lo mejor de su epoca: fondos que se mueven en capas, cascadas, y ese suelo de cuadros que pasa volando.",
+    "[PAUSA: mostrar Green Hill a toda velocidad]",
+    "La musica es de Masato Nakamura, de la banda japonesa Dreams Come True. Era poco comun contratar a un musico pop para un videojuego en esa epoca.",
+    "Y la compuso mientras grababa un disco de su banda, Million Kisses. La paso al computador con un Atari ST y el programa Notator. Y solo podia usar cuatro sonidos al mismo tiempo.",
+    "Y el resultado es una banda sonora que se reconoce desde la primera nota: Green Hill, Marble, Star Light. Temas que hoy siguen sonando en conciertos y juegos nuevos.",
+    "[PAUSA: dejar sonar el tema de Green Hill]",
+    "Y el sonido mas famoso del juego: el SE GA de la pantalla de inicio. Ese grito ocupo un espacio de memoria grande para la epoca. Y se cuenta que ese espacio era para una pantalla de prueba de sonido, con Sonic bailando breakdance, que no alcanzo a terminarse.",
+    "Y un secreto de Naka: escondio los nombres del equipo en letras negras sobre fondo negro, que solo se ven en el codigo del juego."
+   ]
+  },
+  "08": {
+   "minutos": 2,
+   "guion": [
+    "El veredicto.",
+    "El algoritmo de curvas de Yuji Naka sigue siendo una hazaña tecnica, y Green Hill es tan reconocible hoy como en 1991.",
+    "Y cambio la historia: en noviembre de 1991, Sega empezo a vender el Genesis con Sonic incluido, en vez de Altered Beast. Vendio cerca de un millon de cartuchos en Estados Unidos antes de esa Navidad, dos millones en el mundo a fin de año, y llego a mas de quince millones con las consolas que lo traian.",
+    "Y movio el mercado: entre octubre y diciembre de 1991 el Genesis vendio el doble que el Super Nintendo en Estados Unidos, y en enero de 1992 Sega tenia el sesenta y cinco por ciento del mercado de 16 bits. Todo con un erizo azul.",
+    "Y la critica lo adoro: Electronic Gaming Monthly le dio nueve de diez sus cuatro jueces, Computer and Video Games noventa y cuatro por ciento, y Famitsu treinta y tres de cuarenta.",
+    "Gano juego del año en los Golden Joystick y en la revista Electronic Gaming Monthly. Y su mascota inspiro a toda una generacion de animales con actitud, como Bubsy y Earthworm Jim.",
+    "Nuestro veredicto: IMPRESCINDIBLE."
+   ]
+  },
+  "09": {
+   "minutos": 1,
+   "guion": [
+    "Cuentanos en los comentarios: ¿este fue tu primer juego de Mega Drive? ¿Y cual es tu zona favorita?",
+    "Si te gusto la reseña, suscribete y activa la campana para no perderte la proxima. Nos vemos."
+   ]
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+  "https://www.gamesradar.com/the-making-of-sonic-the-hedgehog"
+ ]
+}
