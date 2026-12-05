@@ -3,7 +3,7 @@
   "slug": "xbox360-joyas-ocultas",
   "episodio": "Top 10 Xbox 360 joyas ocultas",
   "creado": "2026-12-03",
-  "actualizado": "2026-12-03",
+  "actualizado": "2026-12-05",
   "voz": "es-CL-CatalinaNeural",
   "pitch": "+12Hz",
   "rate": "+0%",
@@ -22,28 +22,6 @@
     },
     {
       "id": "xbox360-joyas-ocultas-2",
-      "tema": "Forza Motorsport 3",
-      "texto": "Forza Motorsport Tres, de Turn Ten, dos mil nueve. Simulador de carreras exclusivo de Xbox tres sesenta, con más de cuatrocientos autos y la función de rewind. Metacritic, noventa y dos, y juego de carreras del año en los premios de la AIAS. Si chocabas, volvías el tiempo atrás.",
-      "estado": "talking",
-      "consola": "Xbox 360",
-      "ano": 2009,
-      "editor": "Microsoft",
-      "fuente": "pauta-manual",
-      "reaccion_short": "Si chocabas, volvías el tiempo atrás."
-    },
-    {
-      "id": "xbox360-joyas-ocultas-3",
-      "tema": "Dark Souls II",
-      "texto": "Dark Souls Dos, de FromSoftware y Bandai Namco, dos mil catorce. El viaje por Drangleic, con mundo enorme y desafío de verdad. Metacritic, noventa y uno, Famitsu treinta y siete sobre cuarenta, y juego del año en los Golden Joystick. Algunos lo llaman la oveja negra de la saga, pero la crítica lo puso muy arriba.",
-      "estado": "talking",
-      "consola": "Xbox 360",
-      "ano": 2014,
-      "editor": "Bandai Namco",
-      "fuente": "pauta-manual",
-      "reaccion_short": "La oveja negra de la saga, con noventa y uno."
-    },
-    {
-      "id": "xbox360-joyas-ocultas-4",
       "tema": "XCOM: Enemy Unknown",
       "texto": "XCOM: Enemy Unknown, de Firaxis y dos K, dos mil doce. Estrategia por turnos contra una invasión alienígena. Metacritic, noventa. Fue juego del año para Kotaku y mejor juego de estrategia del año para PC Gamer. Y ojo: tus soldados mueren de verdad.",
       "estado": "talking",
@@ -54,18 +32,7 @@
       "reaccion_short": "Y tus soldados mueren de verdad."
     },
     {
-      "id": "xbox360-joyas-ocultas-5",
-      "tema": "Tom Clancy's Ghost Recon Advanced Warfighter",
-      "texto": "Ghost Recon Advanced Warfighter, de Ubisoft, dos mil seis. Un shooter táctico en el México de dos mil trece, vitrina de alta definición de la consola. Metacritic, noventa. Vendió más de doscientas cuarenta mil copias en su primera semana en Norteamérica, el mejor arranque de Ubisoft en la región.",
-      "estado": "talking",
-      "consola": "Xbox 360",
-      "ano": 2006,
-      "editor": "Ubisoft",
-      "fuente": "pauta-manual",
-      "reaccion_short": "La vitrina HD de la Xbox tres sesenta en su primer año."
-    },
-    {
-      "id": "xbox360-joyas-ocultas-6",
+      "id": "xbox360-joyas-ocultas-3",
       "tema": "Bayonetta",
       "texto": "Bayonetta, de PlatinumGames y Sega, dos mil diez en Norteamérica. Acción a todo estilo de Hideki Kamiya, con cuatro pistolas y el Witch Time. Metacritic, noventa, y la versión de Xbox tres sesenta recibió cuarenta sobre cuarenta de Famitsu. Fue la versión de referencia, la de PlayStation tres fue un port.",
       "estado": "talking",
@@ -76,48 +43,81 @@
       "reaccion_short": "Cuatro pistolas, una bruja y mucho estilo."
     },
     {
-      "id": "xbox360-joyas-ocultas-7",
-      "tema": "Dead Space 2",
-      "texto": "Dead Space Dos, de Visceral Games y Electronic Arts, dos mil once. Terror espacial con Isaac Clarke contra los necromorfos y su propia mente. Metacritic, noventa. Fue nominado a juego de acción del año en la AIAS. Y tiene la escena de la aguja en el ojo, que nadie olvida.",
+      "tema": "Rayman Origins",
+      "texto": "Rayman Origins, de Ubisoft, dos mil once. Plataformas dibujado a mano para cuatro jugadores a la vez. Ochenta y siete en Metacritic, y en su primer mes en Estados Unidos vendió solo cincuenta mil copias.",
       "estado": "talking",
       "consola": "Xbox 360",
       "ano": 2011,
-      "editor": "Ea",
-      "fuente": "pauta-manual",
-      "reaccion_short": "La escena de la aguja en el ojo, que nadie olvida."
-    },
-    {
-      "id": "xbox360-joyas-ocultas-8",
-      "tema": "Rayman Legends",
-      "texto": "Rayman Legends, de Ubisoft Montpellier, dos mil trece. Plataformas de hasta cuatro jugadores con niveles musicales al ritmo de rock. Metacritic, noventa. IGN le dio nueve coma cinco. Tiene versiones de Black Betty y Eye of the Tiger donde saltas al compás.",
-      "estado": "talking",
-      "consola": "Xbox 360",
-      "ano": 2013,
       "editor": "Ubisoft",
       "fuente": "pauta-manual",
-      "reaccion_short": "Saltar al ritmo de Eye of the Tiger no tiene precio."
+      "reaccion_short": "Dibujado a mano... y comprado a mano, de a poquito.",
+      "id": "xbox360-joyas-ocultas-4"
     },
     {
-      "id": "xbox360-joyas-ocultas-9",
-      "tema": "Fable II",
-      "texto": "Fable Dos, de Lionhead y Microsoft, dos mil ocho. Una aventura de rol exclusiva de Xbox tres sesenta, con perro incluido. Metacritic, ochenta y nueve, el BAFTA a mejor juego de acción y aventura, y el más vendido de Estados Unidos en octubre de dos mil ocho. El perro, solo por el perro ya valía la pena.",
+      "tema": "BlazBlue: Calamity Trigger",
+      "texto": "BlazBlue, Calamity Trigger, de Arc System Works, dos mil nueve. Pelea en dos dimensiones con personajes dibujados a mano. Ochenta y seis en Metacritic, e IGN le dio nueve coma cuatro.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2009,
+      "editor": "Aksys",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Ragna tiene la recompensa más alta... y el juego, de las ventas más bajas.",
+      "id": "xbox360-joyas-ocultas-5"
+    },
+    {
+      "tema": "DJ Hero 2",
+      "texto": "DJ Hero dos, de Activision, dos mil diez. Un juego de ritmo con tornamesa, donde mezclas dos canciones y haces tus propias partes libres. Ochenta y seis en Metacritic... y fue el último de la serie.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2010,
+      "editor": "Activision",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Scratch, mezcla... y la fiesta se terminó.",
+      "id": "xbox360-joyas-ocultas-6"
+    },
+    {
+      "tema": "Pure",
+      "texto": "Pure, de Black Rock y Disney, dos mil ocho. Carreras de cuatrimotos con saltos gigantes, donde los trucos te dan turbo. Ochenta y cinco en Metacritic y mejor juego de carreras del E tres dos mil ocho.",
       "estado": "talking",
       "consola": "Xbox 360",
       "ano": 2008,
-      "editor": "Microsoft",
+      "editor": "Disney",
       "fuente": "pauta-manual",
-      "reaccion_short": "Muchos lo jugaron solo por el perro."
+      "reaccion_short": "Disney haciendo cuatrimotos voladoras. Nadie lo vio venir.",
+      "id": "xbox360-joyas-ocultas-7"
     },
     {
-      "id": "xbox360-joyas-ocultas-10",
-      "tema": "Deus Ex: Human Revolution",
-      "texto": "Deus Ex: Human Revolution, de Eidos Montréal y Square Enix, dos mil once. Cyberpunk de sigilo, rol y acción donde Adam Jensen se reconstruye con augmentations. Metacritic, ochenta y nueve. Fue el juego más vendido de agosto de dos mil once en Estados Unidos. Llegó el mismo año que Skyrim y Arkham City, y por eso casi nadie lo nombra.",
+      "tema": "Viva Piñata",
+      "texto": "Viva Piñata, de Rare, dos mil seis. Armas un jardín y atraes piñatas con forma de animal que viven, se enamoran y tienen crías. Ochenta y cuatro en Metacritic, exclusivo de Xbox trescientos sesenta.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2006,
+      "editor": "Microsoft",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Un jardín lleno de piñatas... y nadie con un palo.",
+      "id": "xbox360-joyas-ocultas-8"
+    },
+    {
+      "tema": "Vanquish",
+      "texto": "Vanquish, de Shinji Mikami, dos mil diez. Un shooter donde te deslizas a toda velocidad y frenas el tiempo para apuntar. GameSpot lo eligió el mejor juego que nadie jugó.",
+      "estado": "talking",
+      "consola": "Xbox 360",
+      "ano": 2010,
+      "editor": "Sega",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El mejor juego que nadie jugó. Hoy lo jugamos nosotros.",
+      "id": "xbox360-joyas-ocultas-9"
+    },
+    {
+      "tema": "Bulletstorm",
+      "texto": "Bulletstorm, de People Can Fly y Epic, dos mil once. Un shooter de puntaje: con un látigo de energía lanzas enemigos al aire y te premian por la creatividad. Vendió menos de un millón.",
       "estado": "talking",
       "consola": "Xbox 360",
       "ano": 2011,
-      "editor": "Square Enix",
+      "editor": "Electronic Arts",
       "fuente": "pauta-manual",
-      "reaccion_short": "El cyberpunk más elegante de la Xbox tres sesenta."
+      "reaccion_short": "Puntos por estilo... y casi nadie miró el marcador.",
+      "id": "xbox360-joyas-ocultas-10"
     }
   ]
 }

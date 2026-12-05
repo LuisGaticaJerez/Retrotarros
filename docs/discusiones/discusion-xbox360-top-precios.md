@@ -6,7 +6,7 @@
 
 ## En una frase
 
-Las 10 ediciones retail de Xbox 360 que más cuestan hoy completas en su caja (NTSC USA), tres rarezas que solo se vendían en la tienda del editor y un santo grial que ni siquiera es un juego. Valores aproximados de PriceCharting (3 de diciembre de 2026), nunca consejo de inversión.
+Las 10 ediciones retail de Xbox 360 que más cuestan hoy completas en su caja (NTSC USA), dos rarezas que solo se vendían en la tienda del editor y el santo grial: Dead Space Ultra Limited, de solo mil copias. Valores aproximados de PriceCharting (3 de diciembre de 2026), nunca consejo de inversión.
 
 ## La idea que ordena el episodio
 
@@ -28,16 +28,15 @@ En Xbox 360 se imprimieron millones de copias de cada juego grande, así que el 
 | 1 | Fallout 3 Survival Edition | 545 |
 | Rareza | Dead Rising 2 High Stakes (tienda de Capcom) | 203 |
 | Rareza | Kingdoms of Amalur: Reckoning Signature (300 unidades; estimación) | 414 |
-| Rareza | Dead Space Ultra Limited (1.000 copias, tienda de EA) | 800 |
-| Grial | Xbox 360 Simpsons Console (100 unidades regaladas; estimación) | 13.000 |
+| Grial | Dead Space Ultra Limited (1.000 copias, tienda de EA) | 800 |
 
 Cambios del cruce de datos del 3 de diciembre (abajo el detalle): el Call of Duty: World at War Box Set ya no es el #1 y entra Modern Warfare 2 Prestige; Fallout 3 Survival pasa a #1.
 
 ## Decisiones para Luis
 
-1. **El grial es una consola, no un juego.** La Simpsons Console (Xbox 360 Pro amarilla de la película, 100 unidades regaladas en concursos, nunca a la venta) vale más de veinte veces el #1 retail (USD 545) y es la pieza más famosa y cara de toda la Xbox 360. La dejé de grial y lo aclaramos en cámara. **Opción B (grial solo de software):** el grial pasa a ser Dead Space Ultra Limited (USD 800), el ítem de software más caro; las rarezas quedan con dos (Dead Rising 2 y Amalur) y la mejor edición del banco no-retail entra a completar, o quedan dos. No cambia el top retail. Recomiendo quedarnos con la consola.
-2. **Dark Souls II aparece también en Joyas ocultas** (el juego, #3 de ese ranking) y aquí en su edición de coleccionista (#10). Es otro ángulo (precio contra crítica), pero es el mismo juego. Si les molesta, la edición se cambia por la siguiente del banco o se saca el juego del otro ranking.
-3. **Dead Space** entra en rarezas con la Ultra Limited y Dead Space 2 está en Joyas ocultas: son juegos distintos de la misma saga y cada ranking tiene una sola entrada de la franquicia.
+1. **Resuelto (Luis, 2026-12-05): el grial es un juego.** Antes el grial era la Simpsons Console (Xbox 360 Pro amarilla de la película, 100 unidades regaladas, USD 8.000 a 17.500), pero la regla es que el grial de un Top Precios sea siempre un juego. Ahora el grial es Dead Space Ultra Limited (USD 800), el ítem de software más caro, y las rarezas quedan con dos (Dead Rising 2 y Amalur). La consola amarilla queda como curiosidad en las notas del grial, aclarando que es hardware. No cambia el top retail.
+2. **Resuelto: Dark Souls II ya no se repite.** Salió de Joyas ocultas al aplicar ahí la regla de pocas ventas (2,5 millones), así que aquí queda solo su edición de coleccionista (#10). Dead Space 2 también salió de Joyas ocultas.
+3. **Fallout 3 Survival en el retail:** se vendió solo en Amazon.com. Lo dejamos en el retail porque Amazon es un comercio (como las exclusivas de GameStop o Walmart en otros tops). Si prefieren tratarlo como canal directo, pasa a rarezas y el #1 sería Metal Gear Rising.
 4. **GTA IV Special Edition (USD 325) y Halo 3 Legendary (USD 260) quedan fuera** porque esos juegos ya están en el Top Mundial. Entran GTA V y Halo: Reach, que son otros juegos. Es la regla del pack, pero cuesta dos ediciones más caras que varias del top.
 5. **Fotos de producto en vez de portadas planas.** Libretro solo tiene 12 cajas de Xbox 360 y las portadas planas no muestran lo que se paga (la estatua, el mapa, la caja metálica). Varias fotos son de baja resolución (Batman, GTA V y Dark Souls II); se ven bien, pero conviene mirarlas en pantalla grande.
 
@@ -45,7 +44,7 @@ Cambios del cruce de datos del 3 de diciembre (abajo el detalle): el Call of Dut
 
 - **Cruce de datos (3 de diciembre de 2026):** cada precio de PriceCharting se contrastó con las ventas completadas de eBay que PriceCharting lista con fecha (eBay no deja ver vendidos sin iniciar sesión) y con los avisos activos de eBay del mismo día (convertidos de pesos chilenos al cambio del día, 1 USD = 1.029 CLP), más prensa de producto (Prima Games, Game Informer, Gematsu, MobyGames, Gizmodo, Kotaku, Engadget, Guinness). Resultado: Confirmados en su banda de ventas: Dark Souls II (150 a 200), BioShock (160 a 250), MW2 Prestige (120 a 210), GTA V (130 a 350), Batman (100 a 260), Marvel (200 a 289, el mejor respaldado), Halo: Reach (200 a 310), Fallout 3 (350 a 670, nueve ventas desde 2022), Dead Rising 2 (230 a 290), Dead Space (610 a 950, ocho ventas desde 2024). Con ficha fuera de centro: Gears 3 (ficha 223, ventas de 220 a 350, el real puede ser mayor) y Metal Gear Rising (ficha 290, mediana 230, la cifra más inflada). Estimaciones sin ventas de completa: Amalur Signature (414, apoyada en tres ventas selladas) y la Simpsons Console (tres ventas, de 7.950 a 17.500).
 - **Empate técnico de la #10 a la #3:** los ocho de ese tramo van de USD 153 a 290 y las ventas individuales de cada uno se dispersan más que eso. El orden es el de PriceCharting (la convención del canal), pero hay que decirlo así en cámara.
-- **Grial = ítem más caro de todo el episodio:** la Simpsons Console (USD 13.000; ventas de 8 a 17,5 mil) supera al #1 retail (USD 545) y a la rareza más cara (USD 800). Cumple.
+- **Grial = ítem más caro de todo el episodio (revisado el 2026-12-05):** Dead Space Ultra Limited (USD 800; ocho ventas completas desde 2024 entre 610 y 950) supera al #1 retail (USD 545) y a la rareza más cara (Amalur, USD 414). Cumple, y es un juego.
 - **Rarezas genuinamente no-retail:** Dead Rising 2 High Stakes solo se vendía en la tienda en línea de Capcom (USD 89,99); Kingdoms of Amalur Signature fue una preventa de la tienda en línea oficial (300 unidades según Game Informer); Dead Space Ultra Limited se vendió solo en la tienda en línea de EA (1.000 copias). Ninguna estuvo en una estantería normal. Cumple.
 - **Precios de fuente primaria:** cada ficha se leyó directo en PriceCharting (CIB, suelto y sellado); no se usaron blogs. Las ventas recientes visibles de Dead Space (ocho desde 2024, la última de USD 800 en octubre de 2026) lo respaldan. 
 - **Estado:** episodio nuevo, no grabado ni publicado. Cumple.
@@ -66,14 +65,14 @@ Para el aire: lo que sigue por confirmar se dice con cautela ("según PriceChart
 
 - ¿Adivinan el precio antes de que aparezca arriba a la derecha? (reto en cada slide)
 - ¿Tenemos alguna de estas cajas en la colección de Retrotarros? (revisar el CSV antes de decirlo en cámara)
-- ¿Quién entra primero a una tienda a comprar una consola amarilla de los Simpson... si existiera?
+- Mil copias de Dead Space en la tienda de EA: ¿alguien sabía que existía?
 - ¿Cuál de las ediciones del top se la llevarían a la casa por la estatua y cuál por el disco?
 
 ## Cuidado con el humor
 
 - El humor va al precio y a la caja, nunca a quien la compró ni a quien la guardó.
 - Kingdoms of Amalur: el estudio cerró y hubo mucha gente trabajando ahí. Se cuenta con respeto.
-- No es consejo de inversión: lo decimos al empezar y en el cierre. Y una consola amarilla se puede pintar: ojo con "tengo una en el ático".
+- No es consejo de inversión: lo decimos al empezar y en el cierre.
 
 ## Qué falta cerrar
 

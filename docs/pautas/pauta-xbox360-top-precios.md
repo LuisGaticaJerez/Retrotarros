@@ -43,14 +43,15 @@ Tercer ranking del pack de Xbox 360 (Top Mundial y Top Peores ya estan armados; 
 | 2 | Metal Gear Rising: Revengeance Limited Edition | 2013 | Konami | 289,91 | 230,00 | 278,92 |
 | 1 | Fallout 3 Survival Edition | 2008 | Bethesda Softworks | 544,50 | 185,00 | 657,57 |
 
+> **Corregido el 2026-12-05 (Luis):** el santo grial de un Top Precios es siempre un juego. El grial pasa a ser Dead Space Ultra Limited (USD 800) y las rarezas quedan con dos (Dead Rising 2 High Stakes y Kingdoms of Amalur Signature). La Simpsons Console (hardware) sale del top y queda solo como curiosidad en las notas del grial. Las lineas de abajo que hablan de la consola como grial o de la 'opcion B' quedan como registro de la decision.
+
 ## Rarezas (no-retail) y santo grial
 
 | Etiqueta | Edicion | Año | Editor | CIB (USD) | Suelto | Sellado | Canal de venta |
 |----------|---------|-----|--------|-----------|--------|---------|----------------|
 | NO-RETAIL · TIENDA CAPCOM | Dead Rising 2 High Stakes Edition | 2010 | Capcom | 202,63 | 150,00 | 210 | Solo tienda en linea de Capcom (Norteamerica), USD 89,99 |
 | NO-RETAIL · 300 UNIDADES | Kingdoms of Amalur: Reckoning Signature Edition | 2012 | Electronic Arts | 413,88 | s/d | 744,98 | Preventa en la tienda en linea oficial, 300 unidades a USD 275 segun Game Informer (un blog habla de 12 copias vendidas de mas, por confirmar) |
-| NO-RETAIL · 1.000 COPIAS | Dead Space Ultra Limited Edition | 2008 | Electronic Arts | 800,00 | 160,01 | 1.293,32 | Solo tienda en linea de EA, 1.000 copias |
-| SANTO GRIAL | Xbox 360 Simpsons Console | 2007 | Microsoft | 13.223,58 | 1.628,75 | 23.802 | Regalo en concursos de Microsoft y Fox, 100 unidades; nunca a la venta |
+| SANTO GRIAL | Dead Space Ultra Limited Edition | 2008 | Electronic Arts | 800,00 | 160,01 | 1.293,32 | Solo tienda en linea de EA, 1.000 copias |
 
 Otros valores de la ficha del grial: caja y consola sin manual USD 6.918; manual y consola sin caja USD 4.935. Solo tres ventas registradas (7.950, 8.947 y 17.500): el numero salta mucho y en pantalla va USD 13.000.
 
@@ -271,7 +272,7 @@ Otros valores de la ficha del grial: caja y consola sin manual USD 6.918; manual
 
 *Cue:* TRANSICION: de un estudio que cerro a una edicion que EA vendio solo por su tienda en linea.
 
-### RAREZA · DEAD SPACE ULTRA LIMITED EDITION — USD 800,00
+### SANTO GRIAL · DEAD SPACE ULTRA LIMITED EDITION — USD 800,00
 
 **En pantalla:** Solo 1.000 copias, vendidas unicamente en la tienda en linea de EA y solo para Xbox 360. Costaba unos 150 dolares; hoy supera los 800 y sellada pasa de 1.200.
 
@@ -286,9 +287,9 @@ Otros valores de la ficha del grial: caja y consola sin manual USD 6.918; manual
 - Guion sugerido de 3 minutos: 30 segundos para Dead Space, 60 para las 1.000 copias de la tienda de EA, 60 para el precio y el record de Guinness (confirmado en su pagina), 30 para la transicion al grial.
 - Pregunta para la conversacion: ¿cual fue el susto que mas te marco de esa generacion? Es el momento de que Coco confiese si jugo con la luz prendida.
 
-*Cue:* FRASE DE CIERRE: y ahora, el santo grial: lo mas caro de todo el episodio, y no es un juego.
+*Cue:* FRASE DE CIERRE: el santo grial de la Xbox 360 es un juego de terror del que solo se hicieron mil copias.
 
-### SANTO GRIAL · XBOX 360 SIMPSONS CONSOLE — USD 13.223,58
+### FUERA DEL TOP (curiosidad para el grial) · XBOX 360 SIMPSONS CONSOLE — USD 13.223,58
 
 **En pantalla:** Una Xbox 360 Pro amarilla para promocionar The Simpsons Movie: solo 100 unidades, regaladas en concursos y nunca puestas a la venta. Es una consola, no un juego, y vale mas de veinte veces el #1 del retail.
 
@@ -325,8 +326,8 @@ Otros valores de la ficha del grial: caja y consola sin manual USD 6.918; manual
 | #1 Fallout 3 Survival | 545 | 350 a 670 (9, oct 2022-jul 2026) | 575 | Confirmado |
 | Rareza Dead Rising 2 HS | 203 | 230 a 290 (3, 2025-2026) | 250 | Confirmado, ficha baja |
 | Rareza Amalur Signature | 414 | Sin ventas de completa; selladas: 399 y 429 (2020), 745 (2022) | 430 | Estimacion; por confirmar |
-| Rareza Dead Space ULE | 800 | 610 a 950 (8, 2024-oct 2026) | 800 | Confirmado |
-| Grial Simpsons Console | 13.224 | 7.950 (ago 2024), 8.947 (abr 2026), 17.500 (jul 2026) | 8.900 | Estimacion; en pantalla USD 13.000 |
+| Grial Dead Space ULE | 800 | 610 a 950 (8, 2024-oct 2026) | 800 | Confirmado |
+| Fuera: Simpsons Console (hardware) | 13.224 | 7.950 (ago 2024), 8.947 (abr 2026), 17.500 (jul 2026) | 8.900 | Estimacion; en pantalla USD 13.000 |
 
 - **Que cambio con el cruce:** (1) el Call of Duty: World at War Box Set (antes #1, USD 1.184) sale del top: su ficha tiene solo dos ventas completas (USD 500 en octubre de 2022 y USD 1.200 en mayo de 2026) y una sellada de USD 99,99 en 2021, no hay avisos activos de esa caja y su precio es una sola venta reciente; era un retail de Best Buy de noviembre de 2008 al mismo precio que el juego suelto (Giant Bomb). Queda en el banco por datos. (2) Entra Call of Duty: Modern Warfare 2 Prestige Edition (USD 170, nueve ventas completas en 2026) como #8 y el resto baja de numero: Fallout 3 Survival pasa a #1. (3) Amalur: la ficha usada era la de la 'Exclusive Signature' (la de las 12 copias); ahora es la 'Signature Edition' de 300 unidades (USD 414, estimacion sin ventas de completa). (4) La Simpsons Console muestra USD 13.000 en vez de 13.224 por tener solo tres ventas (8 a 17,5 mil). (5) Dark Souls II: la caja metalica era de la Black Armor Edition; se saco de pantalla. (6) GTA V y MW2: contenido confirmado en prensa.
 

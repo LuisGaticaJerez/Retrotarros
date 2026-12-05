@@ -148,11 +148,11 @@
   "13": {
    "minutos": 0.5,
    "guion": [
-    "Y ahora salimos de las tiendas. Las rarezas: ediciones que solo se vendian en la tienda en linea del editor, en tiradas de mil unidades o menos. Y aca los precios dan un salto."
+    "Y ahora salimos de las tiendas. Las rarezas: ediciones que solo se vendian en la tienda en linea del editor, nunca en una estanteria. Y aca los precios dan un salto."
    ]
   },
   "14": {
-   "minutos": 2,
+   "minutos": 2.5,
    "guion": [
     "Primera rareza: Dead Rising 2, High Stakes Edition. Doscientos tres dolares.",
     "Se vendia solo en la tienda en linea de Capcom, solo en Norteamerica, a noventa dolares, en 2010. Nunca estuvo en una estanteria. Por eso va aca y no en el top numerado.",
@@ -164,7 +164,7 @@
    ]
   },
   "15": {
-   "minutos": 2,
+   "minutos": 2.5,
    "guion": [
     "Segunda rareza: Kingdoms of Amalur: Reckoning, Signature Edition. Unos cuatrocientos catorce dolares.",
     "Segun Game Informer, se hicieron trescientas unidades a doscientos setenta y cinco dolares, en preventa. Y trae objetos firmados por los creadores del mundo de Amalur: Curt Schilling, ex pitcher de las Grandes Ligas, el escritor de fantasia R. A. Salvatore, y el artista de comics Todd McFarlane.",
@@ -175,42 +175,30 @@
    ]
   },
   "16": {
-   "minutos": 2,
+   "minutos": 3.5,
    "guion": [
-    "Tercera rareza, y la mas cara: Dead Space, Ultra Limited Edition. Ochocientos dolares.",
-    "Solo mil copias, vendidas unicamente en la tienda en linea de EA, solo para Xbox 360, por unos ciento cincuenta dolares, en 2008. Traia la pelicula animada Dead Space: Downfall, el libro de arte, una litografia y el comic, entre otras cosas.",
-    "Y el respaldo es bueno: ocho ventas completas desde 2024, entre seiscientos diez y novecientos cincuenta. Sellada, pasa los mil.",
+    "Y ahora, el santo grial. Lo mas caro de todo el episodio: Dead Space, Ultra Limited Edition. Ochocientos dolares.",
+    "Solo mil copias, vendidas unicamente en la tienda en linea de EA, solo para Xbox 360, por unos ciento cincuenta dolares, en 2008. Nunca estuvo en una tienda normal. Traia la pelicula animada Dead Space: Downfall, el libro de arte, una litografia y el comic, entre otras cosas.",
+    "Y el respaldo es bueno: ocho ventas completas desde 2024, entre seiscientos diez y novecientos cincuenta. Sellada, pasa los mil doscientos.",
     "Y el record: Guinness registra dos mil novecientos noventa y nueve dolares, el 2 de febrero de 2011, como el precio mas alto pagado por un juego de Xbox 360 de segunda mano. Una copia de esta edicion.",
-    "El juego: Isaac Clarke, un ingeniero, en la nave minera Ishimura, infestada de Necromorfos. Y la firma es el desmembramiento: dispararle al cuerpo no sirve, hay que cortarles las extremidades. Partio vendiendo lento, pero paso el millon y hoy es un clasico del terror.",
+    "Supera al Fallout 3 del numero uno y a las dos rarezas. Es el juego mas caro de la consola que encontramos.",
+    "El juego: Isaac Clarke, un ingeniero, en la nave minera Ishimura, infestada de Necromorfos. Y la firma es el desmembramiento: dispararle al cuerpo no sirve, hay que cortarles las extremidades. Su creador, Glen Schofield, queria hacer el juego mas aterrador que pudiera imaginar. Partio vendiendo lento, pero paso el millon y hoy es un clasico del terror.",
     "Mil copias, para una nave donde nadie te escucha gritar. Pero todos escuchan la billetera.",
-    "[Pregunta para Coco: ¿jugaste con la luz prendida?]"
+    "[PAUSA: curiosidad para la conversacion]",
+    "Y un dato aparte, que no entra al ranking porque no es un juego: la pieza mas cara de toda la Xbox 360 es una consola. Una Xbox 360 amarilla de The Simpsons Movie, de la que Microsoft y Fox regalaron cien en concursos, en 2007. Las pocas ventas registradas van de unos ocho mil a diecisiete mil quinientos dolares. Pero el grial, aca, siempre es un juego.",
+    "[Pregunta para Coco: ¿jugaste Dead Space con la luz prendida?]"
    ]
   },
   "17": {
-   "minutos": 3,
-   "guion": [
-    "Y ahora, el santo grial. Lo mas caro de todo el episodio. Y no es un juego.",
-    "La Xbox 360 de Los Simpson. Unos trece mil dolares.",
-    "En mayo de 2007, Microsoft y Fox anunciaron cien consolas Xbox 360 Pro amarillas, para promocionar The Simpsons Movie, que se estreno el 27 de julio de ese año. Con Homero asomado por un costado.",
-    "Nunca se vendieron. Se regalaron en concursos: uno en julio de 2007, y otro con un viaje al estreno en Los Angeles.",
-    "Y el precio es dificil, porque casi no se vende: tres ventas registradas, de unos siete mil novecientos cincuenta, ocho mil novecientos y diecisiete mil quinientos dolares. Entre ocho y diecisiete mil. Por eso decimos trece mil, aproximado.",
-    "Es casi veinticuatro veces el Fallout 3 del numero uno, y mas de dieciseis veces el Dead Space.",
-    "[PAUSA: la aclaracion de Luis. Es hardware, no un juego, y por que la dejamos de grial]",
-    "Otras consolas especiales quedaron fuera por ser mas baratas: la Halo 3 Limited Edition, la Gears of War 3 roja, los kits de desarrollo.",
-    "Y una advertencia: si alguien tiene una amarilla en el entretecho, que no se confie solo del color. Cualquiera puede pintar una consola. Y esto, otra vez, no es consejo de inversion.",
-    "[Pregunta para la conversacion: si tuvieran una, ¿la exhiben o la juegan? El dilema del coleccionista]"
-   ]
-  },
-  "18": {
    "minutos": 2,
    "guion": [
     "El veredicto. En Xbox 360, lo caro no es lo famoso. Un Fallout 3 con un reloj de regalo cuesta mas que cualquier Halo, Gears o GTA corriente.",
-    "Mandan tres cosas: las cajas especiales con objetos adentro, estatuas, gafas, lamparas, relojes. Las tiradas cortas, como las mil copias de Dead Space o las trescientas de Amalur. Y lo que nunca se vendio en una tienda.",
+    "Mandan tres cosas: las cajas especiales con objetos adentro, estatuas, gafas, lamparas, relojes. Las tiradas cortas, como las mil copias de Dead Space, el grial, o las trescientas de Amalur. Y lo que nunca se vendio en una tienda.",
     "Y la otra leccion: en una consola que vendio tanto, lo raro no es el juego. Es haber guardado la caja completa, con todo adentro, durante quince años.",
     "Y la excepcion que confirma la regla: Marvel Ultimate Alliance Gold, donde lo que vale es el disco, porque trae todo el contenido grabado."
    ]
   },
-  "19": {
+  "18": {
    "minutos": 1,
    "guion": [
     "Y ahora te toca a ti: ¿tienes una Epic, una Legendary o una Survival guardada en el cajon? Cuentanos en los comentarios.",
