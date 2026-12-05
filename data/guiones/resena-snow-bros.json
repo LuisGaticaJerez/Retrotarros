@@ -1,0 +1,126 @@
+{
+ "titulo": "Snow Bros.",
+ "slides": {
+  "01": {
+   "minutos": 1,
+   "guion": [
+    "Hoy en la reseña retrotarristica: Snow Bros. Dos muñecos de nieve, bolas gigantes rodando, y cincuenta pisos de pura diversion arcade.",
+    "Y el dato para partir: la placa del arcade era chiquita, casi del tamaño de un cartucho de Famicom. Y aun asi movia cincuenta pisos, bolas rodando, jefes y un modo para dos.",
+    "Snow Bros. no esta en la coleccion de Retrotarros, ni nada de Toaplan. Asi que hoy el gameplay viene de otra fuente.",
+    "¿Ustedes lo conocieron en el arcade o en la NES, donde se llamaba Snow Brothers? ¿Y con quien jugaban?"
+   ]
+  },
+  "02": {
+   "minutos": 2,
+   "guion": [
+    "La ficha. Snow Bros. nacio en el arcade, en abril de 1990 en Japon, hecho por Toaplan. En Norteamerica lo distribuyo Romstar, y en la pantalla de titulo aparecen los dos nombres. En Japon se llamaba Snow Bros., Nick and Tom.",
+    "Por dentro: un procesador Motorola 68000 a 8 megahertz, un Z80 para el sonido y el chip YM3812. Lo mismo que muchas placas de la epoca, en un tamaño muy reducido.",
+    "Despues vinieron los ports. En Game Boy salio Snow Bros. Jr. en Japon en 1991, y Snow Brothers en occidente a inicios de 1992, con Capcom. En NES, Snow Brothers en Norteamerica en noviembre de 1991, tambien con Capcom, y en Famicom en diciembre de ese año.",
+    "Y en mayo de 1993 llego a Mega Drive, solo en Japon, con Tengen. Es el unico port de consola que hizo la propia Toaplan, y años despues lo incluyeron en el Sega Genesis Mini de Japon y Asia.",
+    "Y la historia sigue: hubo version para celulares en 2012, entro en la coleccion Toaplan Arcade 1 de Evercade, salio Snow Bros. Special para Switch, y en 2024 una secuela nueva, Snow Bros. Wonderland.",
+    "Y un dato curioso: existio una version para Amiga hecha por Ocean France que se cancelo. Su ROM se filtro en 2006."
+   ]
+  },
+  "03": {
+   "minutos": 3,
+   "guion": [
+    "Para entenderlo hay que conocer a Toaplan. Era un estudio japones famoso por los shooters de naves, como Truxton y Zero Wing. Asi que un plataformero de muñecos de nieve era un desvio total de su estilo.",
+    "Y llego con una herencia clara: el estilo de Bubble Bobble, de Taito, que habia salido cuatro años antes. Pantallas unicas, dos jugadores, atrapar enemigos y eliminarlos. El propio flyer de Romstar lo decia: en Bubble Bobble paseaste en burbujas, ahora pasea con Snow Bros.",
+    "Y el flyer desafiaba: ¿puedes completar las cincuenta escenas nevadas?",
+    "[PAUSA: improvisa con tus recuerdos de los salones de 1990]",
+    "Le fue bien en los salones. La revista Game Machine lo puso undecimo entre las maquinas de mesa en junio de 1990, y llego al decimo lugar el primero de julio. Y la revista RePlay lo ubico undecimo en Estados Unidos ese mismo mes.",
+    "Y con los años se volvio un juego de culto, de esos que todos reconocen en cuanto ven una bola de nieve rodando.",
+    "Lo que vino despues es mas triste: Toaplan quebro en 1994, justo cuando salia Snow Bros. 2, su ultimo arcade.",
+    "Pero la marca sobrevivio. Hoy los derechos son de Tatsujin, una empresa fundada en 2017 por un ex empleado de Toaplan, Masahiro Yuge. Y gracias a eso volvio Snow Bros. en consolas modernas.",
+    "Y un dato de la Mega Drive: Toaplan la eligio como su plataforma para portar sus juegos porque era el hardware mas parecido a sus arcades."
+   ]
+  },
+  "04": {
+   "minutos": 3.5,
+   "guion": [
+    "La trama, sin spoilers.",
+    "Nick, de overol azul, y Tom, de overol rojo, son dos gemelos de nieve. Su mision: rescatar a las princesas gemelas, que segun los manuales se llaman Puripuri y Puchipuchi.",
+    "Para eso tienen que subir cincuenta pisos de una sola pantalla, cada uno lleno de enemigos, con un jefe grande cada diez pisos.",
+    "La historia del arcade es sencilla a proposito. La gracia esta en las bolas rodando, no en las escenas.",
+    "[PAUSA: mostrar la pantalla de titulo o el primer piso en la TarroVision]",
+    "Pero cada version de consola cuenta algo distinto, y eso es lo entretenido.",
+    "En la NES hay una introduccion nueva: un rey demonio, King Scorch, convierte en muñecos de nieve a Nick y Tom, que en esta version eran principes, y secuestra a dos princesas que aca se llaman Teri y Tina. Asi que nuestros heroes en realidad estan encantados.",
+    "En el Game Boy cambia otra vez: uno de los gemelos es secuestrado, y el otro sale a rescatarlo solo.",
+    "Y en la Mega Drive hay una apertura nueva que explica que paso con Nick, Tom y sus princesas. Y en veinte pisos extra se dan vuelta los papeles: juegas con Puripuri y Puchipuchi, y son ellas las que salen a rescatar a los hermanos.",
+    "Asi que si alguien les dice que Snow Bros. no tiene historia, ya saben: tiene cuatro."
+   ]
+  },
+  "05": {
+   "minutos": 2.5,
+   "guion": [
+    "La comparativa: el arcade contra la NES. Es la misma obra, asi que comparamos tecnica y experiencia.",
+    "La version de NES la desarrollo Soft House por encargo. Y se cuenta que la eligieron porque la dirigia el ingeniero principal de Orca, la empresa de la que nacio Toaplan. Asi que quedo en buenas manos.",
+    "En la NES los sprites son mas chicos, hay fondos nuevos de cuadros, y tiene la introduccion distinta con King Scorch. Y la caja occidental quito los gorritos de los protagonistas.",
+    "[PAUSA: dejar correr el primer piso en las dos versiones]",
+    "Y si hay que nombrar una tercera, es la Mega Drive: apertura nueva y veinte pisos extra con las princesas jugables. Varios fans la consideran la version mas completa.",
+    "La Mega Drive mantiene casi intactos los graficos del arcade, mejora las melodias y agrega una contraseña despues de cada jefe. En total son setenta pisos. Y hoy, como venia en la Mega Drive Mini de Asia, se volvio una pieza muy buscada.",
+    "Y el Game Boy hizo su propia adaptacion: un jugador, los jefes que salian de a pares ahora van de a uno, las pociones tienen otra forma porque la pantalla no tiene color, y suma diez niveles.",
+    "¿Ustedes donde lo jugaron? ¿En el salon, en la NES o en la Game Boy?"
+   ]
+  },
+  "06": {
+   "minutos": 5.5,
+   "guion": [
+    "Vamos a como se juega.",
+    "Disparas nieve a un enemigo. Con varios disparos queda cubierto y se vuelve una bola grande. Ojo: si lo dejas a medio cubrir, se sacude la nieve y se libera.",
+    "Con la bola hecha, te pones al lado y la pateas. Sale rodando, rebota en las paredes y elimina a todos los enemigos que toque. Tambien la puedes empujar desde una plataforma para que caiga sobre los de abajo.",
+    "[PAUSA: mostrar una bola rodando que barre medio piso]",
+    "Y un truco: te puedes subir a la bola gigante y bajarte cuando quieras, y al bajarte tienes un momento de invulnerabilidad. Eso si, tocar a un enemigo que no esta congelado te elimina.",
+    "La recompensa: si eliminas a todos los enemigos del piso con una sola bola, cae dinero del cielo, bonos de diez mil puntos. Asi que el juego te premia por armar la jugada perfecta.",
+    "Despues estan las pociones de colores. La roja te da velocidad. La amarilla, mas alcance. La azul, mas nieve por disparo, asi que armas bolas mas rapido. Y la verde te infla como globo: vuelas y eliminas todo lo que toques por un rato.",
+    "Al perder una vida pierdes esas mejoras, asi que cuidarlas es parte de la estrategia.",
+    "Y hay secretos: el bonus S N O W. Si juntas las cuatro letras, ganas una vida extra.",
+    "Esas letras las sueltan unos pequeños monstruos, y hay que juntarlas en orden. Asi que conviene estar atento a que enemigo eliminas primero.",
+    "Y la bola tambien sirve para preparar la jugada: la puedes mover despacio para dejarla en posicion, o cubrir a medias a un enemigo para dejarlo aturdido mientras te encargas de otro.",
+    "Y el reloj: si te demoras demasiado en un piso, aparece una calabaza invencible que te persigue. La puedes aturdir con nieve, pero despues suelta fantasmas que no se pueden eliminar. Es la forma que tiene el juego de apurarte.",
+    "Los jefes llegan cada diez pisos. El primero es un hombre lagarto que invoca enemigos, y en otros hay que convertir a sus secuaces en bolas y lanzarselas en el momento justo.",
+    "[PAUSA: mostrar el primer jefe]",
+    "Y la magia de verdad es el cooperativo: de a dos es mas caotico y mas divertido. Uno atrapa, el otro patea. La mayoria de los pisos tiene unos seis enemigos, asi que cada piso es un pequeño puzzle de accion que se resuelve en segundos."
+   ]
+  },
+  "07": {
+   "minutos": 4.5,
+   "guion": [
+    "Graficos y sonido.",
+    "Lo visual es puro arcade de 1990: dos gemelos de nieve de overol, azul y rojo, y enemigos de formas muy distintas, pajaros, sapos, bombas, monstruos con cuernos, sobre fondos de colores.",
+    "Y cada piso se lee de un vistazo, como los grandes clasicos de pantalla unica: ves a todos los enemigos, ves las plataformas, y sabes al tiro que hacer.",
+    "[PAUSA: mostrar varios pisos seguidos en la TarroVision]",
+    "La musica es de Osamu Ota. Es alegre y va cambiando de piso en piso, con ese sonido tipico de los arcades de la epoca. Son once pistas.",
+    "Y fue tan querida que en octubre de 1990 salio un disco con la banda sonora, en edicion limitada, de Pony Canyon y Scitron, junto a la de Out Zone, otro juego de Toaplan.",
+    "[PAUSA: dejar sonar el tema principal]",
+    "En las consolas cada version se adapto a su hardware: sprites mas chicos y fondos nuevos en la NES, pantallas sin fondo en el Game Boy, y en la Mega Drive una intro nueva y mas pisos.",
+    "Y si lo juegan hoy en Switch, hay una opcion de sprites suavizados. Pero nosotros recomendamos los pixeles de siempre.",
+    "Y el sonido que todos recuerdan: la bola de nieve rodando y arrasando con todo. ¿Ustedes se acuerdan?"
+   ]
+  },
+  "08": {
+   "minutos": 2,
+   "guion": [
+    "El veredicto.",
+    "Se entiende en un minuto y cuesta soltarlo: nieve, bolas rodando, y un amigo al lado. Por eso se volvio un clasico de los salones y de las consolas de la epoca.",
+    "Y la prensa lo recibio bien: la version de Game Boy saco noventa por ciento en Computer and Video Games, y la de Mega Drive, noventa y uno en Sega Force Mega. En el arcade, estuvo entre los mas populares de 1990 en Japon y en Estados Unidos.",
+    "Y dejo herencia: Snow Bros. 2, imitadores en Neo Geo, una edicion especial en Switch y una secuela en 2024. Y la version de NES hoy es una pieza de culto, muy buscada por coleccionistas.",
+    "Y abrio un camino: despues vinieron otros juegos de pantalla unica con la misma idea de atrapar y lanzar, como Tumble Pop, de Data East, otro clasico de los salones.",
+    "Para jugarlo: el arcade para la experiencia original, y la Mega Drive por los veinte pisos extra.",
+    "Nuestro veredicto: MEMORABLE."
+   ]
+  },
+  "09": {
+   "minutos": 1,
+   "guion": [
+    "Cuentanos en los comentarios: cuando jugaban de a dos, ¿quien era Nick y quien era Tom? ¿Y en que piso se quedaron pegados?",
+    "Si te gusto la reseña, suscribete y activa la campana para no perderte la proxima. Nos vemos."
+   ]
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Snow_Bros.",
+  "https://www.vidaextra.com/analisis/snow-bros-analisis-review-video-experiencia-juego-para-mega-drive-arcade",
+  "https://www.arcade-history.com/game/2482/"
+ ]
+}
