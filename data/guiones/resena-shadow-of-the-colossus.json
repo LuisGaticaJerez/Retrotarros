@@ -1,0 +1,147 @@
+{
+ "titulo": "Shadow of the Colossus",
+ "slides": {
+  "01": {
+   "minutos": 1,
+   "guion": [
+    "Un muchacho chiquitito, parado frente a un gigante de piedra y pelo. Esa imagen es todo el juego.",
+    "Hoy en la reseña retrotarristica: Shadow of the Colossus.",
+    "Un juego con solo dieciseis enemigos... y todos son jefes.",
+    "Hoy vamos a ver como un equipo chico de Sony Japon se atrevio a sacarle casi todo a un juego de aventuras, como se juega, y por que se sigue nombrando cuando se habla de los mejores de la historia."
+   ]
+  },
+  "02": {
+   "minutos": 2,
+   "guion": [
+    "Vamos a la ficha. Shadow of the Colossus salio solo para PlayStation 2: el 18 de octubre de 2005 en Norteamerica, el 27 de octubre en Japon, y en Europa recien el 17 de febrero de 2006.",
+    "No tuvo version arcade: fue pensado desde cero para la consola de la casa.",
+    "Lo hizo Team Ico, el equipo de Sony Japon que venia de Ico, con Fumito Ueda como director.",
+    "El productor fue Kenji Kaido, y la musica es de Kow Otani.",
+    "En Japon costaba siete mil ciento cuarenta yenes, un poco mas de sesenta dolares de la epoca.",
+    "Despues volvio dos veces, siempre en PlayStation: remasterizado en HD para PS3 en 2011, en un disco junto a Ico, y rehecho por completo para PS4 en 2018. Los dos trabajos los hizo Bluepoint Games.",
+    "En Japon se llama 'Wanda to Kyozo', o sea, 'Wander y el Coloso'. El nombre en ingles lo propuso Sony America. Y en Europa casi le ponen Ico 2.",
+    "La critica se rindio: 91 en Metacritic, 9,7 en IGN, 10 de 10 en Eurogamer y 37 de 40 en Famitsu. En agosto de 2006 ya estaba en la linea Greatest Hits.",
+    "Y los premios: en los Game Developers Choice Awards de 2006 se llevo diseño de juego, artes visuales, diseño de personajes y un premio a la innovacion. Y en los DICE de ese año gano direccion de arte.",
+    "Y en Japon le fue muy bien de entrada: vendio ciento cuarenta mil copias en su primera semana y llego al numero uno. Casi el ochenta por ciento del primer envio se vendio en dos dias.",
+    "IGN lo eligio como el mejor juego de 2005, y en 2022 lo puso tercero entre los mejores de toda la PlayStation 2.",
+    "Ojo, que este no esta en la coleccion de Retrotarros. Es un pendiente para la vitrina."
+   ]
+  },
+  "03": {
+   "minutos": 3,
+   "guion": [
+    "Para entenderlo hay que volver a 2005. La PS2 estaba en su madurez y ese mismo año llegaba la Xbox 360.",
+    "Y Team Ico se atrevio con algo radical: un mundo enorme y casi vacio. Sin pueblos, sin enemigos comunes, sin tiendas. Solo tu, tu caballo y dieciseis gigantes.",
+    "La idea nacio apenas termino Ico. Al principio era un juego en linea, donde varios jugadores cazaban colosos juntos. Despues volvieron a un solo jugador.",
+    "Y Ueda partio pensando en cuarenta y ocho colosos. Bajo a veinticuatro... y termino en dieciseis, para poder cuidar cada uno.",
+    "Y los cortes tenian una logica: que cada coloso se derrotara de una forma distinta, y que los primeros se pudieran vencer sin depender del terreno.",
+    "Hubo uno que se quedo en el camino: un coloso araña, al que se le ganaba cortandolo con la espada desde el caballo. Se descarto por poco elegante, y la idea reaparecio en otro coloso, el de la tortuga. Hasta salio en fotos de prensa antes del lanzamiento.",
+    "Kenji Kaido, el productor, lo dijo asi: era mejor dejar a los jugadores con ganas de mas que llenar el juego de contenido repetido.",
+    "Y Ueda rechazo a proposito los enemigos chicos que solo sirven para soltar objetos o experiencia, y cualquier objeto para teletransportarse. Si podias saltarte el viaje, el mapa enorme perdia sentido.",
+    "Y cuando el equipo se perdia, volvian a ver el video piloto que hicieron al principio, para recordar que juego querian hacer.",
+    "Internamente el proyecto se llamaba NICO, un juego de palabras entre 'ni', dos en japones, e Ico. O sea, Ico dos.",
+    "Y tampoco reciclaron nada de Ico: hicieron un motor nuevo desde cero, y cambiaron la camara fija de Ico por una en tercera persona, detras de Wander.",
+    "El desarrollo en serio partio en mayo de 2003. El equipo no se sentia preparado para un juego solo en linea, y por eso volvieron a un jugador. En el camino tambien se cortaron un modo para dos jugadores y un ciclo de dia, noche y clima.",
+    "La produccion de verdad arranco en septiembre de 2003, y en total fueron unos tres años y medio de trabajo, con unas cuarenta personas. Para los puestos de artista llegaron unas quinientas postulaciones, y contrataron a diez.",
+    "Ueda describia las peleas como los calabozos de Zelda al reves: en vez de recorrer un templo, el templo se mueve, y tu lo escalas.",
+    "Y conto que lo inspiraban las peliculas de monstruos. Se nota en cada coloso.",
+    "Para los paisajes, Ueda visito el Gran Cañon y el Valle de la Muerte, en Estados Unidos.",
+    "Y piensen en la epoca: con la Xbox 360 recien llegando, que un juego de PS2 se viera con esa escala era una declaracion de lo que todavia daba la consola."
+   ]
+  },
+  "04": {
+   "minutos": 3.5,
+   "guion": [
+    "Vamos con la historia, que se cuenta con muy pocas palabras.",
+    "Wander llega a unas tierras prohibidas, cruzando un puente gigante a caballo. Lleva en brazos el cuerpo de Mono, una muchacha que fue sacrificada.",
+    "Del protagonista casi no sabemos nada. Su nombre, Wander, sale del titulo japones. De Mono solo sabemos que fue sacrificada por un destino maldito.",
+    "Y hay un detalle que los fans encontraron: Dormin, al reves, se lee Nimrod, el cazador de la Biblia. No esta confirmado, pero calza demasiado bien.",
+    "[PAUSA: mostrar la entrada por el puente o el templo en la TarroVision]",
+    "En un templo, una voz misteriosa, Dormin, le hace una promesa: si derrota a los dieciseis colosos que habitan esas tierras, Mono puede volver a la vida.",
+    "Y Dormin habla con dos voces al mismo tiempo, una de hombre y una de mujer. Desde el primer momento se siente que algo no esta bien.",
+    "Su unica compañia es Agro, su yegua. Y con cada coloso que cae, Wander se ve mas palido y mas oscuro.",
+    "Ueda imaginaba a Agro como yegua. En la version en ingles, eso si, la tratan de caballo.",
+    "Mientras tanto, un grupo de guerreros liderado por un chaman, Lord Emon, viene en camino para detener lo que Wander esta haciendo.",
+    "El final es de los mas comentados de la epoca. No lo vamos a contar por si alguien todavia no lo juega.",
+    "Lo que si podemos decir es que Ueda lo llamo el sucesor espiritual de Ico. Y que la relacion entre Wander y Agro inspiro despues The Last Guardian, de PS4, en 2016.",
+    "[PAUSA: si van a contar el final o la relacion con Ico, avisar antes (apuntes)]"
+   ]
+  },
+  "05": {
+   "minutos": 2.5,
+   "guion": [
+    "Ahora lo comparamos consigo mismo. A la izquierda, el original de PlayStation 2. A la derecha, el remake de PS4 de 2018.",
+    "Bluepoint rehizo todo el arte desde cero, pero mantuvo el codigo del juego original como base. Por eso se juega casi igual.",
+    "En PS4 corre a 1080p y treinta cuadros, y en la PS4 Pro se puede elegir 1440p a treinta o 1080p a sesenta. La de PS2 corria a bastante menos. La comparacion habla sola: mismo coloso, misma pelea, trece años de diferencia en la imagen.",
+    "El remake agrego un esquema de control nuevo y setenta y nueve monedas escondidas, que desbloquean una espada.",
+    "Y le fue igual de bien: 91 en Metacritic, la misma nota del original. En su semana de estreno en Reino Unido fue numero uno y vendio setenta y tres por ciento mas que el original.",
+    "Y entremedio esta la version de PS3 de 2011, que llevo el juego a HD con mejor fluidez, junto a Ico en el mismo disco.",
+    "[PAUSA: dejar correr la misma pelea en las dos versiones y comentar]"
+   ]
+  },
+  "06": {
+   "minutos": 5.5,
+   "guion": [
+    "Vamos a lo importante: como se juega.",
+    "La estructura es de ida y vuelta. Desde el templo levantas la espada al sol, y el reflejo de luz te apunta hacia el siguiente coloso.",
+    "Cabalgas con Agro por el mapa, llegas, y antes de pelear tienes que estudiarlo. Cada coloso es un rompecabezas.",
+    "[PAUSA: mostrar la espada apuntando con la luz]",
+    "Cada uno tiene simbolos brillantes, sus puntos debiles, que tambien se ubican con la luz de la espada. Te agarras de su pelaje, escalas, y apuñalas con golpes cargados.",
+    "Y la mecanica firma es la barra de agarre, ese circulo en la esquina. Baja mientras estas colgado, y el coloso se sacude para botarte. Hay que buscar donde descansar y elegir bien cuando subir.",
+    "El equipo es minimo: espada y arco. Y Agro es clave en algunas peleas, aunque hay lugares donde no puede seguirte.",
+    "Se puede pelear desde el caballo. Y Agro se mueve como caballo, no como moto: tiene peso, y eso es parte de la experiencia.",
+    "No hay experiencia ni tiendas. Comer frutas sube tu vida maxima, y cazar unas lagartijas de cola blanca sube tu agarre.",
+    "Los primeros colosos son en terreno plano. Despues el juego usa el escenario: agua, arena, altura. Cada pelea se recuerda por si sola.",
+    "Y los colosos tienen algo raro: no sabes si son animales, maquinas o construcciones. Ueda los hizo abstractos a proposito, para que pelear con ellos no se sintiera cruel. Hasta se descarto una idea de agarrarlos de los parpados.",
+    "Kaido decia que el juego encontro su identidad cuando los colosos dejaron de sentirse como una inteligencia artificial predecible. No se mueven ni como animales ni como robots.",
+    "Y cada uno tiene su favorito en el equipo: Ueda se quedaba con el primero, el minotauro. Kaido, con el lagarto gigante, el octavo.",
+    "[PAUSA: improvisa con el coloso que mas te costo]",
+    "Y al terminarlo se abre el modo contrarreloj, que te da armas y objetos para la siguiente vuelta. Una partida dura entre seis y ocho horas."
+   ]
+  },
+  "07": {
+   "minutos": 4.5,
+   "guion": [
+    "Vamos a los graficos y el sonido.",
+    "La imagen tiene un estilo propio: luz sobreexpuesta, desenfoque y colores lavados. El mundo se ve como un recuerdo.",
+    "Y los colosos se mueven y se deforman en tiempo real mientras te les subes encima. Para una PlayStation 2, eso era muy ambicioso.",
+    "Ese sistema de agarre, que hace que los puntos donde te sujetas cambien mientras el coloso se mueve, les tomo mas de seis meses. Ueda conto que sintio que tenian algo especial cuando vio que Wander reaccionaba distinto segun donde caia.",
+    "Y el pelaje: el equipo temia que la PlayStation 2 no pudiera con el pelo, pero lo eligieron igual, porque tanto detalle hacia sentir lo inmenso de cada coloso.",
+    "Las animaciones mezclan movimientos hechos a mano con fisica simulada. Por eso Wander se tambalea y se aferra de una forma tan creible.",
+    "Hasta Agro: Ueda la animo pensando en un caballo de verdad, a partir de su propia experiencia montando.",
+    "[PAUSA: mostrar una pelea con un coloso en la TarroVision]",
+    "La musica es de Kow Otani, que antes habia hecho musica para las peliculas de Gamera. Venia del cine de monstruos gigantes.",
+    "El disco de la banda sonora se publico como 'Roar of the Earth', el rugido de la tierra. Y en los premios de EGM se llevo banda sonora del año.",
+    "Ese disco salio solo en Japon, el 7 de diciembre de 2005.",
+    "Y el truco esta en el silencio. Al explorar casi no hay musica: viento, los cascos de Agro y pajaros. La orquesta entra cuando aparece el coloso, y cambia de tono cuando por fin te le subes encima.",
+    "[PAUSA: dejar sonar el cambio de musica al subirse a un coloso]"
+   ]
+  },
+  "08": {
+   "minutos": 2,
+   "guion": [
+    "Llegamos al veredicto.",
+    "Shadow of the Colossus le saco al juego todo lo que sobraba y dejo solo lo que importa. Cada pelea se recuerda por nombre.",
+    "Demostro que un juego puede emocionar con silencio, escala y un caballo leal. Por algo aparece siempre cuando se discute si los videojuegos son arte.",
+    "Y su influencia se ve en muchos juegos que vinieron despues: God of War II y III, Titan Souls, Zelda Breath of the Wild y Elden Ring, entre otros.",
+    "Y los fans lo llevaron mas lejos: durante años, una comunidad entera busco un coloso numero diecisiete y un final secreto. No lo encontraron, pero Ueda dijo que se sentia afortunado de que la gente quisiera quedarse mas tiempo en ese mundo.",
+    "Incluso hay una pelicula anunciada desde 2009, que sigue en desarrollo.",
+    "Y figura en la mayoria de las listas de mejores juegos de la historia.",
+    "Si alguien lo quiere jugar hoy, el remake de PS4 es la puerta mas comoda. Pero la PS2 original es la que tiene la nostalgia y la textura de la epoca.",
+    "Nuestro veredicto: IMPRESCINDIBLE."
+   ]
+  },
+  "09": {
+   "minutos": 1,
+   "guion": [
+    "Cuentanos en los comentarios: ¿cual es tu coloso favorito, o el que mas te costo?",
+    "Si te gusto la reseña, suscribete y activa la campana. Nos vemos en la proxima."
+   ]
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus",
+  "https://glitterberri.com/extended-developer-interview/making-of-the-colossi/",
+  "https://vandal.elespanol.com/noticia/1350791009/los-fans-de-shadow-of-the-colossus-han-buscado-durante-decadas-un-secreto-y-fumito-ueda-agradece-su-pasion/"
+ ]
+}

@@ -120,7 +120,7 @@ Write-Host "`n[1/2] Copiando HTML + imágenes..." -ForegroundColor Yellow
 # Recursivo: los episodios y shorts viven en subcarpetas por categoria desde
 # 2026-07-21 (rankings/top-precios/, colecciones/, shorts-html/datos/, etc.)
 $htmlFiles = Get-ChildItem -Path $RepoStudio -Filter "*.html" -File -Recurse |
-    Where-Object { $_.DirectoryName -notmatch '\\resenas($|\\)' -and $_.DirectoryName -notmatch '\\tarrobot-out($|\\)' }
+    Where-Object { $_.DirectoryName -notmatch '\\resenas($|\\)' -and $_.DirectoryName -notmatch '\\tarrobot-out($|\\)' -and $_.DirectoryName -notmatch '\\teleprompter($|\\)' }
 if ($Episodios.Count) {
     $htmlFiles = @($htmlFiles | Where-Object { $Episodios -contains [System.IO.Path]::GetFileNameWithoutExtension($_.Name) })
     Write-Host "  Modo incremental: solo $($Episodios -join ', ')" -ForegroundColor Magenta
@@ -147,6 +147,12 @@ foreach ($html in $htmlFiles) {
 
     Copy-Item -Path $html.FullName -Destination $destDir -Force
     Write-Host "  HTML → $destDir\$($html.Name)" -ForegroundColor Cyan
+    # Teleprompter (2026-12-05): <carpeta>\teleprompter\<slug>-teleprompter.html va al lado del deck.
+    $srcTp = Join-Path $html.DirectoryName "teleprompter\$slug-teleprompter.html"
+    if (Test-Path $srcTp) {
+        Copy-Item -Path $srcTp -Destination $destDir -Force
+        Write-Host "  TELEPROMPTER → $destDir\$slug-teleprompter.html" -ForegroundColor Cyan
+    }
 
     if (Test-Path $srcImgDir) {
         if (-not (Test-Path $destImgDir)) {
