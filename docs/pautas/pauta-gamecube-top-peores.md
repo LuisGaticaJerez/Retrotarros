@@ -34,22 +34,22 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 | # | Juego | Año | Editor | Evidencia (pantalla) | Premio comico |
 |---|-------|-----|--------|----------------------|---------------|
-| 10 | Pokémon Channel | 2003 | Nintendo | En 2 Listas (Metacritic 55) | Al juego donde ganas... viendo tele |
-| 9 | Mary-Kate and Ashley: Sweet 16 - Licensed to Drive | 2002 | Acclaim | En 2 Listas (Metacritic 49) | Al mario party sin fiesta |
-| 8 | MC Groovz Dance Craze | 2004 | Mad Catz | En 2 Listas (Metacritic: Generalmente Desfavorable) | Al baile que no sigue la musica |
-| 7 | Charlie and the Chocolate Factory | 2005 | 2K Games | En 2 Listas (Metacritic 39) | A la fabrica donde lo unico dulce es la musica |
-| 6 | Trigger Man | 2004 | Crave Entertainment | En 2 Listas (Ign 2) | A la oferta que todos rechazaron |
-| 5 | Universal Studios Theme Parks Adventure | 2001 | Kemco | En 3 Listas (Ign 3) | Al parque donde lo divertido es recoger basura |
-| 4 | Aquaman: Battle for Atlantis | 2003 | TDK Mediactive | En 3 Listas (Metacritic 27) | Al superman 64 submarino |
-| 3 | Batman: Dark Tomorrow | 2003 | Kemco | En 3 Listas (Game Informer 0,75) | Al murcielago que espero cuatro años en la cueva |
-| 2 | Monsters, Inc. Scream Arena | 2002 | THQ | En 4 Listas (Ign 2,5) | A la pelota de risa que no dio risa |
-| 1 | Charlie's Angels | 2003 | Ubi Soft | En 4 Listas (Metacritic 23) | Al peor puntaje de la historia de la consola |
+| 10 | Spyro: Enter the Dragonfly | 2002 | Universal Interactive | En 1 Lista (Metacritic 48; #1 de Cultured Vultures) | Al dragon que volo en camara lenta |
+| 9 | Pokémon Channel | 2003 | Nintendo | En 2 Listas (Metacritic 55) | Al juego donde ganas... viendo tele |
+| 8 | Mary-Kate and Ashley: Sweet 16 - Licensed to Drive | 2002 | Acclaim | En 2 Listas (Metacritic 49) | Al mario party sin fiesta |
+| 7 | MC Groovz Dance Craze | 2004 | Mad Catz | En 2 Listas (Metacritic: Generalmente Desfavorable) | Al baile que no sigue la musica |
+| 6 | Charlie and the Chocolate Factory | 2005 | 2K Games | En 2 Listas (Metacritic 39) | A la fabrica donde lo unico dulce es la musica |
+| 5 | Trigger Man | 2004 | Crave Entertainment | En 2 Listas (Ign 2) | A la oferta que todos rechazaron |
+| 4 | Universal Studios Theme Parks Adventure | 2001 | Kemco | En 3 Listas (Ign 3) | Al parque donde lo divertido es recoger basura |
+| 3 | Aquaman: Battle for Atlantis | 2003 | TDK Mediactive | En 3 Listas (Metacritic 27) | Al superman 64 submarino |
+| 2 | Batman: Dark Tomorrow | 2003 | Kemco | En 3 Listas (Game Informer 0,75) | Al murcielago que espero cuatro años en la cueva |
+| 1 | Monsters, Inc. Scream Arena | 2002 | THQ | En 4 Listas (Ign 2,5) | A la pelota de risa que no dio risa |
 
 ---
 
 ## Ficha de cada juego (lo que hay detras del slide)
 
-### #10 — Pokémon Channel (2003, Nintendo)
+### #9 — Pokémon Channel (2003, Nintendo)
 
 **En pantalla:** Una mascota virtual donde ves la tele junto a Pikachu y no mucho mas. GameSpot dijo que el juego es debil; GameSpy le puso 1 de 5. Cultured Vultures lo llama de las mascotas virtuales mas caras y superficiales. En Japon, Famitsu: 31 de 40.
 
@@ -59,7 +59,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 *Cue:* RETO 30 SEG: ver un programa con Pikachu sin cambiar de canal. CHISTE: 'es el unico juego donde el control remoto... no sirve para nada, porque tampoco hay otra cosa que hacer'. Tono: cariñoso, abre el top suave.
 
-### #9 — Mary-Kate and Ashley: Sweet 16 - Licensed to Drive (2002, Acclaim)
+### #8 — Mary-Kate and Ashley: Sweet 16 - Licensed to Drive (2002, Acclaim)
 
 **En pantalla:** Un juego de mesa con minijuegos y la licencia de las gemelas Olsen. IGN lo llamo un claro clon de Mario Party con la licencia pegada encima. Cultured Vultures y 8bitpickle lo ponen entre los peores: minijuegos mal explicados y olvidables.
 
@@ -69,7 +69,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 *Cue:* RETO 30 SEG: ganar un minijuego sin entender las reglas. CHISTE: 'el unico Mario Party donde el primer premio es olvidarlo'. Plantar: 'Acclaim... otra vez'.
 
-### #8 — MC Groovz Dance Craze (2004, Mad Catz)
+### #7 — MC Groovz Dance Craze (2004, Mad Catz)
 
 **En pantalla:** Un juego de baile con tapete incluido y modo para contar calorias. IGN dijo que es jugable, pero no divertido, y que los pasos no coinciden con la musica. WatchMojo dice que el timing casi nunca funciona.
 
@@ -79,7 +79,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 *Cue:* RETO 30 SEG: bailar un tema entero sin que el juego se desincronice. CHISTE: 'es el unico tapete donde la musica baila sola y nosotros... bueno, tambien'. Tono: reirnos de la mecanica, no de quien baila.
 
-### #7 — Charlie and the Chocolate Factory (2005, 2K Games)
+### #6 — Charlie and the Chocolate Factory (2005, 2K Games)
 
 **En pantalla:** Mandas a los Oompa Loompas a trabajar en la fabrica de Wonka. Nintendo Power le puso 2,5 de 10 por una camara torpe, y Cultured Vultures habla de graficos con errores y controles que enloquecen. Eso si: IGN elogio la banda sonora.
 
@@ -89,7 +89,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 *Cue:* RETO 30 SEG: mandar a un Oompa Loompa a soldar algo sin que la camara se pierda. CHISTE: 'la unica fabrica de chocolate donde el control es mas amargo que el cacao puro'.
 
-### #6 — Trigger Man (2004, Crave Entertainment)
+### #5 — Trigger Man (2004, Crave Entertainment)
 
 **En pantalla:** Un asesino a sueldo de la mafia que debe robar diamantes de la boveda de un casino. IGN le puso 2 de 10 y Nintendo Power, 1,3 de 5. Cultured Vultures dice que imita a El Padrino y Los Soprano sin su profundidad.
 
@@ -99,7 +99,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 *Cue:* RETO 30 SEG: apuntar a un enemigo sin que el movimiento lento ayude. CHISTE: 'una oferta que no podias rechazar... pero que los criticos rechazaron todas juntas'.
 
-### #5 — Universal Studios Theme Parks Adventure (2001, Kemco)
+### #4 — Universal Studios Theme Parks Adventure (2001, Kemco)
 
 **En pantalla:** Recorres Universal Studios juntando sellos en minijuegos, y para subir a un juego debes juntar basura. IGN lo llamo un lio de metas desordenadas, navegacion torpe y destinos aburridos. Y hay problemas de framerate de los peores de la consola.
 
@@ -109,17 +109,17 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 *Cue:* RETO 30 SEG: juntar basura para ganarte el derecho de subir a un juego. CHISTE: 'el unico parque de diversiones donde el pase de entrada es una bolsa de basura'.
 
-### #4 — Aquaman: Battle for Atlantis (2003, TDK Mediactive)
+### #3 — Aquaman: Battle for Atlantis (2003, TDK Mediactive)
 
 **En pantalla:** Un heroe que nada, pelea y maneja submarinos. TheGamer lo compara con Superman 64, con mala IA y misiones de submarino que no enganchan. Metacritic: 27. GameSpot, 2,3. Game Informer, 2 de 10.
 
 - Wikipedia: desarrollado por Lucky Chicken Games y publicado por TDK Mediactive (solo Norteamerica, 30 de julio de 2003; GameCube y Xbox). Niveles submarinos en que se nada y se pelea con punos, patadas y llaves, mas secuencias en que se pilotan submarinos contra naves enemigas.
 - Notas (GameCube): Metacritic 27/100 ('criticas generalmente desfavorables'; en Xbox, 26); Game Informer 2/10; GameSpot 2,3/10; IGN 3/10; Nintendo Power 1,6/5.
-- Las listas: TheGamer ('parecido a Superman 64: IA enemiga pobre y misiones de submarino que no atrapan'; callback: Superman 64 es el #1 del Top Peores de N64), Cultured Vultures ('combate frustrante y a veces incomprensible, lentitud y camaras que estorban') y 8bitpickle ('pelea repetitiva y navegacion submarina tediosa'). Dato curioso: salio el 30 de julio de 2003, tres semanas despues de Charlie's Angels (#1).
+- Las listas: TheGamer ('parecido a Superman 64: IA enemiga pobre y misiones de submarino que no atrapan'; callback: Superman 64 es el #1 del Top Peores de N64), Cultured Vultures ('combate frustrante y a veces incomprensible, lentitud y camaras que estorban') y 8bitpickle ('pelea repetitiva y navegacion submarina tediosa'). Dato curioso: salio el 30 de julio de 2003, tres semanas despues de Charlie's Angels (fuera del top, esta en el especial de pelicula).
 
 *Cue:* RETO 30 SEG: nadar con la camara tapando todo. CHISTE: 'es el unico superheroe cuyo mayor poder... es no ahogarse. Y ni eso'. Mencionar el callback al Superman 64 del Top N64.
 
-### #3 — Batman: Dark Tomorrow (2003, Kemco)
+### #2 — Batman: Dark Tomorrow (2003, Kemco)
 
 **En pantalla:** Anunciado en el E3 de 2001 como un mundo abierto, tardo cuatro años y llego como un juego lineal. Game Informer le puso 0,75 de 10 y lo llamo incomprensible y lleno de errores. Metacritic: 29. Eso si: la historia y la musica recibieron elogios.
 
@@ -129,17 +129,17 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 *Cue:* RETO 30 SEG: usar el gancho para llegar a un tejado sin que los controles se opongan. CHISTE: 'cuatro años de desarrollo... y el murcielago salio de la cueva, vio el resultado, y decidio quedarse adentro'. Hilo: Batman Forever, Mega Drive.
 
-### #2 — Monsters, Inc. Scream Arena (2002, THQ)
+### #1 — Monsters, Inc. Scream Arena (2002, THQ)
 
 **En pantalla:** Dodgeball con los personajes de Pixar y solo siete arenas. IGN dijo que es basico dodgeball, como el que jugabas en el patio del colegio. Game Informer: la falta de variedad apenas lo califica como juego. Aparece en 4 listas de peores.
 
 - Wikipedia: desarrollado por Radical Entertainment y publicado por THQ (Norteamerica, 19 de septiembre de 2002). Partidos de dodgeball de uno a cuatro jugadores: se lanzan 'bolas de risa' de distintas propiedades para sacar a los rivales y llenar los frascos de risa. Segun TheGamer, el contenido es escaso: solo siete arenas, con personajes limitados al inicio.
 - Notas: Metacritic 39/100; IGN 2,5/10 ('nada mas que dodgeball basico, del que jugabas en el patio del colegio'; elogio la banda sonora, 'espléndida', pero la jugabilidad 'aburrida hasta lo risible'); Game Informer 5/10 ('replica maravillosamente el encanto de la pelicula, pero la falta de variedad apenas lo califica siquiera como juego'); Nintendo Power 3,2/5; Jeuxvideo.com 10/20.
-- Las listas (4): TheGamer, WatchMojo, Cultured Vultures ('ejecucion perezosa y graficos horribles') y 8bitpickle ('coleccion de minijuegos rigida, hecha para ganar dinero rapido'). Es el que mas listas junta junto a Charlie's Angels (#1). Matiz: es un juego para ninos y el humor va a la ejecucion, no a la licencia.
+- Las listas (4): TheGamer, WatchMojo, Cultured Vultures ('ejecucion perezosa y graficos horribles') y 8bitpickle ('coleccion de minijuegos rigida, hecha para ganar dinero rapido'). Es el que mas listas junta de todo el top. Matiz: es un juego para ninos y el humor va a la ejecucion, no a la licencia.
 
 *Cue:* RETO 30 SEG: ganar una ronda de dodgeball sin que el juego te diga como. CHISTE: 'la pelota de risa es la unica cosa del juego que si funciona... porque da pena'. Plantar: 'el #1 empata en listas con este'.
 
-### #1 — Charlie's Angels (2003, Ubi Soft)
+### (fuera) — Charlie's Angels (2003, Ubi Soft)
 
 **En pantalla:** Un beat 'em up con las tres angeles y una camara que no coopera. Metacritic: 23. GameRankings: 24%, el mas bajo de todos los juegos de GameCube. GamesRadar lo puso entre los 50 peores de la historia y dijo que fue peor que la pelicula.
 
@@ -168,3 +168,8 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 **Slug:** `gamecube-top-peores`
 **Ultima actualizacion:** 2026-10-06
+
+
+## Correccion del 2026-12-05
+
+Sale Charlie's Angels (era el #1): ya esta en el especial de los peores juegos de pelicula (`retro-peliculas-peores`, #2, version PS2/GameCube) y por regla del canal no se repite. Todos suben un puesto: Monsters, Inc. Scream Arena queda #1. Entra Spyro: Enter the Dragonfly en el #10 (Metacritic 48 en GameCube; es el #1 de la lista de Cultured Vultures, una sola lista). Licencias: ahora 7 de 10. Caja de Spyro: NTSC USA de PriceCharting (169 x 240).

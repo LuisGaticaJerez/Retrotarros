@@ -7,34 +7,34 @@
 
 ## Gancho / Cold open
 
-Metroid Prime, Resident Evil 4 y The Wind Waker los conoce todo el mundo. Pero la GameCube tuvo juegos que la prensa puso muy arriba, con notas de 88 a 93 en Metacritic y premios de Juego del Año, y que hoy casi nadie nombra. Estos diez merecían más reconocimiento.
+Un seguidor nos preguntó si las joyas ocultas eran de verdad ocultas o solo los que no cupieron en el top 10. Esta versión es la respuesta: diez juegos de GameCube con notas de 83 a 93 en Metacritic que vendieron poco o que casi nadie nombra. Los famosos, como Soulcalibur II, Pikmin 2 o el remake de Resident Evil, no entran aunque sean buenísimos.
 
 ## Criterio
 
-- Muy bien criticados. La GameCube **sí tiene Metacritic**, así que el orden sale de la **nota Metacritic de la versión GameCube** (en los juegos que salieron en varias consolas cuenta solo la nota de GameCube).
-- Lanzados en NTSC USA.
-- No están en el Top Mundial del canal: quedan fuera Metroid Prime, Resident Evil 4, The Wind Waker, Super Smash Bros. Melee, Super Mario Sunshine, Pikmin, F-Zero GX, Eternal Darkness, Animal Crossing y Paper Mario: The Thousand-Year Door.
-- **Regla de orden (Luis, 2026-10-20): pesa más la crítica que el olvido.** El olvido solo desempata.
-- Tono: siempre positivo, vendiendo el juego, nunca comparándolo hacia abajo.
+- **Rehecho el 2026-12-05** con el criterio de joyas ocultas de Luis (2026-12-04), igual que la corrección de Xbox 360: la versión del 2026-10-22 tenía éxitos de ventas y sagas masivas.
+- Entran juegos con buena nota que **vendieron poco o son poco conocidos**. Los éxitos de ventas (del orden de 2 millones o más) y las sagas masivas quedan fuera aunque tengan mejor nota.
+- Orden: **nota Metacritic de la versión GameCube** (lista de la plataforma en legacy.prod.metacritic.com, leída el 2026-12-05). En los empates sube el que vendió menos.
+- Lanzados en NTSC USA, uno por franquicia, sin deportes anuales y ninguno repetido de otros rankings del canal: fuera los del Top Mundial de GameCube (Metroid Prime, Resident Evil 4, The Wind Waker, Smash Melee, Mario Sunshine, Pikmin, F-Zero GX, Eternal Darkness, Animal Crossing y Paper Mario: La Puerta Milenaria) y sus franquicias, Skies of Arcadia Legends (Skies of Arcadia está en el Top Mundial de Dreamcast) y Beyond Good & Evil (está en las Joyas ocultas de PS2). Fire Emblem: Path of Radiance y Phantasy Star Online están en el Top Precios.
+- Tono: siempre positivo, vendiendo el juego. La crítica dura vive solo en las notas.
 
 ## Ranking (#10 → #1)
 
-| # | Juego | Año NA | Editor NTSC USA | Metacritic (GameCube) | Respaldo de la crítica |
-|---|-------|--------|-----------------|-----------------------|------------------------|
-| 10 | NBA Street Vol. 2 | 2003 | EA Sports BIG | 88 | GameRankings 89 %; BBC Sport 93 %; nominado a Juego Deportivo de Acción (AIAS) |
-| 9 | Burnout 2: Point of Impact | 2003 | Acclaim | 89 | Edge: #75 de los 100 mejores (2007); nominado a Juego de Carreras (AIAS) |
-| 8 | Pikmin 2 | 2004 | Nintendo | 90 | GameRankings 89,44 %; IGN #6 de GameCube (2020); Nintendo Power #47 del Top 200 |
-| 7 | Star Wars Rogue Squadron II: Rogue Leader | 2001 | LucasArts | 90 | GameRankings 90,04 %; Mejor Juego de Acción del E3 2001; ONM #100 de Nintendo |
-| 6 | Tony Hawk's Pro Skater 4 | 2002 | Activision | 91 | GameSpot: Mejor Juego Alternativo de Deportes en GameCube; IGN 9 y 9,3 |
-| 5 | Resident Evil (remake) | 2002 | Capcom | 91 | Famitsu 39/40; IGN 9; GameSpot: mejor juego de abril de 2002 |
-| 4 | Prince of Persia: The Sands of Time | 2003 | Ubisoft | 92 | IGN 9,6 en GameCube; GameSpot: mejor juego de noviembre de 2003 |
-| 3 | Metroid Prime 2: Echoes | 2004 | Nintendo | 92 | GameRankings 92 %; Mejor Juego de GameCube 2004 (IGN, EGM, GameSpy) |
-| 2 | Soulcalibur II | 2003 | Namco | 93 | GameRankings 92 %; Juego de Pelea del Año (AIAS); Link exclusivo de GameCube |
-| 1 | Viewtiful Joe | 2003 | Capcom | 93 | Juego de GameCube del Año (IGN, USA Today, GMR); Diseño Más Innovador (Nintendo Power) |
+| # | Juego | Año NA | Editor NTSC USA | Metacritic (GC) | Ventas (Wikipedia salvo indicación) |
+|---|-------|--------|-----------------|-----------------|------------------------|
+| 10 | Metal Arms: Glitch in the System | 2003 | Sierra | 83 | Sin cifra; GamesRadar lo incluye en "los grandes juegos que nadie compró" |
+| 9 | Sega Soccer Slam | 2002 | Sega | 84 | Sin cifra; GameSpot: Mejor Juego que Nadie Jugó en GameCube 2002 |
+| 8 | Ikaruga | 2003 | Atari (Infogrames) | 85 | 33.860 físicas en Japón (DC + GC) |
+| 7 | Tales of Symphonia | 2004 | Namco | 86 | 953.000 en GameCube (Namco, 2007) |
+| 6 | Super Monkey Ball 2 | 2002 | Sega | 87 | 760.000 en EE. UU. a julio de 2006 |
+| 5 | NBA Street Vol. 2 | 2003 | EA Sports BIG | 88 | Sin cifra |
+| 4 | TimeSplitters 2 | 2002 | Eidos | 88 | Sin cifra |
+| 3 | Aggressive Inline | 2002 | Acclaim | 88 | Sin cifra; GMR 2004: "nadie lo compró" |
+| 2 | Burnout 2: Point of Impact | 2003 | Acclaim | 89 | Sin cifra |
+| 1 | Viewtiful Joe | 2003 | Capcom | 93 | Unas 275.000 en GameCube |
 
-**Desempates:** 93 (Viewtiful Joe sobre Soulcalibur II, por olvido), 92 (Metroid Prime 2 sobre Prince of Persia, por GameRankings 92 % y por olvido), 91 (Resident Evil sobre Tony Hawk's 4, exclusivo de GameCube), 90 (Rogue Leader sobre Pikmin 2, por GameRankings 90,04 contra 89,44).
+**Desempates:** 88 (Aggressive Inline #3, el fracaso documentado; TimeSplitters 2 #4; NBA Street Vol. 2 #5, el más conocido por licencia NBA). Criterio editorial: no hay cifras comparables. 83: entra Metal Arms sobre Freedom Fighters, XGIII y Hitman 2 por ser el más olvidado (GamesRadar).
 
-Fuente de críticas: cuadros de recepción y secciones de legado de los artículos de Wikipedia de cada juego (que citan Metacritic, GameRankings, IGN, GameSpot, Famitsu, Nintendo Power, Official Nintendo Magazine, Edge y los premios AIAS). Año y fechas NTSC USA: cajas de información de Wikipedia. Notas leídas con `scripts/wiki_reception.py`.
+**Fuera por vender demasiado o por saga masiva** (estaban en la versión anterior): Soulcalibur II (93), Metroid Prime 2: Echoes (92), Prince of Persia: Las Arenas del Tiempo (92), Resident Evil remake (91), Tony Hawk's Pro Skater 4 (91), Star Wars Rogue Leader (90) y Pikmin 2 (90).
 
 ## Qué vamos a decir de cada uno
 
@@ -46,8 +46,12 @@ Ver notas teleprompter en el HTML (tecla N). Cada slide trae la fuente de la cr�
 
 ## Notas de producción
 
-- Box arts: 10 de 10 cajas NTSC USA de libretro (`Nintendo - GameCube`). Verificadas visualmente en un mosaico.
-- Capturas generadas el 2026-10-22 (`python scripts/capture-slides.py gamecube-joyas-ocultas`), 14 PNG, revisadas sin desbordes. Imágenes en `studio/rankings/joyas-ocultas/img/gamecube-joyas-ocultas/`.
+- Deck regenerado el 2026-12-05 desde el HTML commiteado (el driver de `.cache` ya no existe), con `top_deck.py`, gráfica nueva y caja alta.
+- Cajas: NBA Street Vol. 2, Burnout 2 y Viewtiful Joe de libretro (se mantienen); Ikaruga reutilizada de la carpeta del Top Precios (640 x 908); Tales of Symphonia y Super Monkey Ball 2 de PriceCharting en buena resolución; Metal Arms, Sega Soccer Slam, TimeSplitters 2 y Aggressive Inline de PriceCharting en 169 x 240 (baja). Todas NTSC USA, revisadas en mosaico.
+- Colección: ninguno de los diez está en la colección de Retrotarros (CSV de GameEye, 2026-12-05). De la familia sí: Viewtiful Joe: Red Hot Rumble.
 - Sin pastilla de precio: es un ranking de calidad.
-- Reservas que quedaron afuera (nota Metacritic de GameCube): Super Monkey Ball 2 (87, Famitsu 31/40), Mario Kart: Double Dash!! (87; muy conocido), Beyond Good & Evil (87), SSX Tricky (87), Tales of Symphonia (86), The Legend of Zelda: Four Swords Adventures (86), Ikaruga (85, Famitsu 36/40), Metal Gear Solid: The Twin Snakes (85), Fire Emblem: Path of Radiance (85; ya está en el Top Precios), Skies of Arcadia Legends (84, EGM 9/9/9,5) y Luigi's Mansion (78).
-- Phantasy Star Online Episode I & II quedó descartado: la nota de Wikipedia (89) no queda claramente asociada a la versión de GameCube.
+
+---
+
+**Slug:** `gamecube-joyas-ocultas`
+**Última actualización:** 2026-12-05

@@ -7,8 +7,8 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ## Títulos sugeridos (elegir uno)
 
 1. **Los 10 PEORES juegos de GameCube de la historia** — 47 chars. (Recomendado)
-2. **Los 10 peores juegos de GameCube (el #1 tiene el puntaje más bajo de la consola)** — 80 chars.
-3. **GameCube: los 10 juegos más malos y por qué ocho tienen licencia** — 64 chars.
+2. **Los 10 peores juegos de GameCube (y un Spyro en cámara lenta)** — 64 chars.
+3. **GameCube: los 10 juegos más malos y por qué siete tienen licencia** — 65 chars.
 
 ---
 
@@ -17,23 +17,23 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ```
 Hoy hacemos el top que la GameCube no quería que hiciéramos 🕹️ Los 10 peores juegos de su historia, del malo al peor, con el humor de siempre y una regla: nos reímos del juego, no de la gente.
 
-Hay un parque de diversiones donde lo divertido es recoger basura, un Superman 64 submarino, un Batman que tardó cuatro años en llegar, una pelota de risa que no dio risa y un juego con el puntaje más bajo de toda la consola. Y ocho de los diez usan una licencia.
+Hay un parque de diversiones donde lo divertido es recoger basura, un Superman 64 submarino, un Batman que tardó cuatro años en llegar, un Spyro en cámara lenta y una pelota de risa que no dio risa. Y siete de los diez usan una licencia.
 
 ¿Cómo elegimos? Contamos en cuántas listas de “los peores” aparece cada juego (TheGamer, WatchMojo, Cultured Vultures, 8bitpickle y GamesRadar), desempatamos con las notas de la prensa y la leyenda de cada juego, y dejamos fuera lo que ya está en nuestro Top Mundial. El orden es nuestro: cuéntanos en los comentarios si lo cambiarías.
 
 00:00 Intro
 00:45 Cómo elegimos
-01:30 #10 Pokémon Channel
-03:30 #9 Mary-Kate and Ashley: Sweet 16 - Licensed to Drive
-05:30 #8 MC Groovz Dance Craze
-07:30 #7 Charlie and the Chocolate Factory
-09:30 #6 Trigger Man
-11:30 #5 Universal Studios Theme Parks Adventure
-13:30 #4 Aquaman: Battle for Atlantis
-15:30 #3 Batman: Dark Tomorrow
-17:30 #2 Monsters, Inc. Scream Arena
-19:30 #1 Charlie's Angels
-21:30 Ocho de diez tienen licencia
+01:30 #10 Spyro: Enter the Dragonfly
+03:30 #9 Pokémon Channel
+05:30 #8 Mary-Kate and Ashley: Sweet 16 - Licensed to Drive
+07:30 #7 MC Groovz Dance Craze
+09:30 #6 Charlie and the Chocolate Factory
+11:30 #5 Trigger Man
+13:30 #4 Universal Studios Theme Parks Adventure
+15:30 #3 Aquaman: Battle for Atlantis
+17:30 #2 Batman: Dark Tomorrow
+19:30 #1 Monsters, Inc. Scream Arena
+21:30 Siete de diez tienen licencia
 23:00 Game Over
 
 Suscríbete y dinos qué consola quieres que siga en el Top Peores.
@@ -52,7 +52,7 @@ Nicho/relleno (opcional): `#CharliesAngels #WorstGames #Kemco #RetroTarros #Chil
 ## Tags YouTube (keywords, separadas por coma)
 
 ```
-peores juegos gamecube, peores juegos de nintendo gamecube, gamecube, nintendo gamecube, charlie's angels gamecube, batman dark tomorrow, aquaman battle for atlantis, monsters inc scream arena, universal studios theme parks adventure, juegos malos retro, top 10 peores juegos, retrogaming, videojuegos retro, retrotarros
+peores juegos gamecube, peores juegos de nintendo gamecube, gamecube, nintendo gamecube, spyro enter the dragonfly, batman dark tomorrow, aquaman battle for atlantis, monsters inc scream arena, universal studios theme parks adventure, juegos malos retro, top 10 peores juegos, retrogaming, videojuegos retro, retrotarros
 ```
 
 ---
@@ -81,7 +81,7 @@ Video completo en el canal.
 ## Notas de producción
 
 - **Capítulos:** timestamps estimados sobre estructura de 22-26 min. Ajustar al corte real (primero en 00:00, mínimo 3 capítulos de 10s+).
-- **Miniatura sugerida:** collage de las cajas de Charlie's Angels, Batman: Dark Tomorrow y Aquaman: Battle for Atlantis + texto "LOS 10 PEORES · GAMECUBE" + TarroBot con cara de sospecha (`studio/branding/tarrobot/expresiones/sospecha.png`).
+- **Miniatura sugerida:** collage de las cajas de Monsters, Inc. Scream Arena, Batman: Dark Tomorrow y Aquaman: Battle for Atlantis + texto "LOS 10 PEORES · GAMECUBE" + TarroBot con cara de sospecha (`studio/branding/tarrobot/expresiones/sospecha.png`).
 - Fuente de datos: `docs/pautas/pauta-gamecube-top-peores.md`.
 
 ---
@@ -102,4 +102,4 @@ Video completo en el canal.
 ---
 
 **Slug:** `gamecube-top-peores`
-**Última actualización:** 2026-10-06
+**Última actualización:** 2026-12-05 · 2026-10-06
