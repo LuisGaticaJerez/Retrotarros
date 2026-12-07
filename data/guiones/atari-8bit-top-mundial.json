@@ -1,0 +1,186 @@
+{
+ "titulo": "Atari 800XL / 65XE Top Mundial",
+ "slides": {
+  "01": {
+   "minutos": 1.5,
+   "guion": [
+    "Bienvenidos a Retrotarros. Hoy nos vamos a los computadores: los diez mejores juegos de la familia Atari de 8 bits, la del 800XL y el 65XE.",
+    "Aqui hay un simulador espacial que vendio maquinas, un juego de estrategia que todavia se estudia en escuelas de diseño y un gato que se mete por las ventanas. Vamos de a poco.",
+    "Ojo con algo: esto no es un ranking de ventas. Es consenso de la critica y peso historico."
+   ]
+  },
+  "02": {
+   "minutos": 2,
+   "guion": [
+    "Primero, el contexto, porque el titulo dice dos maquinas y el ranking es uno solo.",
+    "El 800XL salio en 1983 y el 65XE en 1985. Pero los dos son parte de la misma familia: la linea Atari de 8 bits, que partio a fines de 1979 con el Atari 400 y el Atari 800.",
+    "Un cartucho o un disco que corre en uno, corre igual en el otro. Hacer dos rankings separados nos habria dado la misma lista dos veces.",
+    "Y algo que hay que entender de esta familia: eran computadores, no consolas. Tenian teclado, disquetera, casetera. Por eso en este top hay juegos que en una consola de la epoca simplemente no existian: wargames de turnos, estrategia economica para cuatro jugadores, simuladores con mapa galactico.",
+    "Y un aviso: aqui no esta todo lo famoso. Hay juegos que salieron en todos lados y se recuerdan mas en otras maquinas. Aqui va lo que brillo de verdad en la familia Atari.",
+    "Partimos."
+   ]
+  },
+  "03": {
+   "minutos": 3,
+   "guion": [
+    "Numero diez: Boulder Dash, de First Star Software, 1984.",
+    "Lo hicieron Peter Liepa y Chris Gray. Tu eres Rockford, un minero que cava tuneles por una cueva juntando diamantes. Cuando juntas los suficientes se abre la salida, y tienes que llegar antes de que se acabe el tiempo.",
+    "Lo genial es la fisica. Las rocas y los diamantes caen cuando les sacas la tierra de abajo, y ruedan si estan apilados. Una roca que cae encima tuyo te mata. Pero una roca que cae encima de un enemigo lo puede convertir en diamantes.",
+    "Y los enemigos son raros: mariposas, luciernagas, y una ameba que crece sola y va tapando la cueva. Si la encierras, se transforma en diamantes. Si crece demasiado, se convierte en rocas. Cada nivel es casi un puzle.",
+    "Segun Wikipedia, vendio mas de medio millon de copias, y llego hasta los arcades, con una version de Exidy.",
+    "El juego original trae dieciseis cuevas, mas cuatro niveles de bonificacion entre medio, y cada cueva tiene varios niveles de dificultad. O sea, harta rejugabilidad para un juego de 1984.",
+    "Y el detalle que nos importa: tuvo tantas secuelas y versiones que la franquicia sigue viva cuarenta años despues. Pocos juegos de 1984 pueden decir eso."
+   ]
+  },
+  "04": {
+   "minutos": 3,
+   "guion": [
+    "Numero nueve: Eastern Front 1941, de Chris Crawford, 1981.",
+    "Es un wargame: recreas la invasion alemana a la Union Sovietica en la Segunda Guerra Mundial. Tu manejas las unidades alemanas y el computador maneja a los sovieticos.",
+    "Como se juega: por turnos semanales. Le das ordenes a cada unidad con el joystick, terminas el turno, y todo se mueve a la vez. Y el clima cambia: llega el barro, llega la nieve, y tus unidades se frenan. La partida completa son cuarenta y un turnos.",
+    "Y tecnicamente lucia la maquina: el mapa de Rusia es enorme y se desplaza suave por la pantalla, algo que pocos computadores de la epoca hacian asi.",
+    "Lo interesante es como se vendio. Salio en agosto de 1981 por el Atari Program Exchange, el catalogo por correo de Atari, donde los programadores mandaban sus juegos y cobraban derechos.",
+    "Segun Wikipedia, vendio mas de sesenta mil copias, algo enorme para un wargame, y a Crawford le dejo unos cuarenta mil dolares en derechos. Despues Atari lo saco en cartucho.",
+    "La revista Creative Computing lo eligio juego del año en 1981. Y en 2013 Crawford libero el codigo fuente.",
+    "En 1984 escribio The Art of Computer Game Design, uno de los primeros libros serios sobre como se diseña un videojuego.",
+    "Chris Crawford despues se volvio uno de los grandes teoricos del diseño de juegos. Eso parte aqui."
+   ]
+  },
+  "05": {
+   "minutos": 3,
+   "guion": [
+    "Numero ocho: Alley Cat, de Synapse Software, 1983.",
+    "Ojo con este, porque lo vamos a volver a ver en el Top Precios.",
+    "Tu eres Freddy, un gato callejero. Saltas por los tarros de basura, la reja y los cordeles de ropa para llegar a las ventanas abiertas del edificio. Y cada departamento es un minijuego distinto.",
+    "En uno te comes los peces de una pecera sin que te pillen las anguilas. En otro persigues ratones que salen de un queso gigante. En otro te tienes que robar el pajaro de la jaula. Y mientras, hay un perro que te persigue.",
+    "Si cumples, llegas a Felicia, la gata que te espera arriba, y el juego sube la dificultad.",
+    "Segun Wikipedia, la idea partio con un prototipo de una pantalla que hizo John Harris, y Bill Williams lo convirtio en el juego completo. Synapse lo saco para Atari 8 bits en 1983, y en 1984 salio la version de IBM PC, que mucha gente recuerda de los computadores del colegio o de la oficina.",
+    "Y lo que mas recuerda la gente es la personalidad: los maullidos, las ventanas que se abren y se cierran, y esa sensacion de que el edificio entero esta vivo.",
+    "Es corto, es simple, y engancha. Por eso esta en el top."
+   ]
+  },
+  "06": {
+   "minutos": 3,
+   "guion": [
+    "Numero siete: Rescue on Fractalus, de LucasFilm Games, 1985.",
+    "Si, la empresa de George Lucas. Este fue uno de los dos primeros juegos de su division de videojuegos, junto con Ballblazer, que viene altiro. Despues esa division se llamaria LucasArts.",
+    "Lo diseño David Fox. Pilotas una nave en primera persona sobre un planeta lleno de montañas, buscando pilotos derribados. Aterrizas cerca, el piloto corre hacia tu nave, le abres la escotilla y lo subes. Todo mientras los enemigos te disparan desde las cumbres.",
+    "Las montañas estan hechas con fractales, una tecnica matematica que genera terreno solo. En 1985, en un computador de 8 bits, eso era impresionante.",
+    "Y la leyenda: a veces el que corre hacia tu nave no es un piloto. Es un Jaggi, el alienigena enemigo, disfrazado. Se pega al vidrio de la cabina y te da el susto de tu vida. Segun Wikipedia, el equipo dejo eso fuera del manual a proposito, para que fuera sorpresa.",
+    "El nombre de trabajo del proyecto era Behind Jaggi Lines. Y Epyx fue la que lo distribuyo.",
+    "Y la sensacion es distinta a todo lo de la epoca: vuelas bajo, entre cerros, de noche, sin saber que hay detras de la proxima montaña.",
+    "Computer Gaming World despues lo puso entre los mejores juegos de todos los tiempos."
+   ]
+  },
+  "07": {
+   "minutos": 3,
+   "guion": [
+    "Numero seis: Ballblazer, tambien de LucasFilm Games, 1985.",
+    "El otro debut del estudio. Y es un deporte del futuro: uno contra uno, cada jugador en una nave llamada rotofoil, en una cancha cuadriculada. Hay que agarrar una pelota de energia y meterla en el arco del rival, que se mueve de lado a lado.",
+    "La gracia tecnica es la pantalla dividida. Cada jugador tiene su mitad, con vista en primera persona, y las dos corren a la vez. Puedes jugar contra un amigo o contra el computador.",
+    "Lo diseño David Levine, y tambien lo distribuyo Epyx.",
+    "Y la musica tiene historia: la cancion del juego, Song of the Grid, la genera el propio juego en vivo con una tecnica que invento Peter Langston, que va armando la melodia con pedazos sobre una base fija. Nunca suena exactamente igual.",
+    "Y aunque se ve simple, es de reflejos: la pelota rebota, el rival te la puede quitar de un golpe, y hay que calcular el disparo con el arco moviendose.",
+    "La revista Zzap le puso noventa y ocho por ciento. Y en 1990 tuvo una secuela, Masterblazer."
+   ]
+  },
+  "08": {
+   "minutos": 3,
+   "guion": [
+    "Numero cinco: Archon, The Light and the Dark, 1983.",
+    "Lo hicieron Jon Freeman, Paul Reiche y Anne Westfall, de Free Fall Associates, y lo publico Electronic Arts en noviembre de 1983.",
+    "Mira la idea: es un tablero tipo ajedrez, de nueve por nueve, con el bando de la luz contra el de la oscuridad. Cada lado tiene dieciocho piezas de ocho tipos: unicornios, dragones, golems, un mago, una hechicera.",
+    "Pero cuando una pieza ataca a otra, no se la come y ya. Se abre una arena y las dos pelean en tiempo real, de accion. Y un bando mas debil puede ganar si el que maneja es mas habil.",
+    "Hay mas capas: el tablero tiene casillas que cambian de color con el tiempo y le dan ventaja a uno u otro bando. Hay cinco puntos de poder, y si ocupas los cinco, ganas. Y el mago y la hechicera tienen siete hechizos.",
+    "Gano un premio Arkie en 1984 y Computer Gaming World lo puso entre los mejores juegos de la historia. En 1984 salio Archon II.",
+    "Y el detalle de diseño: las piezas no son iguales en los dos bandos. La luz y la oscuridad tienen criaturas distintas, con poderes distintos, y aun asi el juego esta equilibrado.",
+    "Es de esos juegos que se juegan mejor con alguien al lado."
+   ]
+  },
+  "09": {
+   "minutos": 3,
+   "guion": [
+    "Numero cuatro: Miner 2049er, de Big Five Software, 1982.",
+    "Lo hizo Bill Hogue. Tu eres Bounty Bob, un minero que recorre diez niveles de una mina. Tienes que pisar cada parte del piso para marcarla, mientras esquivas a los mutantes. Y si tomas un objeto, por un rato te los puedes comer.",
+    "Es de los plataformeros de varias pantallas mas influyentes de su epoca. Tiene ascensores, toboganes, plataformas que se mueven y hasta un cañon.",
+    "Y hay un reloj: cada nivel tiene un contador de bonificacion que va bajando, y si llega a cero, pierdes una vida. Entonces no puedes pensar mucho cada salto.",
+    "Salio en diciembre de 1982 en un cartucho de dieciseis kilobytes. Big Five era un estudio chico de Van Nuys, en California, y el juego fue un exito: segun Wikipedia, se porto a veintidos sistemas.",
+    "Gano el Arkie al juego del año en 1984, y la revista Video dijo que era el juego casero mas jugado. Una sola fuente, ojo, pero da la idea.",
+    "Y tuvo secuela: Bounty Bob Strikes Back, que vamos a ver en el Top Precios."
+   ]
+  },
+  "10": {
+   "minutos": 3,
+   "guion": [
+    "Numero tres: Pitfall II, Lost Caverns.",
+    "Lo diseño David Crane, el mismo del primer Pitfall, y salio en febrero de 1984, primero en la Atari 2600.",
+    "Aqui Pitfall Harry baja a unas cavernas enormes buscando a su sobrina Rhonda, a su gato Quickclaw y el diamante Raj. Hay murcielagos, escorpiones, anguilas, condores.",
+    "Y la gran idea: los puntos de control. Cuando tocas una cruz, ese es tu punto de partida. Si te matan, vuelves ahi, no al principio. Hoy lo damos por sentado en cualquier plataformero, pero en 1984 era novedad.",
+    "Ademas, no hay game over como en el primero. Si te mata un bicho, pierdes puntos y vuelves a la ultima cruz. El desafio es terminar con el mejor puntaje, no sobrevivir.",
+    "Segun Wikipedia, fue de los juegos de consola mas vendidos de ese año.",
+    "Y la version de los computadores Atari, que porto Mike Lorenzen, trae una sorpresa: cuando terminas la aventura normal se abre un mundo extra, con niveles nuevos. Por eso esta version es la favorita de muchos."
+   ]
+  },
+  "11": {
+   "minutos": 3,
+   "guion": [
+    "Numero dos: Star Raiders, de Atari.",
+    "Lo programo Doug Neubauer y salio en marzo de 1980, a los meses de que llegaran el Atari 400 y el 800.",
+    "Eres el piloto de una nave en primera persona, peleando contra los Zylons. Ves el espacio desde la cabina, con estrellas que pasan, y disparas a las naves enemigas que se acercan.",
+    "Pero tiene una capa de estrategia: un mapa galactico, dividido en sectores, donde ves donde estan los Zylons y donde estan tus bases. Saltas al hiperespacio de sector en sector, cuidas la energia, y si te dañan, puedes atracar en una base para repararte.",
+    "Y tiene niveles de dificultad: Novato, Piloto, Guerrero y Comandante. En los mas altos, los Zylons atacan tus bases y si las destruyen pierdes donde repararte.",
+    "Y al final te dan un rango segun como jugaste. Si lo hiciste mal, te puede tocar algo como Galactic Cook, cocinero galactico.",
+    "Todo eso en un cartucho de ocho kilobytes. Es de esos juegos que uno no entiende como cabian.",
+    "Fue el juego que vendio la maquina. Mucha gente se compro un Atari 800 para jugar Star Raiders.",
+    "Segun Wikipedia, influyo en Elite y en Wing Commander, y en 2007 lo pusieron en una lista de diez juegos para preservar en la Biblioteca del Congreso de Estados Unidos."
+   ]
+  },
+  "12": {
+   "minutos": 4,
+   "guion": [
+    "Y el numero uno: M.U.L.E., de 1983.",
+    "Lo diseño Dani Bunten Berry, de Ozark Softscape, y lo publico Electronic Arts en su primer año.",
+    "La historia: cuatro colonos llegan al planeta Irata. Fijate en el nombre: es Atari al reves.",
+    "Como se juega: cada turno, cada jugador elige un terreno y le pone una mula, un robot que produce comida, energia, mineral o cristita. Despues viene la subasta, y ahi esta la magia: los cuatro jugadores compran y venden en tiempo real, y el precio sube o baja segun la oferta y la demanda.",
+    "Si nadie produce comida, la comida se dispara. Si todos hacen mineral, el mineral no vale nada. Compites con los otros, pero si la colonia entera fracasa, pierden todos.",
+    "La partida normal dura doce turnos, y al final gana el colono con mas riqueza. Pero el juego tambien te dice si la colonia sobrevivio, y eso cambia todo el tono de la partida.",
+    "Y hay eventos aleatorios: piratas, tormentas, terremotos. Y un bicho, el Wampus, que si lo pillas te da plata.",
+    "Vendio poco, segun Wikipedia unas treinta mil copias. Pero su fama crecio con los años. Computer Gaming World lo puso en el puesto tres de los mejores juegos de todos los tiempos en 1996.",
+    "Y la herencia: Will Wright le dedico Los Sims a Dani Bunten. Y segun Wikipedia, Miyamoto lo nombro como influencia de Pikmin.",
+    "Un juego de economia para cuatro personas, en 1983. Por eso esta en el trono."
+   ]
+  },
+  "13": {
+   "minutos": 2,
+   "guion": [
+    "Si miras el top completo, tiene un patron.",
+    "Hay plataformeros que marcaron el camino, como Miner 2049er y Pitfall II. Hay simuladores que una consola de la epoca no podia hacer, como Star Raiders y Rescue on Fractalus. Y hay estrategia pura, como Eastern Front y M.U.L.E.",
+    "Y fijate en las fechas: casi todo es de 1980 a 1985. Es la epoca de oro de la linea, antes de que la competencia de otros computadores y las consolas nuevas se llevaran a los estudios a otras maquinas.",
+    "Esa mezcla existe porque esto era un computador. Disquetera, teclado, memoria. Los estudios chicos podian experimentar.",
+    "Y varios de estos estudios despues se hicieron gigantes: LucasFilm Games se volvio LucasArts, y Electronic Arts partio aqui."
+   ]
+  },
+  "14": {
+   "minutos": 1,
+   "guion": [
+    "Te toca a ti. ¿Estas de acuerdo con M.U.L.E. en el trono? ¿Que juego te falto?",
+    "Cuentanos en los comentarios y suscribete. Lo que viene es el Top Precios de Atari 8 bits, y Alley Cat va a volver.",
+    "[Coco cierra en la bateria]"
+   ]
+  }
+ },
+ "fuentes": [
+  "https://en.wikipedia.org/wiki/Boulder_Dash_(video_game)",
+  "https://en.wikipedia.org/wiki/Eastern_Front_(1941)",
+  "https://en.wikipedia.org/wiki/Alley_Cat_(video_game)",
+  "https://en.wikipedia.org/wiki/Rescue_on_Fractalus!",
+  "https://en.wikipedia.org/wiki/Ballblazer",
+  "https://en.wikipedia.org/wiki/Archon:_The_Light_and_the_Dark",
+  "https://en.wikipedia.org/wiki/Miner_2049er",
+  "https://en.wikipedia.org/wiki/Pitfall_II:_Lost_Caverns",
+  "https://en.wikipedia.org/wiki/Star_Raiders",
+  "https://en.wikipedia.org/wiki/M.U.L.E.",
+  "https://en.wikipedia.org/wiki/Atari_8-bit_computers",
+  "https://www.atarimania.com/"
+ ]
+}

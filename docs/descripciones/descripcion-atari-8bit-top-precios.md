@@ -6,55 +6,35 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes.
 
 ## Títulos sugeridos (elegir uno)
 
-1. **Atari 800XL / 65XE: los juegos más caros y ninguno es el que crees** — 62 chars. (Recomendado)
-2. **El juego de Atari que venía GRATIS hoy vale casi 900 dólares** — 60 chars.
+1. **Atari 800XL / 65XE: los juegos más caros y ninguno es el que crees** (Recomendado)
+2. **El abuelo de Leisure Suit Larry es el juego más caro de Atari 8 bits**
 
 ---
 
 ## Descripción (copiar/pegar)
 
 ```
-PriceCharting apenas trackea 150 juegos para toda la familia Atari de 8 bits -mucho menos que otras consolas. Pero esa poca cobertura hace que el top real sorprenda: ningún publisher grande aparece, y el más caro es una auténtica paradoja 💰
+La familia Atari de 8 bits casi no tiene ventas completas registradas: hay juegos que aparecen con caja una vez cada varios años. Por eso el top real sorprende: ningún publisher grande aparece, y el número uno es una aventura de texto para adultos de 1981 💰
 
-Alley Cat venía PREINSTALADO de fábrica en muchas 800XL y 65XE -por eso casi nadie guardó la caja, y hoy es el cartucho suelto más caro de toda la plataforma (~894 dólares). Del piso al techo: Airball, Crystal Castles, Mario Bros. (con licencia de Atarisoft), hasta Ultima I de Richard Garriott. Y cerramos con el santo grial: Caverns of Callisto, el segundo juego que publicó Origin Systems en su año de fundación -hoy ridículamente difícil de encontrar completo.
+Del piso al techo: Mario Bros. en cartucho XE, Bounty Bob Strikes Back!, Super Zaxxon, Attack of the Mutant Camels de Jeff Minter, Ultima I de Richard Garriott, Alley Cat y Softporn Adventure, el abuelo de Leisure Suit Larry, que completo ronda los 920 dólares. Y cerramos con el santo grial: Caverns of Callisto, el segundo juego que publicó Origin Systems, que hoy casi no se encuentra completo.
 
-Precios CIB actualizados agosto 2026, vía PriceCharting. Valores aproximados, nunca consejo de inversión.
+Precios CIB (completo, NTSC USA) de diciembre 2026, vía PriceCharting. Valores aproximados, nunca consejo de inversión.
 
-¿Sabían que Alley Cat era el más caro? ¿Conocían Caverns of Callisto antes de este video? Cuéntanos en los comentarios.
-
-00:00 Cold open
-00:30 Contexto: menos trackeado, más sorpresa
-01:30 #10 Airball (~$185)
-03:00 #9 Crystal Castles (~$192)
-04:30 #8 Carnival Massacre (~$200)
-06:00 #7 Mario Bros. (~$200)
-07:30 #6 Chopper Rescue (~$250)
-09:00 #5 Captain Beeble (~$325)
-10:30 #4 Attack of the Mutant Camels (~$516)
-12:00 #3 Diamond Mine (~$525)
-13:30 #2 Ultima I: The Original (~$879)
-15:00 #1 Alley Cat (~$894)
-16:30 Rareza: Caverns of Mars (origen APX)
-17:30 Santo Grial: Caverns of Callisto (~$996)
-19:00 Análisis del top
-20:00 Cierre
+¿Sabían que una aventura de texto era la más cara? ¿Conocían Caverns of Callisto antes de este video? Cuéntanos en los comentarios y suscríbete para no perderte el próximo top 🕹️
 
 Retrotarros — Nostalgia + Juegos + Música.
 
-#Atari #Retrogaming #Atari8bit #TopPrecios #Nostalgia
+#TopPrecios #Atari #Atari8bit #Retrogaming #Retrotarros
 ```
 
+Capítulos: se agregan después de editar, con los tiempos reales.
+
 ---
-
-## Hashtags adicionales (pool)
-
-Masivos: `#Atari #Retrogaming #Atari8bit #TopPrecios #Nostalgia #Gaming`
-Nicho: `#AlleyCat #CavernsOfCallisto #OriginSystems #Coleccionismo`
 
 ## Tags YouTube (keywords)
 
 ```
-atari 800xl juegos caros, atari 65xe precios, alley cat atari precio, caverns of callisto, ultima i atari, attack of the mutant camels, pricecharting atari, coleccionismo retro, retrotarros
+atari 800xl juegos caros, atari 65xe precios, atari 8 bits, alley cat atari, caverns of callisto, ultima i atari, attack of the mutant camels, super zaxxon atari, bounty bob strikes back, softporn adventure, pricecharting atari, juegos retro caros, coleccionismo retro, top precios, retrotarros
 ```
 
 ---
@@ -62,16 +42,16 @@ atari 800xl juegos caros, atari 65xe precios, alley cat atari precio, caverns of
 ## Comentario fijado
 
 ```
-¿Sabían que Alley Cat era el más caro? ¿Conocían Caverns of Callisto antes de este video? Cuéntanos en los comentarios.
+¿Sabían que una aventura de texto era la más cara? ¿Conocían Caverns of Callisto antes de este video? Cuéntanos en los comentarios.
 ```
 
 ## Notas de producción
 
-- **Miniatura sugerida:** box art de Alley Cat + Caverns of Callisto + texto "MÁS DE $900" + TarroBot.
+- **Miniatura sugerida:** caja de Alley Cat + Caverns of Callisto (no usar la caja de Softporn) + texto "CASI $1.000" + TarroBot.
 - Fuente de datos: `docs/pautas/pauta-atari-8bit-top-precios.md`.
 
 ---
 
 **Slug:** `atari-8bit-top-precios`
 **Formato:** Ranking (episodio largo, horizontal)
-**Última actualización:** 2026-08-20
+**Última actualización:** 2026-12-07
