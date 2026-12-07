@@ -17,18 +17,20 @@ Precios CIB (cartucho + caja + manual, NTSC USA) leidos directo del listado de P
 
 | # | Juego | CIB | Por que |
 |---|---|---|---|
-| 10 | The Punisher | USD 260 | Beat'em up Capcom con licencia Marvel (1994) |
-| 9 | Sparkster | USD 262 | Secuela espiritual de Rocket Knight, Konami (1994) |
-| 8 | Skeleton Krew | USD 281 | Core Design, late release 1995 |
-| 7 | Trouble Shooter | USD 282 | Vic Tokai, shooter con dos heroinas (1991) |
-| 6 | Elemental Master | USD 298 | Technosoft via Renovation, shmup de culto (1993) |
-| 5 | Aero the Acro-Bat 2 | USD 331 | Sunsoft, la brecha suelto/completo mas grande de la tabla (1994) |
+| 10 | Splatterhouse 3 | USD 255 | Namco, cierre de la trilogia de terror (1993) |
+| 9 | The Punisher | USD 260 | Beat'em up Capcom con licencia Marvel (1994) |
+| 8 | Sparkster | USD 262 | Secuela espiritual de Rocket Knight, Konami (1994) |
+| 7 | Skeleton Krew | USD 281 | Core Design, late release 1995 |
+| 6 | Trouble Shooter | USD 282 | Vic Tokai, shooter con dos heroinas (1991) |
+| 5 | Elemental Master | USD 298 | Technosoft via Renovation, shmup de culto (1993) |
 | 4 | Zero the Kamikaze Squirrel | USD 430 | Spin-off de la serie Aero (1994) |
 | 3 | MUSHA | USD 900 | Compile / Seismic, uno de los mejores shmups de Genesis (1991) |
 | 2 | Spider-Man: Maximum Carnage [QVC Collector's Edition] | USD 988 | Box set QVC con cartucho rojo, comic, pines y certificado (~5.000 copias) |
 | 1 | Crusader of Centy | USD 1.378 | El "Zelda" de Genesis, Atlus (1994) |
 
 **Sobre Spider-Man Maximum Carnage:** el cartucho negro estandar vale solo ~USD 54. Lo que dispara el precio es el box set completo QVC Collector's Edition.
+
+**Correccion del 2026-12-07:** sale Aero the Acro-Bat 2 por la regla de una entrada por franquicia (Zero the Kamikaze Squirrel es spin-off de Aero) y entra Splatterhouse 3 (USD 255, Now Production / Namco, 1993) en el #10. Splatterhouse 2 queda fuera por ser de la misma saga. Spider-Man QVC se queda: el de SNES es otra edicion, con otra caja y otro precio (criterio de Luis, 2026-12-07: repetido es solo el mismo caso y el mismo precio).
 
 ## Rarezas / No-Retail (de menos a mas caro)
 
@@ -43,7 +45,6 @@ Precios CIB (cartucho + caja + manual, NTSC USA) leidos directo del listado de P
 
 - Lo caro no es lo bueno: Streets of Rage 2 o Sonic 2 (joyas del top mundial) son baratos. Lo caro es lo raro.
 - El Spider-Man "cartucho rojo" en realidad es el box set QVC completo: el cartucho suelto vale casi nada.
-- Aero the Acro-Bat 2 cuesta casi cinco veces mas completo que suelto: la caja es lo que se encarece.
 - El Tetris prohibido: dato que casi nadie conoce; la cifra del millon es leyenda de subasta fallida.
 
 ## Veredicto (slide 17)
