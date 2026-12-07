@@ -18,11 +18,13 @@ El juego mas caro del Saturn americano valia 5 mil dolares y solo lo conseguias 
 
 > **REFORGE 2026-10-15 (episodio sin grabar):** releido el listado "Most Expensive Sega Saturn" de PriceCharting con columnas exactas, y confirmadas las fichas de los nuevos. Al top anterior le faltaban juegos mas caros que su #9, #8 y #7. **Entran:** BattleSport (#3), Mega Man X4, Herc's Adventures y Lunacy. **Salen:** Radiant Silvergun (solo listado JP), Shining Force III y Contra: Legacy of War. Los demas suben de puesto.
 
+> **CORRECCION 2026-12-07 (reglas de Luis):** sale Mega Man X4 (una entrada por franquicia: Mega Man 8 queda en el #5) y entra Resident Evil en el #10 (unos USD 370 CIB en diciembre; era el siguiente del listado de PriceCharting). Lunacy y Herc's Adventures suben un puesto. En diciembre Herc's marca unos USD 365, casi empatado con Resident Evil: releer todos los precios el dia de la grabacion. Resident Evil de Saturn es otra consola, otra caja y otro precio que el de PlayStation: no cuenta como repetido.
+
 | # | Juego | CIB (PriceCharting oct 2026) | Por que |
 |---|---|---|---|
-| 10 | Lunacy | ~$390 | Atlus 1997; sin caja NTSC USA confiable (slide con marcador de color) |
-| 9 | Herc's Adventures | ~$403 | Aventura de accion de LucasArts, mitologia griega |
-| 8 | Mega Man X4 | ~$406 | Version Saturn del X4 (Capcom, 1997) |
+| 10 | Resident Evil | ~$370 (dic) | Port de Nextech (Capcom, 1997) con modo Batalla y enemigos exclusivos |
+| 9 | Lunacy | ~$390 | Atlus 1997; sin caja NTSC USA confiable (slide con marcador de color) |
+| 8 | Herc's Adventures | ~$403 | Aventura de accion de LucasArts, mitologia griega |
 | 7 | The House of the Dead | ~$445 | Origen de la saga de zombies, late release 1998 |
 | 6 | Saturn Bomberman | ~$500 | Party game (top mundial), demanda multiplayer |
 | 5 | Mega Man 8 | ~$621 | Version Saturn con 2 jefes exclusivos |
