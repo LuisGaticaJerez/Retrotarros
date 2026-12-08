@@ -53,3 +53,8 @@ El espejo del Top Mundial de Dreamcast: los 10 peores juegos, **para reirnos**. 
 - Gameplay para las 10 TarroVisiones (clips con TarroDL).
 - Miniatura.
 - Grabar.
+
+## Teleprompter y cruce con el Top Precios (2026-12-08)
+
+- Guion en `data/guiones/dreamcast-top-peores.json` (meta 35 min, unos 17 min leidos); teleprompter en `studio/rankings/top-peores/teleprompter/`.
+- ECW Anarchy Rulz es el #7 aqui y tambien el #7 del Top Precios de Dreamcast (unos USD 189). Se deja en los dos: uno mide lo malo y el otro lo que cuesta, y se dice al aire.
