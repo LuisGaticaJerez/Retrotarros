@@ -20,12 +20,12 @@ El espejo del Top Mundial de NES: los 10 peores juegos, **para reirnos**. Del ma
 | # | Juego | Lo que lo condena |
 |---|-------|-------------------|
 | 10 | Bad Street Brawler | Hecho para el Power Glove; gorilas y frases motivacionales |
-| 9 | Ghostbusters | Cazafantasmas convertido en planilla de gastos; escaleras identicas |
-| 8 | Super Pitfall | Tesoros invisibles: 'salta y reza' |
-| 7 | Dragon's Lair | Barra de vida decorativa; Mean Machines le puso 21% |
-| 6 | Deadly Towers | El mas vendido de su empresa... y hoy el meme de lo mas frustrante |
-| 5 | Where's Waldo? | Waldo en pixeles; Game Informer le puso 1 de 10 |
-| 4 | Back to the Future Part II & III | Sin claves ni guardado; 6 horas solo para dibujar el mapa |
+| 9 | Super Pitfall | Tesoros invisibles: 'salta y reza' |
+| 8 | Dragon's Lair | Barra de vida decorativa; Mean Machines le puso 21% |
+| 7 | Deadly Towers | El mas vendido de su empresa... y hoy el meme de lo mas frustrante |
+| 6 | Back to the Future Part II & III | Sin claves ni guardado; 6 horas solo para dibujar el mapa |
+| 5 | Ghostbusters | Cazafantasmas convertido en planilla de gastos; escaleras identicas |
+| 4 | Where's Waldo? | Waldo en pixeles; Game Informer le puso 1 de 10 |
 | 3 | The Uncanny X-Men | Items que a veces curan y a veces explotan |
 | 2 | Dr. Jekyll and Mr. Hyde | En 4 listas: 'lo hace todo perfectamente mal' |
 | 1 | Friday the 13th | Empata en listas con Jekyll; EGM #8 y Nintendo Power #6 de la historia |
@@ -33,7 +33,7 @@ El espejo del Top Mundial de NES: los 10 peores juegos, **para reirnos**. Del ma
 ## Preguntas guia (para discutir antes de grabar)
 
 1. **¿Friday the 13th o Dr. Jekyll como #1?** Empatan en 4 listas. Dejamos Friday por fama y por EGM y Nintendo Power; el cambio es de dos lineas si prefieren a Jekyll (que tiene a Interesting Engineering y CBR, entre otras).
-2. **El hilo LJN**: Volver al Futuro (#4), X-Men (#3) y Friday the 13th (#1). ¿Lo plantamos desde el #4 y lo cerramos en el #1?
+2. **El hilo LJN**: Volver al Futuro (#6), X-Men (#3) y Friday the 13th (#1). ¿Lo plantamos desde el #6 y lo cerramos en el #1?
 3. **Los que casi entran**: Tag Team Wrestling, Silver Surfer, Bill & Ted y Gilligan's Island (una sola lista cada uno). ¿Bonus 'los que no cupieron' o lo dejamos para despues?
 4. **Los sin licencia** (Action 52, Cheetahman II, Color Dreams) quedaron fuera por regla. ¿Los mencionamos al aire o ni los nombramos?
 5. **El orden es nuestro**: listas + leyenda. ¿Se lo decimos asi, en 20 segundos, al principio?
@@ -54,3 +54,8 @@ El espejo del Top Mundial de NES: los 10 peores juegos, **para reirnos**. Del ma
 - Gameplay para las 10 TarroVisiones (clips con TarroDL).
 - Miniatura.
 - Grabar.
+
+
+## Correccion 2026-12-08
+
+Recuento de listas: Ghostbusters sube al #5 (Den of Geek tambien lo nombra, 3 listas). Back to the Future Part II & III baja al #6 (la lista de CBR es del Back to the Future de 1989, otro juego). Where's Waldo pasa al #4; Super Pitfall, Dragon's Lair y Deadly Towers bajan un puesto.

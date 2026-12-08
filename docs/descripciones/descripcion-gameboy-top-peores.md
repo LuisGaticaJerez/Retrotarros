@@ -19,7 +19,7 @@ Hoy hacemos el top que la Game Boy no quería que hiciéramos 🕹️ Los 10 peo
 
 Hay un Grand Theft Auto sin sangre, un Mortal Kombat vegetariano, un Shrek sin segundo jugador, un Toy Story donde no se ven las plataformas, un juego que era otro juego con la historia de un tigre de Tasmania... y un clásico de Castlevania que en 1989 sacó ochos en la crítica.
 
-¿Cómo elegimos? En Game Boy casi no hay listas de “los peores”, así que usamos Den of Geek, CBR, Time Extension y las notas de la prensa de la época, sumamos la leyenda de cada cartucho y dejamos fuera lo que ya está en nuestro Top Mundial. El orden es nuestro: cuéntanos en los comentarios si lo cambiarías.
+¿Cómo elegimos? En Game Boy casi no hay listas de “los peores”, así que usamos Den of Geek, el ranking de Castlevania de Time Extension y las notas de la prensa de la época, sumamos la leyenda de cada cartucho y dejamos fuera lo que ya está en nuestro Top Mundial. El orden es nuestro: cuéntanos en los comentarios si lo cambiarías.
 
 00:00 Intro
 00:45 Cómo elegimos
