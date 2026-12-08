@@ -16,7 +16,7 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes.
 ```
 El 800XL (1983) y el 65XE (1985) son la misma familia de computadoras -corren exactamente el mismo catálogo de juegos de la línea Atari de 8 bits, que arrancó en 1979 con el Atari 400/800. Por eso hoy el ranking es uno solo: los 10 mejores juegos de TODA la línea 🕹️
 
-Del debut de Star Raiders (el simulador que vendió la máquina en 1979) hasta el trono de M.U.L.E. -la estrategia económica que la crítica moderna sigue poniendo entre los diseños más creativos de la historia-, pasando por Pitfall II, Miner 2049er y el primer juego de LucasFilm Games (Rescue on Fractalus!). Criterio del top: consenso crítico + impacto histórico, no solo ventas.
+Del debut de Star Raiders (el simulador que vendió la máquina en 1980) hasta el trono de M.U.L.E. -la estrategia económica que la crítica moderna sigue poniendo entre los diseños más creativos de la historia-, pasando por Pitfall II, Miner 2049er y uno de los dos primeros juegos de LucasFilm Games (Rescue on Fractalus!). Criterio del top: consenso crítico + impacto histórico, no solo ventas.
 
 ¿De acuerdo con M.U.L.E. en el trono? ¿Qué juego te faltó? Cuéntanos en los comentarios.
 
@@ -30,7 +30,7 @@ Del debut de Star Raiders (el simulador que vendió la máquina en 1979) hasta e
 09:00 #5 Archon: The Light and the Dark (1983)
 10:30 #4 Miner 2049er (1982)
 12:00 #3 Pitfall II: Lost Caverns (1984)
-13:30 #2 Star Raiders (1979)
+13:30 #2 Star Raiders (1980)
 15:00 #1 M.U.L.E. (1983)
 16:30 Análisis del top
 17:30 Cierre + próximo episodio
