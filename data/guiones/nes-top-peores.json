@@ -1,0 +1,185 @@
+{
+ "titulo": "NES Top Peores",
+ "slides": {
+  "01": {
+   "minutos": 1.5,
+   "guion": [
+    "Bienvenidos a Retrotarros. Hoy hacemos el top que el NES nos pedia que no soplaramos: los diez peores cartuchos del Nintendo, del malo al peor.",
+    "Un dato para partir: seis de los diez son juegos basados en una pelicula, un comic, un libro o una novela. Y tres llevan el mismo sello: LJN. Anoten ese nombre.",
+    "Y como siempre: aqui nos reimos de los juegos y de lo que les paso, no de la gente que los hizo ni de quienes los quieren."
+   ]
+  },
+  "02": {
+   "minutos": 2.5,
+   "guion": [
+    "Como armamos esto. No existe un Metacritic del NES, asi que contamos en cuantas listas de peores aparece cada juego: la de Den of Geek, la de Interesting Engineering, la de CBR, las de Seanbaby en Electronic Gaming Monthly, la lista de Wikipedia de juegos considerados los peores, y las listas de peores de las revistas de 1997.",
+    "Arriba de cada juego van a ver cuantas listas lo nombran. Y cuando hay empate, manda la leyenda del cartucho.",
+    "Quedaron fuera los juegos sin licencia de Nintendo, como Action 52 o Cheetahmen II, y lo que ya esta en nuestro Top Mundial del NES.",
+    "Casi entran: Tag Team Wrestling, Silver Surfer, Bill and Ted y Gilligan's Island, con una sola lista cada uno.",
+    "El orden lo decidimos nosotros. Si no estan de acuerdo, comenten.",
+    "[Reto: aguantar 30 segundos de cada juego en la TarroVision]"
+   ]
+  },
+  "03": {
+   "minutos": 3,
+   "guion": [
+    "Numero diez: Bad Street Brawler, de Mattel, 1989.",
+    "Este juego venia con una promesa: el Power Glove. El guante del futuro.",
+    "El guante lo fabrico Mattel con licencia de Nintendo. Costaba cien dolares de 1989, que segun Wikipedia son unos doscientos cincuenta de hoy, y no traia ningun juego. Vendio casi un millon de unidades, y casi nadie lo uso para algo. Y Bad Street Brawler es uno de los dos unicos juegos pensados para el guante.",
+    "El juego nacio en computadores en 1987, y la version de NES la hizo Beam Software, un estudio australiano. Anoten ese nombre, porque vuelve.",
+    "Eres Duke Davis, un ex rockero punk de pantalon amarillo y lentes oscuros, el artista marcial mas bacan del mundo, segun el juego. Son quince etapas de pelea callejera, y te enfrentas a pandilleros, gorilas y artistas de circo que tiran martillos. Y antes de cada etapa aparece una frase motivacional.",
+    "Den of Geek dice que los controles son casi injugables, porque esta pensado para el guante. Seanbaby, en EGM, lo puso entre sus veinte peores juegos de todos los tiempos.",
+    "El guante prometia el futuro. El futuro prometia no jugar esto.",
+    "Para ser justos: la version original de computador no cayo mal. La revista Zzap le dio ochenta por ciento. El problema fue el port."
+   ]
+  },
+  "04": {
+   "minutos": 3,
+   "guion": [
+    "Numero nueve: Super Pitfall, de Activision, 1987.",
+    "Primero, el nombre. Pitfall, de David Crane, fue un clasico del Atari 2600. Pero Super Pitfall no lo hizo Crane: lo hizo Micronics, una empresa japonesa que portaba arcades al NES. Y fue el primer juego que Activision publico en el NES.",
+    "Como se juega: Pitfall Harry, ahora con pistola, recorre unas cavernas gigantes en los Andes buscando el diamante Raj, a su sobrina Rhonda y a su amigo Quickclaw.",
+    "Y aqui viene la trampa: los objetos que necesitas son invisibles. Solo aparecen si saltas exactamente en el lugar correcto. Y nadie te dice donde. Y hay un enemigo que, si saltas encima, te teletransporta a otra parte de la cueva.",
+    "Un juego de buscar tesoros donde el tesoro no quiere que lo encuentres.",
+    "Den of Geek dice que mueres a cada rato por obstaculos casi imposibles de esquivar. CBR habla de saltos torpes y controles con retraso. Y segun Retro Gamer, la pistola casi no sirve, porque las balas pasan por encima de los enemigos.",
+    "Para ser justos, en su epoca algunas revistas elogiaron lo grande del laberinto. Y la version de otro computador, el Color Computer 3, tenia un modo donde los objetos se veian. Alguien resolvio el problema, pero no en el NES."
+   ]
+  },
+  "05": {
+   "minutos": 3,
+   "guion": [
+    "Numero ocho: Dragon's Lair, de 1990.",
+    "El arcade de 1983 fue un fenomeno: usaba LaserDisc, con dibujos animados de Don Bluth, ex animador de Disney. Era una pelicula interactiva, donde tenias que mover la palanca en el momento justo.",
+    "En el NES eso no cabia. Asi que lo convirtieron en un plataformas, hecho por Motivetime y publicado por CSG Imagesoft. Eres Dirk, el caballero, rescatando a la princesa Daphne del dragon Singe.",
+    "Y tiene una barra de vida. Que no sirve de mucho, porque segun Wikipedia casi todo te mata de un golpe. Hasta tocar una puerta.",
+    "La barra de vida es una sugerencia.",
+    "Den of Geek lo pone en su puesto dos. Dice que se sufre desde la primera pantalla, un puente levadizo que se cruza con una solucion ilogica. Y la revista Mean Machines le dio veintiun por ciento.",
+    "Y el detalle que duele: en Europa y en Japon salio una version mas rapida, con mas enemigos, y con un truco: si ponias BATS como nombre, ganabas treinta vidas. En Norteamerica, nada.",
+    "Para ser justos, GamePro le dio buena nota, elogio los graficos y dijo que uno podia llegar a quererlo por las formas creativas de morir."
+   ]
+  },
+  "06": {
+   "minutos": 3,
+   "guion": [
+    "Numero siete: Deadly Towers, 1987, publicado por Broderbund y hecho en Japon para Irem.",
+    "En Japon se llamaba Masho, y el cartucho japones tenia un LED rojo que se prendia al encender la consola. Como aviso.",
+    "Como se juega: es un RPG de accion, parecido a Zelda. Eres el principe Myer, y la noche antes de tu coronacion un espiritu te avisa que un demonio usara siete campanas para invocar un ejercito. Tienes que subir las siete torres, vencer a los jefes y quemar las campanas.",
+    "El problema: el principe empieza debilisimo. Lanza una espada a la vez, y hay enemigos que aguantan ocho golpes. Y para llegar al palacio tienes que cruzar diez mazmorras escondidas, con entradas invisibles. La primera tiene ciento sesenta y siete pantallas.",
+    "Den of Geek lo pone tercero y lo compara con el laberinto de la pelicula Labyrinth, pero sin recompensa. CBR lo pone entre los mas injugables.",
+    "Y aqui viene el giro: segun Wikipedia, fue el mas vendido de los primeros cuatro juegos de Broderbund en el NES. Y Computer Gaming World lo trato como un tipo nuevo de RPG. Despues vino la fama de maldito: Seanbaby lo llamo el peor juego de Nintendo de la historia.",
+    "El mas vendido de su empresa. El dinero no devuelve las horas."
+   ]
+  },
+  "07": {
+   "minutos": 3,
+   "guion": [
+    "Numero seis: Back to the Future Part II y III, 1990.",
+    "Lo hizo Beam Software, los mismos del Bad Street Brawler, y lo publico LJN. Y LJN merece un parrafo.",
+    "Segun Wikipedia, LJN partio en 1967 como empresa de juguetes con licencia. Compro la licencia de E.T. barata porque otros la rechazaron, y le fue muy bien. Hizo las figuras de lucha libre de la WWF. Y en abril de 1990 la compro Acclaim. Justo cuando salio este cartucho.",
+    "Como se juega: dos peliculas en un cartucho. En la primera parte, Biff escondio objetos en tres epocas, 1955, 1985 y 2015, y Marty tiene que recuperarlos todos. En la segunda, hay que rescatar a Doc en el viejo oeste.",
+    "Y tiene reglas raras: cada vez que viajas en el tiempo aparece un clon de Marty, y si lo tocas, mueres. Y no hay claves ni guardado. Un reseñista conto que tardo seis horas solo en dibujar el mapa.",
+    "Es el unico DeLorean que necesita ochenta y ocho millas por hora para escapar del cartucho.",
+    "Den of Geek dice que cuesta jugar veinte minutos sin frustrarse. Interesting Engineering lo pone en su numero ocho.",
+    "Una aclaracion: lo bajamos del numero cuatro al seis. La lista de CBR que teniamos era del primer Back to the Future, el de 1989, que es otro juego. Asi que este queda con dos listas.",
+    "Y para ser justos, AllGame lo llamo un clon decente de Super Mario Bros. Y LJN vuelve. Dos veces mas."
+   ]
+  },
+  "08": {
+   "minutos": 3,
+   "guion": [
+    "Numero cinco: Ghostbusters, de Activision, 1988. Este subio: aparece en tres listas.",
+    "El original lo diseño David Crane en 1984 para el Commodore 64, cuando la pelicula estaba recien en produccion. Segun Wikipedia, lo hicieron en seis semanas en vez de nueve meses. Y fue un exito: mas de dos millones de copias.",
+    "Como se juega: mas que accion, es un simulador de negocio. Partes con plata, compras un auto y equipo, y te mueves por un mapa de la ciudad donde parpadean los fantasmas. Si no los atrapas, sube la energia psiquica de la ciudad. Y al final tienes que pasar al lado del Hombre de Malvavisco para entrar al templo.",
+    "Te venden cazar fantasmas y te entregan una planilla de gastos.",
+    "El port del NES se hizo casi sin Crane. La revista Edge dijo que los graficos eran tan primitivos que cuesta seguir lo que pasa. Y el final es subir un edificio de escaleras identicas, apretando botones sin parar.",
+    "Den of Geek lo pone sexto, Interesting Engineering septimo, y CBR critica los menus confusos y el auto rigido. Interesting Engineering incluso recomienda saltarse el NES y jugar el original de Commodore 64.",
+    "A quien vas a llamar? A nadie. Estas ocupado apretando el boton."
+   ]
+  },
+  "09": {
+   "minutos": 3,
+   "guion": [
+    "Numero cuatro: Where's Waldo, de 1991.",
+    "Fue el primer videojuego de Waldo, basado en el libro de Martin Handford. Lo publico THQ, y lo desarrollo Bethesda Softworks. Si, la de Elder Scrolls.",
+    "Como se juega: tu cursor es una lupa, y tienes que encontrar a Waldo en cada imagen para ayudarlo a llegar a la Luna, en ocho niveles. Hay limite de tiempo, y cada error te quita diez segundos. En los niveles dificiles la imagen es mas grande que la pantalla.",
+    "Y el problema son los pixeles. Waldo esta hecho de pocos pixeles, y hay objetos con los mismos colores y rayas que su polera. Y en algunos niveles, Waldo cambia de color.",
+    "Por primera vez Waldo es facil de encontrar: esta en la lista de los peores.",
+    "Game Informer le puso uno de diez, y dijo que era un juego para los que les da flojera dar vuelta la pagina. Seanbaby lo puso entre sus peores, y Den of Geek dice que terminarlo toma cinco minutos o cincuenta años.",
+    "Para ser justos, vendio, y tuvo secuela. Y THQ la fundo Jack Friedman, el mismo cofundador de LJN. Todo se conecta."
+   ]
+  },
+  "10": {
+   "minutos": 3,
+   "guion": [
+    "Numero tres: The Uncanny X-Men, de LJN, 1989. LJN, segunda vez.",
+    "Fue el ultimo juego antes de que LJN se vendiera a Acclaim.",
+    "Como se juega: hay seis X-Men: Wolverine, Cyclops, Storm, Colossus, Nightcrawler e Iceman. Puedes jugar con un amigo, o con un compañero que maneja la maquina. Unos pelean cuerpo a cuerpo, otros disparan, Nightcrawler atraviesa paredes, y Colossus no puede saltar. Son cinco misiones con jefes como Sabretooth, Juggernaut y Magneto.",
+    "Y los objetos de ayuda: a veces te curan, y a veces te explotan. Se ven igual.",
+    "El unico juego donde el botiquin tiene mala intencion.",
+    "Den of Geek lo pone en su numero uno: casi no detecta los golpes, la musica molesta, y la inteligencia del compañero es tan mala que, bromea el autor, los personajes parecen querer escapar. Seanbaby lo puso tercero de sus peores del NES.",
+    "Y un secreto: hay una sexta mision contra Magneto, que se abre con una combinacion de botones. La mitad de la clave venia impresa en la etiqueta del cartucho, y la otra mitad al final de los niveles."
+   ]
+  },
+  "11": {
+   "minutos": 3,
+   "guion": [
+    "Numero dos: Dr. Jekyll and Mr. Hyde, de Bandai, 1989. Cuatro listas.",
+    "Basado en la novela de Robert Louis Stevenson. En Japon salio en 1988, y en Norteamerica en 1989.",
+    "Como se juega: el doctor Jekyll camina hacia la iglesia para casarse. Pero en el camino hay gente, perros y abejas que lo hacen enojar, y el casi no puede defenderse. Cuando el enojo se llena, se transforma en Hyde: se hace de noche, el nivel se da vuelta, y Hyde pelea contra monstruos. Y si Hyde llega al punto donde iba Jekyll, cae un rayo y muere al instante.",
+    "El novio que llega a su boda con mas heridas que un boxeador.",
+    "Interesting Engineering lo pone en su numero uno. Den of Geek dice que ni las guias ayudan. Y Eurogamer lo resumio asi: lo hace todo perfectamente mal.",
+    "Y el giro: segun Wikipedia, James Rolfe lo eligio para el segundo video del Angry Video Game Nerd. Y paso lo contrario de lo esperado: la gente fue a jugarlo por curiosidad.",
+    "Para ser justos, una revista japonesa adoro la idea de la dualidad humana en un videojuego. Es un juego de amor u odio."
+   ]
+  },
+  "12": {
+   "minutos": 4,
+   "guion": [
+    "Y el numero uno, el peor del NES en este top: Friday the 13th, de LJN, 1989.",
+    "[Redoble de Coco]",
+    "LJN, tercera vez. Lo desarrollo Atlus, la misma empresa que despues haria Persona.",
+    "Como se juega: eliges a uno de seis monitores del campamento, cada uno con distinta velocidad y salto, y si uno muere, queda muerto. Recorres Camp Crystal Lake: cabañas, cuevas, el lago y el bosque. Suenan alarmas y tienes que correr a donde Jason esta atacando. Hay que vencerlo tres veces, en tres dias y tres noches. Y dentro de las cabañas la pelea parece Punch-Out.",
+    "Y el bosque y la cueva estan hechos para que te pierdas.",
+    "Y Jason. Jason vestido de morado y turquesa. El Jason en colores pastel.",
+    "Las listas: Den of Geek lo tiene entre sus peores. Electronic Gaming Monthly, en 1997, lo puso octavo entre los peores de consola. Nintendo Power, en 1997, sexto peor de la historia. Y GamePro entre los peores juegos de pelicula.",
+    "Segun Wikipedia, un tester de la epoca recordo que era muy dificil avanzar.",
+    "Pero tiene su giro: Den of Geek despues le dio una segunda oportunidad, por el ciclo de dia y noche, la supervivencia, y ese Jason morado que tiene culto. No es bueno, dicen, pero es memorable. Y en 2017, el juego Friday the 13th The Game agrego un Jason retro basado en este, como disculpa a los fans.",
+    "Y si les suena de antes: Friday the 13th tambien aparece en nuestro especial de los peores juegos de peliculas. Ahi lo contamos por la pelicula, y aqui por la consola. Se gano el lugar en los dos.",
+    "Tres de los diez llevan el sello LJN. Si ves ese sello, sopla el cartucho y sigue de largo."
+   ]
+  },
+  "13": {
+   "minutos": 2,
+   "guion": [
+    "Si miran el top completo: los diez salieron entre 1987 y 1991. Seis son adaptaciones: peliculas, un comic, un libro infantil y una novela. Y tres son de LJN: Volver al Futuro, X-Men y Friday the 13th.",
+    "La explicacion es simple: un nombre famoso vendia solo. Y eso incluyo esto.",
+    "Pero ojo, no todo lo licenciado era malo. Nuestro Top Mundial del NES tiene licencias que son obras maestras. Y varios de estos tienen defensores: Super Pitfall por la exploracion, Volver al Futuro por los controles, y el Bad Street Brawler de computador tuvo ochenta por ciento."
+   ]
+  },
+  "14": {
+   "minutos": 1,
+   "guion": [
+    "Te toca a ti: ¿cual fue el peor cartucho del NES que te toco jugar? ¿Habrias puesto a otro de numero uno? ¿Y que consola quieres que siga?",
+    "Cuentanos en los comentarios y suscribete a Retrotarros.",
+    "[Coco cierra en la bateria con el tema de Game Over]"
+   ]
+  }
+ },
+ "fuentes": [
+  "https://www.denofgeek.com/games/worst-nes-games-ever-all-time-nintendo",
+  "https://interestingengineering.com/10-worst-games-nintendo-entertainment-system",
+  "https://www.cbr.com/most-unplayable-games-on-the-nes-ranked-list/",
+  "https://en.wikipedia.org/wiki/Bad_Street_Brawler",
+  "https://en.wikipedia.org/wiki/Power_Glove",
+  "https://en.wikipedia.org/wiki/Super_Pitfall",
+  "https://en.wikipedia.org/wiki/Dragon%27s_Lair_(1990_video_game)",
+  "https://en.wikipedia.org/wiki/Deadly_Towers",
+  "https://en.wikipedia.org/wiki/Back_to_the_Future_Part_II_%26_III",
+  "https://en.wikipedia.org/wiki/LJN",
+  "https://en.wikipedia.org/wiki/Ghostbusters_(1984_video_game)",
+  "https://en.wikipedia.org/wiki/Where%27s_Waldo%3F_(video_game)",
+  "https://en.wikipedia.org/wiki/The_Uncanny_X-Men_(video_game)",
+  "https://en.wikipedia.org/wiki/Dr._Jekyll_and_Mr._Hyde_(video_game)",
+  "https://en.wikipedia.org/wiki/Friday_the_13th_(1989_video_game)"
+ ]
+}

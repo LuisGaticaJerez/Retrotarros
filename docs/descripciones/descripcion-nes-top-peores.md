@@ -24,12 +24,12 @@ Hay un cazafantasmas que es una planilla de gastos, tesoros invisibles, un prín
 00:00 Intro
 00:45 Cómo elegimos
 01:30 #10 Bad Street Brawler
-03:30 #9 Ghostbusters
-05:30 #8 Super Pitfall
-07:30 #7 Dragon's Lair
-09:30 #6 Deadly Towers
-11:30 #5 Where's Waldo?
-13:30 #4 Back to the Future Part II & III
+03:30 #9 Super Pitfall
+05:30 #8 Dragon's Lair
+07:30 #7 Deadly Towers
+09:30 #6 Back to the Future Part II & III
+11:30 #5 Ghostbusters
+13:30 #4 Where's Waldo?
 15:30 #3 The Uncanny X-Men
 17:30 #2 Dr. Jekyll and Mr. Hyde
 19:30 #1 Friday the 13th
