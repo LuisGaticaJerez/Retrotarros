@@ -51,3 +51,9 @@ El espejo del Top Mundial: los 10 peores cartuchos del Atari 2600, **para reirno
 - Gameplay para las 10 TarroVisiones (clips con TarroDL).
 - Miniatura.
 - Grabar.
+
+## Teleprompter y decisiones (2026-12-08)
+
+- **E.T. sigue #1** (Luis): también es el #1 del especial de los peores juegos de película. Se queda en los dos y se dice al aire, como excepción (el especial cuenta por película; este top, por consola). Sssnake queda #2 como "el peor según la lista".
+- Guion del teleprompter en `data/guiones/atari-2600-top-peores.json` (unos 29 minutos leídos, más los retos de 30 segundos y las preguntas a Coco: el capítulo queda cerca de los 40 minutos). Sale de las notas del deck; cada reto va como pausa.
+- La rareza de Karate original (AtariAge, rareza 10) se dice sin cifra de precio: el Top Precios del Atari 2600 ya está publicado y retirado del repo, así que no se pudo cruzar el número.
