@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-07",
-  "generado": "2026-12-07T16:36:17+00:00",
+  "fecha": "2026-12-09",
+  "generado": "2026-12-09T12:44:29+00:00",
   "videos": [
     {
       "id": "tntAoYODFKs",
@@ -9,7 +9,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-06T23:30:14Z",
-      "vistas": 81,
+      "vistas": 450,
       "duracion": "PT45M44S"
     },
     {
@@ -19,7 +19,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-03T23:30:30Z",
-      "vistas": 79,
+      "vistas": 118,
       "duracion": "PT26M9S"
     },
     {
@@ -29,7 +29,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-01T23:30:18Z",
-      "vistas": 693,
+      "vistas": 712,
       "duracion": "PT22M47S"
     },
     {
@@ -39,7 +39,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-30T02:18:47Z",
-      "vistas": 810,
+      "vistas": 927,
       "duracion": "PT41M18S"
     },
     {
@@ -49,7 +49,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-26T23:30:30Z",
-      "vistas": 156,
+      "vistas": 158,
       "duracion": "PT24M26S"
     },
     {
@@ -59,7 +59,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-24T23:30:03Z",
-      "vistas": 504,
+      "vistas": 539,
       "duracion": "PT31M32S"
     },
     {
@@ -69,7 +69,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-22T23:30:13Z",
-      "vistas": 421,
+      "vistas": 423,
       "duracion": "PT43M37S"
     },
     {
@@ -99,7 +99,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-15T23:30:03Z",
-      "vistas": 263,
+      "vistas": 312,
       "duracion": "PT35M2S"
     },
     {
@@ -119,7 +119,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-11T02:31:31Z",
-      "vistas": 888,
+      "vistas": 890,
       "duracion": "PT23M21S"
     },
     {
@@ -129,7 +129,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-08T23:30:39Z",
-      "vistas": 72,
+      "vistas": 77,
       "duracion": "PT41M21S"
     },
     {
@@ -159,7 +159,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-29T23:30:36Z",
-      "vistas": 200,
+      "vistas": 201,
       "duracion": "PT29M36S"
     },
     {
@@ -169,7 +169,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-27T23:30:23Z",
-      "vistas": 292,
+      "vistas": 293,
       "duracion": "PT22M14S"
     },
     {
@@ -179,7 +179,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-25T23:30:35Z",
-      "vistas": 240,
+      "vistas": 242,
       "duracion": "PT40M47S"
     },
     {
@@ -329,7 +329,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-09-20T23:30:33Z",
-      "vistas": 356,
+      "vistas": 357,
       "duracion": "PT31M13S"
     },
     {
@@ -359,7 +359,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-09-13T23:30:35Z",
-      "vistas": 1116,
+      "vistas": 1120,
       "duracion": "PT37M38S"
     },
     {
@@ -389,7 +389,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-09-08T21:32:36Z",
-      "vistas": 35389,
+      "vistas": 35391,
       "duracion": "PT58S"
     },
     {
@@ -449,7 +449,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-08-28T22:01:46Z",
-      "vistas": 27919,
+      "vistas": 27921,
       "duracion": "PT1M2S"
     },
     {
@@ -469,7 +469,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-08-26T00:30:15Z",
-      "vistas": 484,
+      "vistas": 485,
       "duracion": "PT15M21S"
     },
     {
@@ -559,7 +559,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-08-06T02:00:34Z",
-      "vistas": 126,
+      "vistas": 132,
       "duracion": "PT11M39S"
     },
     {
@@ -679,7 +679,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-07-16T02:00:06Z",
-      "vistas": 125,
+      "vistas": 126,
       "duracion": "PT39M5S"
     },
     {
@@ -989,7 +989,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-05-22T02:00:21Z",
-      "vistas": 80,
+      "vistas": 82,
       "duracion": "PT28M16S"
     },
     {
@@ -1019,7 +1019,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-05-16T02:00:06Z",
-      "vistas": 355,
+      "vistas": 356,
       "duracion": "PT25M28S"
     },
     {
