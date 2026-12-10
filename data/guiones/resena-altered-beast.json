@@ -90,6 +90,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Y ahora, trucos y tecnicas. Y Altered Beast escondia mas cosas de las que parecia, todo en la pantalla de titulo.",
+    "Primero, el menu secreto. Si en la pantalla de titulo aprietas B y Start al mismo tiempo, se abre un menu de opciones que no aparece en ninguna parte.",
+    "Ahi eliges la dificultad, cuanta vida tienes, cuantas vidas, y hasta en que ronda partir. O sea, podias practicar la ronda que mas te costaba sin jugar todo de nuevo.",
+    "[PAUSA: mostrar el menu secreto en la TarroVision]",
+    "Segundo, seguir donde quedaste. Con A y Start en el titulo, el juego te deja continuar desde la ultima ronda donde caiste. En una epoca sin partidas guardadas, eso era oro.",
+    "Y tercero, el mas entretenido: elige tu bestia. Apretando A, B y C, mas abajo, izquierda y Start, aparece un menu donde decides en que bestia te transformas en cada ronda.",
+    "Querias ser dragon en la primera ronda? Se podia. Era como armar tu propio Altered Beast.",
+    "Y una tecnica para el juego normal: la transformacion llega con la tercera esfera de poder. Asi que la idea es cuidar la vida hasta esa ultima esfera, para llegar al jefe ya convertido en bestia.",
+    "[PAUSA: preguntarle a Coco cual era su bestia favorita]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -103,7 +117,7 @@
     "[PAUSA: dejar sonar el tema del primer nivel]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -115,7 +129,7 @@
     "Nuestro veredicto: MEMORABLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿fue Altered Beast tu primer juego de Mega Drive? ¿Y cual era tu bestia favorita?",
@@ -126,6 +140,9 @@
  "fuentes": [
   "https://en.wikipedia.org/wiki/Altered_Beast",
   "https://filmstories.co.uk/features/altered-beast-segas-unlikely-cult-hit-is-35-years-old/",
-  "https://www.timeextension.com/features/celebrating-makoto-uchida-golden-axe-creator-and-one-of-segas-longest-serving-staffers"
+  "https://www.timeextension.com/features/celebrating-makoto-uchida-golden-axe-creator-and-one-of-segas-longest-serving-staffers",
+  "https://strategywiki.org/wiki/Altered_Beast/Secrets",
+  "https://www.supercheats.com/playstation2/sega-genesis-collection/24273/altered-beast-codes/",
+  "https://www.gamespot.com/games/altered-beast/cheats/"
  ]
 }

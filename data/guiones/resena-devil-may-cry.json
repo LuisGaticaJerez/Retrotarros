@@ -105,6 +105,21 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Y ahora, trucos y tecnicas. Devil May Cry era exigente, y la comunidad fue sacando su manual con los años.",
+    "Primero, la escopeta a la mascara. Las tijeras flotantes, los Sin Scissors, son de los enemigos mas molestos. Pero tienen un punto debil: justo despues de atacar, si les das un escopetazo a la mascara, caen de un solo disparo.",
+    "Y los Blades, esos lagartos con cuchillas, caen con un golpe de espada hacia abajo desde el aire. Conocer a cada enemigo es medio juego ganado.",
+    "[PAUSA: mostrar el escopetazo a las tijeras en la TarroVision]",
+    "Segundo, la camara como aliada. Como la camara es fija en cada sala, los enemigos que quedan fuera de cuadro casi no te atacan. Un ataque que ya partio igual te llega, pero el resto espera.",
+    "Asi que los jugadores aprendieron a moverse para que la camara cambie y separar a los grupos. Lo que parecia una limitacion, termino siendo una herramienta.",
+    "Tercero, cancelar la animacion. Despues de un corte, Dante guarda la espada, y en ese momento queda vendido. Pero si mueves la palanca justo despues del golpe, te saltas esa animacion y quedas listo para lo que venga.",
+    "Y lo mismo con la escopeta: moverte corta la recarga. Son detalles chicos, pero en una pelea dificil hacen toda la diferencia.",
+    "Y un consejo de los que juegan en las dificultades altas: no uses el modo automatico, porque elige combos al azar. Y gasta tus orbes primero en habilidades nuevas: un ataque mejor mata mas rapido que una barra de vida mas larga.",
+    "[PAUSA: preguntarle a Coco que jefe le costo mas, y como lo paso]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Vamos a los graficos y el sonido.",
@@ -121,7 +136,7 @@
     "[PAUSA: dejar sonar un tema de pelea unos segundos]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "Llegamos al veredicto.",
@@ -136,7 +151,7 @@
     "Y una pregunta para ustedes: ¿que nota de estilo sacaban? ¿Llegaron alguna vez a la S?"
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿que jefe te hizo sufrir mas? ¿Phantom, Griffon o Nelo Angelo?",
@@ -148,6 +163,8 @@
   "https://en.wikipedia.org/wiki/Devil_May_Cry_(video_game)",
   "https://www.gog.com/blog/devil-may-cry/",
   "https://vgfacts.com/game/devilmaycry",
-  "https://www.essentiallysports.com/esports-news-devil-may-cry-creator-was-strongly-influenced-by-these-two-japanese-comic-book-characters-while-creating-dante-jojo-s-bizarre-adventure"
+  "https://www.essentiallysports.com/esports-news-devil-may-cry-creator-was-strongly-influenced-by-these-two-japanese-comic-book-characters-while-creating-dante-jojo-s-bizarre-adventure",
+  "https://www.tvtropes.org/pmwiki/pmwiki.php/VideoGame/DevilMayCry1",
+  "https://www.trueachievements.com/game/Devil-May-Cry-HD-Collection/walkthrough/2"
  ]
 }

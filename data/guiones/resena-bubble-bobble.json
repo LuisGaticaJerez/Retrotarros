@@ -90,6 +90,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Y ahora, trucos y tecnicas. Y Bubble Bobble tiene secretos que se pasaban de mano en mano en los arcades.",
+    "Primero, subete a la burbuja. Tus burbujas no son solo para atrapar enemigos: tambien puedes saltar encima de ellas y rebotar para subir a lugares que de otra forma no alcanzas.",
+    "Y los buenos jugadores llenaban la pantalla de burbujas para armarse una escalera. Es la tecnica que separa al principiante del experto.",
+    "[PAUSA: mostrar en la TarroVision a Bub rebotando sobre las burbujas]",
+    "Segundo, las puertas secretas. Si llegas a los niveles veinte, treinta y cuarenta sin perder ni una vida, aparece una puerta a una sala llena de diamantes, con un mensaje en clave.",
+    "Y esos mensajes eran pistas para terminar el juego de verdad. Y si llegas al nivel cincuenta sin morir, saltas directo al setenta.",
+    "Tercero, y esto es lo mas lindo del juego: el final de a dos. Si llegas al nivel cien jugando solo, el juego te dice que vuelvas con un amigo. Solo con dos jugadores juntos ves el final feliz, donde los hermanos vuelven a ser humanos.",
+    "Y en ese final viene escondido un codigo para el modo Super: cien niveles mas, con enemigos mas rapidos. Un juego que te pedia jugar en equipo, literalmente.",
+    "[PAUSA: preguntarle a Coco con quien jugaba Bubble Bobble]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -103,7 +117,7 @@
     "[PAUSA: dejar sonar el tema principal]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -116,7 +130,7 @@
     "Nuestro veredicto: IMPRESCINDIBLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Es el juego que te hace decir: ven, juega conmigo. Asi que cuentanos en los comentarios: ¿quien era tu Bub o tu Bob? ¿Y llegaron a ver el final verdadero?",
@@ -126,6 +140,9 @@
  },
  "fuentes": [
   "https://en.wikipedia.org/wiki/Bubble_Bobble",
-  "https://en.wikipedia.org/wiki/Fukio_Mitsuji"
+  "https://en.wikipedia.org/wiki/Fukio_Mitsuji",
+  "https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)",
+  "https://bubblebobble.fandom.com/wiki/Secret_Room",
+  "https://www.lysator.liu.se/~/wizkid/arcade/info/bubble.faq"
  ]
 }

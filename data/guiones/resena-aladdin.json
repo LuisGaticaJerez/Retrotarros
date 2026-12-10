@@ -98,6 +98,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Y ahora, trucos y tecnicas. Y como Aladdin tiene dos versiones, hay trucos para los dos bandos.",
+    "Primero, en Genesis: el menu del programador. En la pantalla de opciones apretabas A, C, A, C, A, C, A, C, y despues B cuatro veces. Y aparecia la cara de David Perry, el programador del juego.",
+    "Ese era el menu de depuracion que usaba el equipo: podias ponerte invencible, elegir en que nivel partir, y hasta mirar el mapa completo de cada etapa.",
+    "[PAUSA: mostrar la cara de David Perry y el menu en la TarroVision]",
+    "Segundo, en Super Nintendo: la alfombra del Genio. En el bonus de la alfombra magica, si aprietas B justo cuando el Genio parpadea, te llevas una o dos vidas extra. Ojo, es de timing: hay que mirar al Genio, no al camino.",
+    "Y en Super Nintendo tambien habia un codigo para elegir nivel, con el segundo control en el menu de opciones: L, R, Start, Select, X, Y, A, B.",
+    "Tercero, un premio para los completistas de Super Nintendo: el final especial. Si terminas el juego con cincuenta gemas rojas o mas, el final cambia.",
+    "Asi que esas gemas que juntabas sin saber para que, tenian una razon de ser.",
+    "[PAUSA: preguntarle a Coco si alguna vez vio el final especial]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido. Y aqui la de Genesis tiene una historia unica.",
@@ -114,7 +128,7 @@
     "[PAUSA: dejar sonar un tema de cada version]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "Llegamos al veredicto.",
@@ -125,7 +139,7 @@
     "Y la pregunta queda abierta: ¿cual jugaste de niño, la de Genesis o la de Super Nintendo?"
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios cual version jugaste, y si alguna vez lograste escapar de la cueva a la primera.",
@@ -138,6 +152,9 @@
   "https://en.wikipedia.org/wiki/Disney%27s_Aladdin_(Capcom_video_game)",
   "https://www.sega-16.com/2014/03/behind-the-design-disneys-aladdin/",
   "https://www.complex.com/pop-culture/a/steve-haske/mikami-aladdin-snes-genesis-debate",
-  "https://en.wikipedia.org/wiki/Shinji_Mikami"
+  "https://en.wikipedia.org/wiki/Shinji_Mikami",
+  "https://tcrf.net/Aladdin_(Genesis)",
+  "https://www.cheatcc.com/articles/disneys-aladdin-cheats-cheat-codes-for-super-nintendo-sega-genesis-game-boy-and-more/",
+  "https://www.speedrun.com/aladdin_genesis/guides/sfhub"
  ]
 }
