@@ -334,5 +334,271 @@
    "https://www.halopedia.org/Type-25_plasma_pistol/Gameplay",
    "https://www.halopedia.org/Noob_combo"
   ]
+ },
+ "resena-aladdin": {
+  "trucos": [
+   [
+    "EL MENU DEL PROGRAMADOR",
+    "Genesis: un codigo en Opciones abre invencibilidad y elegir nivel"
+   ],
+   [
+    "LA ALFOMBRA DEL GENIO",
+    "SNES: aprieta B cuando el Genio parpadea y ganas vidas"
+   ],
+   [
+    "EL FINAL ESPECIAL",
+    "SNES: termina con 50 gemas rojas o mas"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Genesis (Virgin): en la pantalla de Opciones se aprieta A, C, A, C, A, C, A, C, B, B, B, B. Aparece la cara del programador David Perry y se abre el menu de depuracion: CHEAT MODE (invencible), START ON LEVEL (elegir nivel), congelar la imagen con Start y MAP VIEW MODE para recorrer el nivel con la cruz (The Cutting Room Floor).",
+    "SNES (Capcom): en el bonus de la alfombra magica, apretar B cuando el Genio parpadea da 1 o 2 vidas extra (CheatCC).",
+    "SNES: terminar el juego con al menos 50 gemas rojas muestra un final especial (CheatCC). Buen gancho para pedir que la gente comente si lo vio.",
+    "SNES, eleccion de nivel: en Opciones, en el control 2: L, R, Start, Select, X, Y, A, B. Despues, con L+R apretados en el control 1, se elige nivel con la cruz (CheatCC).",
+    "Genesis, desierto: hay una vida escondida devolviendose desde el inicio, pasando el arbol de la derecha, y una tienda secreta saltando detras del pilar con el dibujo de Goofy (CheatCC, ojo: la guia no aclara la version, confirmar jugando).",
+    "Speedrun de Genesis: en el calabozo del sultan, apretar la direccion antes de saltar da un salto con impulso que evita caer por los bloques (guia de speedrun.com)."
+   ],
+   "cue": "Mostrar la cara de David Perry o la alfombra del bonus."
+  },
+  "guion": [
+   "Y ahora, trucos y tecnicas. Y como Aladdin tiene dos versiones, hay trucos para los dos bandos.",
+   "Primero, en Genesis: el menu del programador. En la pantalla de opciones apretabas A, C, A, C, A, C, A, C, y despues B cuatro veces. Y aparecia la cara de David Perry, el programador del juego.",
+   "Ese era el menu de depuracion que usaba el equipo: podias ponerte invencible, elegir en que nivel partir, y hasta mirar el mapa completo de cada etapa.",
+   "[PAUSA: mostrar la cara de David Perry y el menu en la TarroVision]",
+   "Segundo, en Super Nintendo: la alfombra del Genio. En el bonus de la alfombra magica, si aprietas B justo cuando el Genio parpadea, te llevas una o dos vidas extra. Ojo, es de timing: hay que mirar al Genio, no al camino.",
+   "Y en Super Nintendo tambien habia un codigo para elegir nivel, con el segundo control en el menu de opciones: L, R, Start, Select, X, Y, A, B.",
+   "Tercero, un premio para los completistas de Super Nintendo: el final especial. Si terminas el juego con cincuenta gemas rojas o mas, el final cambia.",
+   "Asi que esas gemas que juntabas sin saber para que, tenian una razon de ser.",
+   "[PAUSA: preguntarle a Coco si alguna vez vio el final especial]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://tcrf.net/Aladdin_(Genesis)",
+   "https://www.cheatcc.com/articles/disneys-aladdin-cheats-cheat-codes-for-super-nintendo-sega-genesis-game-boy-and-more/",
+   "https://www.speedrun.com/aladdin_genesis/guides/sfhub"
+  ]
+ },
+ "resena-altered-beast": {
+  "trucos": [
+   [
+    "EL MENU SECRETO",
+    "B mas Start en el titulo: dificultad, vida, vidas y ronda"
+   ],
+   [
+    "SEGUIR DONDE QUEDASTE",
+    "A mas Start en el titulo: vuelves a la ronda donde caiste"
+   ],
+   [
+    "ELIGE TU BESTIA",
+    "A, B, C, abajo, izquierda y Start: cambias la bestia de cada ronda"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Todos los codigos son de Mega Drive / Genesis y se ingresan en la pantalla de titulo (StrategyWiki, Altered Beast/Secrets).",
+    "Menu de opciones: B + Start. Permite elegir dificultad, vida maxima, cantidad de vidas y la ronda de inicio. Con eso se puede practicar cada ronda por separado.",
+    "Continuar: A + Start. Retoma desde la ultima ronda donde moriste, en vez de partir de cero.",
+    "Seleccion de bestia: A + B + C + abajo + izquierda + Start. Abre un menu donde eliges en que bestia te transformas en cada ronda (por defecto: hombre lobo, dragon, oso, tigre y otra vez hombre lobo dorado).",
+    "Tecnica de juego: la transformacion llega con la tercera esfera de poder; conviene no perder vida antes de la ultima esfera para llegar al jefe transformado.",
+    "Los codigos tambien funcionan en las recopilaciones que traen la version de Mega Drive (Sega Genesis Collection, segun SuperCheats)."
+   ],
+   "cue": "Mostrar el menu de seleccion de bestias."
+  },
+  "guion": [
+   "Y ahora, trucos y tecnicas. Y Altered Beast escondia mas cosas de las que parecia, todo en la pantalla de titulo.",
+   "Primero, el menu secreto. Si en la pantalla de titulo aprietas B y Start al mismo tiempo, se abre un menu de opciones que no aparece en ninguna parte.",
+   "Ahi eliges la dificultad, cuanta vida tienes, cuantas vidas, y hasta en que ronda partir. O sea, podias practicar la ronda que mas te costaba sin jugar todo de nuevo.",
+   "[PAUSA: mostrar el menu secreto en la TarroVision]",
+   "Segundo, seguir donde quedaste. Con A y Start en el titulo, el juego te deja continuar desde la ultima ronda donde caiste. En una epoca sin partidas guardadas, eso era oro.",
+   "Y tercero, el mas entretenido: elige tu bestia. Apretando A, B y C, mas abajo, izquierda y Start, aparece un menu donde decides en que bestia te transformas en cada ronda.",
+   "Querias ser dragon en la primera ronda? Se podia. Era como armar tu propio Altered Beast.",
+   "Y una tecnica para el juego normal: la transformacion llega con la tercera esfera de poder. Asi que la idea es cuidar la vida hasta esa ultima esfera, para llegar al jefe ya convertido en bestia.",
+   "[PAUSA: preguntarle a Coco cual era su bestia favorita]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://strategywiki.org/wiki/Altered_Beast/Secrets",
+   "https://www.supercheats.com/playstation2/sega-genesis-collection/24273/altered-beast-codes/",
+   "https://www.gamespot.com/games/altered-beast/cheats/"
+  ]
+ },
+ "resena-bubble-bobble": {
+  "trucos": [
+   [
+    "SUBETE A LA BURBUJA",
+    "Salta sobre tus burbujas para llegar donde no alcanzas"
+   ],
+   [
+    "LAS PUERTAS SECRETAS",
+    "Llega a los niveles 20, 30 y 40 sin perder una vida"
+   ],
+   [
+    "EL FINAL DE A DOS",
+    "Solo dos jugadores juntos ven el final feliz"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Saltar sobre burbujas: se puede pararse y rebotar sobre las burbujas flotantes para subir a zonas que de otra forma no alcanzas (Wikipedia, Bubble Bobble).",
+    "Puertas secretas: si llegas a los niveles 20, 30 y 40 sin perder vida aparece una puerta a una sala con diamantes y un mensaje en clave con pistas para terminar el juego. Llegar al 50 sin morir lleva directo al 70 (Wikipedia; Bubble Bobble Wiki).",
+    "Los mensajes: el del 20 muestra la estatua de Super Drunk, el del 30 el arma para dañarlo y el del 40 el corazon de las novias con el aviso de terminar el juego de a dos.",
+    "Final: si terminas el nivel 100 solo, el juego te dice que vuelvas con un amigo. Con dos jugadores juntos sale el final feliz: los hermanos vuelven a ser humanos y se reunen con sus novias (Wikipedia).",
+    "Modo Super (arcade): en la pantalla de titulo, 1 Player, Salto, Burbuja, Izquierda, Derecha, Salto, 1 Player, Derecha. Aparece SUPER en la nube del titulo: monstruos mas rapidos y una segunda tanda de 100 niveles. El codigo viene escondido en el final feliz (FAQ de Bubble Bobble en lysator.liu.se; Wikipedia).",
+    "Dato extra: si al matar al ultimo enemigo coinciden las cifras de centenas y decenas del puntaje, las burbujas se convierten en fruta (FAQ)."
+   ],
+   "cue": "Mostrar a Bub rebotando sobre burbujas o la puerta secreta."
+  },
+  "guion": [
+   "Y ahora, trucos y tecnicas. Y Bubble Bobble tiene secretos que se pasaban de mano en mano en los arcades.",
+   "Primero, subete a la burbuja. Tus burbujas no son solo para atrapar enemigos: tambien puedes saltar encima de ellas y rebotar para subir a lugares que de otra forma no alcanzas.",
+   "Y los buenos jugadores llenaban la pantalla de burbujas para armarse una escalera. Es la tecnica que separa al principiante del experto.",
+   "[PAUSA: mostrar en la TarroVision a Bub rebotando sobre las burbujas]",
+   "Segundo, las puertas secretas. Si llegas a los niveles veinte, treinta y cuarenta sin perder ni una vida, aparece una puerta a una sala llena de diamantes, con un mensaje en clave.",
+   "Y esos mensajes eran pistas para terminar el juego de verdad. Y si llegas al nivel cincuenta sin morir, saltas directo al setenta.",
+   "Tercero, y esto es lo mas lindo del juego: el final de a dos. Si llegas al nivel cien jugando solo, el juego te dice que vuelvas con un amigo. Solo con dos jugadores juntos ves el final feliz, donde los hermanos vuelven a ser humanos.",
+   "Y en ese final viene escondido un codigo para el modo Super: cien niveles mas, con enemigos mas rapidos. Un juego que te pedia jugar en equipo, literalmente.",
+   "[PAUSA: preguntarle a Coco con quien jugaba Bubble Bobble]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)",
+   "https://bubblebobble.fandom.com/wiki/Secret_Room",
+   "https://www.lysator.liu.se/~/wizkid/arcade/info/bubble.faq"
+  ]
+ },
+ "resena-double-dragon": {
+  "trucos": [
+   [
+    "EL CODAZO",
+    "Dale la espalda al enemigo y golpea hacia atras"
+   ],
+   [
+    "AGARRA Y REMATA",
+    "Toma al enemigo y dale rodillazos o lanzalo"
+   ],
+   [
+    "DE A DOS ES MEJOR",
+    "Uno sujeta por la espalda y el otro golpea"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "El codazo (arcade): el golpe hacia atras es famoso por lo poderoso. Hardcore Gaming 101 dice que los ataques hacia atras son sorprendentemente fuertes y que los enemigos se meten solos en el rango del codazo cuando les das la espalda. TV Tropes lo cuenta como el golpe que bota siempre al suelo a cualquier enemigo. En Double Dragon II lo bajaron de poder, pero sigue sirviendo.",
+    "Tecnica: los enemigos dudan antes de acercarse; darles la espalda los atrae y ahi entra el codazo.",
+    "Agarres: al enemigo aturdido lo tomas y le das rodillazos al estomago o lo lanzas (Hardcore Gaming 101).",
+    "Cooperativo: un jugador puede tomar al enemigo por la espalda para que el otro lo golpee (Hardcore Gaming 101).",
+    "Version NES: no tiene cooperativo en el modo historia y los movimientos se van ganando con experiencia (corazones) a medida que golpeas. TV Tropes menciona algunos errores famosos de la NES (subir el muro de la etapa 1, el jefe que desaparece en la etapa 2): son bugs, mencionarlos solo como curiosidad.",
+    "Ojo con el final del arcade a dos jugadores: los hermanos pelean entre ellos por Marian. Buen remate para la slide."
+   ],
+   "cue": "Mostrar un codazo hacia atras en la TarroVision."
+  },
+  "guion": [
+   "Y ahora, trucos y tecnicas. Y en Double Dragon hay un golpe que todos los que jugaron en el arcade conocen: el codazo.",
+   "Primero, el codazo. Si le das la espalda al enemigo y golpeas hacia atras, Billy suelta un codazo que bota a casi cualquiera al suelo.",
+   "Y lo mejor es que los enemigos dudan antes de acercarse. Si te das vuelta, se confian y caminan solos hacia el codazo. Era tan efectivo que en Double Dragon dos lo bajaron de poder.",
+   "[PAUSA: mostrar el codazo en la TarroVision]",
+   "Segundo, agarra y remata. Cuando un enemigo queda aturdido, lo puedes tomar y darle rodillazos al estomago, o lanzarlo lejos. Asi controlas la pelea sin que te rodeen.",
+   "Tercero, de a dos es mejor. Si juegas con un amigo, uno puede tomar al enemigo por la espalda y el otro le pega. Trabajo en equipo de verdad.",
+   "Eso si, ojo con el final a dos jugadores: despues de rescatar a Marian, los hermanos se tienen que pelear entre ellos. Asi que la amistad dura hasta el ultimo jefe.",
+   "[PAUSA: preguntarle a Coco si alguna vez le toco pelear contra su compañero al final]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.hardcoregaming101.net/double-dragon/",
+   "https://www.tvtropes.org/pmwiki/pmwiki.php/YMMV/DoubleDragon"
+  ]
+ },
+ "resena-captain-commando": {
+  "trucos": [
+   [
+    "EL ESPECIAL CUESTA VIDA",
+    "Usalo solo cuando te rodean: limpia la pantalla pero te resta"
+   ],
+   [
+    "CORRE Y PEGA",
+    "Adelante dos veces para correr y lanzar un golpe en carrera"
+   ],
+   [
+    "FUEGO SIN COSTO",
+    "El Capitan lanza llamas en salto sin gastar vida"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Especial (ataque y salto juntos): cada personaje tiene un golpe que limpia a todos los que lo rodean, pero le descuenta vida (Hardcore Gaming 101). Conviene guardarlo para cuando te encierran.",
+    "Correr: apretar adelante dos veces hace correr; con ataque sale un golpe en carrera y con salto un ataque saltando en carrera (Giant Bomb). Giant Bomb dice que correr sirve para salir de situaciones peligrosas.",
+    "A diferencia de Final Fight, en los combos el personaje avanza mientras golpea, lo que hace el juego mas rapido (Hardcore Gaming 101).",
+    "Captain Commando tiene un ataque extra que lanza llamas desde las muñecas sin costar vida, aunque solo sale como un ataque en salto algo dificil de hacer (Hardcore Gaming 101). Giant Bomb lo menciona como su ataque en carrera.",
+    "Mechs: se bota al piloto y te subes; uno congela, otro quema. Baby Commando puede subirse al mech de otro enemigo aunque ya este en el suyo (Hardcore Gaming 101).",
+    "Las armas con municion desaparecen despues de unos usos; pasan entre escenas pero no entre niveles. Ninja Commando es el unico que ataca con las estrellas ninja: para los demas son puntos."
+   ],
+   "cue": "Mostrar el especial limpiando la pantalla o un golpe en carrera."
+  },
+  "guion": [
+   "Y ahora, trucos y tecnicas. En Captain Commando, saber cuando usar cada golpe es la diferencia entre llegar al final o gastar todas las fichas.",
+   "Primero, el especial cuesta vida. Si aprietas ataque y salto juntos, tu personaje lanza un golpe que limpia a todos los que tiene alrededor. Pero cada vez que lo usas, te descuenta un poco de vida.",
+   "Asi que la tecnica es guardarlo para cuando de verdad te rodean. Usarlo a cada rato es la forma mas rapida de quedarte sin energia.",
+   "[PAUSA: mostrar el especial limpiando la pantalla en la TarroVision]",
+   "Segundo, corre y pega. Si aprietas adelante dos veces, tu personaje corre. Y corriendo puedes lanzar un golpe en carrera o un ataque saltando. Sirve para entrar fuerte a un grupo, o para escapar cuando la cosa se pone fea.",
+   "Y a diferencia de Final Fight, aca avanzas mientras golpeas, asi que el juego es mucho mas rapido.",
+   "Tercero, un secreto del propio Capitan: el fuego sin costo. El Capitan puede lanzar llamas desde las muñecas con un ataque en salto, y ese no te quita vida. Cuesta sacarlo, pero cuando lo dominas, es tu mejor arma.",
+   "[PAUSA: preguntarle a Coco cual de los cuatro elegia]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.hardcoregaming101.net/captain-commando/",
+   "https://www.giantbomb.com/captain-commando/3030-9663/guide/"
+  ]
+ },
+ "resena-earthworm-jim": {
+  "trucos": [
+   [
+    "CABEZA HELICOPTERO",
+    "Aprieta salto en el aire y Jim baja planeando"
+   ],
+   [
+    "CODIGOS DE PAUSA",
+    "En pausa: energia llena, municion, vidas y saltar nivel"
+   ],
+   [
+    "EL CODIGO TRAMPA",
+    "Uno de los codigos es una broma: no hace nada"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Helicoptero: apretando salto repetido en el aire, la cabeza de Jim gira como helice y lo hace bajar suave (StrategyWiki, Earthworm Jim/Controls). Clave para corregir saltos largos y caidas.",
+    "Codigos de pausa en SNES (Ethereal Games): Energia llena: A+X, B, A, B, B, X+Y, B, A. Municion llena: A, B, B+L, B, X, A, X, X. Vida extra: B+X, B, B, B, A, A, X, A. Saltar nivel: A, B, X, A, A+X, B+X, B+X, A+X.",
+    "Modo trampa en SNES: izquierda+A, B, X, A, A, B, X, A, Start. Abre invencibilidad, eleccion de nivel y vista del mapa. Ethereal Games advierte que puede impedir terminar el juego.",
+    "El codigo trampa: Y, A, B, B, A, Y, A, B, B, A esta listado como Wrong Cheat Code: no hace nada. Una broma del propio juego, muy en el tono de Earthworm Jim.",
+    "En Genesis los codigos son otros (secuencias distintas): si se graba con la version de Genesis, verificar antes en la consola.",
+    "Hay codigos para ir directo a cada nivel: What the Heck, Down the Tubes, Snot a Problem, For Pete's Sake, Buttville, Andy Asteroids y Who Turned Out the Light."
+   ],
+   "cue": "Mostrar a Jim planeando con la cabeza o el menu de trucos."
+  },
+  "guion": [
+   "Y ahora, trucos y tecnicas. Y Earthworm Jim es un juego que se toma en broma hasta sus propios trucos.",
+   "Primero, la cabeza helicoptero. Si apretas salto varias veces en el aire, la cabeza de Jim empieza a girar como una helice y lo hace bajar planeando.",
+   "Parece un adorno, pero es la tecnica mas importante del juego: con eso corriges un salto largo, frenas una caida y llegas a plataformas que parecen imposibles.",
+   "[PAUSA: mostrar a Jim planeando en la TarroVision]",
+   "Segundo, los codigos de pausa. En Super Nintendo, pones pausa y metes una secuencia de botones. Hay para todo: energia llena, municion, vidas extra, y hasta para saltarte el nivel.",
+   "Y hay un modo trampa completo, con invencibilidad y eleccion de nivel. Eso si, la guia advierte que con ese modo puede que no te deje terminar el juego.",
+   "Y tercero, el mas Earthworm Jim de todos: el codigo trampa. Uno de los codigos de la lista, Y, A, B, B, A, Y, A, B, B, A, no hace absolutamente nada. Es una broma.",
+   "O sea, los desarrolladores sabian que la gente iba a buscar codigos, y les dejaron uno de mentira. Muy en el humor de este gusano.",
+   "[PAUSA: preguntarle a Coco si jugaba con codigos o a la mala]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://strategywiki.org/wiki/Earthworm_Jim/Controls",
+   "https://etherealgames.com/snes/e/earthworm-jim/cheats-secrets-tips-tricks/",
+   "https://gamespot.com/games/earthworm-jim/cheats/"
+  ]
  }
 }

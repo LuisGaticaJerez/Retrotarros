@@ -83,6 +83,19 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Y ahora, trucos y tecnicas. En Captain Commando, saber cuando usar cada golpe es la diferencia entre llegar al final o gastar todas las fichas.",
+    "Primero, el especial cuesta vida. Si aprietas ataque y salto juntos, tu personaje lanza un golpe que limpia a todos los que tiene alrededor. Pero cada vez que lo usas, te descuenta un poco de vida.",
+    "Asi que la tecnica es guardarlo para cuando de verdad te rodean. Usarlo a cada rato es la forma mas rapida de quedarte sin energia.",
+    "[PAUSA: mostrar el especial limpiando la pantalla en la TarroVision]",
+    "Segundo, corre y pega. Si aprietas adelante dos veces, tu personaje corre. Y corriendo puedes lanzar un golpe en carrera o un ataque saltando. Sirve para entrar fuerte a un grupo, o para escapar cuando la cosa se pone fea.",
+    "Y a diferencia de Final Fight, aca avanzas mientras golpeas, asi que el juego es mucho mas rapido.",
+    "Tercero, un secreto del propio Capitan: el fuego sin costo. El Capitan puede lanzar llamas desde las muñecas con un ataque en salto, y ese no te quita vida. Cuesta sacarlo, pero cuando lo dominas, es tu mejor arma.",
+    "[PAUSA: preguntarle a Coco cual de los cuatro elegia]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -97,7 +110,7 @@
     "[PAUSA: dejar sonar un tema del juego]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -111,7 +124,7 @@
     "Nuestro veredicto: MEMORABLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿a quien elegian? ¿A Captain, a Mack, a Ginzu o a Baby Head? ¿Y donde lo jugaron?",
@@ -122,6 +135,8 @@
  "fuentes": [
   "https://en.wikipedia.org/wiki/Captain_Commando_(video_game)",
   "https://retroxp.substack.com/p/xp-arcade-captain-commando",
-  "https://www.arcade-history.com/game/387/"
+  "https://www.arcade-history.com/game/387/",
+  "https://www.hardcoregaming101.net/captain-commando/",
+  "https://www.giantbomb.com/captain-commando/3030-9663/guide/"
  ]
 }

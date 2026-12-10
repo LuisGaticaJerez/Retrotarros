@@ -88,6 +88,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Y ahora, trucos y tecnicas. Y Earthworm Jim es un juego que se toma en broma hasta sus propios trucos.",
+    "Primero, la cabeza helicoptero. Si apretas salto varias veces en el aire, la cabeza de Jim empieza a girar como una helice y lo hace bajar planeando.",
+    "Parece un adorno, pero es la tecnica mas importante del juego: con eso corriges un salto largo, frenas una caida y llegas a plataformas que parecen imposibles.",
+    "[PAUSA: mostrar a Jim planeando en la TarroVision]",
+    "Segundo, los codigos de pausa. En Super Nintendo, pones pausa y metes una secuencia de botones. Hay para todo: energia llena, municion, vidas extra, y hasta para saltarte el nivel.",
+    "Y hay un modo trampa completo, con invencibilidad y eleccion de nivel. Eso si, la guia advierte que con ese modo puede que no te deje terminar el juego.",
+    "Y tercero, el mas Earthworm Jim de todos: el codigo trampa. Uno de los codigos de la lista, Y, A, B, B, A, Y, A, B, B, A, no hace absolutamente nada. Es una broma.",
+    "O sea, los desarrolladores sabian que la gente iba a buscar codigos, y les dejaron uno de mentira. Muy en el humor de este gusano.",
+    "[PAUSA: preguntarle a Coco si jugaba con codigos o a la mala]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido. Y aqui hay una conexion con el Aladdin de Genesis.",
@@ -102,7 +116,7 @@
     "[PAUSA: dejar sonar un tema del juego]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -116,7 +130,7 @@
     "Nuestro veredicto: MEMORABLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿jugaste la version con o sin el nivel Intestinal Distress? ¿Y te acuerdas de la vaca?",
@@ -128,6 +142,9 @@
   "https://en.wikipedia.org/wiki/Earthworm_Jim_(video_game)",
   "https://www.pcgamesn.com/earthworm-jim-series/the-making-of-earthworm-jim",
   "https://en.wikipedia.org/wiki/Earthworm_Jim",
-  "https://www.escapistmagazine.com/?p=46449"
+  "https://www.escapistmagazine.com/?p=46449",
+  "https://strategywiki.org/wiki/Earthworm_Jim/Controls",
+  "https://etherealgames.com/snes/e/earthworm-jim/cheats-secrets-tips-tricks/",
+  "https://gamespot.com/games/earthworm-jim/cheats/"
  ]
 }

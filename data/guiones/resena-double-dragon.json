@@ -90,6 +90,19 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Y ahora, trucos y tecnicas. Y en Double Dragon hay un golpe que todos los que jugaron en el arcade conocen: el codazo.",
+    "Primero, el codazo. Si le das la espalda al enemigo y golpeas hacia atras, Billy suelta un codazo que bota a casi cualquiera al suelo.",
+    "Y lo mejor es que los enemigos dudan antes de acercarse. Si te das vuelta, se confian y caminan solos hacia el codazo. Era tan efectivo que en Double Dragon dos lo bajaron de poder.",
+    "[PAUSA: mostrar el codazo en la TarroVision]",
+    "Segundo, agarra y remata. Cuando un enemigo queda aturdido, lo puedes tomar y darle rodillazos al estomago, o lanzarlo lejos. Asi controlas la pelea sin que te rodeen.",
+    "Tercero, de a dos es mejor. Si juegas con un amigo, uno puede tomar al enemigo por la espalda y el otro le pega. Trabajo en equipo de verdad.",
+    "Eso si, ojo con el final a dos jugadores: despues de rescatar a Marian, los hermanos se tienen que pelear entre ellos. Asi que la amistad dura hasta el ultimo jefe.",
+    "[PAUSA: preguntarle a Coco si alguna vez le toco pelear contra su compañero al final]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -103,7 +116,7 @@
     "[PAUSA: dejar sonar el tema del barrio]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -113,7 +126,7 @@
     "Nuestro veredicto: JUEGAZO."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿con quien jugaron Double Dragon por primera vez? ¿Y quien era Billy y quien era Jimmy?",
@@ -126,6 +139,8 @@
   "https://www.arcade-museum.com/Videogame/double-dragon",
   "https://www.segaretro.org/Double_Dragon",
   "https://en.wikipedia.org/wiki/Yoshihisa_Kishimoto",
-  "https://www.pcgamer.com/gaming-industry/double-dragon-and-kunio-kun-creator-yoshihisa-kishimoto-dies-at-64"
+  "https://www.pcgamer.com/gaming-industry/double-dragon-and-kunio-kun-creator-yoshihisa-kishimoto-dies-at-64",
+  "https://www.hardcoregaming101.net/double-dragon/",
+  "https://www.tvtropes.org/pmwiki/pmwiki.php/YMMV/DoubleDragon"
  ]
 }
