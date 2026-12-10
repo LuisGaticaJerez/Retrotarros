@@ -25,7 +25,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 1. **Orden = nota Metacritic de la version de Wii U** (fichas leidas el 2026-12-10). En empates manda el legado (ventas y premios).
 2. **Solo juegos nacidos en Wii U**: fuera los que salieron a la vez en otras consolas, las remasterizaciones, los ports y los descargables de eShop.
 3. **Una entrada por franquicia** y ningun juego repetido de otros rankings del canal (Smash de N64 y Wii, Donkey Kong Country Returns y Xenoblade de Wii son otros juegos).
-4. **Decision pendiente de Luis:** Breath of the Wild (96) queda fuera por salir el mismo dia en Switch; se nombra en el criterio.
+4. **Decision de Luis (2026-12-10):** Breath of the Wild (96) queda fuera por salir el mismo dia en Switch; se nombra en el criterio.
 5. Bayonetta 2 y Xenoblade X vendieron poco pero se quedan aqui por ser sagas conocidas con nota de top (mismo criterio que Xenoblade en el pack de Wii).
 6. Cierre con Coco en bateria.
 
@@ -260,7 +260,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Como se juega: plataformas en 3D, pero con niveles cortos y directos, como los de un Mario clasico. Juegan hasta cuatro a la vez: Mario, Luigi, Peach y Toad, cada uno con lo suyo. Luigi salta mas alto, Peach flota un ratito, Toad corre mas rapido. Y despues se desbloquea Rosalina.
 - Con la campana te pones el traje de gato: trepas paredes, corres mas rapido y atacas con zarpazos. Y en cada nivel hay tres estrellas verdes escondidas para abrir mundos nuevos.
 - La critica: IGN 9,6, diez en Eurogamer y Destructoid, y Edge dijo que era el mejor juego de Wii U hasta ese momento. Gano el premio DICE al juego familiar del año. Vendio cinco millones ochocientas noventa mil copias en Wii U.
-- Por que no Breath of the Wild (96 en Wii U): salio el mismo dia en Switch, y la regla del pack deja fuera lo que sale a la vez en otra consola (decision pendiente de Luis en la tarjeta del thread). Decirlo en la slide del criterio.
+- Por que no Breath of the Wild (96 en Wii U): salio el mismo dia en Switch, y la regla del pack deja fuera lo que sale a la vez en otra consola (decision de Luis, 2026-12-10). Decirlo en la slide del criterio.
 - Por que no New Super Mario Bros. U (84): una entrada por franquicia (serie principal de Mario).
 - La musica es de Mahito Yokota, Toru Minegishi, Koji Kondo y Yasuaki Iwata, grabada por la 'Mario 3D World Big Band', con aire de jazz. Buen tema para la bateria de Coco.
 - En Switch salio en 2021 como Super Mario 3D World + Bowser's Fury y vendio 13,47 millones.

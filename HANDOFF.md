@@ -9,7 +9,7 @@ TarroDL, TarroStudio, TarroBot y TarroLauncher tienen repo propio en `D:\Recurso
 ## Pack de rankings de Wii U (2026-12-10): los cuatro armados
 
 **Hecho (rama `claude/project-thread-swdtlz`, PR a master):** Luis pidió el pack de Wii U con el molde del de Wii. Los cuatro van con gráfica nueva, caja alta, letra grande, pauta, discusión, kit, `.tarrobot.json` y teleprompter; tablero en `docs/arcos/wiiu.md`.
-- `wiiu-top-mundial`: #1 Super Mario 3D World (93). Breath of the Wild fuera por salir a la vez en Switch (pendiente de Luis).
+- `wiiu-top-mundial`: #1 Super Mario 3D World (93). Breath of the Wild fuera por salir a la vez en Switch (decisión de Luis, 2026-12-10: se dice al aire).
 - `wiiu-top-peores`: #1 Family Party: 30 Great Games Obstacle Arcade (11), menciones (des)honrosas.
 - `wiiu-top-precios`: #1 Wind Waker HD edición limitada (USD 250), rarezas Axiom Verge Multiverse y caja roja de 3D World, grial Mario Kart 8 Limited Edition (USD 968).
 - `wiiu-joyas-ocultas`: #1 Runbow (82).

@@ -25,7 +25,7 @@ Los 10 mejores juegos de Wii U según la crítica (Metacritic de la versión de 
 
 ## Decisiones, a confirmar con ustedes
 
-1. **Breath of the Wild (96) quedó fuera** porque salió el mismo día en Switch (regla de solo juegos nacidos en la consola). Te dejé la pregunta en una tarjeta: si lo quieres adentro, entra #1, todos bajan un puesto y sale Captain Toad. Se nombra igual en el criterio.
+1. **Resuelto por Luis (2026-12-10):** Breath of the Wild (96) queda fuera porque salió el mismo día en Switch (regla de solo juegos nacidos en la consola). Se nombra al aire en el criterio.
 2. **Bayonetta 2 y Xenoblade X vendieron poco**, pero se quedan aquí por ser sagas conocidas con nota de top (mismo criterio que Xenoblade en el pack de Wii). Si prefieren llevarlos a Joyas ocultas, al Mundial entran los siguientes por nota que cumplan la regla (por revisar; New Super Mario Bros. U no, porque Mario ya está).
 3. **Fuera por regla:** Rayman Legends, Shovel Knight y Guacamelee por multiplataforma; Wind Waker HD y Twilight Princess HD por remasterización; los ports (Deus Ex, Need for Speed, Bayonetta 1, Batman, Mass Effect 3); Monster Hunter 3 Ultimate por versión ampliada de un juego de Wii; New Super Mario Bros. U por franquicia.
 4. **Empate a 81** entre Captain Toad y Splatoon: lo rompí por legado (Splatoon vendió casi 5 millones y fundó una saga).
