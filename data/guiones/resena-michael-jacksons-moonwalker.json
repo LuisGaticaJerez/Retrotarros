@@ -79,6 +79,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Vamos con trucos y tecnicas. Y Moonwalker tiene dos codigos que en los noventa eran oro.",
+    "El primero: elegir la ronda. Agarras el segundo control y mantienes arriba, izquierda y el boton A. En el titulo, con el primer control, aprietas Start. Y aparece ROUND 1: con izquierda y derecha eliges donde partir.",
+    "El segundo, para los que sufrian: quince vidas. En la pantalla de inicio marcas arriba, arriba, abajo, izquierda, derecha, A, A, C. Con eso el juego se vuelve otra cosa.",
+    "[PAUSA: mostrar el selector de ronda]",
+    "Y el tercero no es codigo, es tecnica: el baile cuesta. Si mantienes el boton especial harto rato, Michael hace que todos los enemigos de la pantalla bailen con el, y al final caen todos.",
+    "Pero ese baile gasta energia, hasta la mitad de la barra. Asi que el truco es guardarlo para cuando la pieza esta llena de enemigos.",
+    "Si sueltas antes, Michael tira el sombrero, que elimina al enemigo que toca. Para los de a uno, sombrero. Para la multitud, baile.",
+    "Es probablemente el unico juego donde la mejor estrategia es ponerse a bailar.",
+    "[PAUSA: preguntarle a Coco si jugo con el codigo de las vidas]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido. Y aca Moonwalker brilla, porque cada ronda del Mega Drive suena con una cancion de Jackson.",
@@ -92,7 +106,7 @@
     "Y el arcade tambien fue muy querido: fue el titulo nuevo con mas recaudacion en las listas de la revista RePlay de septiembre de 1990, en Estados Unidos. Y segun la Wikipedia japonesa, la revista Gamest le dio el tercer lugar a mejor musica de videojuego en sus premios de 1990."
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -102,7 +116,7 @@
     "Nuestro veredicto: MEMORABLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿lo jugaste en arcade, Mega Drive o Master System? ¿Cual fue la ronda que mas recuerdas?",
@@ -112,6 +126,9 @@
  },
  "fuentes": [
   "https://en.wikipedia.org/wiki/Michael_Jackson%27s_Moonwalker",
-  "https://segaretro.org/Michael_Jackson%27s_Moonwalker"
+  "https://segaretro.org/Michael_Jackson%27s_Moonwalker",
+  "https://www.cheathappens.com/9580-Genesis-Michael_Jacksons_Moonwalker_cheats",
+  "https://almarsguides.com/retro/walkthroughs/Genesis/Games/MichaelJacksonsMoonwalker/",
+  "https://tcrf.net/Michael_Jackson's_Moonwalker_(Genesis)"
  ]
 }

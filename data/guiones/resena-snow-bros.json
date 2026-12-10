@@ -84,6 +84,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Ahora, trucos y tecnicas. Y Snow Bros parece simple, pero los que lo jugaban harto sabian como sacarle el jugo.",
+    "El primero: una bola para todos. Si con una sola bola que pateas eliminas a todos los enemigos del piso, cae dinero del cielo. Y la bola rebota en las paredes, asi que con buena punteria limpias todo de una.",
+    "Es como sacar una chuza en el bowling. Y la recompensa vale la pena.",
+    "[PAUSA: mostrar la lluvia de dinero en la TarroVision]",
+    "El segundo, para lograr lo primero: aturde y espera. No cubras al enemigo entero de inmediato. Si lo dejas a medio cubrir, queda quieto un rato, y tu esperas a que se acerquen los demas.",
+    "Ahi armas la bola y la pateas con todos juntos. Paciencia, y el juego te premia.",
+    "Y el tercero: no te demores. Si te quedas mucho rato en un piso, aparece una calabaza que no se puede matar. Pero si le tiras nieve, la aturdes y desaparece un rato.",
+    "Y si sigues tardando, salen fantasmas que ni se aturden. Asi que el mensaje es claro: paciencia si, pero no tanta.",
+    "[PAUSA: preguntarle a Coco quien pateaba y quien congelaba cuando jugaban de a dos]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -98,7 +112,7 @@
     "Y el sonido que todos recuerdan: la bola de nieve rodando y arrasando con todo. ¿Ustedes se acuerdan?"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -110,7 +124,7 @@
     "Nuestro veredicto: MEMORABLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: cuando jugaban de a dos, ¿quien era Nick y quien era Tom? ¿Y en que piso se quedaron pegados?",

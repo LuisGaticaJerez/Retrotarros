@@ -91,6 +91,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Vamos con trucos y tecnicas. Y aunque Kirby parece un juego facil, tiene tecnicas que cambian todo cuando las conoces.",
+    "La primera: la guardia. En Super Nintendo apretas L o R y Kirby se cubre. Los golpes debiles no le hacen nada, los fuertes le hacen menos, y lo mejor: no pierdes la habilidad que copiaste.",
+    "Mucha gente jugo este juego entero sin saber que se podia cubrir. Con la guardia, los jefes se vuelven otra cosa.",
+    "[PAUSA: mostrar a Kirby cubriendose de un jefe]",
+    "La segunda: dos de un bocado. Si Kirby traga dos enemigos al mismo tiempo, la estrella que escupe sale mas fuerte y atraviesa a varios en linea.",
+    "Y si los dos tenian poder, te toca uno al azar. Es como una ruleta de habilidades.",
+    "La tercera es pura estrategia: el cambio con el ayudante. Si ya tienes ayudante, apretas A y tu habilidad queda flotando como un icono. El ayudante la puede tomar, o Kirby se la vuelve a tragar.",
+    "O sea, puedes ir rotando los poderes segun lo que pida cada zona, sin perder ninguno. Y si juegan de a dos, es un trabajo en equipo de verdad.",
+    "[PAUSA: preguntarle a Coco con que habilidad se quedaba siempre]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -104,7 +118,7 @@
     "[PAUSA: dejar sonar Gourmet Race]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -116,7 +130,7 @@
     "Nuestro veredicto: IMPRESCINDIBLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿cual de los juegos de Kirby Super Star es tu favorito? ¿Y con quien lo jugabas de a dos?",
@@ -128,6 +142,9 @@
   "https://en.wikipedia.org/wiki/Kirby_Super_Star",
   "https://www.nintendo.com/en-gb/News/2017/October/Nintendo-Classic-Mini-SNES-developer-interview-Volume-6-Kirby-Super-Star-1298937.html",
   "https://gonintendo.com/contents/10241-sakurai-s-latest-video-talks-about-the-development-of-kirby-super-star",
-  "https://gameinformer.com/feature/2026/07/21/kirbys-star-studded-experiment"
+  "https://gameinformer.com/feature/2026/07/21/kirbys-star-studded-experiment",
+  "https://www.wikirby.com/wiki/Guard",
+  "https://strategywiki.org/wiki/Kirby_Super_Star/Controls",
+  "https://www.wikirby.com/wiki/Inhale"
  ]
 }

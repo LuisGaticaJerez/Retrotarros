@@ -93,6 +93,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Ahora vamos con trucos y tecnicas. Y EarthBound tiene varios que la comunidad se paso de mano en mano por anos.",
+    "El primero: ganar sin pelear. Cuando ya estas mucho mas fuerte que los enemigos de una zona, ellos mismos arrancan de ti. Pero si igual los alcanzas y los tocas, el juego se salta la pelea y te da la victoria al tiro, con experiencia y todo.",
+    "Eso hace que volver a zonas viejas no sea una lata. El juego entiende que ya eres mas fuerte y no te hace perder el tiempo.",
+    "[PAUSA: mostrar una victoria instantanea en la TarroVision]",
+    "El segundo: fijate en el color de la espiral cuando parte la batalla. Si es verde, tocaste al enemigo por la espalda y tu atacas primero. Si es roja, te pillaron a ti por detras y el enemigo pega primero.",
+    "Asi que el truco es acercarte por atras. En las zonas dificiles eso marca la diferencia entre ganar comodo y quedar en las ultimas.",
+    "Y el tercero, el mas EarthBound de todos: los condimentos. El ketchup, la sal, el azucar, la salsa picante. Si los llevas en el inventario, se combinan con la comida y hacen que cure bastante mas.",
+    "Hay uno, la Delisauce, que combina con cualquier cosa y deja la comida al maximo. Un RPG donde el ketchup es una estrategia. Eso es EarthBound.",
+    "[PAUSA: preguntarle a Coco si alguna vez le echo ketchup a la comida del juego]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -107,7 +121,7 @@
     "[PAUSA: dejar sonar un tema del juego]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -123,7 +137,7 @@
     "Nuestro veredicto: IMPRESCINDIBLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿conocias EarthBound antes de esta reseña? ¿O lo conociste por Ness en Smash?",
@@ -135,6 +149,10 @@
   "https://en.wikipedia.org/wiki/EarthBound",
   "https://kotaku.com/mother-creator-shigesato-itois-memories-of-satoru-iwata-1839250768",
   "https://en.wikipedia.org/wiki/Shigesato_Itoi",
-  "https://1101.com/n/s/mother_project/marcus_lindblom_en/2025-04-04.html"
+  "https://1101.com/n/s/mother_project/marcus_lindblom_en/2025-04-04.html",
+  "https://www.fandomspot.com/earthbound-combat-guide/",
+  "https://tropedia.fandom.com/wiki/EarthBound",
+  "https://earthbound.fandom.com/wiki/Enemies",
+  "https://strategywiki.org/wiki/EarthBound/Tips_and_Tricks"
  ]
 }

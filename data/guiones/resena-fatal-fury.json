@@ -86,6 +86,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Vamos con trucos y tecnicas. Y Fatal Fury tenia cosas que en 1991 no hacia ningun otro juego de pelea.",
+    "La primera: dos contra uno. Si estabas jugando solo y un amigo echaba una ficha a mitad de pelea, el juego no los ponia a pelear entre ustedes. Los juntaba a los dos contra el rival de la maquina.",
+    "O sea, el clasico: llega tu amigo al arcade y te salva la pelea. Eso era el gran gancho del mueble.",
+    "[PAUSA: preguntarle a Coco si alguna vez le pidio ayuda a un desconocido en el arcade]",
+    "La segunda: el pulseo. Entre peleas aparecia un bonus donde le hacias un gallito a una maquina. La tecnica era una sola: apretar el boton A lo mas rapido posible, sin piedad.",
+    "Y despues del bonus, el juego te mostraba en pantalla como hacer las tecnicas especiales. No venian escritas en el mueble: te las ganabas.",
+    "Y la tercera, la firma de la saga: el ataque de plano. Si tu rival esta en el otro plano del escenario, un golpe normal te lanza hacia alla y caes encima de el.",
+    "Sirve para escapar y para sorprender. En la version de Super Nintendo no esta, asi que esto es puro arcade.",
+    "[PAUSA: mostrar un ataque de plano en la TarroVision]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -100,7 +114,7 @@
     "[PAUSA: dejar sonar el tema de Terry o de Geese]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -111,7 +125,7 @@
     "Nuestro veredicto: COLECCIONABLE. Vale la pena conocerlo y tenerlo por todo lo que representa: el comienzo de una de las sagas de pelea mas grandes de la historia."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿sabian que Street Fighter y Fatal Fury tienen el mismo creador? ¿Y eran mas de Terry, de Andy o de Joe?",
@@ -121,6 +135,8 @@
  },
  "fuentes": [
   "https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters",
-  "https://en.wikipedia.org/wiki/Takashi_Nishiyama"
+  "https://en.wikipedia.org/wiki/Takashi_Nishiyama",
+  "https://www.hardcoregaming101.net/fatal-fury/",
+  "https://strategywiki.org/wiki/Fatal_Fury/Gameplay"
  ]
 }

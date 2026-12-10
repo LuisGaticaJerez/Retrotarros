@@ -81,6 +81,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Ahora, trucos y tecnicas. Y en House of the Dead el mejor truco parte por no ser el mas apurado.",
+    "El primero: salva a los rehenes. Cada cientifico que rescatas suma puntos, y al final del capitulo te puede dar vida extra. Y ademas, salvarlos o no cambia el camino que toma el juego.",
+    "O sea, la punteria fina paga dos veces: te da vida y te abre rutas nuevas. Y los disparos a la cabeza tambien suman puntos.",
+    "[PAUSA: mostrar el rescate de un rehen en la TarroVision]",
+    "El segundo es para los que tenian la Saturn: personajes secretos. En la seleccion de personaje mantienes L y R y aprietas arriba, abajo, X, Y, Z. Suena un sonido y puedes jugar con Sophie, la que hay que rescatar en la historia.",
+    "Y en la misma Saturn, durante el juego, L y R con Y tres veces y te olvidas de recargar. Balas infinitas.",
+    "Y el tercero, el menu secreto: en la pantalla donde eliges modo, L, R, R, L, L, R. Si suena una melodia, entras a un menu con seleccion de nivel, numero de vidas y hasta el color de la sangre.",
+    "Eso si, todos estos codigos son de la Saturn. En el arcade lo unico que te salvaba era la punteria.",
+    "[PAUSA: preguntarle a Coco si lo jugo en arcade o en la Saturn]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -93,7 +107,7 @@
     "[PAUSA: dejar sonar Into the Dark]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -104,7 +118,7 @@
     "Nuestro veredicto: JUEGAZO."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿en que salon lo jugaron, con quien, y a quien se le acababan las balas primero?",
@@ -113,6 +127,8 @@
   }
  },
  "fuentes": [
-  "https://en.wikipedia.org/wiki/The_House_of_the_Dead_(video_game)"
+  "https://en.wikipedia.org/wiki/The_House_of_the_Dead_(video_game)",
+  "https://etherealgames.com/sega-saturn/t/the-house-of-the-dead/cheats-secrets-tips-tricks/",
+  "https://tcrf.net/The_House_of_the_Dead_(Saturn)"
  ]
 }
