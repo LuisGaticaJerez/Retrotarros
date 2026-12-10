@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "slug": "wiiu-top-precios",
+  "episodio": "Top 10 Wii U los juegos más caros",
+  "creado": "2026-12-10",
+  "actualizado": "2026-12-10",
+  "voz": "es-CL-CatalinaNeural",
+  "pitch": "+12Hz",
+  "rate": "+0%",
+  "top": 10,
+  "datos": [
+    {
+      "id": "wiiu-top-precios-1",
+      "tema": "The Wind Waker HD edición limitada",
+      "texto": "The Legend of Zelda, The Wind Waker HD, edición limitada, con una figura de Ganondorf. Se vendió solo en GameStop, y completa ronda los doscientos cincuenta dólares: es el juego de tienda más caro de la Wii U.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2013,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Ganondorf en la repisa... y tu billetera en el mar."
+    },
+    {
+      "id": "wiiu-top-precios-2",
+      "tema": "Devil's Third",
+      "texto": "Devil's Third, dos mil quince. Pasó por tres editoras antes de que Nintendo lo publicara, y casi no llegó a las tiendas. Completo, unos doscientos treinta y ocho dólares.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2015,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Nadie lo quería publicar... y ahora todos lo quieren comprar."
+    },
+    {
+      "id": "wiiu-top-precios-3",
+      "tema": "The Book of Unwritten Tales 2",
+      "texto": "The Book of Unwritten Tales 2, dos mil dieciséis. Una aventura gráfica que llegó tarde a la Wii U. Completa, unos ciento cuarenta y cinco dólares.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2016,
+      "editor": "Nordic Games",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Un cuento que nadie escribió... y que pocos compraron."
+    },
+    {
+      "id": "wiiu-top-precios-4",
+      "tema": "Game & Wario",
+      "texto": "Game and Wario, dos mil trece. Iba a venir de regalo con la consola. Hoy completo vale unos ochenta dólares.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2013,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Iba a ser gratis. Wario no lo permitió."
+    },
+    {
+      "id": "wiiu-top-precios-5",
+      "tema": "Turbo: Super Stunt Squad",
+      "texto": "Turbo, Super Stunt Squad, dos mil trece. El juego del caracol de DreamWorks. Completo, unos ochenta dólares.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2013,
+      "editor": "D3 Publisher",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El caracol más rápido es el que se arranca con tu plata."
+    },
+    {
+      "id": "wiiu-top-precios-6",
+      "tema": "Xenoblade Chronicles X edición especial",
+      "texto": "Xenoblade Chronicles X, edición especial, dos mil quince. Un planeta entero en una caja grande. Completa, unos setenta dólares.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2015,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Un planeta en una caja... y la caja vale más que el planeta."
+    },
+    {
+      "id": "wiiu-top-precios-7",
+      "tema": "Wii Sports Club",
+      "texto": "Wii Sports Club, dos mil catorce. El Wii Sports de siempre, que llegó en disco cuando ya casi nadie lo esperaba. Completo, unos sesenta y nueve dólares.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2014,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Llegó en cuotas... y ahora se paga al contado."
+    },
+    {
+      "id": "wiiu-top-precios-8",
+      "tema": "Shantae: Half-Genie Hero Risky Beats",
+      "texto": "Shantae, Half-Genie Hero, edición Risky Beats, dos mil dieciséis. La genio que baila para transformarse. Completa, unos sesenta y un dólares.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2016,
+      "editor": "XSEED Games",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Baila para transformarse... y el precio también bailó."
+    },
+    {
+      "id": "wiiu-top-precios-9",
+      "tema": "Wii Party U",
+      "texto": "Wii Party U, dos mil trece. Más de ochenta minijuegos para jugar en familia. Completo, con su soporte, unos sesenta dólares.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2013,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "La fiesta sale cara si perdiste el soporte."
+    },
+    {
+      "id": "wiiu-top-precios-10",
+      "tema": "Mario & Sonic Río 2016",
+      "texto": "Mario y Sonic en los Juegos Olímpicos de Río dos mil dieciséis. Salió cuando la Wii U ya iba de salida. Completo, unos cuarenta y ocho dólares.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2016,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Mario y Sonic se juntaron... y la Wii U se fue igual."
+    }
+  ]
+}

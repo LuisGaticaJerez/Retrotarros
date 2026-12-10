@@ -6,6 +6,16 @@
 
 TarroDL, TarroStudio, TarroBot y TarroLauncher tienen repo propio en `D:\Recursos Retrotarros\TarroTools\` (ver la tabla en `CLAUDE.md` y `docs/tarrobot/plan-separacion-tarrobot-studio.md`). **Trabajo sobre una herramienta = sesión aparte en su repo.** Este repo es solo contenido. Quedan aquí `tarrobot.py`, `capture-slides.py` y `_studio_layout.py`. El sync `sync-tarrobot-to-drive.ps1` lleva solo datos; el panel se publica con `publicar-en-drive.ps1` de TarroStudio.
 
+## Pack de rankings de Wii U (2026-12-10): los cuatro armados
+
+**Hecho (rama `claude/project-thread-swdtlz`, PR a master):** Luis pidió el pack de Wii U con el molde del de Wii. Los cuatro van con gráfica nueva, caja alta, letra grande, pauta, discusión, kit, `.tarrobot.json` y teleprompter; tablero en `docs/arcos/wiiu.md`.
+- `wiiu-top-mundial`: #1 Super Mario 3D World (93). Breath of the Wild fuera por salir a la vez en Switch (decisión de Luis, 2026-12-10: se dice al aire).
+- `wiiu-top-peores`: #1 Family Party: 30 Great Games Obstacle Arcade (11), menciones (des)honrosas.
+- `wiiu-top-precios`: #1 Wind Waker HD edición limitada (USD 250), rarezas Axiom Verge Multiverse y caja roja de 3D World, grial Mario Kart 8 Limited Edition (USD 968).
+- `wiiu-joyas-ocultas`: #1 Runbow (82).
+
+**Falta:** decisiones abiertas en las discusiones; merge; después del merge el mismo hilo regenera las capturas en el PC y corre `sync-to-drive.ps1 -Episodios wiiu-top-mundial,wiiu-top-peores,wiiu-top-precios,wiiu-joyas-ocultas` y `sync-tarrobot-to-drive.ps1 -Rapido` (regla de Luis, 2026-12-10: nada de trabajo parcial); lo "por confirmar" de las pautas. Drivers en `/mnt/project-files/rankings/wiiu/` del proyecto.
+
 ## Pack de rankings de Wii (2026-12-10): los cuatro armados
 
 **Hecho (rama `claude/project-thread-j3u8m0`, PR a master; merge y syncs solo con el dale de Luis):** Luis pidió el pack de Wii. Los cuatro van con gráfica nueva, caja alta, letra grande, pauta, discusión, kit, `.tarrobot.json` y teleprompter; tablero en `docs/arcos/wii.md`.

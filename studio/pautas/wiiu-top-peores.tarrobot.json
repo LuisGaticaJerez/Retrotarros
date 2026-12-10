@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "slug": "wiiu-top-peores",
+  "episodio": "Top 10 Wii U los peores juegos",
+  "creado": "2026-12-10",
+  "actualizado": "2026-12-10",
+  "voz": "es-CL-CatalinaNeural",
+  "pitch": "+12Hz",
+  "rate": "+0%",
+  "top": 10,
+  "datos": [
+    {
+      "id": "wiiu-top-peores-1",
+      "tema": "Family Party: 30 Great Games Obstacle Arcade",
+      "texto": "Family Party, treinta grandes juegos, dos mil doce. Once en Metacritic: llegó a ser la nota más baja de todo el sitio. Y la caja dice treinta juegos, pero trae treinta y cinco.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2012,
+      "editor": "D3 Publisher",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Treinta juegos... treinta y cinco en realidad. Y ni así."
+    },
+    {
+      "id": "wiiu-top-peores-2",
+      "tema": "Sonic Boom: Rise of Lyric",
+      "texto": "Sonic Boom, Rise of Lyric, dos mil catorce. El Sonic peor criticado de la historia, con un Knuckles que saltaba para siempre. Treinta y dos en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2014,
+      "editor": "Sega",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Knuckles saltó tan alto que se salió del juego."
+    },
+    {
+      "id": "wiiu-top-peores-3",
+      "tema": "007 Legends",
+      "texto": "Siete Legends, dos mil doce. Seis películas de Bond, todas con la cara de Daniel Craig, hasta Goldfinger de mil novecientos sesenta y cuatro. Nintendo Life le puso cuatro de diez.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2012,
+      "editor": "Activision",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Daniel Craig viajó en el tiempo, y no le gustó."
+    },
+    {
+      "id": "wiiu-top-peores-4",
+      "tema": "Tank! Tank! Tank!",
+      "texto": "Tank Tank Tank, dos mil doce. Un arcade de tanques contra monstruos, estirado a juego completo. GameSpot dijo que eran horas de aburrimiento. Cuarenta y cinco en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2012,
+      "editor": "Namco Bandai",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Tres veces tanque en el nombre, y cero ganas de jugarlo."
+    },
+    {
+      "id": "wiiu-top-peores-5",
+      "tema": "Animal Crossing: amiibo Festival",
+      "texto": "Animal Crossing amiibo Festival, dos mil quince. Un tablero que no se juega sin comprar figuras. Su directora dijo: solo queríamos amiibos. Cuarenta y seis en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2015,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El único tablero donde el dado se vende aparte."
+    },
+    {
+      "id": "wiiu-top-peores-6",
+      "tema": "Mighty No. 9",
+      "texto": "Mighty Número nueve, dos mil dieciséis. El sucesor de Mega Man juntó casi cuatro millones de dólares en Kickstarter. En Wii U sacó cuarenta y ocho.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2016,
+      "editor": "Deep Silver",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Cuatro millones de dólares y el robot llegó resfriado."
+    },
+    {
+      "id": "wiiu-top-peores-7",
+      "tema": "Marvel Avengers: Battle for Earth",
+      "texto": "Marvel Avengers, Battle for Earth, dos mil doce. Los Vengadores contra los Skrulls. En Xbox sacó sesenta y dos; en Wii U, cincuenta.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2012,
+      "editor": "Ubisoft",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El Skrull más peligroso era el control."
+    },
+    {
+      "id": "wiiu-top-peores-8",
+      "tema": "Rabbids Land",
+      "texto": "Rabbids Land, dos mil doce. Un tablero de los conejos locos para cuatro, con minijuegos de a dos. Cincuenta y dos en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2012,
+      "editor": "Ubisoft",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Cuatro en la mesa y dos mirando el techo."
+    },
+    {
+      "id": "wiiu-top-peores-9",
+      "tema": "Mario & Sonic at the Sochi 2014 Olympic Winter Games",
+      "texto": "Mario y Sonic en los Juegos de Invierno de Sochi, dos mil trece. Dieciséis pruebas de nieve, y controles de movimiento que la crítica no perdonó. Cincuenta y cinco en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2013,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "La medalla de oro se la llevó el Wii Remote, por resistencia."
+    },
+    {
+      "id": "wiiu-top-peores-10",
+      "tema": "Mario Tennis: Ultra Smash",
+      "texto": "Mario Tennis Ultra Smash, de Camelot, dos mil quince. Un hongo te hace gigante en la cancha, pero traía solo cuatro modos. Cincuenta y ocho en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2015,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El tenista creció... y el juego se achicó."
+    }
+  ]
+}

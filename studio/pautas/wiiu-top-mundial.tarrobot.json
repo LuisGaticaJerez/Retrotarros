@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "slug": "wiiu-top-mundial",
+  "episodio": "Top 10 Wii U los mejores juegos segun la critica",
+  "creado": "2026-12-10",
+  "actualizado": "2026-12-10",
+  "voz": "es-CL-CatalinaNeural",
+  "pitch": "+12Hz",
+  "rate": "+0%",
+  "top": 10,
+  "datos": [
+    {
+      "id": "wiiu-top-mundial-1",
+      "tema": "Super Mario 3D World",
+      "texto": "Super Mario tres de World, dos mil trece. Cuatro jugadores a la vez y un traje de gato para trepar paredes. Noventa y tres en Metacritic: el mejor juego nacido en Wii U.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2013,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Mario vestido de gato: internet no estaba preparado."
+    },
+    {
+      "id": "wiiu-top-mundial-2",
+      "tema": "Super Smash Bros. for Wii U",
+      "texto": "Super Smash Bros para Wii U, dos mil catorce. Ocho jugadores a la vez, Mega Man y Pac Man en el ring, y un adaptador para el control de GameCube. Noventa y dos en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2014,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Ocho jugadores en una tele: la amistad no sobrevive."
+    },
+    {
+      "id": "wiiu-top-mundial-3",
+      "tema": "Bayonetta 2",
+      "texto": "Bayonetta dos, de PlatinumGames, dos mil catorce. Sega lo dejó en pausa y Nintendo puso la plata para terminarlo. Diez de diez en GameSpot y en Edge.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2014,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Nintendo rescató a una bruja. Así, tal cual."
+    },
+    {
+      "id": "wiiu-top-mundial-4",
+      "tema": "Mario Kart 8",
+      "texto": "Mario Kart ocho, dos mil catorce. Antigravedad para correr por el techo, y el juego más vendido de la Wii U: más de ocho millones. Ochenta y ocho en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2014,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Correr por el techo y aun así te pega el caparazón azul."
+    },
+    {
+      "id": "wiiu-top-mundial-5",
+      "tema": "Super Mario Maker",
+      "texto": "Super Mario Maker, dos mil quince. Empezó como una herramienta interna de Nintendo, y la gente creó más de siete millones de niveles. Ochenta y ocho en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2015,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Siete millones de niveles... y la mitad imposibles."
+    },
+    {
+      "id": "wiiu-top-mundial-6",
+      "tema": "Pikmin 3",
+      "texto": "Pikmin tres, dos mil trece. Tres capitanes de un planeta con hambruna buscan fruta en la Tierra. Llegaron los Pikmin de roca y los alados. Ochenta y siete en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2013,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Viajar a otro planeta... por una frutilla."
+    },
+    {
+      "id": "wiiu-top-mundial-7",
+      "tema": "Xenoblade Chronicles X",
+      "texto": "Xenoblade Chronicles X, de Monolith Soft, dos mil quince. Un planeta entero para explorar en robots gigantes, que apenas cupo en el disco. Ochenta y cuatro en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2015,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Treinta y dos gigas de planeta. El disco pidió auxilio."
+    },
+    {
+      "id": "wiiu-top-mundial-8",
+      "tema": "Donkey Kong Country: Tropical Freeze",
+      "texto": "Donkey Kong Country, Tropical Freeze, de Retro Studios, dos mil catorce. Vikingos congelan la isla, y vuelve David Wise a la música. Ochenta y tres en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2014,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Le arruinaron el cumpleaños a Donkey. Error grave."
+    },
+    {
+      "id": "wiiu-top-mundial-9",
+      "tema": "Splatoon",
+      "texto": "Splatoon, dos mil quince. Empezó con cubos de tofu, casi fue de conejos y terminó con calamares que pintan. Ochenta y uno en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2015,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Un shooter donde gana el que pinta más. Picasso aprueba."
+    },
+    {
+      "id": "wiiu-top-mundial-10",
+      "tema": "Captain Toad: Treasure Tracker",
+      "texto": "Captain Toad, Treasure Tracker, dos mil catorce. Un explorador que no puede saltar porque la mochila pesa demasiado. Ochenta y uno en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2014,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "No salta, no corre mucho... y aun así es un héroe."
+    }
+  ]
+}
