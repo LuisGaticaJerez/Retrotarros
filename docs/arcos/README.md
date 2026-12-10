@@ -10,6 +10,7 @@ Esta carpeta contiene **un archivo Markdown por arco de generación** del canal.
 - `genesis.md` — Sega Genesis / Mega Drive (Gen 4)
 - `gamecube.md` — GameCube (Gen 6)
 - `wii.md` — Wii (Gen 7)
+- `wiiu.md` — Wii U (Gen 8)
 - etc.
 
 Slug en minúscula, sin guiones intermedios cuando es una sola palabra, sin sufijos de tipo. El archivo del arco **no es la pauta de un episodio** — es el tablero de control de toda la generación.

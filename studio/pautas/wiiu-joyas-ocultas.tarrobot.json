@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "slug": "wiiu-joyas-ocultas",
+  "episodio": "Joyas ocultas de Wii U",
+  "creado": "2026-12-10",
+  "actualizado": "2026-12-10",
+  "voz": "es-CL-CatalinaNeural",
+  "pitch": "+12Hz",
+  "rate": "+0%",
+  "top": 10,
+  "datos": [
+    {
+      "id": "wiiu-joyas-ocultas-1",
+      "tema": "Runbow",
+      "texto": "Runbow, dos mil quince. Carreras de plataformas para nueve jugadores, donde el fondo cambia de color y las plataformas desaparecen. Ochenta y dos en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2015,
+      "editor": "13AM Games",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Nueve jugadores en una tele. Nueve."
+    },
+    {
+      "id": "wiiu-joyas-ocultas-2",
+      "tema": "Tokyo Mirage Sessions",
+      "texto": "Tokyo Mirage Sessions, de Atlus, dos mil dieciséis. Fire Emblem y Shin Megami Tensei en el Tokio de los ídolos. Ochenta en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2016,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Ídolos de día, cazadores de demonios de noche."
+    },
+    {
+      "id": "wiiu-joyas-ocultas-3",
+      "tema": "LEGO City Undercover",
+      "texto": "LEGO City Undercover, dos mil trece. Un policía encubierto con disfraces en una ciudad LEGO abierta. Ochenta en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2013,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El policía que se disfraza de gallina."
+    },
+    {
+      "id": "wiiu-joyas-ocultas-4",
+      "tema": "The Wonderful 101",
+      "texto": "The Wonderful ciento uno, de PlatinumGames, dos mil trece. Cien superhéroes que se juntan en un puño gigante. Setenta y ocho en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2013,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Cien héroes, un puño, y casi nadie lo jugó."
+    },
+    {
+      "id": "wiiu-joyas-ocultas-5",
+      "tema": "Yoshi's Woolly World",
+      "texto": "Yoshi's Woolly World, dos mil quince. Yoshi tejido a crochet en un mundo de lana. Setenta y ocho en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2015,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Un Yoshi que da ganas de abrazar."
+    },
+    {
+      "id": "wiiu-joyas-ocultas-6",
+      "tema": "ZombiU",
+      "texto": "ZombiU, dos mil doce. Si mueres, tu sobreviviente se vuelve zombi y te espera con tu mochila. Setenta y siete en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2012,
+      "editor": "Ubisoft",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Tu peor enemigo eres tú... con tu mochila."
+    },
+    {
+      "id": "wiiu-joyas-ocultas-7",
+      "tema": "Paper Mario: Color Splash",
+      "texto": "Paper Mario, Color Splash, dos mil dieciséis. Mario de papel con un martillo de pintura. Setenta y seis en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2016,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Un extintor como arma legendaria."
+    },
+    {
+      "id": "wiiu-joyas-ocultas-8",
+      "tema": "Hyrule Warriors",
+      "texto": "Hyrule Warriors, dos mil catorce. Zelda contra ejércitos de cientos de enemigos. Setenta y seis en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2014,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Link contra mil. Y gana."
+    },
+    {
+      "id": "wiiu-joyas-ocultas-9",
+      "tema": "Kirby and the Rainbow Curse",
+      "texto": "Kirby and the Rainbow Curse, dos mil quince. Kirby de plasticina, y tú le dibujas el camino. Setenta y tres en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2015,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Kirby de plasticina: más tierno imposible."
+    },
+    {
+      "id": "wiiu-joyas-ocultas-10",
+      "tema": "Star Fox Zero",
+      "texto": "Star Fox Zero, dos mil dieciséis. Star Fox sesenta y cuatro reimaginado, con la cabina en el GamePad. Sesenta y nueve en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii U",
+      "ano": 2016,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Haz un giro... con las dos pantallas."
+    }
+  ]
+}

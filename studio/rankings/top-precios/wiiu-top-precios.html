@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RETROTARROS · WII U TOP PRECIOS</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+:root {
+  --mg: #FF2E88; --cy: #00E5FF; --ye: #FFD23F; --pu: #2D1B69;
+  --bo: #F5F0E8; --dk: #06030f; --card-bg: rgba(12, 6, 32, 0.92);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; overflow: hidden; background: var(--dk); font-family: 'Share Tech Mono', monospace; color: var(--bo); }
+body {
+  background-image:
+    radial-gradient(ellipse 100% 50% at 50% -5%, rgba(255,46,136,.12) 0%, transparent 65%),
+    repeating-linear-gradient(0deg, transparent 0px, transparent 39px, rgba(255,255,255,.014) 39px, rgba(255,255,255,.014) 40px),
+    repeating-linear-gradient(90deg, transparent 0px, transparent 39px, rgba(255,255,255,.014) 39px, rgba(255,255,255,.014) 40px);
+}
+header { position: fixed; top: 0; left: 0; right: 0; height: 56px; z-index: 200; background: rgba(6, 3, 15, 0.97); border-bottom: 2px solid var(--mg); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; }
+.hdr-logo { font-family: 'Orbitron'; font-weight: 900; font-size:23px; color: var(--mg); text-shadow: 0 0 14px rgba(255,46,136,.6); letter-spacing: 3px; }
+.hdr-tag { font-family: 'Share Tech Mono'; font-size:14px; color: var(--ye); letter-spacing: 3px; }
+.hdr-rec { display: flex; align-items: center; gap: 8px; font-family: 'Press Start 2P'; font-size:9px; color: var(--mg); }
+.dot { width: 10px; height: 10px; background: var(--mg); border-radius: 50%; animation: blink 1.2s ease-in-out infinite; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.15} }
+.deck { position: fixed; top: 56px; left: 0; right: 0; bottom: 64px; overflow: hidden; }
+.slide { position: absolute; inset: 0; padding: 28px 44px; overflow: hidden; opacity: 0; pointer-events: none; transition: opacity .22s; }
+.slide.active { opacity: 1; pointer-events: auto; }
+.slide-num { position: absolute; top: 16px; right: 24px; font-family: 'Press Start 2P'; font-size:10px; color: rgba(255,255,255,.22); letter-spacing: 2px; }
+.portada { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; height: 100%; }
+.portada .ep-tag { font-family: 'Press Start 2P'; font-size:13px; color: var(--cy); letter-spacing: 5px; margin-bottom: 22px; }
+.portada .ep-title { font-family: 'Orbitron'; font-weight: 900; font-size:71px; letter-spacing: 1.5px; line-height: 1.05; color: #fff; margin-bottom: 18px; max-width: 1100px; }
+.portada .ep-title .vs { color: var(--mg); text-shadow: 0 0 22px rgba(255,46,136,.55); }
+.portada .ep-sub { font-family: 'Share Tech Mono'; font-size:21px; color: var(--ye); letter-spacing: 4px; }
+.divider { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; height: 100%; }
+.divider .pre { font-family: 'Press Start 2P'; font-size:13px; letter-spacing: 6px; margin-bottom: 24px; }
+.divider .pre.cy { color: var(--cy); } .divider .pre.mg { color: var(--mg); }
+.divider .title { font-family: 'Orbitron'; font-weight: 900; font-size:90px; letter-spacing: 2px; line-height: 1; color: #fff; margin-bottom: 22px; }
+.divider .title.cy { color: var(--cy); text-shadow: 0 0 22px rgba(0,229,255,.5); }
+.divider .title.mg { color: var(--mg); text-shadow: 0 0 22px rgba(255,46,136,.55); }
+.divider .sub { font-family: 'Share Tech Mono'; font-size:21px; color: rgba(255,255,255,.7); letter-spacing: 2px; max-width: 800px; line-height: 1.6; }
+
+/* HIBRIDO */
+.slide-hybrid { display: grid; grid-template-rows: auto 1fr auto auto; height: 100%; gap: 14px; max-width: 1400px; margin: 0 auto; }
+.hybrid-head { display: flex; align-items: center; justify-content: space-between; }
+.game-pos { font-family: 'Orbitron'; font-weight: 900; font-size:74px; line-height: 1; letter-spacing: 1px; }
+.game-pos.cy { color: var(--cy); text-shadow: 0 0 20px rgba(0,229,255,.55); }
+.game-pos.mg { color: var(--mg); text-shadow: 0 0 20px rgba(255,46,136,.6); }
+.game-pos .hash { font-size:32px; color: rgba(255,255,255,.35); margin-right: 4px; }
+.game-block-label { font-family: 'Press Start 2P'; font-size:10px; letter-spacing: 3px; padding: 6px 12px; border: 1px solid; }
+.game-block-label.cy { color: var(--cy); border-color: var(--cy); }
+.game-block-label.mg { color: var(--mg); border-color: var(--mg); }
+.hybrid-body { display: grid; grid-template-columns: 38% 1fr; gap: 32px; align-items: center; justify-items: center; min-height: 0; }
+.cart-wrap { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; min-height: 0; }
+.cart { position: relative; width: min(100%, 380px); aspect-ratio: 5/4; max-height: 100%; background: linear-gradient(180deg, #1f1f24 0%, #0d0d12 100%); border-radius: 12px 12px 6px 6px; box-shadow: 0 0 0 2px rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08); }
+.cart::before { content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 78%; height: 14%; background: linear-gradient(180deg, #2a2a2f 0%, #1a1a1f 100%); border-radius: 0 0 6px 6px; box-shadow: inset 0 -1px 0 rgba(0,0,0,.6); z-index: 3; }
+.cart-img-wrap { position: absolute; inset: 14% 10% 10%; border-radius: 4px; overflow: hidden; background: var(--label-1, #2D1B69); box-shadow: inset 0 0 0 3px rgba(255,255,255,.07), inset 0 0 0 6px rgba(0,0,0,.25), 0 4px 14px rgba(0,0,0,.4); }
+.cart-img-wrap img { display: block; width: 100%; height: 100%; object-fit: contain; position: relative; z-index: 2; }
+.cart-img-wrap img.cart-img-bg { object-fit: cover; filter: blur(22px) brightness(0.55) saturate(1.2); transform: scale(1.1); z-index: 1; position: absolute; inset: 0; }
+.cart-fallback { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 18px; background: linear-gradient(135deg, var(--label-1, #2D1B69) 0%, var(--label-2, #4a2a99) 100%); text-align: center; }
+.cart-fallback::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 22%; background: linear-gradient(180deg, rgba(255,255,255,.16) 0%, transparent 100%); pointer-events: none; }
+.cart-fallback .title { font-family: 'Orbitron'; font-weight: 900; font-size: clamp(14px, 1.8vw, 22px); line-height: 1.05; color: #fff; letter-spacing: .5px; text-shadow: 0 2px 4px rgba(0,0,0,.5); z-index: 2; }
+.cart-fallback .sub { font-family: 'Press Start 2P'; font-size:9px; letter-spacing: 2px; color: rgba(255,255,255,.7); margin-top: 8px; z-index: 2; }
+.cart-console { position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); font-family: 'Press Start 2P'; font-size:8px; letter-spacing: 3px; color: rgba(255,255,255,.22); z-index: 4; }
+.lb-default { --label-1:#2D1B69; --label-2:#4a2a99; }
+.lb-mario   { --label-1:#a01818; --label-2:#d62828; }
+.lb-zelda   { --label-1:#1a4a1a; --label-2:#2f7a2f; }
+.lb-rpg     { --label-1:#5a1a8a; --label-2:#8a2fc4; }
+.lb-action  { --label-1:#a01818; --label-2:#d62828; }
+.lb-metroid { --label-1:#3a1a6b; --label-2:#5a2a9b; }
+.lb-yoshi   { --label-1:#1a6b3a; --label-2:#2f9b5a; }
+.lb-dkc     { --label-1:#7a3a1a; --label-2:#b85820; }
+.lb-eb      { --label-1:#c2872f; --label-2:#e8b04a; }
+.lb-kart    { --label-1:#c25c00; --label-2:#ff8a1f; }
+.lb-fox     { --label-1:#1a2a4a; --label-2:#3a5fa0; }
+
+.tv-wrap { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; min-height: 0; container-type: size; }
+.tarrovision { width: min(100cqh, 100cqw); height: min(100cqh, 100cqw); max-width: 100%; max-height: 100%; background: linear-gradient(180deg, #1a1a1f 0%, #0d0d12 100%); border-radius: 22px; padding: 18px 22px; box-shadow: 0 0 0 2px rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.08), inset 0 -2px 0 rgba(0,0,0,.4); display: grid; grid-template-rows: auto 1fr auto; gap: 10px; }
+.tv-controls-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 4px; }
+.tv-led { width: 9px; height: 9px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #ff8fb8 0%, var(--mg) 60%, #7a0030 100%); box-shadow: 0 0 10px rgba(255,46,136,.8), inset 0 0 2px rgba(0,0,0,.5); }
+.tv-brand { flex: 1; text-align: center; font-family: 'Press Start 2P'; font-size:12px; color: var(--ye); letter-spacing: 3px; text-shadow: 0 0 8px rgba(255,210,63,.4); }
+.tv-channel { font-family: 'Share Tech Mono'; font-size:13px; color: var(--cy); letter-spacing: 2px; padding: 3px 9px; border: 1px solid rgba(0,229,255,.4); background: rgba(0,229,255,.06); }
+.tv-screen { position: relative; background: #2a2a2f; border-radius: 12px; padding: 14px; box-shadow: inset 0 0 0 2px #3a3a3f, inset 0 0 14px rgba(0,0,0,.6); min-height: 0; }
+.tv-screen-inner { position: relative; width: 100%; height: 100%; background: #000; border-radius: 16px / 8px; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(255,255,255,.05), inset 0 0 40px rgba(0,0,0,.95); }
+.tv-screen-inner img, .tv-screen-inner video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tv-screen-inner::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(0,0,0,0) 0px, rgba(0,0,0,0) 2px, rgba(0,0,0,.18) 2px, rgba(0,0,0,.18) 3px); z-index: 3; mix-blend-mode: multiply; }
+.tv-screen-inner::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 110% 70% at 50% 0%, rgba(255,255,255,.08) 0%, transparent 55%), radial-gradient(ellipse 90% 50% at 50% 100%, rgba(0,229,255,.06) 0%, transparent 60%); z-index: 4; }
+.tv-noscreen { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 50%, rgba(45,27,105,.6) 0%, #000 80%), repeating-linear-gradient(0deg, #0a0a14 0px, #0a0a14 1px, #14142a 1px, #14142a 2px); color: rgba(255,255,255,.35); text-align: center; padding: 24px; z-index: 2; }
+.tv-noscreen .tv-noscreen-big { font-family: 'Press Start 2P'; font-size:16px; color: var(--mg); letter-spacing: 3px; margin-bottom: 10px; text-shadow: 0 0 12px rgba(255,46,136,.5); }
+.tv-noscreen .tv-noscreen-sub { font-family: 'Share Tech Mono'; font-size:13px; letter-spacing: 2px; color: rgba(0,229,255,.55); }
+.tv-controls-bottom { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 12px; padding: 2px 4px 0; }
+.tv-knob { width: 28px; height: 28px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #5a5a60 0%, #2a2a30 60%, #0a0a0e 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.15), inset 0 -2px 0 rgba(0,0,0,.4), 0 2px 4px rgba(0,0,0,.6); position: relative; }
+.tv-knob::after { content: ""; position: absolute; top: 5px; left: 50%; width: 2px; height: 9px; background: var(--ye); transform-origin: bottom center; transform: translateX(-50%) rotate(45deg); box-shadow: 0 0 4px rgba(255,210,63,.6); }
+.tv-knob.cy::after { background: var(--cy); box-shadow: 0 0 4px rgba(0,229,255,.6); transform: translateX(-50%) rotate(-30deg); }
+.tv-speaker { height: 22px; background: repeating-linear-gradient(90deg, #0a0a0e 0px, #0a0a0e 3px, #1a1a1f 3px, #1a1a1f 6px); border-radius: 4px; box-shadow: inset 0 1px 0 rgba(255,255,255,.05), inset 0 -1px 0 rgba(0,0,0,.6); }
+
+.hybrid-title { text-align: center; display: flex; flex-direction: column; gap: 4px; }
+.game-title { font-family: 'Orbitron'; font-weight: 900; font-size:30px; color: #fff; letter-spacing: 1px; line-height: 1.1; }
+.game-meta { font-family: 'Share Tech Mono'; font-size:14px; color: rgba(255,255,255,.5); letter-spacing: 2px; }
+.game-why { max-width: 1200px; margin: 0 auto; padding: 12px 22px; background: rgba(255,255,255,.04); border-left: 4px solid var(--ye); font-family: 'Share Tech Mono'; font-size:16.7px; line-height: 1.55; color: rgba(255,255,255,.86); text-align: left; }
+.game-why .lbl { display: block; font-family: 'Press Start 2P'; font-size:9px; color: var(--ye); letter-spacing: 2px; margin-bottom: 6px; }
+
+nav.footer { position: fixed; bottom: 0; left: 0; right: 0; height: 64px; background: rgba(6, 3, 15, 0.97); border-top: 2px solid var(--cy); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; z-index: 200; }
+.nav-btn { background: transparent; border: 2px solid var(--cy); color: var(--cy); font-family: 'Press Start 2P'; font-size:10px; padding: 10px 18px; letter-spacing: 2px; cursor: pointer; transition: all .15s; border-radius: 2px; }
+.nav-btn:hover:not(:disabled) { background: var(--cy); color: #000; }
+.nav-btn:disabled { opacity: .25; cursor: not-allowed; }
+.nav-center { display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 1; margin: 0 24px; }
+.nav-counter { font-family: 'Press Start 2P'; font-size:12px; color: var(--mg); letter-spacing: 3px; }
+.nav-progress { width: 100%; max-width: 480px; height: 4px; background: rgba(255,255,255,.08); border-radius: 2px; overflow: hidden; }
+.nav-progress .bar { height: 100%; background: linear-gradient(90deg, var(--mg), var(--cy)); width: 0; transition: width .25s; box-shadow: 0 0 8px rgba(255,46,136,.5); }
+.nav-hint { font-family: 'Share Tech Mono'; font-size:13px; color: rgba(255,255,255,.4); letter-spacing: 2px; }
+.nav-hint kbd { display: inline-block; padding: 2px 8px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 3px; font-family: 'Share Tech Mono'; font-size:13px; color: var(--ye); margin: 0 2px; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--dk); }
+::-webkit-scrollbar-thumb { background: var(--mg); border-radius: 3px; }
+</style>
+<style>
+.game-price{font-family:'Orbitron';font-weight:900;font-size:48px;line-height:1;color:var(--ye);text-shadow:3px 3px 0 #000, 0 0 26px rgba(255,210,63,.7);letter-spacing:1px;white-space:nowrap;border:3px solid var(--ye);padding:8px 18px;border-radius:6px;background:rgba(255,210,63,.07);align-self:flex-start}
+.notas{position:absolute;top:0;right:0;width:460px;height:100%;z-index:150;display:none;flex-direction:column;gap:10px;padding:26px 22px 30px;overflow-y:auto;background:linear-gradient(90deg,rgba(6,3,15,.55) 0%,rgba(6,3,15,.96) 26%);border-left:2px solid var(--ye);backdrop-filter:blur(2px)}
+body.read-mode .slide.active .notas{display:flex}
+.notas h4{font-family:'Press Start 2P';font-size:9px;color:var(--ye);letter-spacing:2px;margin-top:4px}
+.notas h4:first-child{margin-top:0}
+.notas .n-line{font-family:'Share Tech Mono';font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.92);border-left:3px solid var(--cy);padding:3px 0 3px 11px}
+.notas .n-cue{border-left-color:var(--mg);color:var(--ye)}
+.notas .n-cue b{color:#fff}
+.read-indicator{position:fixed;top:64px;right:16px;z-index:300;font-family:'Press Start 2P';font-size:8px;color:#000;background:var(--ye);padding:6px 10px;border-radius:3px;display:none;box-shadow:0 0 14px rgba(255,210,63,.5)}
+body.read-mode .read-indicator{display:block}
+.game-title{font-size:44px !important}
+.game-meta{font-size:19px !important}
+.game-why{font-size:26px !important;line-height:1.5 !important}
+.game-why .lbl{font-size:13px !important}
+.hybrid-body{display:contents}
+.slide-hybrid{max-width:1750px;grid-template-columns:40% 1fr;grid-template-rows:auto auto auto 1fr;grid-template-areas:"head head" "cart tv" "title tv" "why tv";gap:20px 44px}
+.hybrid-head{grid-area:head}
+.cart-wrap{grid-area:cart;align-self:start}
+.cart{width:min(100%,620px)}
+.tv-wrap{grid-area:tv;align-items:flex-start}
+.tarrovision{width:100%;height:100%;aspect-ratio:auto;max-width:100%;max-height:100%}
+.hybrid-title{grid-area:title;text-align:left;align-items:flex-start}
+.game-why{grid-area:why;max-width:none}
+.game-title{font-size:52px !important}
+.game-meta{font-size:24px !important;line-height:1.35 !important}
+.game-why{font-size:32px !important;line-height:1.4 !important}
+.game-why .lbl{font-size:19px !important;margin-bottom:10px !important;line-height:1.5 !important}
+.slide-hybrid{grid-template-columns:46% 1fr !important}
+.cart{width:min(100%,440px) !important}
+.divider .pre{font-size:22px !important;letter-spacing:5px !important}
+.divider .sub{font-size:34px !important;line-height:1.5 !important;max-width:1500px !important;letter-spacing:1px !important}
+.portada .ep-sub{font-size:34px !important}
+.slide-hybrid.box-alta{grid-template-columns:auto minmax(0,1fr) 51% !important;grid-template-rows:auto auto 1fr !important;grid-template-areas:"head head head" "cart title tv" "why why tv" !important;gap:26px 40px !important;max-width:1800px !important}
+.slide-hybrid.box-alta .cart-wrap{align-self:stretch !important;justify-content:flex-start !important;align-items:flex-start !important;height:auto !important;min-height:auto !important}
+.slide-hybrid.box-alta .cart{height:min(var(--bh),40vh) !important;max-height:var(--bh) !important;width:auto !important;aspect-ratio:var(--ar) !important;background:none !important;box-shadow:none !important;border-radius:0 !important}
+.slide-hybrid.box-alta .cart::before{display:none !important}
+.slide-hybrid.box-alta .cart-img-wrap{position:relative !important;inset:auto !important;width:100% !important;height:100% !important;background:none !important;box-shadow:none !important;overflow:visible !important}
+.slide-hybrid.box-alta .cart-img-wrap img.cart-img-bg{display:none !important}
+.slide-hybrid.box-alta .cart-img-wrap img:not(.cart-img-bg){width:100% !important;height:100% !important;object-fit:fill !important;border-radius:6px;box-shadow:0 0 0 2px var(--cy),0 0 34px rgba(0,229,255,.35),0 18px 40px rgba(0,0,0,.65)}
+.slide-hybrid.box-alta .cart-fallback{border-radius:6px;box-shadow:0 0 0 2px var(--cy),0 0 34px rgba(0,229,255,.35),0 18px 40px rgba(0,0,0,.65)}
+.slide-hybrid.box-alta .cart-console{position:absolute !important;top:100% !important;bottom:auto !important;left:0 !important;transform:none !important;margin-top:8px;font-size:11px !important;color:rgba(255,255,255,.45) !important}
+.slide-hybrid.box-alta .hybrid-title{align-self:center !important}
+.slide-hybrid.box-alta .game-why{align-self:stretch !important;display:flex !important;flex-direction:column !important;justify-content:center !important}
+.slide-hybrid.box-alta .game-title{font-size:48px !important;line-height:1.05 !important}
+.slide-hybrid.box-alta .game-meta{font-size:22px !important}
+.g-nueva{}
+.g-nueva .slide-num{z-index:3}
+.g-mos{position:absolute;inset:-20px;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr);filter:blur(10px) brightness(.35) saturate(1.2);z-index:0}
+.g-mos.tenue{filter:blur(12px) brightness(.24) saturate(1.2)}
+.g-mos i{display:block;background-size:cover;background-position:center}
+.g-mos i.g-lb{background:linear-gradient(135deg,var(--label-1,#2D1B69),var(--label-2,#4a2a99))}
+.slide.g-nueva .portada,.slide.g-nueva .divider{position:relative;z-index:2}
+.slide.g-nueva .portada{text-shadow:0 0 30px #000,0 0 10px #000}
+.slide.g-div{display:flex;align-items:center;justify-content:center}
+.slide.g-div .divider{height:auto;width:min(1500px,78%);padding:48px 64px;background:rgba(6,3,15,.72);border:3px solid;border-radius:14px}
+.slide.g-div.g-cy .divider{border-color:var(--cy);box-shadow:0 0 40px rgba(0,229,255,.3)}
+.slide.g-div.g-mg .divider{border-color:var(--mg);box-shadow:0 0 40px rgba(255,46,136,.3)}
+.g-bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(22px) brightness(.3) saturate(1.3);z-index:0}
+.g-bg.g-lb{background:linear-gradient(135deg,var(--label-1,#2D1B69),var(--label-2,#4a2a99));filter:blur(22px) brightness(.45)}
+.slide.g-nueva .slide-hybrid{position:relative;z-index:2}
+.g-chips{display:flex;flex-wrap:wrap;gap:10px}
+.g-extra{margin-top:6px}
+.g-chip{font-family:'Orbitron';font-weight:700;font-size:22px;letter-spacing:1px;padding:6px 14px;border:2px solid rgba(0,229,255,.7);border-radius:6px;color:var(--cy);background:rgba(6,3,15,.55)}
+.g-chip.y{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 16px rgba(255,210,63,.5)}
+.slide.g-nueva .hybrid-head{position:relative}
+.slide.g-nueva .hybrid-head .game-pos{max-width:360px}
+.g-barra{position:absolute;left:50%;top:50%;transform:translate(calc(-50% + var(--dx,0px)),-50%);display:flex;align-items:center;gap:6px;z-index:5}
+.g-th{position:relative;height:var(--u);width:calc(var(--u)*var(--w));flex:none;border:2px solid rgba(0,229,255,.75);border-radius:4px;overflow:hidden;background:#0c0720}
+.g-th i{position:absolute;inset:0;background-size:cover;background-position:center}
+.g-th em{position:absolute;left:4px;bottom:0;font-style:normal;font-family:'Orbitron';font-weight:900;font-size:19px;color:#fff;text-shadow:0 0 4px #000,0 0 4px #000}
+.g-th.f{border-color:rgba(255,255,255,.2)}
+.g-th.f em{color:rgba(255,255,255,.45)}
+.g-th.cur{border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.8)}
+.g-th.cur em{color:var(--ye)}
+.g-pip{width:var(--u);height:var(--u);flex:none;display:flex;align-items:center;justify-content:center;border:2px solid rgba(0,229,255,.75);background:rgba(0,229,255,.18);border-radius:4px;font-family:'Orbitron';font-weight:900;font-size:16px;color:#fff}
+.g-pip.f{border-color:rgba(255,255,255,.2);background:transparent;color:rgba(255,255,255,.35)}
+.g-pip.rr{border-color:rgba(255,46,136,.8);color:var(--mg);background:transparent}
+.g-pip.gg{border-color:rgba(255,210,63,.85);color:var(--ye);background:transparent}
+.g-pip.cur{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.8)}
+.g-sep{width:3px;height:30px;flex:none;margin:0 6px;background:rgba(255,255,255,.28)}
+</style>
+<script id="g-fit">
+(function(){function fit(){document.querySelectorAll('.slide-hybrid.box-alta .game-why,.slide-hybrid.box-ancha .game-why').forEach(function(w){var h=w.closest('.slide-hybrid'),fs=40;w.style.setProperty('font-size',fs+'px','important');while(fs>32&&w.getBoundingClientRect().bottom>h.getBoundingClientRect().bottom+1){fs--;w.style.setProperty('font-size',fs+'px','important');}});}
+window.addEventListener('load',fit);window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();
+</script>
+</head>
+<body>
+<div class="read-indicator">● MODO LECTURA (N)</div>
+
+
+<header>
+  <div class="hdr-logo">RETROTARROS</div>
+  <div class="hdr-tag">NINTENDO WII U · TOP PRECIOS</div>
+  <div class="hdr-rec"><div class="dot"></div>EN VIVO</div>
+</header>
+
+<div class="deck" id="deck">
+
+  <section class="slide active g-nueva">
+    <span class="slide-num">01</span>
+    <div class="g-mos"><i style="background-image:url(img/wiiu-top-precios/devils-third.png)"></i><i style="background-image:url(img/wiiu-top-precios/mario-3d-world-nfr.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/xenoblade-x-se.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/zelda-wind-waker-hd-le.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/wii-sports-club.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/turbo-super-stunt-squad.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/book-unwritten-tales-2.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/mario-sonic-rio.png)"></i><i style="background-image:url(img/wiiu-top-precios/wii-party-u.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/mario-kart-8-le.jpg)"></i></div>
+    <div class="portada">
+      <div class="ep-tag">GENERACION 8 · 13,5 MILLONES DE CONSOLAS</div>
+      <div class="ep-title">TOP 10 <span class="vs">WII U</span> LOS MAS CAROS</div>
+      <div class="ep-sub">LA CONSOLA QUE POCOS TUVIERON... Y LOS JUEGOS QUE MENOS SE IMPRIMIERON</div>
+    </div>
+<aside class="notas"><h4>INTRO · DATOS BOMBA</h4><div class="n-line">Tercer ranking del pack de Wii U (despues del Top Mundial y del Top Peores). Precios CIB de las fichas de PriceCharting (copias de noviembre y diciembre de 2026). Siempre valor aproximado, nunca consejo de inversion.</div><div class="n-line">Patron: al reves de la Wii, la Wii U vendio poco (13,56 millones), asi que lo caro son las ediciones limitadas y lo que salio tarde, cuando ya nadie compraba juegos fisicos.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-cy">
+    <span class="slide-num">02</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/wiiu-top-precios/devils-third.png)"></i><i style="background-image:url(img/wiiu-top-precios/mario-3d-world-nfr.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/xenoblade-x-se.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/zelda-wind-waker-hd-le.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/wii-sports-club.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/turbo-super-stunt-squad.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/book-unwritten-tales-2.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/mario-sonic-rio.png)"></i><i style="background-image:url(img/wiiu-top-precios/wii-party-u.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/mario-kart-8-le.jpg)"></i></div>
+    <div class="divider">
+      <div class="pre cy">LAS REGLAS</div>
+      <div class="title cy">CIB, NTSC Y SIN TRAMPA</div>
+      <div class="sub">Precio de la copia completa, con caja y manual, segun PriceCharting. Primero el top de lo que se vendio en tiendas; despues las rarezas que nunca llegaron a una estanteria. Y al final, el santo grial.</div>
+    </div>
+<aside class="notas"><h4>LAS REGLAS · PARA DECIRLO EN CAMARA</h4><div class="n-line">Edicion NTSC USA, completa (CIB).</div><div class="n-line">Fuera por regla: consolas, packs con amiibo, packs con controles (Wii Party U con Wii Remote, por ejemplo) y Starter Packs de Skylanders o Disney Infinity.</div><div class="n-line">Una entrada por franquicia: por eso Twilight Princess HD no entra (ya esta Wind Waker HD edicion limitada).</div><div class="n-line">Empates en USD 80 (Game &amp; Wario y Turbo) se rompen por el precio suelto.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">03</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/mario-sonic-rio.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip cur">10</div><div class="g-pip f">9</div><div class="g-pip f">8</div><div class="g-pip f">7</div><div class="g-pip f">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>10</div><div class="game-price">USD 48</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7119">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/mario-sonic-rio.png" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/mario-sonic-rio.png" alt="MARIO & SONIC AT THE RIO 2016 OLYMPIC GAMES box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 10</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">MARIO & SONIC AT THE RIO 2016 OLYMPIC GAMES</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2016</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">DEV. SONIC TEAM · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>El ultimo Mario y Sonic de la Wii U, con rugby, arqueria y BMX como novedades. Salio en 2016, cuando la consola ya iba de salida y casi nadie lo compro. Completo ronda los 48 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LOS RIVALES QUE SE JUNTAN</h4><div class="n-line">Partimos con el numero diez: Mario y Sonic en los Juegos Olimpicos de Rio 2016. Completo, con caja y manual, unos cuarenta y ocho dolares.</div><div class="n-line">Para los que crecimos en los noventa, ver a Mario y a Sonic juntos era impensado. Eran los rivales de la guerra de consolas, Nintendo contra Sega. Y desde 2007 se juntan cada cuatro años para los Juegos Olimpicos.</div><div class="n-line">Este es el de Rio de Janeiro. Lo hizo el Sonic Team, de Sega, y en America lo publico Nintendo, el 24 de junio de 2016, unas semanas antes de que partieran los Juegos de verdad.</div><div class="n-line">Como se juega: son pruebas olimpicas, cada una un minijuego. Las novedades eran el rugby seven, la arqueria y el BMX, y tenia cuarenta y dos personajes jugables, ademas de tu Mii. A diferencia de los de Wii, casi no usa controles de movimiento: se juega mas con botones.</div><div class="n-line">Por que vale: salio en 2016, cuando la Wii U ya iba de salida y todos esperaban la consola que venia, que despues seria la Switch. Se imprimio poco, y hoy completo es de los mas caros de la saga.</div><div class="n-line">Ojo con un detalle: el Mario y Sonic de los Juegos de Invierno de Sochi aparece en el Top Peores de Wii U. Es otro juego, de la misma saga, y aca lo medimos por lo que cuesta, no por la nota.</div><div class="n-line">Precio: USD 48,48 CIB (PriceCharting, copia leida en diciembre de 2026). Valor aproximado, no consejo de inversion.</div><div class="n-line">Metacritic 65 (Wii U). Quinto juego de la saga; el ultimo es Tokyo 2020 (Switch, 2019).</div><div class="n-line">Sochi 2014 esta en el Top Peores de Wii U (#9): otro juego, no cuenta como repetido.</div><div class="n-line">En la coleccion de Retrotarros: el de Sochi, no el de Rio.</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Mario &amp; Sonic at the Rio 2016 Olympic Games).</div><div class="n-cue">CHISTE: 'Mario y Sonic se juntaron... y la Wii U se fue igual'.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">04</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/wii-party-u.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip cur">9</div><div class="g-pip f">8</div><div class="g-pip f">7</div><div class="g-pip f">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>9</div><div class="game-price">USD 60</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7095">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/wii-party-u.jpg" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/wii-party-u.jpg" alt="WII PARTY U box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 09</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">WII PARTY U</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2013</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">DEV. NDCUBE · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>Mas de 80 minijuegos para jugar en familia, con la tele y el GamePad sobre la mesa. En America salio en un pack con control y soporte, y hoy la caja completa ronda los 60 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA FIESTA EN LA MESA</h4><div class="n-line">Numero nueve: Wii Party U. Completo, unos sesenta dolares.</div><div class="n-line">La Wii tuvo su Wii Party, y la Wii U tuvo esta secuela. La hizo NDcube, el estudio que despues se quedo con Mario Party, y salio el 25 de octubre de 2013 en America.</div><div class="n-line">Como se juega: tiene mas de ochenta minijuegos nuevos y cuatro modos. Uno es un tablero en la tele, con un presentador; otro usa el GamePad como si fuera una pieza de juego de mesa, con los dos jugadores sentados uno frente al otro; y otro mezcla el GamePad con los controles de Wii.</div><div class="n-line">Y aca va el detalle de coleccionista: en America la caja venia con un control de Wii, el Wii Remote Plus, y un soporte para dejar el GamePad parado en la mesa. Ese pack con control lo dejamos fuera, porque en este ranking no entran packs con accesorios. El precio que damos es el del juego con su caja y su soporte.</div><div class="n-line">Por que vale: la gente compraba el pack por el control, y despues se perdia la caja o el soporte. Encontrarlo completo, con todo adentro, cuesta.</div><div class="n-line">Vendio un millon quinientas ochenta mil copias en el mundo: no es raro, pero completo si escasea.</div><div class="n-line">Precio: USD 60 CIB (PriceCharting, copia del 2026-12-09). Ventas CIB recientes: 50 a 99 dolares (5 al 9 de diciembre de 2026); las mas caras dicen 'con el soporte original'.</div><div class="n-line">Por confirmar: si el precio CIB de PriceCharting incluye siempre el soporte del GamePad. El pack con Wii Remote Plus tiene ficha aparte y queda fuera por regla (packs con accesorios).</div><div class="n-line">Metacritic 65. 1,58 millones vendidos al 30 de septiembre de 2015.</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Wii Party U); Nintendo World Report (lanzamiento con Wii Remote Plus, 2013).</div><div class="n-cue">CUE: preguntar a Coco cual era el juego de fiesta en su casa.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">05</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/shantae-risky-beats.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip cur">8</div><div class="g-pip f">7</div><div class="g-pip f">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>8</div><div class="game-price">USD 61</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7024">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/shantae-risky-beats.jpg" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/shantae-risky-beats.jpg" alt="SHANTAE: HALF-GENIE HERO (RISKY BEATS EDITION) box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 08</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">SHANTAE: HALF-GENIE HERO (RISKY BEATS EDITION)</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2016</span><span class="g-chip">XSEED GAMES</span></div><div class="game-meta g-extra">DEV. WAYFORWARD · EDICION FISICA · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>La genio que baila para transformarse en mono, elefante o murcielago, financiada por sus fans en Kickstarter. La edicion fisica traia la banda sonora en CD y hoy completa ronda los 61 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA GENIO QUE BAILA</h4><div class="n-line">Numero ocho: Shantae, Half-Genie Hero, en su edicion fisica Risky Beats. Completa, unos sesenta y un dolares.</div><div class="n-line">Shantae es la heroina de WayForward, un estudio de California. Nacio en Game Boy Color en 2002, y es mitad genio: transforma su cuerpo bailando.</div><div class="n-line">Este juego lo financiaron los fans. La campaña de Kickstarter cerro el 4 de octubre de 2013 pidiendo cuatrocientos mil dolares, y junto mas de ochocientos mil. Salio en diciembre de 2016, en varias consolas, incluida la Wii U.</div><div class="n-line">Como se juega: es plataformas de accion en dos dimensiones, con niveles que puedes volver a jugar. Shantae ataca con el pelo, como un latigo, y va aprendiendo bailes para transformarse: el mono y el elefante vuelven, y se suman un murcielago para cruzar abismos, un cangrejo para andar bajo el agua y un raton para meterse en laberintos chicos.</div><div class="n-line">La edicion fisica para Wii U se llama Risky Beats, por la villana de la saga, Risky Boots, y traia un CD con treinta temas de la banda sonora. La publico XSEED en America.</div><div class="n-line">Por que vale: la Wii U fisica ya estaba de salida, y la tirada fue corta. Ochenta en Metacritic, ademas: es de los buenos.</div><div class="n-line">Precio: USD 61 CIB (PriceCharting, copia de noviembre de 2026). Ventas recientes entre 29 y 55 dolares: el promedio de la ficha esta algo inflado; decir 'ronda los 60'.</div><div class="n-line">Por confirmar: editora de la edicion fisica (Wikipedia nombra a Marvelous USA en el texto y a XSEED en una nota; la caja trae el logo de XSEED) y fecha de salida de la edicion fisica.</div><div class="n-line">Metacritic 80 (Wii U). El compositor de la saga es Jake Kaufman (tambien conocido como Virt); buen dato para Coco.</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Shantae: Half-Genie Hero).</div><div class="n-cue">CUE: Coco toca el ritmo del baile de transformacion.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">06</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/wii-sports-club.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip cur">7</div><div class="g-pip f">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>7</div><div class="game-price">USD 69</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7024">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/wii-sports-club.jpg" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/wii-sports-club.jpg" alt="WII SPORTS CLUB box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 07</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">WII SPORTS CLUB</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2014</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">DEV. NINTENDO EAD Y BANDAI NAMCO · DISCO · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>El Wii Sports de siempre, en alta definicion y con juego en linea. Primero se vendio por deporte en la tienda digital y despues llego en disco, cuando ya casi nadie lo esperaba. Completo ronda los 69 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL WII SPORTS QUE LLEGO EN CUOTAS</h4><div class="n-line">Numero siete: Wii Sports Club. Completo, unos sesenta y nueve dolares.</div><div class="n-line">Si tuviste una Wii, jugaste Wii Sports: venia con la consola, y fue el juego que puso a las abuelas a jugar bolos en el living. Wii Sports Club es la nueva version para Wii U: los mismos cinco deportes, tenis, bolos, golf, beisbol y boxeo, pero en alta definicion y con juego en linea.</div><div class="n-line">Lo hicieron Nintendo EAD y Bandai Namco, y se vendio de una forma rara. Primero salio solo en la tienda digital, de a poco: tenis y bolos en noviembre de 2013, golf en diciembre, y beisbol y boxeo en junio de 2014. Cada deporte se compraba por separado.</div><div class="n-line">Y recien el 25 de julio de 2014 salio el disco con los cinco deportes juntos. Para ese momento, el que lo queria ya lo tenia en digital.</div><div class="n-line">Como se juega: con el Wii Remote Plus, el control con sensor de movimiento mas preciso. En el golf, el GamePad se pone en el suelo y muestra la pelota, como si estuvieras parado frente a ella. Y en linea podias jugar contra gente de otras regiones, en clubes.</div><div class="n-line">Por que vale: el disco llego tarde y se imprimio poco. Hoy la caja completa ronda los setenta dolares.</div><div class="n-line">Precio: USD 69 CIB (PriceCharting, copia de noviembre de 2026).</div><div class="n-line">Metacritic 68. El pase de oro digital costaba 10 dolares por deporte; el pase de un dia, 2 dolares.</div><div class="n-line">Imagen de la caja chica (168 px de ancho): buscar una mejor antes de grabar si es posible.</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Wii Sports Club).</div><div class="n-cue">RETO: Coco hace el swing de golf con las baquetas.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">07</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/xenoblade-x-se.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip cur">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>6</div><div class="game-price">USD 70</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:255px;--ar:1.3333">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/xenoblade-x-se.jpg" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/xenoblade-x-se.jpg" alt="XENOBLADE CHRONICLES X (SPECIAL EDITION) box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 06</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">XENOBLADE CHRONICLES X (SPECIAL EDITION)</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2015</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">DEV. MONOLITH SOFT · EDICION ESPECIAL · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>El RPG gigante de Monolith Soft, con un planeta entero para explorar y robots que se manejan. La edicion especial, en caja grande, ronda hoy los 70 dolares completa.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL PLANETA EN UNA CAJA</h4><div class="n-line">Numero seis: Xenoblade Chronicles X, en su edicion especial. Completa, unos setenta dolares.</div><div class="n-line">Este juego ya lo vimos en el Top Mundial de Wii U: ochenta y cuatro en Metacritic, un planeta enorme llamado Mira y unos robots gigantes, los Skells, que puedes manejar. Lo hizo Monolith Soft, con Tetsuya Takahashi de director.</div><div class="n-line">Aca no hablamos del juego normal, sino de la edicion especial que salio en America el 4 de diciembre de 2015, el mismo dia que la normal. Venia en una caja grande, con el juego y extras para coleccionistas.</div><div class="n-line">Por que vale mas que el normal: se hizo en menor cantidad, y la caja grande se dañaba facil. Encontrarla completa, con todo adentro, es lo dificil.</div><div class="n-line">Y un dato para los que esperan: en 2025 salio la Definitive Edition en Switch, con contenido nuevo. Eso bajo un poco el precio del juego normal de Wii U, pero la edicion especial sigue siendo de coleccionista.</div><div class="n-line">Asi que la regla de siempre: un juego puede estar en el Top Mundial y en el Top Precios de la misma consola, porque uno mide calidad y el otro lo que cuesta. Y aca ademas es otra caja.</div><div class="n-line">Precio: USD 70 CIB (PriceCharting, copia de noviembre de 2026).</div><div class="n-line">Por confirmar: contenido exacto de la edicion especial en America (se habla de un libro de arte y la banda sonora en USB; verificar antes de decirlo).</div><div class="n-line">Regla del canal (Luis, 2026-12-07): un juego puede estar en el Mundial (#7) y en Precios de la misma consola. Decirlo al aire.</div><div class="n-line">En la coleccion de Retrotarros: Xenoblade Chronicles X normal (caja). La edicion especial nos falta.</div><div class="n-line">Definitive Edition (Switch): 20 de marzo de 2025 (por confirmar fecha).</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Xenoblade Chronicles X).</div><div class="n-cue">CUE: mostrar la caja normal de la coleccion junto a la foto de la especial.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">08</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/turbo-super-stunt-squad.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip cur">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>5</div><div class="game-price">USD 80</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7095">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/turbo-super-stunt-squad.jpg" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/turbo-super-stunt-squad.jpg" alt="TURBO: SUPER STUNT SQUAD box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 05</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">TURBO: SUPER STUNT SQUAD</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2013</span><span class="g-chip">D3 PUBLISHER</span></div><div class="game-meta g-extra">DEV. MONKEY BAR GAMES · JUEGO DE PELICULA · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>El juego de la pelicula de DreamWorks del caracol que queria correr en Indianapolis. Piruetas al estilo de los juegos de skate, con caracoles. En Wii U casi nadie lo compro, y completo ronda los 80 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL CARACOL MAS RAPIDO DEL MERCADO</h4><div class="n-line">Numero cinco: Turbo, Super Stunt Squad. Completo, unos ochenta dolares.</div><div class="n-line">Te acuerdas de Turbo, la pelicula de DreamWorks de 2013? Un caracol de jardin que soñaba con correr en las quinientas millas de Indianapolis, y que despues de un accidente queda con una velocidad increible.</div><div class="n-line">El juego lo publico D3 Publisher, el 16 de julio de 2013, para casi todas las consolas: Wii U, Wii, 3DS, DS, PlayStation 3 y Xbox 360. Las versiones de alta definicion, incluida la de Wii U, las hizo Vicious Cycle, con su sello Monkey Bar Games.</div><div class="n-line">Como se juega: no es de carreras, es de piruetas. Se parece a los juegos de skate de Tony Hawk: los caracoles saltan rampas, hacen trucos y van mejorando sus habilidades para ganar.</div><div class="n-line">La critica no lo quiso, y aca no medimos eso: medimos lo que cuesta. Y en Wii U, una consola que vendio poco, los juegos de pelicula se imprimieron en cantidades chicas. Hoy, el de Wii U vale mucho mas que los de las otras consolas.</div><div class="n-line">Otro caso de juego caro por escaso, no por bueno.</div><div class="n-line">Precio: USD 80 CIB (PriceCharting, copia de diciembre de 2026). Empata con Game &amp; Wario; desempate por precio suelto: queda #5 (revisar el suelto al grabar).</div><div class="n-line">Metacritic 38 (version PS3). En Wii U casi no hubo criticas.</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Turbo: Super Stunt Squad).</div><div class="n-cue">CHISTE: 'el caracol mas rapido... es el que se arranca con tu plata'.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">09</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/game-and-wario.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip cur">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>4</div><div class="game-price">USD 80</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7119">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/game-and-wario.png" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/game-and-wario.png" alt="GAME & WARIO box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 04</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">GAME & WARIO</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2013</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">DEV. NINTENDO SPD E INTELLIGENT SYSTEMS · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>Dieciseis juegos para el GamePad del equipo de WarioWare. Iba a venir de regalo con la consola, crecio tanto que se volvio un juego propio... y vendio poco. Completo ronda los 80 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL JUEGO QUE IBA A VENIR GRATIS</h4><div class="n-line">Numero cuatro: Game and Wario. Completo, unos ochenta dolares.</div><div class="n-line">Wario es el primo malo de Mario, con su gorra amarilla y su bigote en zigzag. Desde 2003 tiene su propia saga, WarioWare, de microjuegos de cinco segundos.</div><div class="n-line">Game and Wario lo hicieron Nintendo SPD e Intelligent Systems, el mismo equipo de WarioWare, y salio el 23 de junio de 2013 en America.</div><div class="n-line">Y la historia es buenisima: en enero de 2011 partio como una coleccion de minijuegos que iba a venir instalada en la Wii U, de regalo, para mostrar lo que hacia el GamePad. Pero el proyecto crecio tanto que a mitad de 2011 lo separaron y lo convirtieron en un juego de WarioWare.</div><div class="n-line">Como se juega: son dieciseis juegos, todos con el GamePad. El mas querido es Gamer: eres 9-Volt, un niño que juega a escondidas en la noche, y tienes que mirar la tele y el GamePad a la vez para que su mama no lo pille. Y hay juegos para hasta cinco personas, como Fruit, donde uno tiene el GamePad y los demas tienen que adivinar quien es el ladron.</div><div class="n-line">Por que vale: la critica lo encontro disparejo, vendio poco, y hoy completo es de los juegos de Nintendo mas caros de la Wii U.</div><div class="n-line">Precio: USD 80 CIB (PriceCharting, copia de diciembre de 2026). Empata con Turbo; desempate por precio suelto.</div><div class="n-line">Metacritic 61. Japon: 22.491 copias la primera semana.</div><div class="n-line">Directores: Goro Abe (Nintendo SPD) y Naoko Mori (Intelligent Systems).</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Game &amp; Wario).</div><div class="n-cue">CUE: Coco cuenta si alguna vez jugo a escondidas de noche, como 9-Volt.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">10</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/book-unwritten-tales-2.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip cur">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos mg"><span class="hash">#</span>3</div><div class="game-price">USD 145</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7071">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/book-unwritten-tales-2.jpg" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/book-unwritten-tales-2.jpg" alt="THE BOOK OF UNWRITTEN TALES 2 box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">THE BOOK OF UNWRITTEN TALES 2</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2016</span><span class="g-chip">NORDIC GAMES</span></div><div class="game-meta g-extra">DEV. KING ART · AVENTURA GRAFICA · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>Una aventura grafica de las de apuntar y hacer clic, con humor y fantasia, financiada en Kickstarter. Llego a la Wii U en 2016, tarde y en poca cantidad. Completa ronda los 145 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL CUENTO QUE NADIE ESCRIBIO</h4><div class="n-line">Numero tres: The Book of Unwritten Tales 2. Completo, unos ciento cuarenta y cinco dolares.</div><div class="n-line">Este es el gran desconocido del top. Es una aventura grafica, de esas de apuntar y hacer clic, como las de LucasArts de los noventa: Monkey Island, Day of the Tentacle. Lo hizo King Art, un estudio aleman, y lo publico Nordic Games.</div><div class="n-line">Se financio en Kickstarter, salio primero en PC en febrero de 2015, despues en PlayStation y Xbox, y a la Wii U llego el 7 de junio de 2016, en Europa y America.</div><div class="n-line">La historia es una parodia de la fantasia, con cuatro protagonistas: Wilbur, un gnomo que quiere ser mago; Nate, un aventurero muy creido; Ivo, una princesa elfa embarazada; y Critter, una criatura peluda de otro planeta.</div><div class="n-line">Como se juega: recorres escenarios, juntas objetos, los combinas y conversas con todos para resolver puzzles. En la Wii U, el GamePad sirve para tocar la pantalla y apuntar.</div><div class="n-line">Por que vale: llego a la Wii U un año antes de la Switch, cuando ya casi nadie compraba juegos fisicos para la consola. La tirada fue chica, y los coleccionistas de la Wii U que quieren todas las cajas tienen que pasar por aca.</div><div class="n-line">Precio: USD 145 CIB (PriceCharting, copia de noviembre de 2026).</div><div class="n-line">Metacritic cerca de 80 (PC). Salio despues en Switch (5 de febrero de 2019).</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (The Book of Unwritten Tales 2).</div><div class="n-cue">CUE: preguntar a la audiencia cual fue su primera aventura grafica.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">11</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/devils-third.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip cur">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos mg"><span class="hash">#</span>2</div><div class="game-price">USD 238</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7119">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/devils-third.png" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/devils-third.png" alt="DEVIL'S THIRD box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">DEVIL'S THIRD</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2015</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">DEV. VALHALLA GAME STUDIOS · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>El juego de accion de Tomonobu Itagaki, el creador de Ninja Gaiden de Xbox. Paso por tres editoras antes de que Nintendo lo publicara, y en America casi no llego a las tiendas. Completo ronda los 238 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL JUEGO QUE NADIE QUERIA PUBLICAR</h4><div class="n-line">Numero dos: Devil's Third. Completo, unos doscientos treinta y ocho dolares.</div><div class="n-line">Lo dirigio Tomonobu Itagaki, el creador del Ninja Gaiden de Xbox y de Dead or Alive, que se fue de Tecmo y armo su propio estudio, Valhalla Game Studios. Fue el ultimo juego que dirigio.</div><div class="n-line">Y su historia es un desastre de produccion. Partio como un exclusivo de Xbox 360 para Microsoft, pero ese acuerdo se cayo. Despues lo tomo THQ, que quebro en 2013. Despues una empresa coreana, Doobic, que tambien cerro. Hasta cambiaron de motor grafico porque la empresa del motor original cerro.</div><div class="n-line">Y cuando parecia muerto, Nintendo lo rescato y lo mostro en el E3 de 2014 como exclusivo de Wii U.</div><div class="n-line">Como se juega: es accion en tercera persona que mezcla disparos con peleas cuerpo a cuerpo con espadas y hachas, y un modo en linea grande, con clanes. El online se cerro a fines de 2016.</div><div class="n-line">Y por que vale tanto: en America salio el 11 de diciembre de 2015, sin copias para la prensa y casi sin publicidad. Segun se informo, GameStop recibio solo cuatrocientas veinte copias para su tienda en linea en todo el pais, y en las tiendas se agoto al tiro.</div><div class="n-line">Precio: USD 238 CIB (PriceCharting, copia de noviembre de 2026). Ventas completas entre 188 y 300 dolares (septiembre a noviembre de 2026).</div><div class="n-line">Metacritic 43 (54 criticas). La critica lo trato mal, pero en pantalla se dice solo lo rescatable: la idea, la historia del rescate y el modo en linea. La critica dura queda para improvisar.</div><div class="n-line">Por confirmar: la cifra de 420 copias de GameStop viene de la prensa de la epoca (citada en Wikipedia); decir 'segun se informo'.</div><div class="n-line">Itagaki murio en 2025 (segun Wikipedia): si se menciona, con respeto.</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Devil's Third).</div><div class="n-cue">CUE: contar las tres editoras con los dedos, una por una.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">12</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/zelda-wind-waker-hd-le.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip cur">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos mg"><span class="hash">#</span>1</div><div class="game-price">USD 250</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:379px;--ar:0.8971">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/zelda-wind-waker-hd-le.jpg" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/zelda-wind-waker-hd-le.jpg" alt="THE LEGEND OF ZELDA: THE WIND WAKER HD (LIMITED EDITION) box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">THE LEGEND OF ZELDA: THE WIND WAKER HD (LIMITED EDITION)</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2013</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">FIGURA DE GANONDORF · SOLO GAMESTOP · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>La version en alta definicion del Zelda de los dibujos animados, en una caja grande con una figura de Ganondorf. Se vendio solo en GameStop. Es el juego de tienda mas caro de la Wii U: completo ronda los 250 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · GANONDORF EN LA REPISA</h4><div class="n-line">Y el numero uno del top de tienda: The Legend of Zelda, The Wind Waker HD, en su edicion limitada. Completa, unos doscientos cincuenta dolares.</div><div class="n-line">Wind Waker salio en GameCube en 2003, con ese estilo de dibujo animado, el cel shading, que al principio sorprendio a muchos y despues se volvio de los Zelda mas queridos. Link navega por un mar enorme en un barco que habla, el Mascaron Rojo.</div><div class="n-line">En 2013 Nintendo lo rehizo en alta definicion para la Wii U, con Eiji Aonuma de productor y Daiki Iwamoto de director. Y le arreglo cosas: una vela mas rapida para navegar, una busqueda de la Trifuerza mas corta, y el GamePad como mapa e inventario.</div><div class="n-line">La edicion limitada venia en una caja grande con una figura de Ganondorf, el villano, y se vendio solo en GameStop, en Estados Unidos, en octubre de 2013.</div><div class="n-line">Por que es la mas cara: la figura y la caja grande se separaban o se dañaban facil, y la tirada fue limitada. Encontrarla completa, con la figura y el juego, es lo dificil.</div><div class="n-line">Ojo con una regla: Twilight Princess HD tambien es caro en Wii U, pero dejamos una sola entrada por franquicia, y gana esta.</div><div class="n-line">Precio: USD 250 CIB (PriceCharting, copia de noviembre de 2026). Valor aproximado.</div><div class="n-line">Wikipedia: la figura de Ganondorf venia con una edicion especial vendida en exclusiva en GameStop. Fecha exacta en America por confirmar (el pack de consola salio el 20 de septiembre de 2013; el disco suelto, en octubre).</div><div class="n-line">Metacritic 90 (HD). Ventas 2,37 millones (Wikipedia, cifra a septiembre de 2023).</div><div class="n-line">Fuera por franquicia: Twilight Princess HD (en la coleccion de Retrotarros, con caja y manual). Tambien tenemos Wind Waker HD normal; la edicion limitada nos falta.</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (The Legend of Zelda: The Wind Waker HD).</div><div class="n-cue">CUE: mostrar el Wind Waker HD normal de la coleccion junto a la foto de la edicion limitada.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-mg">
+    <span class="slide-num">13</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/wiiu-top-precios/devils-third.png)"></i><i style="background-image:url(img/wiiu-top-precios/mario-3d-world-nfr.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/xenoblade-x-se.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/zelda-wind-waker-hd-le.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/wii-sports-club.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/turbo-super-stunt-squad.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/book-unwritten-tales-2.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/mario-sonic-rio.png)"></i><i style="background-image:url(img/wiiu-top-precios/wii-party-u.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/mario-kart-8-le.jpg)"></i></div>
+    <div class="divider">
+      <div class="pre mg">FUERA DE LAS TIENDAS</div>
+      <div class="title mg">RAREZAS</div>
+      <div class="sub">Esto no se vendio en una estanteria: una edicion fisica que solo se compraba en linea, y una caja que solo venia dentro de los packs de consola.</div>
+    </div>
+<aside class="notas"><h4>RAREZAS · CONTEXTO</h4><div class="n-line">Las dos son no-retail de verdad: Axiom Verge Multiverse (venta directa) y la caja roja NFR de Super Mario 3D World (venia dentro de packs de consola).</div><div class="n-line">Fuera: disco NFR de Nintendo Land (una sola venta y foto sin verificar), Shakedown Hawaii (canal de venta no claro) y el kiosco de amiibo (es hardware).</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">14</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/axiom-verge-multiverse.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip r">1</div><div class="g-sep"></div><div class="g-pip rr cur">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy" style="font-size:24px;letter-spacing:2px;line-height:1.15;">NO-RETAIL · VENTA DIRECTA</div><div class="game-price">USD 130</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7143">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/axiom-verge-multiverse.jpg" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/axiom-verge-multiverse.jpg" alt="AXIOM VERGE (MULTIVERSE EDITION) box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">AXIOM VERGE (MULTIVERSE EDITION)</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2019</span><span class="g-chip">LIMITED RUN GAMES</span></div><div class="game-meta g-extra">6.000 COPIAS · VENTA DIRECTA · DEV. THOMAS HAPP · CIB</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Un homenaje a Metroid hecho por una sola persona en cinco años. Su edicion fisica de Wii U nunca estuvo en una tienda: se vendio directo, en una tirada de 6.000 copias. Completa ronda los 130 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL METROID DE UN SOLO HOMBRE</h4><div class="n-line">Rareza numero uno: Axiom Verge, en su edicion Multiverse. Completa, unos ciento treinta dolares.</div><div class="n-line">Axiom Verge lo hizo una sola persona: Thomas Happ, que programo, dibujo y compuso la musica el solo. Partio como un proyecto de fin de semana en marzo de 2010, y salio en 2015.</div><div class="n-line">Como se juega: es un metroidvania, como Metroid. Eres Trace, un cientifico que despierta en un mundo extraño, y tienes que explorar un mapa enorme, encontrar mas de sesenta armas y mejoras y volver a lugares que antes no podias pasar. La firma es el Address Disruptor, un arma que corrompe la pantalla, como un cartucho mal soplado, para cambiar enemigos y abrir caminos.</div><div class="n-line">A la Wii U llego en septiembre de 2016, en digital. Dato curioso: Thomas Happ queria poner un traje de Samus como secreto, y Nintendo no lo aprobo.</div><div class="n-line">La edicion fisica, la Multiverse, traia un librito con arte y comentarios, un afiche de doble cara, un documental de como se hizo y la banda sonora. La version de Wii U no se vendio en tiendas: salio por venta directa en Limited Run Games, en 2019, con seis mil copias.</div><div class="n-line">Y por eso es rareza: nunca estuvo en una estanteria. La comprabas en linea o te quedabas sin ella.</div><div class="n-line">Precio: USD 129,78 CIB (PriceCharting, copia del 2026-11-25). Ventas: 125 (nuevo, 25 nov 2026), 139,99 (sellado, 2 nov 2026), 119,99 (completo, 23 jun 2026).</div><div class="n-line">Por confirmar: fecha y canal. PriceCharting dice Limited Run Games, 29 de marzo de 2019, 6.000 copias. Wikipedia dice que la edicion Multiverse la armo BadLand Games (la caja trae su logo) y que salio en America el 21 de noviembre de 2017 (PS4, Vita y Switch). Lo mas probable: la de Wii U se atraso y salio por Limited Run. Verificar antes de grabar.</div><div class="n-line">Metacritic 89 en Wii U (la nota mas alta de todas las versiones).</div><div class="n-line">Fuentes: PriceCharting (ficha y ventas); Wikipedia (Axiom Verge).</div><div class="n-cue">CUE: Coco cuenta si alguna vez soplo un cartucho para que funcionara.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">15</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/mario-3d-world-nfr.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip r">1</div><div class="g-sep"></div><div class="g-pip rr r">R</div><div class="g-pip rr cur">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos mg" style="font-size:24px;letter-spacing:2px;line-height:1.15;">NO-RETAIL · CAJA DE PACK</div><div class="game-price">USD 12</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:418px;--ar:0.7488">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/mario-3d-world-nfr.jpg" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/mario-3d-world-nfr.jpg" alt="SUPER MARIO 3D WORLD (NOT FOR RESALE) box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">SUPER MARIO 3D WORLD (NOT FOR RESALE)</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2013</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">CAJA ROJA NFR · VENIA DENTRO DE LOS PACKS DE CONSOLA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>La caja roja que venia dentro de los packs de Wii U, marcada No para la venta. Es la rareza mas barata del episodio, pero la mas curiosa: el mismo juego del numero uno del Top Mundial, en una caja que no se vendia sola.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA CAJA ROJA</h4><div class="n-line">Rareza numero dos: Super Mario 3D World, en caja roja. Unos doce dolares.</div><div class="n-line">Este es el numero uno del Top Mundial de Wii U, el juego con mejor nota de la consola. Pero aca no hablamos del juego, hablamos de la caja.</div><div class="n-line">Cuando Nintendo vendia la Wii U en pack con un juego, ese juego venia en una caja especial, de color rojo, marcada Not For Resale: no para la venta. Era para que nadie la sacara del pack y la vendiera suelta como nueva.</div><div class="n-line">Asi que esta caja nunca se vendio sola en una tienda. Venia con la consola, y la gente la guardaba con el resto de sus juegos sin darse cuenta de que era distinta.</div><div class="n-line">Por eso es rareza, aunque no sea cara: se vendio hartisimo, pero no como juego suelto. Hay registradas mas de veinte ventas, entre seis y veintiocho dolares.</div><div class="n-line">Asi que revisa tus cajas de Wii U: si una es roja, tienes una de estas.</div><div class="n-line">Precio: USD 12 suelto/completo de referencia (PriceCharting). 22 ventas registradas entre 6,45 y 27,99 dolares.</div><div class="n-line">Rareza no-retail por canal (venia dentro de un pack de consola). Barata: decirlo con humor, no venderla como joya.</div><div class="n-line">Por confirmar: en que packs venia exactamente (el pack Deluxe de 3D World y Nintendo Land de 2014 es el mas citado).</div><div class="n-line">Fuera: el disco NFR de Nintendo Land (una sola venta, USD 15; no se pudo verificar la foto).</div><div class="n-line">En la coleccion de Retrotarros: Super Mario 3D World normal (Nintendo Selects). La caja roja nos falta.</div><div class="n-line">Fuentes: PriceCharting (ficha y ventas).</div><div class="n-cue">CUE: mostrar la caja roja contra la caja azul normal.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">16</span>
+    <div class="g-bg" style="background-image:url(img/wiiu-top-precios/mario-kart-8-le.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip r">1</div><div class="g-sep"></div><div class="g-pip rr r">R</div><div class="g-pip rr r">R</div><div class="g-sep"></div><div class="g-pip gg cur">★</div></div><div class="game-pos mg" style="font-size:34px;letter-spacing:3px;"><span class="hash" style="font-size:14px;">HOLY</span> GRAIL</div><div class="game-price">USD 968</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:381px;--ar:0.8924">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wiiu-top-precios/mario-kart-8-le.jpg" alt="" aria-hidden="true"><img src="img/wiiu-top-precios/mario-kart-8-le.jpg" alt="MARIO KART 8 (LIMITED EDITION) box art"></div>
+          <div class="cart-console">WII U</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">MARIO KART 8 (LIMITED EDITION)</div><div class="game-meta g-chips"><span class="g-chip">WII U</span><span class="g-chip y">2014</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">CAPARAZON AZUL · SOLO NINTENDO WORLD STORE DE NUEVA YORK · CIB</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>La edicion limitada del juego mas vendido de la Wii U, con un caparazon azul de coleccion. En America se vendio en una sola tienda: la Nintendo World Store de Nueva York. Completa ronda los 968 dolares.</div>
+    </div>
+<aside class="notas"><h4>SANTO GRIAL · EL CAPARAZON AZUL</h4><div class="n-line">Y el santo grial de la Wii U: Mario Kart 8, en su edicion limitada. Unos novecientos sesenta y ocho dolares completa.</div><div class="n-line">Mario Kart 8 es el juego mas vendido de la Wii U: ocho millones cuatrocientas sesenta mil copias. Esta en el numero cuatro del Top Mundial, con sus pistas antigravedad que se dan vuelta por las paredes.</div><div class="n-line">Salio el 30 de mayo de 2014. Y en Europa hubo una edicion limitada con un caparazon azul de coleccion sobre una base, el famoso caparazon con alas que persigue al que va primero.</div><div class="n-line">En America esa edicion casi no existio: se vendio solo en una tienda, la Nintendo World Store de Nueva York, en el Rockefeller Center. Se calcula que hubo unos pocos miles de cajas.</div><div class="n-line">Las ventas recientes de copias completas van de seiscientos diez a mil quinientos dolares, y la ultima registrada, en enero de 2025, fue por ochocientos diez. Es lo mas caro de este episodio, lejos: casi cuatro veces el Wind Waker de la edicion limitada.</div><div class="n-line">Y lo mas chistoso: el caparazon azul es lo que mas odia cualquiera que haya jugado Mario Kart. Y aca es lo que vale la plata.</div><div class="n-line">Precio: USD 967,79 CIB de referencia (PriceCharting). Ventas CIB: 1.526 (2 nov 2024), 610 (16 dic 2024), 810 (31 ene 2025). Nuevo: 1.000 (2026). Sellado y graduado: 2.627 (2024).</div><div class="n-line">No es una copia sellada y graduada: el precio es de la caja completa. Decirlo para que no se confunda con el boom de copias graduadas.</div><div class="n-line">Venta exclusiva en la Nintendo World Store de Nueva York: PriceCharting y la prensa de 2014 (Cubed3, Nintendo Everything). 'Unos pocos miles' es estimacion de PriceCharting: decir 'se calcula'.</div><div class="n-line">Mario Kart 8 normal (#4 del Mundial) es otro producto: regla de Mundial y Precios de la misma consola.</div><div class="n-line">Imagen de la caja chica (214 px): buscar una mejor antes de grabar si es posible.</div><div class="n-line">En la coleccion de Retrotarros: la Wii U del pack de Mario Kart 8 (consola). El juego en edicion limitada nos falta.</div><div class="n-line">Regla de Luis (2026-12-04): el grial es un juego, no hardware. Por eso quedan fuera las consolas y los packs con amiibo o controles.</div><div class="n-line">Fuentes: PriceCharting (ficha y ventas); Cubed3 y Nintendo Everything (2014, venta exclusiva en Nueva York).</div><div class="n-cue">Cierre del grial: redoble de Coco y mostrar la caja en pantalla completa.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-cy">
+    <span class="slide-num">17</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/wiiu-top-precios/devils-third.png)"></i><i style="background-image:url(img/wiiu-top-precios/mario-3d-world-nfr.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/xenoblade-x-se.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/zelda-wind-waker-hd-le.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/wii-sports-club.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/turbo-super-stunt-squad.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/book-unwritten-tales-2.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/mario-sonic-rio.png)"></i><i style="background-image:url(img/wiiu-top-precios/wii-party-u.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/mario-kart-8-le.jpg)"></i></div>
+    <div class="divider">
+      <div class="pre cy">ANALISIS DEL TOP</div>
+      <div class="title cy">LO TARDIO COTIZA</div>
+      <div class="sub">En una consola que vendio poco, lo caro son las ediciones limitadas y lo que salio cuando la Wii U ya iba de salida. Y el grial es un caparazon azul que se vendio en una sola tienda.</div>
+    </div>
+<aside class="notas"><h4>ANALISIS · HILOS QUE SE CIERRAN</h4><div class="n-line">Hilo de las ediciones limitadas: Wind Waker HD (#1), Xenoblade X (#6), Shantae Risky Beats (#8) y el grial Mario Kart 8.</div><div class="n-line">Hilo de lo tardio: Book of Unwritten Tales 2 y Mario &amp; Sonic Rio (junio de 2016), Shantae (diciembre de 2016), Axiom Verge Multiverse (2019).</div><div class="n-line">Hilo de la calidad: Wind Waker HD (90), Axiom Verge (89) y Shantae (80) son buenos; Devil's Third y Turbo no. Precio no es calidad.</div><div class="n-line">Hilo con el Top Mundial: Xenoblade X (#7 de la critica) y Mario Kart 8 (#4) vuelven aca en edicion especial; Super Mario 3D World (#1) en caja roja.</div><div class="n-line">Auditoria canon (2026-12-10): el grial (USD 968) supera al #1 retail (250) y a las dos rarezas (130 y 12); las rarezas son no-retail (venta directa y caja de pack); precios de la ficha de cada juego en PriceCharting. El grial no es copia graduada: es la caja completa.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-mg">
+    <span class="slide-num">18</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/wiiu-top-precios/devils-third.png)"></i><i style="background-image:url(img/wiiu-top-precios/mario-3d-world-nfr.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/xenoblade-x-se.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/zelda-wind-waker-hd-le.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/wii-sports-club.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/turbo-super-stunt-squad.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/book-unwritten-tales-2.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/mario-sonic-rio.png)"></i><i style="background-image:url(img/wiiu-top-precios/wii-party-u.jpg)"></i><i style="background-image:url(img/wiiu-top-precios/mario-kart-8-le.jpg)"></i></div>
+    <div class="divider">
+      <div class="pre mg">TU TURNO</div>
+      <div class="title mg">¿TENIAS IDEA?</div>
+      <div class="sub">¿Tienes una caja roja o un Wind Waker con Ganondorf guardado? Cuentanos en los comentarios y suscribete a Retrotarros. Falta el ultimo del pack: las joyas ocultas de Wii U.</div>
+    </div>
+<aside class="notas"><h4>CIERRE · TU TURNO</h4><div class="n-line">Cierre con Coco en bateria (sugerencia: el tema principal de Mario Kart 8, conecta con el grial).</div><div class="n-line">Gancho: que revisen si tienen una caja roja. Anunciar Joyas ocultas de Wii U.</div></aside>  </section>
+
+</div>
+
+<nav class="footer">
+  <button class="nav-btn" id="prevBtn">◀ ANTERIOR</button>
+  <div class="nav-center">
+    <div class="nav-counter" id="counter">01 / 14</div>
+    <div class="nav-progress"><div class="bar" id="bar"></div></div>
+  </div>
+  <div class="nav-hint"><kbd>←</kbd> <kbd>→</kbd> NAVEGAR · <kbd id="notasBtn" style="cursor:pointer" title="Mostrar/ocultar notas">N</kbd> NOTAS</div>
+  <button class="nav-btn" id="nextBtn">SIGUIENTE ▶</button>
+</nav>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+const counter = document.getElementById('counter');
+const bar = document.getElementById('bar');
+let current = 0;
+const total = slides.length;
+function pad(n) { return String(n).padStart(2, '0'); }
+function go(i) {
+  if (i < 0 || i >= total) return;
+  slides[current].classList.remove('active');
+  current = i;
+  slides[current].classList.add('active');
+  prevBtn.disabled = current === 0;
+  nextBtn.disabled = current === total - 1;
+  counter.textContent = pad(current + 1) + ' / ' + pad(total);
+  bar.style.width = ((current + 1) / total * 100) + '%';
+}
+prevBtn.addEventListener('click', () => go(current - 1));
+nextBtn.addEventListener('click', () => go(current + 1));
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); go(current + 1); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); go(current - 1); }
+  if (e.key === 'Home') { go(0); }
+  if (e.key === 'End') { go(total - 1); }
+  if (e.key === 'n' || e.key === 'N') { setRead(!document.body.classList.contains('read-mode')); }
+});
+function setRead(on) { document.body.classList.toggle('read-mode', on); }
+if (new URLSearchParams(location.search).get('notas') === '1') setRead(true);
+const notasBtn = document.getElementById('notasBtn');
+if (notasBtn) notasBtn.addEventListener('click', () => setRead(!document.body.classList.contains('read-mode')));
+const deckEl = document.getElementById('deck');
+deckEl.addEventListener('click', (e) => {
+  if (e.target.closest('.notas, button, a, kbd, input, textarea, select')) return;
+  const w = window.innerWidth;
+  if (e.clientX < w * 0.2) { go(current - 1); }
+  else if (e.clientX > w * 0.8) { go(current + 1); }
+});
+go(0);
+</script>
+
+</body>
+</html>
