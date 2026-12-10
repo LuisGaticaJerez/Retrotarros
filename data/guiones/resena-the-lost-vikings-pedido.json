@@ -90,6 +90,20 @@
    ]
   },
   "08": {
+   "minutos": 2.5,
+   "guion": [
+    "Vamos con trucos y tecnicas. Y como este es un pedido, van tres que muestran por que The Lost Vikings era un juego para pensar.",
+    "El primero: el ascensor de escudo. Olaf levanta el escudo, Erik o Baleog se suben encima, y Olaf los sostiene para que lleguen a una cornisa alta.",
+    "Es de los primeros puzzles del juego, y te ensena todo: ninguno de los tres puede solo.",
+    "[PAUSA: mostrar a Erik subido al escudo en la TarroVision]",
+    "El segundo es mas fino: el paracaidas para dos. Con el escudo arriba, Olaf baja planeando sin hacerse daño. Y se puede hacer con otro vikingo parado arriba del escudo. Bajan los dos juntos.",
+    "Eso si, el consejo de los propios creadores: apenas aterrizas, baja el escudo. Con el escudo arriba, Olaf no se puede defender.",
+    "Y el tercero: las contraseñas. Cada nivel tiene una de cuatro caracteres, y varias usan numeros en vez de letras: GR8T, V8TR, 8BLL. Habia que anotarlas en un papel o te quedabas sin partida.",
+    "Ese papelito con contraseñas pegado al lado de la tele es pura nostalgia.",
+    "[PAUSA: dedicarle el segmento a quien pidio la reseña y preguntarle a Coco cual era su vikingo favorito]"
+   ]
+  },
+  "09": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -103,7 +117,7 @@
     "Y los guiños siguieron por años: en World of Warcraft, en la mazmorra Uldaman, hay misiones que juegan con sus nombres. En StarCraft II, el piloto de la nave Viking los menciona. Y en Heroes of the Storm, los tres se controlan a la vez, como un solo heroe."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -113,7 +127,7 @@
     "Nuestro veredicto: JUEGAZO."
    ]
   },
-  "10": {
+  "11": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿con que vikingo te quedas, Erik, Baleog u Olaf? ¿Y en que consola lo jugaste?",
@@ -123,6 +137,9 @@
  },
  "fuentes": [
   "https://en.wikipedia.org/wiki/The_Lost_Vikings",
-  "https://news.blizzard.com/en-us/article/23609765/the-lost-vikings-and-how-we-learned-to-love-multiplayer-puzzles"
+  "https://news.blizzard.com/en-us/article/23609765/the-lost-vikings-and-how-we-learned-to-love-multiplayer-puzzles",
+  "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheLostVikings",
+  "https://almarsguides.com/retro/walkthroughs/snes/games/thelostvikings/",
+  "https://tcrf.net/The_Lost_Vikings_(SNES)"
  ]
 }

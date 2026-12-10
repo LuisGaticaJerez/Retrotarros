@@ -93,6 +93,20 @@
    ]
   },
   "08": {
+   "minutos": 2.5,
+   "guion": [
+    "Ahora, trucos y tecnicas. Y este es un pedido, asi que van tres cosas que te cambian la partida apenas las entiendes.",
+    "La primera: recoge las esferas. Cuando mueren los minions, sueltan unas esferas que te curan vida y mana. Y no solo a ti, tambien a los aliados que estan cerca.",
+    "Y aqui viene el truco: los primeros segundos solo las puede tomar el equipo dueno. Despues se ponen moradas y las puede tomar cualquiera. O sea, puedes robarle la curacion al rival.",
+    "[PAUSA: mostrar una esfera morada en la TarroVision]",
+    "La segunda: la fuente de curacion. Te va curando de a poco, pero cuando alguien la usa, queda un rato apagada para todo el equipo. Asi que no la gastes por un rasguno.",
+    "Y la tercera: vuelve a la base. Con la piedra de hogar, despues de unos segundos sin que te peguen, apareces en tu base y te curas entero.",
+    "La gracia es saber cuando irse. Volver a tiempo vale mas que una muerte heroica que deja al equipo con uno menos.",
+    "En un juego donde la experiencia es de todos, cuidarte es cuidar al equipo.",
+    "[PAUSA: dedicarle el segmento a quien pidio la reseña y preguntarle a Coco cual seria su heroe]"
+   ]
+  },
+  "09": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -107,7 +121,7 @@
     "[PAUSA: dejar sonar The Battle Begins]"
    ]
   },
-  "09": {
+  "10": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -120,7 +134,7 @@
     "Nuestro veredicto: JUEGAZO."
    ]
   },
-  "10": {
+  "11": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿quien era tu heroe de Blizzard favorito en el Nexo? ¿Y de que universo?",
@@ -129,6 +143,10 @@
   }
  },
  "fuentes": [
-  "https://en.wikipedia.org/wiki/Heroes_of_the_Storm"
+  "https://en.wikipedia.org/wiki/Heroes_of_the_Storm",
+  "https://heroesofthestorm.fandom.com/wiki/Regeneration_Globe",
+  "https://www.gamespot.com/articles/health-globes-just-got-way-more-important-in-heroe/1100-6441781/",
+  "https://heroesofthestorm-archive.fandom.com/wiki/Health",
+  "https://www.icy-veins.com/forums/topic/21389-health-sustain-in-heroes-of-the-storm"
  ]
 }

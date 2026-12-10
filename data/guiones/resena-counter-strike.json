@@ -95,6 +95,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Vamos con trucos y tecnicas. Y en Counter-Strike la diferencia entre el novato y el que sabe esta en tres cosas basicas.",
+    "La primera: para antes de disparar. Si disparas corriendo, las balas salen para cualquier lado. Cuando te frenas, caen justo donde apuntas.",
+    "Y para frenar al tiro, los que jugaban harto hacian el contra paso: si vas hacia la derecha, sueltas y tocas un instante la izquierda. Quedas quieto de una y disparas.",
+    "[PAUSA: mostrar el contra paso en la TarroVision]",
+    "La segunda: agachate. Agachado apuntas mejor, y con el francotirador es casi obligatorio: agachado, quieto, y recien ahi el disparo.",
+    "Y la tercera, la de los que se tomaban el juego en serio: practicar en la pared. Te paras frente a una pared y disparas para ver como sube y se mueve el arma.",
+    "En el Counter-Strike original el retroceso no es exacto, asi que no se memoriza: se agarra el ritmo, a punta de repetir. Y rafagas cortas, nada de dejar el dedo pegado.",
+    "Todo esto se aprendia en el ciber, perdiendo ronda tras ronda, sin un solo tutorial.",
+    "[PAUSA: preguntarle a Coco cual era su mapa del ciber]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -108,7 +122,7 @@
     "[PAUSA: dejar sonar el pitido de la bomba y una frase de radio]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -120,7 +134,7 @@
     "Nuestro veredicto: IMPRESCINDIBLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿Dust2, Inferno u Office? ¿Y en que cyber lo jugabas?",
@@ -133,6 +147,9 @@
   "https://en.wikipedia.org/wiki/Dust_II",
   "https://www.pcgamer.com/community-heroes-dave-johnston-for-de_dust",
   "https://counterstrike.fandom.com/wiki/Counter-Strike",
-  "https://www.engadget.com/2006-01-02-the-making-of-dust.html"
+  "https://www.engadget.com/2006-01-02-the-making-of-dust.html",
+  "https://steamcommunity.com/app/10/discussions/0/603016087419763631",
+  "https://dignitas.gg/articles/blogs/Blog/7760/basics-to-counter-strafing",
+  "https://www.gamepressure.com/counter-strike-global-offensive/shooting-techniques/zba90a"
  ]
 }

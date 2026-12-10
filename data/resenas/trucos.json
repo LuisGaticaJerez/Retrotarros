@@ -1136,5 +1136,273 @@
    "https://etherealgames.com/sega-saturn/t/the-house-of-the-dead/cheats-secrets-tips-tricks/",
    "https://tcrf.net/The_House_of_the_Dead_(Saturn)"
   ]
+ },
+ "resena-age-of-empires-ii": {
+  "trucos": [
+   [
+    "CODIGOS DE RECURSOS",
+    "Enter y escribe: cheese steak jimmy's, lumberjack, robin hood o rock on"
+   ],
+   [
+    "EL AUTO COBRA",
+    "Escribe how do you turn this on y aparece un auto que dispara"
+   ],
+   [
+    "LA CAMPANA DEL PUEBLO",
+    "Toca la campana y los aldeanos corren a refugiarse"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Codigos de recursos: apretas Enter, escribes el codigo como mensaje de chat y lo mandas. cheese steak jimmy's da comida, lumberjack madera, robin hood oro y rock on piedra: mil de cada uno en el juego original (PCGamesN). En la Definitive Edition dan 10.000 (Forgotten Empires). En multijugador el anfitrion tiene que activar los trucos antes de partir.",
+    "Auto Cobra: how do you turn this on crea un Shelby Cobra que dispara balas (PCGamesN; Forgotten Empires lo lista como Cobra Car). Es el truco mas recordado del juego.",
+    "Otros para conversar (Forgotten Empires): marco revela el mapa, polo quita la niebla de guerra, to smithereens da un saboteador. Ojo: varios codigos nuevos son solo de la Definitive Edition.",
+    "Campana del pueblo: desde el Centro Urbano, todos los aldeanos dentro de unas 23 casillas se refugian en el edificio mas cercano; en el Centro Urbano caben 15 y, adentro, le suman flechas al edificio (Age of Empires Wiki). Si la tocas de nuevo, vuelven a trabajar (documentacion de openage).",
+    "La campana es la tecnica clave contra las incursiones de caballeria a tus aldeanos en la Edad Feudal."
+   ],
+   "cue": "Mostrar el auto Cobra en el mapa o los aldeanos corriendo al Centro Urbano con la campana."
+  },
+  "guion": [
+   "Ahora, trucos y tecnicas. Y en Age of Empires II los codigos son parte de la cultura del juego.",
+   "El primero: los codigos de recursos. Aprietas Enter, como si fueras a mandar un mensaje, y escribes cheese steak jimmy's para comida, lumberjack para madera, robin hood para oro, y rock on para piedra.",
+   "En el original te daban mil de cada uno. Era la forma de armar la ciudad de tus suenos sin juntar ni un tronco.",
+   "[PAUSA: mostrar los recursos subiendo en la TarroVision]",
+   "El segundo, el mas famoso: escribes how do you turn this on, y aparece un auto Cobra que dispara balas. En plena Edad Media. Un auto deportivo pasando por encima de caballeros.",
+   "Es de esos chistes que los desarrolladores dejaron escondidos, y que todos los que jugaron en el ciber se sabian.",
+   "Y el tercero no es codigo, es tecnica de verdad: la campana del pueblo. Si te atacan los aldeanos, tocas la campana en el Centro Urbano y todos corren a refugiarse. Y adentro le suman flechas al edificio.",
+   "Cuando pasa el peligro, la tocas otra vez y vuelven a trabajar. Con eso salvas la partida contra un ataque temprano.",
+   "[PAUSA: preguntarle a Coco si alguna vez uso el auto Cobra en una partida con amigos]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.pcgamesn.com/age-of-empires-2-cheats",
+   "https://www.forgottenempires.net/aof/strategy/cheat-codes",
+   "https://ageofempires.fandom.com/wiki/Town_Center_(Age_of_Empires_II)",
+   "https://simonsan.github.io/openage-webdocs/sphinx/doc/reverse_engineering/game_mechanics/town_bell.html"
+  ]
+ },
+ "resena-counter-strike": {
+  "trucos": [
+   [
+    "PARA ANTES DE DISPARAR",
+    "Si disparas corriendo, las balas se van a cualquier lado"
+   ],
+   [
+    "AGACHATE",
+    "Agachado apuntas mejor, sobre todo con el francotirador"
+   ],
+   [
+    "PRACTICA EN LA PARED",
+    "Dispara a una pared para aprender el retroceso"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Parar antes de disparar: en movimiento las balas salen en posiciones al azar; al frenar, caen donde apuntas. La tecnica para frenar rapido es el contra paso: sueltas la tecla de un lado y tocas la del lado contrario (Dignitas, Basics to Counter Strafing; el articulo es de CS:GO, el principio viene desde el original).",
+    "En la comunidad de CS 1.6 (Steam): 'no puedes disparar mientras te mueves'; primero frenar, despues apuntar y disparar. Para el francotirador: agacharse y quedarse quieto antes del disparo.",
+    "Retroceso: practicar disparando a una pared para aprender el patron. En 1.6 el retroceso no es fijo como en CS:GO, asi que es un ritmo que se aprende repitiendo (Steam).",
+    "Rafagas cortas en vez de mantener el gatillo a distancia: es la base de las guias de disparo del juego (Gamepressure, Shooting techniques).",
+    "Para el ambiente: estas tecnicas se aprendian a punta de perder en el ciber, sin tutoriales."
+   ],
+   "cue": "Mostrar a un jugador frenando y disparando, o las marcas de balas en una pared."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Y en Counter-Strike la diferencia entre el novato y el que sabe esta en tres cosas basicas.",
+   "La primera: para antes de disparar. Si disparas corriendo, las balas salen para cualquier lado. Cuando te frenas, caen justo donde apuntas.",
+   "Y para frenar al tiro, los que jugaban harto hacian el contra paso: si vas hacia la derecha, sueltas y tocas un instante la izquierda. Quedas quieto de una y disparas.",
+   "[PAUSA: mostrar el contra paso en la TarroVision]",
+   "La segunda: agachate. Agachado apuntas mejor, y con el francotirador es casi obligatorio: agachado, quieto, y recien ahi el disparo.",
+   "Y la tercera, la de los que se tomaban el juego en serio: practicar en la pared. Te paras frente a una pared y disparas para ver como sube y se mueve el arma.",
+   "En el Counter-Strike original el retroceso no es exacto, asi que no se memoriza: se agarra el ritmo, a punta de repetir. Y rafagas cortas, nada de dejar el dedo pegado.",
+   "Todo esto se aprendia en el ciber, perdiendo ronda tras ronda, sin un solo tutorial.",
+   "[PAUSA: preguntarle a Coco cual era su mapa del ciber]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://steamcommunity.com/app/10/discussions/0/603016087419763631",
+   "https://dignitas.gg/articles/blogs/Blog/7760/basics-to-counter-strafing",
+   "https://www.gamepressure.com/counter-strike-global-offensive/shooting-techniques/zba90a"
+  ]
+ },
+ "resena-the-sims": {
+  "trucos": [
+   [
+    "ROSEBUD",
+    "Control, Shift y C, escribe rosebud y te caen mil simoleones"
+   ],
+   [
+    "REPITELO CON ;!",
+    "rosebud;!;!;! repite el truco y suma mas plata de una"
+   ],
+   [
+    "MUEVE LO QUE SEA",
+    "move_objects on te deja tomar y mover objetos que no se movian"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Abrir la consola: Control + Shift + C, se escribe el truco arriba a la izquierda y Enter (PC Gamer, Sims 1 cheats).",
+    "rosebud da 1.000 simoleones (PC Gamer; The Sims Wiki). Tambien funciona klapaucius segun The Sims Wiki (en la pagina de Livin' Large); por confirmar si esta en el juego base antes de decirlo.",
+    "Repetir: el punto y coma separa codigos y el signo de exclamacion repite el ultimo. rosebud;!;!;!;! da 5.000; con nueve ;! suma 10.000 (PC Gamer; The Sims Wiki).",
+    "move_objects on: deja tomar objetos que normalmente no se tocan, como charcos o basura, y mover objetos mientras un Sim los usa (PC Gamer). The Sims Wiki recomienda usarlo en modo Construir porque ahi existe deshacer.",
+    "Otros (PC Gamer): set_hour cambia la hora, sim_speed cambia la velocidad del juego y autonomy 1 hace que los Sims esperen tus ordenes.",
+    "PC Gamer aclara que no hay un equivalente a motherlode en el primer Sims: ese codigo llego despues."
+   ],
+   "cue": "Mostrar la consola de trucos y la plata subiendo, o mover un charco con move_objects."
+  },
+  "guion": [
+   "Ahora, trucos y tecnicas. Y si hay un juego donde los trucos son mas famosos que el juego mismo, es The Sims.",
+   "El primero, el mas famoso de todos: rosebud. Aprietas Control, Shift y C, se abre un cuadrito arriba, escribes rosebud, Enter, y te caen mil simoleones.",
+   "Media generacion construyo la casa de sus suenos asi. Y nadie se sentia culpable.",
+   "[PAUSA: mostrar la consola y la plata subiendo en la TarroVision]",
+   "El segundo es el que separaba a los expertos: repetirlo. Si escribes rosebud, punto y coma, signo de exclamacion, varias veces seguidas, el juego repite el truco. Con nueve repeticiones te suma diez mil de una.",
+   "Asi no tenias que escribir rosebud cien veces. Un truco para el truco.",
+   "Y el tercero: move_objects on. Con eso puedes tomar cosas que normalmente no se mueven, como un charco o la basura, y hasta mover un objeto mientras un Sim lo esta usando.",
+   "Ahi es donde empezaban las travesuras. Y aqui nos quedamos callados con lo que hacia cada uno con sus Sims.",
+   "[PAUSA: preguntarle a Coco si alguna vez jugo The Sims sin rosebud]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.pcgamer.com/games/the-sims/sims-1-cheats-list",
+   "https://sims.fandom.com/wiki/The_Sims:_Livin%27_Large/cheats"
+  ]
+ },
+ "resena-world-of-warcraft-pedido": {
+  "trucos": [
+   [
+    "DESCANSA EN LA POSADA",
+    "Desconectate en una posada y ganas experiencia doble"
+   ],
+   [
+    "LA PIEDRA DE HOGAR",
+    "Te lleva de vuelta a la posada que elegiste como hogar"
+   ],
+   [
+    "APRENDE LAS RUTAS DE VUELO",
+    "Habla con cada maestro de vuelo que encuentres"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Descanso: si te desconectas en una posada o ciudad capital, acumulas descanso cuatro veces mas rapido que afuera; mientras dura, matar enemigos da 200% de experiencia. Tope: 1,5 niveles. La experiencia de misiones no gasta el descanso (Warcraft Tavern, guia de Classic; Warcraft Wiki, Rested).",
+    "La barra de experiencia se pone azul cuando estas descansado y una marca muestra cuanto queda (Warcraft Wiki).",
+    "Piedra de hogar: todo personaje la recibe; hablas con un posadero y eliges 'haz de esta posada tu hogar'. Te teletransporta ahi en 10 segundos y se interrumpe si te pegan. Cooldown de 30 minutos (Warcraft Wiki, Hearthstone; Travel guide). El enfriamiento original era mas largo; por confirmar la cifra exacta antes de decirla.",
+    "Rutas de vuelo: hay que llegar a pie a cada punto y hablar con el maestro de vuelo para aprender la ruta; grifos para la Alianza y wyverns para la Horda. Barcos y zepelines son gratis, y el tranvia une Ventormenta con Forjaz en unos 2 minutos (Warcraft Wiki, Travel guide).",
+    "Para quien lo pidio: la combinacion clasica era volar a la ciudad, desconectarse en la posada y volver al otro dia con la barra azul."
+   ],
+   "cue": "Mostrar la barra azul de descanso o un grifo despegando."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Y como este es un pedido de la comunidad, van tres que todo jugador de World of Warcraft aprendio en su primera semana.",
+   "El primero: descansa en la posada. Si te desconectas en una posada o en una ciudad, tu personaje acumula descanso. Y cuando vuelves, matar enemigos te da el doble de experiencia.",
+   "Se nota porque la barra de experiencia se pone azul. Era el premio por irse a dormir a tiempo.",
+   "[PAUSA: mostrar la barra azul de descanso en la TarroVision]",
+   "El segundo: la piedra de hogar. Le hablas a un posadero, eliges esa posada como tu hogar, y con la piedra vuelves ahi desde donde estes. Diez segunditos sin que te peguen y listo.",
+   "Y el tercero: aprende las rutas de vuelo. Cada vez que llegas a un pueblo nuevo, busca al maestro de vuelo y hablale. Recien ahi te queda la ruta para volver en grifo o en wyvern.",
+   "El que se olvidaba de hablarle tenia que volver caminando. Y el mapa de Azeroth es enorme.",
+   "La rutina clasica era esa: piedra de hogar a la posada, desconectarse ahi, y volver al otro dia con la barra azul.",
+   "[PAUSA: dedicarle el segmento a quien pidio la reseña y preguntarle a Coco si era Alianza u Horda]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://warcraft.wiki.gg/wiki/Rested",
+   "https://www.warcrafttavern.com/guides/wow-classic-guide-to-rested-experience/",
+   "https://warcraft.wiki.gg/wiki/hearthstone",
+   "https://warcraft.wiki.gg/wiki/Travel_guide"
+  ]
+ },
+ "resena-heroes-of-the-storm-pedido": {
+  "trucos": [
+   [
+    "RECOGE LAS ESFERAS",
+    "Los minions sueltan esferas que curan vida y mana"
+   ],
+   [
+    "LA FUENTE DE CURACION",
+    "Cura de a poco: usala a tiempo y avisale al equipo"
+   ],
+   [
+    "VUELVE A LA BASE",
+    "La piedra de hogar te lleva a casa a curarte entero"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Esferas de regeneracion: las sueltan minions, mercenarios y algunos objetivos. Curan vida y mana durante 5 segundos, tambien a aliados cercanos. Los primeros 3 segundos solo las toma su equipo; despues se vuelven moradas y las toma cualquiera; duran 6 segundos (Heroes of the Storm Wiki, Regeneration Globe). Truco: robarle las esferas al rival cuando se ponen moradas.",
+    "Los porcentajes cambiaron con los parches: GameSpot informo un cambio a 12% de vida y 8% de mana; la wiki hoy indica 9% y 7%. No decir cifras exactas al aire.",
+    "Fuentes de curacion: curan alrededor de 40% de la vida en 20 segundos y tienen enfriamiento compartido; GameSpot reporto que subio de 100 a 120 segundos (GameSpot; Heroes Wiki archive). Si la usas tu, el resto del equipo queda sin ella un rato.",
+    "Piedra de hogar: teletransporte a la base tras unos segundos sin recibir daño; en el Hall of Storms recuperas vida y mana enteros (notas de jugabilidad; Icy Veins).",
+    "Para quien lo pidio: la regla de oro de la comunidad es no morir por ir a buscar una esfera en zona enemiga."
+   ],
+   "cue": "Mostrar a un heroe tomando una esfera morada o tomando la fuente."
+  },
+  "guion": [
+   "Ahora, trucos y tecnicas. Y este es un pedido, asi que van tres cosas que te cambian la partida apenas las entiendes.",
+   "La primera: recoge las esferas. Cuando mueren los minions, sueltan unas esferas que te curan vida y mana. Y no solo a ti, tambien a los aliados que estan cerca.",
+   "Y aqui viene el truco: los primeros segundos solo las puede tomar el equipo dueno. Despues se ponen moradas y las puede tomar cualquiera. O sea, puedes robarle la curacion al rival.",
+   "[PAUSA: mostrar una esfera morada en la TarroVision]",
+   "La segunda: la fuente de curacion. Te va curando de a poco, pero cuando alguien la usa, queda un rato apagada para todo el equipo. Asi que no la gastes por un rasguno.",
+   "Y la tercera: vuelve a la base. Con la piedra de hogar, despues de unos segundos sin que te peguen, apareces en tu base y te curas entero.",
+   "La gracia es saber cuando irse. Volver a tiempo vale mas que una muerte heroica que deja al equipo con uno menos.",
+   "En un juego donde la experiencia es de todos, cuidarte es cuidar al equipo.",
+   "[PAUSA: dedicarle el segmento a quien pidio la reseña y preguntarle a Coco cual seria su heroe]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://heroesofthestorm.fandom.com/wiki/Regeneration_Globe",
+   "https://www.gamespot.com/articles/health-globes-just-got-way-more-important-in-heroe/1100-6441781/",
+   "https://heroesofthestorm-archive.fandom.com/wiki/Health",
+   "https://www.icy-veins.com/forums/topic/21389-health-sustain-in-heroes-of-the-storm"
+  ]
+ },
+ "resena-the-lost-vikings-pedido": {
+  "trucos": [
+   [
+    "EL ASCENSOR DE ESCUDO",
+    "Sube un vikingo al escudo de Olaf y el lo levanta"
+   ],
+   [
+    "PARACAIDAS PARA DOS",
+    "Olaf puede planear con otro vikingo arriba del escudo"
+   ],
+   [
+    "CONTRASEÑAS CON NUMEROS",
+    "Cuatro letras por nivel: GR8T, V8TR, 8BLL"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Ascensor de escudo: Erik y Baleog se pueden subir al escudo de Olaf y el los sostiene para llegar a cornisas altas (Blizzard News, The Lost Vikings and how we learned to love multiplayer puzzles). Uno de los primeros puzzles usa a Olaf como plataforma para Erik (TV Tropes).",
+    "Paracaidas: con el escudo arriba, Olaf baja planeando y no se lastima; TV Tropes nota que puede hacerlo incluso con otro vikingo parado encima del escudo.",
+    "Consejo de Blizzard News: baja el escudo despues de aterrizar, porque con el escudo arriba Olaf no bloquea y lo pueden matar.",
+    "Contraseñas SNES (Almar's Guides): cuatro caracteres por nivel, algunas con numeros en vez de letras: GR8T (2), LLMO (5), V8TR (25), 8BLL (29). TV Tropes lo llama Letters 2 Numbers. En total 37 niveles en SNES.",
+    "Curiosidad (TCRF): en la version japonesa la contraseña MOMY y luego A+B+X+Y salta niveles; en la internacional no existe."
+   ],
+   "cue": "Mostrar a Erik subido al escudo de Olaf o la pantalla de contraseñas."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Y como este es un pedido, van tres que muestran por que The Lost Vikings era un juego para pensar.",
+   "El primero: el ascensor de escudo. Olaf levanta el escudo, Erik o Baleog se suben encima, y Olaf los sostiene para que lleguen a una cornisa alta.",
+   "Es de los primeros puzzles del juego, y te ensena todo: ninguno de los tres puede solo.",
+   "[PAUSA: mostrar a Erik subido al escudo en la TarroVision]",
+   "El segundo es mas fino: el paracaidas para dos. Con el escudo arriba, Olaf baja planeando sin hacerse daño. Y se puede hacer con otro vikingo parado arriba del escudo. Bajan los dos juntos.",
+   "Eso si, el consejo de los propios creadores: apenas aterrizas, baja el escudo. Con el escudo arriba, Olaf no se puede defender.",
+   "Y el tercero: las contraseñas. Cada nivel tiene una de cuatro caracteres, y varias usan numeros en vez de letras: GR8T, V8TR, 8BLL. Habia que anotarlas en un papel o te quedabas sin partida.",
+   "Ese papelito con contraseñas pegado al lado de la tele es pura nostalgia.",
+   "[PAUSA: dedicarle el segmento a quien pidio la reseña y preguntarle a Coco cual era su vikingo favorito]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://news.blizzard.com/en-us/article/23609765/the-lost-vikings-and-how-we-learned-to-love-multiplayer-puzzles",
+   "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheLostVikings",
+   "https://almarsguides.com/retro/walkthroughs/snes/games/thelostvikings/",
+   "https://tcrf.net/The_Lost_Vikings_(SNES)"
+  ]
  }
 }

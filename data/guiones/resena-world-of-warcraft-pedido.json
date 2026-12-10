@@ -89,6 +89,20 @@
    ]
   },
   "08": {
+   "minutos": 2.5,
+   "guion": [
+    "Vamos con trucos y tecnicas. Y como este es un pedido de la comunidad, van tres que todo jugador de World of Warcraft aprendio en su primera semana.",
+    "El primero: descansa en la posada. Si te desconectas en una posada o en una ciudad, tu personaje acumula descanso. Y cuando vuelves, matar enemigos te da el doble de experiencia.",
+    "Se nota porque la barra de experiencia se pone azul. Era el premio por irse a dormir a tiempo.",
+    "[PAUSA: mostrar la barra azul de descanso en la TarroVision]",
+    "El segundo: la piedra de hogar. Le hablas a un posadero, eliges esa posada como tu hogar, y con la piedra vuelves ahi desde donde estes. Diez segunditos sin que te peguen y listo.",
+    "Y el tercero: aprende las rutas de vuelo. Cada vez que llegas a un pueblo nuevo, busca al maestro de vuelo y hablale. Recien ahi te queda la ruta para volver en grifo o en wyvern.",
+    "El que se olvidaba de hablarle tenia que volver caminando. Y el mapa de Azeroth es enorme.",
+    "La rutina clasica era esa: piedra de hogar a la posada, desconectarse ahi, y volver al otro dia con la barra azul.",
+    "[PAUSA: dedicarle el segmento a quien pidio la reseña y preguntarle a Coco si era Alianza u Horda]"
+   ]
+  },
+  "09": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -102,7 +116,7 @@
     "Y los premios: la revista Computer Games lo eligio el mejor juego de PC de 2004, con mejor direccion de arte, mejor musica original y mejor interfaz. Gano un Apple Design Award en 2005. Y en los premios de Spike TV de 2005 se llevo mejor juego de PC, mejor multijugador, mejor juego de rol, y el juego mas adictivo."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -112,7 +126,7 @@
     "Nuestro veredicto: IMPRESCINDIBLE."
    ]
   },
-  "10": {
+  "11": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿Alianza u Horda? ¿Que clase fue tu primer personaje? ¿Y cual fue la raid que mas se te quedo grabada?",
@@ -123,6 +137,10 @@
  "fuentes": [
   "https://en.wikipedia.org/wiki/World_of_Warcraft",
   "https://warcraft.wiki.gg/wiki/World_of_Warcraft",
-  "https://en.wikipedia.org/wiki/Corrupted_Blood_incident"
+  "https://en.wikipedia.org/wiki/Corrupted_Blood_incident",
+  "https://warcraft.wiki.gg/wiki/Rested",
+  "https://www.warcrafttavern.com/guides/wow-classic-guide-to-rested-experience/",
+  "https://warcraft.wiki.gg/wiki/hearthstone",
+  "https://warcraft.wiki.gg/wiki/Travel_guide"
  ]
 }
