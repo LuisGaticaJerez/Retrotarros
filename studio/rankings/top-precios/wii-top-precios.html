@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RETROTARROS · WII TOP PRECIOS</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+:root {
+  --mg: #FF2E88; --cy: #00E5FF; --ye: #FFD23F; --pu: #2D1B69;
+  --bo: #F5F0E8; --dk: #06030f; --card-bg: rgba(12, 6, 32, 0.92);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; overflow: hidden; background: var(--dk); font-family: 'Share Tech Mono', monospace; color: var(--bo); }
+body {
+  background-image:
+    radial-gradient(ellipse 100% 50% at 50% -5%, rgba(255,46,136,.12) 0%, transparent 65%),
+    repeating-linear-gradient(0deg, transparent 0px, transparent 39px, rgba(255,255,255,.014) 39px, rgba(255,255,255,.014) 40px),
+    repeating-linear-gradient(90deg, transparent 0px, transparent 39px, rgba(255,255,255,.014) 39px, rgba(255,255,255,.014) 40px);
+}
+header { position: fixed; top: 0; left: 0; right: 0; height: 56px; z-index: 200; background: rgba(6, 3, 15, 0.97); border-bottom: 2px solid var(--mg); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; }
+.hdr-logo { font-family: 'Orbitron'; font-weight: 900; font-size:23px; color: var(--mg); text-shadow: 0 0 14px rgba(255,46,136,.6); letter-spacing: 3px; }
+.hdr-tag { font-family: 'Share Tech Mono'; font-size:14px; color: var(--ye); letter-spacing: 3px; }
+.hdr-rec { display: flex; align-items: center; gap: 8px; font-family: 'Press Start 2P'; font-size:9px; color: var(--mg); }
+.dot { width: 10px; height: 10px; background: var(--mg); border-radius: 50%; animation: blink 1.2s ease-in-out infinite; }
+@keyframes blink { 0%,100%{opacity:1} 50%{opacity:.15} }
+.deck { position: fixed; top: 56px; left: 0; right: 0; bottom: 64px; overflow: hidden; }
+.slide { position: absolute; inset: 0; padding: 28px 44px; overflow: hidden; opacity: 0; pointer-events: none; transition: opacity .22s; }
+.slide.active { opacity: 1; pointer-events: auto; }
+.slide-num { position: absolute; top: 16px; right: 24px; font-family: 'Press Start 2P'; font-size:10px; color: rgba(255,255,255,.22); letter-spacing: 2px; }
+.portada { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; height: 100%; }
+.portada .ep-tag { font-family: 'Press Start 2P'; font-size:13px; color: var(--cy); letter-spacing: 5px; margin-bottom: 22px; }
+.portada .ep-title { font-family: 'Orbitron'; font-weight: 900; font-size:71px; letter-spacing: 1.5px; line-height: 1.05; color: #fff; margin-bottom: 18px; max-width: 1100px; }
+.portada .ep-title .vs { color: var(--mg); text-shadow: 0 0 22px rgba(255,46,136,.55); }
+.portada .ep-sub { font-family: 'Share Tech Mono'; font-size:21px; color: var(--ye); letter-spacing: 4px; }
+.divider { display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; height: 100%; }
+.divider .pre { font-family: 'Press Start 2P'; font-size:13px; letter-spacing: 6px; margin-bottom: 24px; }
+.divider .pre.cy { color: var(--cy); } .divider .pre.mg { color: var(--mg); }
+.divider .title { font-family: 'Orbitron'; font-weight: 900; font-size:90px; letter-spacing: 2px; line-height: 1; color: #fff; margin-bottom: 22px; }
+.divider .title.cy { color: var(--cy); text-shadow: 0 0 22px rgba(0,229,255,.5); }
+.divider .title.mg { color: var(--mg); text-shadow: 0 0 22px rgba(255,46,136,.55); }
+.divider .sub { font-family: 'Share Tech Mono'; font-size:21px; color: rgba(255,255,255,.7); letter-spacing: 2px; max-width: 800px; line-height: 1.6; }
+
+/* HIBRIDO */
+.slide-hybrid { display: grid; grid-template-rows: auto 1fr auto auto; height: 100%; gap: 14px; max-width: 1400px; margin: 0 auto; }
+.hybrid-head { display: flex; align-items: center; justify-content: space-between; }
+.game-pos { font-family: 'Orbitron'; font-weight: 900; font-size:74px; line-height: 1; letter-spacing: 1px; }
+.game-pos.cy { color: var(--cy); text-shadow: 0 0 20px rgba(0,229,255,.55); }
+.game-pos.mg { color: var(--mg); text-shadow: 0 0 20px rgba(255,46,136,.6); }
+.game-pos .hash { font-size:32px; color: rgba(255,255,255,.35); margin-right: 4px; }
+.game-block-label { font-family: 'Press Start 2P'; font-size:10px; letter-spacing: 3px; padding: 6px 12px; border: 1px solid; }
+.game-block-label.cy { color: var(--cy); border-color: var(--cy); }
+.game-block-label.mg { color: var(--mg); border-color: var(--mg); }
+.hybrid-body { display: grid; grid-template-columns: 38% 1fr; gap: 32px; align-items: center; justify-items: center; min-height: 0; }
+.cart-wrap { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; min-height: 0; }
+.cart { position: relative; width: min(100%, 380px); aspect-ratio: 5/4; max-height: 100%; background: linear-gradient(180deg, #1f1f24 0%, #0d0d12 100%); border-radius: 12px 12px 6px 6px; box-shadow: 0 0 0 2px rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.08); }
+.cart::before { content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: 78%; height: 14%; background: linear-gradient(180deg, #2a2a2f 0%, #1a1a1f 100%); border-radius: 0 0 6px 6px; box-shadow: inset 0 -1px 0 rgba(0,0,0,.6); z-index: 3; }
+.cart-img-wrap { position: absolute; inset: 14% 10% 10%; border-radius: 4px; overflow: hidden; background: var(--label-1, #2D1B69); box-shadow: inset 0 0 0 3px rgba(255,255,255,.07), inset 0 0 0 6px rgba(0,0,0,.25), 0 4px 14px rgba(0,0,0,.4); }
+.cart-img-wrap img { display: block; width: 100%; height: 100%; object-fit: contain; position: relative; z-index: 2; }
+.cart-img-wrap img.cart-img-bg { object-fit: cover; filter: blur(22px) brightness(0.55) saturate(1.2); transform: scale(1.1); z-index: 1; position: absolute; inset: 0; }
+.cart-fallback { position: absolute; inset: 0; z-index: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 18px; background: linear-gradient(135deg, var(--label-1, #2D1B69) 0%, var(--label-2, #4a2a99) 100%); text-align: center; }
+.cart-fallback::after { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 22%; background: linear-gradient(180deg, rgba(255,255,255,.16) 0%, transparent 100%); pointer-events: none; }
+.cart-fallback .title { font-family: 'Orbitron'; font-weight: 900; font-size: clamp(14px, 1.8vw, 22px); line-height: 1.05; color: #fff; letter-spacing: .5px; text-shadow: 0 2px 4px rgba(0,0,0,.5); z-index: 2; }
+.cart-fallback .sub { font-family: 'Press Start 2P'; font-size:9px; letter-spacing: 2px; color: rgba(255,255,255,.7); margin-top: 8px; z-index: 2; }
+.cart-console { position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%); font-family: 'Press Start 2P'; font-size:8px; letter-spacing: 3px; color: rgba(255,255,255,.22); z-index: 4; }
+.lb-default { --label-1:#2D1B69; --label-2:#4a2a99; }
+.lb-mario   { --label-1:#a01818; --label-2:#d62828; }
+.lb-zelda   { --label-1:#1a4a1a; --label-2:#2f7a2f; }
+.lb-rpg     { --label-1:#5a1a8a; --label-2:#8a2fc4; }
+.lb-action  { --label-1:#a01818; --label-2:#d62828; }
+.lb-metroid { --label-1:#3a1a6b; --label-2:#5a2a9b; }
+.lb-yoshi   { --label-1:#1a6b3a; --label-2:#2f9b5a; }
+.lb-dkc     { --label-1:#7a3a1a; --label-2:#b85820; }
+.lb-eb      { --label-1:#c2872f; --label-2:#e8b04a; }
+.lb-kart    { --label-1:#c25c00; --label-2:#ff8a1f; }
+.lb-fox     { --label-1:#1a2a4a; --label-2:#3a5fa0; }
+
+.tv-wrap { display: flex; align-items: center; justify-content: center; height: 100%; width: 100%; min-height: 0; container-type: size; }
+.tarrovision { width: min(100cqh, 100cqw); height: min(100cqh, 100cqw); max-width: 100%; max-height: 100%; background: linear-gradient(180deg, #1a1a1f 0%, #0d0d12 100%); border-radius: 22px; padding: 18px 22px; box-shadow: 0 0 0 2px rgba(255,255,255,.04), 0 18px 50px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.08), inset 0 -2px 0 rgba(0,0,0,.4); display: grid; grid-template-rows: auto 1fr auto; gap: 10px; }
+.tv-controls-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 0 4px; }
+.tv-led { width: 9px; height: 9px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #ff8fb8 0%, var(--mg) 60%, #7a0030 100%); box-shadow: 0 0 10px rgba(255,46,136,.8), inset 0 0 2px rgba(0,0,0,.5); }
+.tv-brand { flex: 1; text-align: center; font-family: 'Press Start 2P'; font-size:12px; color: var(--ye); letter-spacing: 3px; text-shadow: 0 0 8px rgba(255,210,63,.4); }
+.tv-channel { font-family: 'Share Tech Mono'; font-size:13px; color: var(--cy); letter-spacing: 2px; padding: 3px 9px; border: 1px solid rgba(0,229,255,.4); background: rgba(0,229,255,.06); }
+.tv-screen { position: relative; background: #2a2a2f; border-radius: 12px; padding: 14px; box-shadow: inset 0 0 0 2px #3a3a3f, inset 0 0 14px rgba(0,0,0,.6); min-height: 0; }
+.tv-screen-inner { position: relative; width: 100%; height: 100%; background: #000; border-radius: 16px / 8px; overflow: hidden; box-shadow: inset 0 0 0 1px rgba(255,255,255,.05), inset 0 0 40px rgba(0,0,0,.95); }
+.tv-screen-inner img, .tv-screen-inner video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tv-screen-inner::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(0,0,0,0) 0px, rgba(0,0,0,0) 2px, rgba(0,0,0,.18) 2px, rgba(0,0,0,.18) 3px); z-index: 3; mix-blend-mode: multiply; }
+.tv-screen-inner::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse 110% 70% at 50% 0%, rgba(255,255,255,.08) 0%, transparent 55%), radial-gradient(ellipse 90% 50% at 50% 100%, rgba(0,229,255,.06) 0%, transparent 60%); z-index: 4; }
+.tv-noscreen { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; background: radial-gradient(circle at 50% 50%, rgba(45,27,105,.6) 0%, #000 80%), repeating-linear-gradient(0deg, #0a0a14 0px, #0a0a14 1px, #14142a 1px, #14142a 2px); color: rgba(255,255,255,.35); text-align: center; padding: 24px; z-index: 2; }
+.tv-noscreen .tv-noscreen-big { font-family: 'Press Start 2P'; font-size:16px; color: var(--mg); letter-spacing: 3px; margin-bottom: 10px; text-shadow: 0 0 12px rgba(255,46,136,.5); }
+.tv-noscreen .tv-noscreen-sub { font-family: 'Share Tech Mono'; font-size:13px; letter-spacing: 2px; color: rgba(0,229,255,.55); }
+.tv-controls-bottom { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 12px; padding: 2px 4px 0; }
+.tv-knob { width: 28px; height: 28px; border-radius: 50%; background: radial-gradient(circle at 30% 30%, #5a5a60 0%, #2a2a30 60%, #0a0a0e 100%); box-shadow: inset 0 1px 0 rgba(255,255,255,.15), inset 0 -2px 0 rgba(0,0,0,.4), 0 2px 4px rgba(0,0,0,.6); position: relative; }
+.tv-knob::after { content: ""; position: absolute; top: 5px; left: 50%; width: 2px; height: 9px; background: var(--ye); transform-origin: bottom center; transform: translateX(-50%) rotate(45deg); box-shadow: 0 0 4px rgba(255,210,63,.6); }
+.tv-knob.cy::after { background: var(--cy); box-shadow: 0 0 4px rgba(0,229,255,.6); transform: translateX(-50%) rotate(-30deg); }
+.tv-speaker { height: 22px; background: repeating-linear-gradient(90deg, #0a0a0e 0px, #0a0a0e 3px, #1a1a1f 3px, #1a1a1f 6px); border-radius: 4px; box-shadow: inset 0 1px 0 rgba(255,255,255,.05), inset 0 -1px 0 rgba(0,0,0,.6); }
+
+.hybrid-title { text-align: center; display: flex; flex-direction: column; gap: 4px; }
+.game-title { font-family: 'Orbitron'; font-weight: 900; font-size:30px; color: #fff; letter-spacing: 1px; line-height: 1.1; }
+.game-meta { font-family: 'Share Tech Mono'; font-size:14px; color: rgba(255,255,255,.5); letter-spacing: 2px; }
+.game-why { max-width: 1200px; margin: 0 auto; padding: 12px 22px; background: rgba(255,255,255,.04); border-left: 4px solid var(--ye); font-family: 'Share Tech Mono'; font-size:16.7px; line-height: 1.55; color: rgba(255,255,255,.86); text-align: left; }
+.game-why .lbl { display: block; font-family: 'Press Start 2P'; font-size:9px; color: var(--ye); letter-spacing: 2px; margin-bottom: 6px; }
+
+nav.footer { position: fixed; bottom: 0; left: 0; right: 0; height: 64px; background: rgba(6, 3, 15, 0.97); border-top: 2px solid var(--cy); display: flex; align-items: center; justify-content: space-between; padding: 0 28px; z-index: 200; }
+.nav-btn { background: transparent; border: 2px solid var(--cy); color: var(--cy); font-family: 'Press Start 2P'; font-size:10px; padding: 10px 18px; letter-spacing: 2px; cursor: pointer; transition: all .15s; border-radius: 2px; }
+.nav-btn:hover:not(:disabled) { background: var(--cy); color: #000; }
+.nav-btn:disabled { opacity: .25; cursor: not-allowed; }
+.nav-center { display: flex; flex-direction: column; align-items: center; gap: 6px; flex: 1; margin: 0 24px; }
+.nav-counter { font-family: 'Press Start 2P'; font-size:12px; color: var(--mg); letter-spacing: 3px; }
+.nav-progress { width: 100%; max-width: 480px; height: 4px; background: rgba(255,255,255,.08); border-radius: 2px; overflow: hidden; }
+.nav-progress .bar { height: 100%; background: linear-gradient(90deg, var(--mg), var(--cy)); width: 0; transition: width .25s; box-shadow: 0 0 8px rgba(255,46,136,.5); }
+.nav-hint { font-family: 'Share Tech Mono'; font-size:13px; color: rgba(255,255,255,.4); letter-spacing: 2px; }
+.nav-hint kbd { display: inline-block; padding: 2px 8px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.18); border-radius: 3px; font-family: 'Share Tech Mono'; font-size:13px; color: var(--ye); margin: 0 2px; }
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--dk); }
+::-webkit-scrollbar-thumb { background: var(--mg); border-radius: 3px; }
+</style>
+<style>
+.game-price{font-family:'Orbitron';font-weight:900;font-size:48px;line-height:1;color:var(--ye);text-shadow:3px 3px 0 #000, 0 0 26px rgba(255,210,63,.7);letter-spacing:1px;white-space:nowrap;border:3px solid var(--ye);padding:8px 18px;border-radius:6px;background:rgba(255,210,63,.07);align-self:flex-start}
+.notas{position:absolute;top:0;right:0;width:460px;height:100%;z-index:150;display:none;flex-direction:column;gap:10px;padding:26px 22px 30px;overflow-y:auto;background:linear-gradient(90deg,rgba(6,3,15,.55) 0%,rgba(6,3,15,.96) 26%);border-left:2px solid var(--ye);backdrop-filter:blur(2px)}
+body.read-mode .slide.active .notas{display:flex}
+.notas h4{font-family:'Press Start 2P';font-size:9px;color:var(--ye);letter-spacing:2px;margin-top:4px}
+.notas h4:first-child{margin-top:0}
+.notas .n-line{font-family:'Share Tech Mono';font-size:14.5px;line-height:1.5;color:rgba(255,255,255,.92);border-left:3px solid var(--cy);padding:3px 0 3px 11px}
+.notas .n-cue{border-left-color:var(--mg);color:var(--ye)}
+.notas .n-cue b{color:#fff}
+.read-indicator{position:fixed;top:64px;right:16px;z-index:300;font-family:'Press Start 2P';font-size:8px;color:#000;background:var(--ye);padding:6px 10px;border-radius:3px;display:none;box-shadow:0 0 14px rgba(255,210,63,.5)}
+body.read-mode .read-indicator{display:block}
+.game-title{font-size:44px !important}
+.game-meta{font-size:19px !important}
+.game-why{font-size:26px !important;line-height:1.5 !important}
+.game-why .lbl{font-size:13px !important}
+.hybrid-body{display:contents}
+.slide-hybrid{max-width:1750px;grid-template-columns:40% 1fr;grid-template-rows:auto auto auto 1fr;grid-template-areas:"head head" "cart tv" "title tv" "why tv";gap:20px 44px}
+.hybrid-head{grid-area:head}
+.cart-wrap{grid-area:cart;align-self:start}
+.cart{width:min(100%,620px)}
+.tv-wrap{grid-area:tv;align-items:flex-start}
+.tarrovision{width:100%;height:100%;aspect-ratio:auto;max-width:100%;max-height:100%}
+.hybrid-title{grid-area:title;text-align:left;align-items:flex-start}
+.game-why{grid-area:why;max-width:none}
+.game-title{font-size:52px !important}
+.game-meta{font-size:24px !important;line-height:1.35 !important}
+.game-why{font-size:32px !important;line-height:1.4 !important}
+.game-why .lbl{font-size:19px !important;margin-bottom:10px !important;line-height:1.5 !important}
+.slide-hybrid{grid-template-columns:46% 1fr !important}
+.cart{width:min(100%,440px) !important}
+.divider .pre{font-size:22px !important;letter-spacing:5px !important}
+.divider .sub{font-size:34px !important;line-height:1.5 !important;max-width:1500px !important;letter-spacing:1px !important}
+.portada .ep-sub{font-size:34px !important}
+.slide-hybrid.box-alta{grid-template-columns:auto minmax(0,1fr) 51% !important;grid-template-rows:auto auto 1fr !important;grid-template-areas:"head head head" "cart title tv" "why why tv" !important;gap:26px 40px !important;max-width:1800px !important}
+.slide-hybrid.box-alta .cart-wrap{align-self:stretch !important;justify-content:flex-start !important;align-items:flex-start !important;height:auto !important;min-height:auto !important}
+.slide-hybrid.box-alta .cart{height:min(var(--bh),40vh) !important;max-height:var(--bh) !important;width:auto !important;aspect-ratio:var(--ar) !important;background:none !important;box-shadow:none !important;border-radius:0 !important}
+.slide-hybrid.box-alta .cart::before{display:none !important}
+.slide-hybrid.box-alta .cart-img-wrap{position:relative !important;inset:auto !important;width:100% !important;height:100% !important;background:none !important;box-shadow:none !important;overflow:visible !important}
+.slide-hybrid.box-alta .cart-img-wrap img.cart-img-bg{display:none !important}
+.slide-hybrid.box-alta .cart-img-wrap img:not(.cart-img-bg){width:100% !important;height:100% !important;object-fit:fill !important;border-radius:6px;box-shadow:0 0 0 2px var(--cy),0 0 34px rgba(0,229,255,.35),0 18px 40px rgba(0,0,0,.65)}
+.slide-hybrid.box-alta .cart-fallback{border-radius:6px;box-shadow:0 0 0 2px var(--cy),0 0 34px rgba(0,229,255,.35),0 18px 40px rgba(0,0,0,.65)}
+.slide-hybrid.box-alta .cart-console{position:absolute !important;top:100% !important;bottom:auto !important;left:0 !important;transform:none !important;margin-top:8px;font-size:11px !important;color:rgba(255,255,255,.45) !important}
+.slide-hybrid.box-alta .hybrid-title{align-self:center !important}
+.slide-hybrid.box-alta .game-why{align-self:stretch !important;display:flex !important;flex-direction:column !important;justify-content:center !important}
+.slide-hybrid.box-alta .game-title{font-size:48px !important;line-height:1.05 !important}
+.slide-hybrid.box-alta .game-meta{font-size:22px !important}
+.g-nueva{}
+.g-nueva .slide-num{z-index:3}
+.g-mos{position:absolute;inset:-20px;display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr);filter:blur(10px) brightness(.35) saturate(1.2);z-index:0}
+.g-mos.tenue{filter:blur(12px) brightness(.24) saturate(1.2)}
+.g-mos i{display:block;background-size:cover;background-position:center}
+.g-mos i.g-lb{background:linear-gradient(135deg,var(--label-1,#2D1B69),var(--label-2,#4a2a99))}
+.slide.g-nueva .portada,.slide.g-nueva .divider{position:relative;z-index:2}
+.slide.g-nueva .portada{text-shadow:0 0 30px #000,0 0 10px #000}
+.slide.g-div{display:flex;align-items:center;justify-content:center}
+.slide.g-div .divider{height:auto;width:min(1500px,78%);padding:48px 64px;background:rgba(6,3,15,.72);border:3px solid;border-radius:14px}
+.slide.g-div.g-cy .divider{border-color:var(--cy);box-shadow:0 0 40px rgba(0,229,255,.3)}
+.slide.g-div.g-mg .divider{border-color:var(--mg);box-shadow:0 0 40px rgba(255,46,136,.3)}
+.g-bg{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(22px) brightness(.3) saturate(1.3);z-index:0}
+.g-bg.g-lb{background:linear-gradient(135deg,var(--label-1,#2D1B69),var(--label-2,#4a2a99));filter:blur(22px) brightness(.45)}
+.slide.g-nueva .slide-hybrid{position:relative;z-index:2}
+.g-chips{display:flex;flex-wrap:wrap;gap:10px}
+.g-extra{margin-top:6px}
+.g-chip{font-family:'Orbitron';font-weight:700;font-size:22px;letter-spacing:1px;padding:6px 14px;border:2px solid rgba(0,229,255,.7);border-radius:6px;color:var(--cy);background:rgba(6,3,15,.55)}
+.g-chip.y{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 16px rgba(255,210,63,.5)}
+.slide.g-nueva .hybrid-head{position:relative}
+.slide.g-nueva .hybrid-head .game-pos{max-width:360px}
+.g-barra{position:absolute;left:50%;top:50%;transform:translate(calc(-50% + var(--dx,0px)),-50%);display:flex;align-items:center;gap:6px;z-index:5}
+.g-th{position:relative;height:var(--u);width:calc(var(--u)*var(--w));flex:none;border:2px solid rgba(0,229,255,.75);border-radius:4px;overflow:hidden;background:#0c0720}
+.g-th i{position:absolute;inset:0;background-size:cover;background-position:center}
+.g-th em{position:absolute;left:4px;bottom:0;font-style:normal;font-family:'Orbitron';font-weight:900;font-size:19px;color:#fff;text-shadow:0 0 4px #000,0 0 4px #000}
+.g-th.f{border-color:rgba(255,255,255,.2)}
+.g-th.f em{color:rgba(255,255,255,.45)}
+.g-th.cur{border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.8)}
+.g-th.cur em{color:var(--ye)}
+.g-pip{width:var(--u);height:var(--u);flex:none;display:flex;align-items:center;justify-content:center;border:2px solid rgba(0,229,255,.75);background:rgba(0,229,255,.18);border-radius:4px;font-family:'Orbitron';font-weight:900;font-size:16px;color:#fff}
+.g-pip.f{border-color:rgba(255,255,255,.2);background:transparent;color:rgba(255,255,255,.35)}
+.g-pip.rr{border-color:rgba(255,46,136,.8);color:var(--mg);background:transparent}
+.g-pip.gg{border-color:rgba(255,210,63,.85);color:var(--ye);background:transparent}
+.g-pip.cur{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.8)}
+.g-sep{width:3px;height:30px;flex:none;margin:0 6px;background:rgba(255,255,255,.28)}
+</style>
+<script id="g-fit">
+(function(){function fit(){document.querySelectorAll('.slide-hybrid.box-alta .game-why,.slide-hybrid.box-ancha .game-why').forEach(function(w){var h=w.closest('.slide-hybrid'),fs=40;w.style.setProperty('font-size',fs+'px','important');while(fs>32&&w.getBoundingClientRect().bottom>h.getBoundingClientRect().bottom+1){fs--;w.style.setProperty('font-size',fs+'px','important');}});}
+window.addEventListener('load',fit);window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();
+</script>
+</head>
+<body>
+<div class="read-indicator">● MODO LECTURA (N)</div>
+
+
+<header>
+  <div class="hdr-logo">RETROTARROS</div>
+  <div class="hdr-tag">NINTENDO WII · TOP PRECIOS</div>
+  <div class="hdr-rec"><div class="dot"></div>EN VIVO</div>
+</header>
+
+<div class="deck" id="deck">
+
+  <section class="slide active g-nueva">
+    <span class="slide-num">01</span>
+    <div class="g-mos"><i style="background-image:url(img/wii-top-precios/silent-hill-shattered-memories.png)"></i><i style="background-image:url(img/wii-top-precios/epic-mickey-nfr.jpg)"></i><i style="background-image:url(img/wii-top-precios/metroid-prime-trilogy.png)"></i><i style="background-image:url(img/wii-top-precios/veggy-world.png)"></i><i style="background-image:url(img/wii-top-precios/atrevete-a-sonar.jpg)"></i><i style="background-image:url(img/wii-top-precios/zelda-tp-nfr.jpg)"></i><i style="background-image:url(img/wii-top-precios/ju-on.jpg)"></i><i style="background-image:url(img/wii-top-precios/club-penguin-le.jpg)"></i><i style="background-image:url(img/wii-top-precios/pandoras-tower.png)"></i><i style="background-image:url(img/wii-top-precios/coraline.png)"></i></div>
+    <div class="portada">
+      <div class="ep-tag">GENERACION 7 · MAS DE 100 MILLONES DE CONSOLAS</div>
+      <div class="ep-title">TOP 10 <span class="vs">WII</span> LOS MAS CAROS</div>
+      <div class="ep-sub">LA CONSOLA DE TODA LA FAMILIA... Y DE LOS JUEGOS QUE NADIE COMPRO</div>
+    </div>
+<aside class="notas"><h4>INTRO · DATOS BOMBA</h4><div class="n-line">Tercer ranking del pack de Wii (despues del Top Mundial y del Top Peores). Precios CIB de las fichas de PriceCharting leidas el 2026-12-03. Siempre valor aproximado, nunca consejo de inversion.</div><div class="n-line">Patron: la Wii vendio tanto que casi todo vale poco; lo caro es lo que se imprimio poco (editoras chicas como XSEED, juegos tardios y una telenovela mexicana).</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-cy">
+    <span class="slide-num">02</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/wii-top-precios/silent-hill-shattered-memories.png)"></i><i style="background-image:url(img/wii-top-precios/epic-mickey-nfr.jpg)"></i><i style="background-image:url(img/wii-top-precios/metroid-prime-trilogy.png)"></i><i style="background-image:url(img/wii-top-precios/veggy-world.png)"></i><i style="background-image:url(img/wii-top-precios/atrevete-a-sonar.jpg)"></i><i style="background-image:url(img/wii-top-precios/zelda-tp-nfr.jpg)"></i><i style="background-image:url(img/wii-top-precios/ju-on.jpg)"></i><i style="background-image:url(img/wii-top-precios/club-penguin-le.jpg)"></i><i style="background-image:url(img/wii-top-precios/pandoras-tower.png)"></i><i style="background-image:url(img/wii-top-precios/coraline.png)"></i></div>
+    <div class="divider">
+      <div class="pre cy">LAS REGLAS</div>
+      <div class="title cy">CIB, NTSC Y SIN TRAMPA</div>
+      <div class="sub">Precio de la copia completa, con caja y manual, segun PriceCharting. Primero el top de lo que se vendio en tiendas; despues las rarezas que nunca llegaron a una estanteria. Y al final, el santo grial.</div>
+    </div>
+<aside class="notas"><h4>LAS REGLAS · PARA DECIRLO EN CAMARA</h4><div class="n-line">Edicion NTSC USA, con una excepcion: Atrevete a Soñar (#1) salio solo en Mexico (NTSC). Decirlo al aire.</div><div class="n-line">Fuera por regla: consolas, kits de desarrollo (RVT-H, NDEV), bundles (packs de Rock Band, Guitar Hero, The Beatles: Rock Band) y ediciones de otras regiones.</div><div class="n-line">Una entrada por franquicia: por eso el disco de kiosco de Skyward Sword no entra (ya esta el de Twilight Princess).</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">03</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/ju-on.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip cur">10</div><div class="g-pip f">9</div><div class="g-pip f">8</div><div class="g-pip f">7</div><div class="g-pip f">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>10</div><div class="game-price">USD 116</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7071">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/ju-on.jpg" alt="" aria-hidden="true"><img src="img/wii-top-precios/ju-on.jpg" alt="JU-ON: THE GRUDGE box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 10</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">JU-ON: THE GRUDGE</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2009</span><span class="g-chip">XSEED GAMES</span></div><div class="game-meta g-extra">DEV. FEELPLUS · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>El simulador de casa embrujada de la pelicula japonesa: solo una linterna, pilas que se acaban y sustos en cada pasillo. Lo trajo XSEED en tiradas cortas y hoy completo ronda los 116 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL SIMULADOR DE CASA EMBRUJADA</h4><div class="n-line">Numero diez: Ju-On, The Grudge. Completo, con caja y manual, unos ciento dieciseis dolares.</div><div class="n-line">Ju-On es la saga de peliculas de terror japonesas que en Estados Unidos se conocio como The Grudge, la de la casa maldita y la mujer que baja por la escalera. El juego lo hizo feelplus, un estudio japones, y lo superviso el mismo director de las peliculas, Takashi Shimizu.</div><div class="n-line">Como se juega: no hay armas ni peleas. Caminas por lugares abandonados con una linterna, que manejas apuntando el Wii Remote, y las pilas se van gastando. Si se te acaban, se acabo. El juego se presentaba como un simulador de casa embrujada, pensado para jugarlo con amigos mirando y gritando.</div><div class="n-line">En America lo publico XSEED Games, el 13 de octubre de 2009, justo para Halloween. XSEED era una editora chica que traia juegos japoneses de nicho, y sus tiradas eran cortas. Eso explica buena parte del precio.</div><div class="n-line">La critica no fue amable, pero aqui no medimos notas: medimos lo que cuesta hoy conseguirlo completo. Y un juego de terror japones, de editora chica, en caja de Wii, es justo lo que buscan los coleccionistas.</div><div class="n-line">Fijate en XSEED, porque vuelve a aparecer en este top.</div><div class="n-line">Precio: USD 116,40 CIB (PriceCharting, 2026-12-03). Valor aproximado, no consejo de inversion.</div><div class="n-line">Metacritic 39 (version Wii). No esta en el Top Peores de Wii (aparece en una sola lista de peores).</div><div class="n-line">XSEED en este top: Ju-On (#10), Fragile Dreams (#5) y Pandora's Tower (#6).</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Ju-on: The Grudge, videojuego).</div><div class="n-cue">CIERRE: 'en este juego lo que asusta no es el fantasma... es quedarse sin pilas'.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">04</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/metroid-prime-trilogy.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip cur">9</div><div class="g-pip f">8</div><div class="g-pip f">7</div><div class="g-pip f">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>9</div><div class="game-price">USD 120</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7119">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/metroid-prime-trilogy.png" alt="" aria-hidden="true"><img src="img/wii-top-precios/metroid-prime-trilogy.png" alt="METROID PRIME TRILOGY (COLLECTOR'S EDITION) box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 09</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">METROID PRIME TRILOGY (COLLECTOR'S EDITION)</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2009</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">DEV. RETRO STUDIOS · CAJA METALICA · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>Los tres Metroid Prime en un disco, con controles de Wii para los dos primeros. Salio solo en America, en caja metalica de coleccionista, y se dejo de fabricar meses despues. Completo ronda los 120 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · TRES JUEGOS, UNA CAJA METALICA</h4><div class="n-line">Numero nueve: Metroid Prime Trilogy. Completo, unos ciento veinte dolares.</div><div class="n-line">Este disco junta los tres Metroid Prime, de Retro Studios: el primero y el segundo, que salieron en GameCube, y el tercero, Corruption, que ya era de Wii. Lo bueno es que los dos de GameCube se adaptaron para jugarse apuntando con el Wii Remote, igual que el tercero.</div><div class="n-line">En America salio el 24 de agosto de 2009, y solo en una edicion de coleccionista: una caja metalica con un librito de arte. No hubo version en caja normal de plastico.</div><div class="n-line">Y la tirada se corto pronto: a comienzos de 2010 ya se decia que estaba descontinuado, y en las tiendas desaparecio. Durante años fue uno de los juegos de Wii mas buscados, hasta que en 2023 salio Metroid Prime Remastered en Switch y el precio se calmo un poco.</div><div class="n-line">Ojo con una cosa: el Metroid Prime 3 suelto esta en el Top Mundial de Wii. Esto es otro caso: es la recopilacion, con otra caja y otro precio, asi que no cuenta como repetido.</div><div class="n-line">Si tienes la caja metalica en buen estado, guardala bien: es de esas cosas que se rayan con nada.</div><div class="n-line">Precio: USD 119,64 CIB (PriceCharting, 2026-12-03).</div><div class="n-line">Regla del canal: un juego puede estar en el Top Mundial y en el Top Precios de la misma consola (Luis, 2026-12-07). Aqui ademas es otro producto (recopilacion).</div><div class="n-line">Por confirmar: fecha exacta en que Nintendo of America lo dio por descontinuado (enero de 2010 segun la prensa de la epoca).</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Metroid Prime: Trilogy).</div><div class="n-cue">CUE: mostrar la caja metalica si la tenemos en la coleccion de Retrotarros; si no, decir que esta en la lista de deseos.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">05</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/fire-emblem-radiant-dawn.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip cur">8</div><div class="g-pip f">7</div><div class="g-pip f">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>8</div><div class="game-price">USD 120</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7095">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/fire-emblem-radiant-dawn.png" alt="" aria-hidden="true"><img src="img/wii-top-precios/fire-emblem-radiant-dawn.png" alt="FIRE EMBLEM: RADIANT DAWN box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 08</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">FIRE EMBLEM: RADIANT DAWN</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2007</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">DEV. INTELLIGENT SYSTEMS · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>El unico Fire Emblem de Wii y la secuela directa de Path of Radiance de GameCube. Estrategia por turnos en cuatro partes, con fama de dificil. Completo ronda los 120 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL FIRE EMBLEM OLVIDADO</h4><div class="n-line">Numero ocho: Fire Emblem, Radiant Dawn. Completo, unos ciento veinte dolares.</div><div class="n-line">Antes de que Fire Emblem se hiciera masivo con Awakening y Three Houses, la saga era de nicho en America. Radiant Dawn salio el 5 de noviembre de 2007, lo hizo Intelligent Systems, y es el unico Fire Emblem de la Wii.</div><div class="n-line">Es la secuela directa de Path of Radiance, el de GameCube: tres años despues, en el continente de Tellius, con Ike de vuelta y una chica nueva, Micaiah, como protagonista de la primera parte.</div><div class="n-line">Como se juega: estrategia por turnos en un tablero. Mueves a tus unidades, atacas, y el triangulo de armas manda: la espada le gana al hacha, el hacha a la lanza y la lanza a la espada. Y si una unidad muere, muere para siempre. Esa es la firma de Fire Emblem.</div><div class="n-line">La historia esta dividida en cuatro partes, y vas jugando con distintos bandos, a veces unos contra otros. Tiene fama de ser de los mas dificiles de la saga.</div><div class="n-line">Por que vale: vendio poco en su epoca, y cuando la saga exploto con Awakening, todos los fans nuevos salieron a buscar los viejos. Y este nunca se relanzo.</div><div class="n-line">Precio: USD 120 CIB (PriceCharting, 2026-12-03). Empata con Pandora's Tower y Coraline; desempate por el precio suelto (Pandora's 117, Coraline 105,56, Radiant Dawn 97,31): queda #8.</div><div class="n-line">Path of Radiance (GameCube) es otro juego, no cuenta como repetido.</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Fire Emblem: Radiant Dawn).</div><div class="n-cue">CUE: Coco explica el triangulo de armas con las baquetas.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">06</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/coraline.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip cur">7</div><div class="g-pip f">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>7</div><div class="game-price">USD 120</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7095">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/coraline.png" alt="" aria-hidden="true"><img src="img/wii-top-precios/coraline.png" alt="CORALINE box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 07</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">CORALINE</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2009</span><span class="g-chip">D3 PUBLISHER</span></div><div class="game-meta g-extra">DEV. PAPAYA STUDIO · JUEGO DE PELICULA · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>El juego de la pelicula de stop motion de Laika. La critica no lo quiso, pero la pelicula se volvio de culto y los fans salieron a buscarlo. Completo ronda los 120 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA PUERTA SECRETA DEL PRECIO</h4><div class="n-line">Numero siete: Coraline. Completo, unos ciento veinte dolares.</div><div class="n-line">Este es el gran ejemplo de que precio no es calidad. Coraline es el juego de la pelicula de 2009, la de stop motion del estudio Laika, basada en el libro de Neil Gaiman: la niña que encuentra una puerta secreta a una casa igual a la suya, con una Otra Madre con botones en vez de ojos.</div><div class="n-line">El juego lo hizo Papaya Studio y lo publico D3 Publisher, el 27 de enero de 2009, unos dias antes del estreno de la pelicula. Salio en Wii, PS2 y DS.</div><div class="n-line">Como se juega: recorres la casa y el jardin como Coraline, y la mayor parte son minijuegos, de esos de agitar el Wii Remote. La critica lo encontro corto y simple.</div><div class="n-line">Entonces por que vale tanto: porque la pelicula crecio con los años. Hoy es de culto, tuvo reestreno en cines y tiene una legion de fans que coleccionan todo lo de Coraline. Y el juego, que en su momento nadie compro, ahora se busca.</div><div class="n-line">Ojo: el de Wii es el caro. El de PS2 y el de DS valen bastante menos.</div><div class="n-line">Precio: USD 120 CIB (PriceCharting, 2026-12-03); desempate por precio suelto (105,56).</div><div class="n-line">La pelicula se estreno en Estados Unidos el 6 de febrero de 2009. Reestreno en cines por su aniversario en 2024 (por confirmar fecha exacta antes de decirla).</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Coraline, videojuego y pelicula).</div><div class="n-cue">CHISTE: 'la Otra Madre te cose botones en los ojos... y el vendedor te cobra un ojo de la cara'.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">07</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/pandoras-tower.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip cur">6</div><div class="g-pip f">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>6</div><div class="game-price">USD 120</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7000">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/pandoras-tower.png" alt="" aria-hidden="true"><img src="img/wii-top-precios/pandoras-tower.png" alt="PANDORA'S TOWER box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 06</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">PANDORA'S TOWER</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2013</span><span class="g-chip">XSEED GAMES</span></div><div class="game-meta g-extra">DEV. GANBARION · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>Uno de los tres juegos que los fans le pidieron a Nintendo con la campaña Operation Rainfall. Llego a America en 2013, con la Wii U ya en tiendas, y en poca cantidad. Completo ronda los 120 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA LLUVIA QUE LO TRAJO</h4><div class="n-line">Numero seis: Pandora's Tower. Completo, unos ciento veinte dolares.</div><div class="n-line">Para entender este precio hay que contar una historia de fans. En 2011, Nintendo tenia tres RPG japoneses de Wii que no pensaba traer a America: Xenoblade Chronicles, The Last Story y Pandora's Tower. Los fans armaron una campaña por internet, Operation Rainfall, con cartas y mensajes. Y funciono: los tres llegaron.</div><div class="n-line">Pandora's Tower fue el ultimo, y lo trajo XSEED el 16 de abril de 2013, cuando la Wii U ya estaba en las tiendas. Llego tarde y en poca cantidad.</div><div class="n-line">La historia: Elena, una muchacha, sufre una maldicion que la va transformando en monstruo. Aeron, el protagonista, tiene que subir a trece torres, derrotar al amo de cada una y traerle su carne a Elena para que ella se la coma y la maldicion se detenga.</div><div class="n-line">Como se juega: accion en tercera persona con una cadena magica, la Oraclos, que apuntas con el Wii Remote para agarrar enemigos, palancas y colgarte. Y hay reloj: si te demoras mucho en una torre, Elena se transforma.</div><div class="n-line">Lo hizo Ganbarion, el estudio de los juegos de One Piece.</div><div class="n-line">Precio: USD 120 CIB (PriceCharting, 2026-12-03); desempate por precio suelto (117), queda #6.</div><div class="n-line">Hilo Operation Rainfall: Xenoblade Chronicles esta en el Top Mundial de Wii (#4). En America, Xenoblade fue exclusivo de GameStop.</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Pandora's Tower, Operation Rainfall).</div><div class="n-cue">CUE: Coco cuenta si alguna vez firmo una campaña de fans por un juego.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">08</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/fragile-dreams.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip cur">5</div><div class="g-pip f">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>5</div><div class="game-price">USD 125</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7095">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/fragile-dreams.jpg" alt="" aria-hidden="true"><img src="img/wii-top-precios/fragile-dreams.jpg" alt="FRAGILE DREAMS: FAREWELL RUINS OF THE MOON box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 05</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">FRAGILE DREAMS: FAREWELL RUINS OF THE MOON</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2010</span><span class="g-chip">XSEED GAMES</span></div><div class="game-meta g-extra">DEV. TRI-CRESCENDO · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>Un muchacho solo en un Tokio en ruinas, con una linterna y los sonidos que salen del parlante del Wii Remote. Una aventura melancolica que vendio poco y hoy completa ronda los 125 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL TOKIO VACIO</h4><div class="n-line">Numero cinco: Fragile Dreams, Farewell Ruins of the Moon. Completo, unos ciento veinticinco dolares.</div><div class="n-line">Lo hizo tri-Crescendo, un estudio japones, y lo publico Namco Bandai en Japon en enero de 2009. A America lo trajo, otra vez, XSEED Games, el 16 de marzo de 2010.</div><div class="n-line">La historia: Seto es un muchacho que se queda solo despues de que muere el anciano que lo cuidaba. Y parece que no queda nadie mas en el mundo. Sale a recorrer un Tokio abandonado, buscando a otra persona, y encuentra a una chica de pelo plateado que se le escapa.</div><div class="n-line">Como se juega: exploras con una linterna, que apuntas con el Wii Remote, y peleas con objetos que se van rompiendo, como palos o espadas. Lo mas especial es el sonido: el parlante del Wii Remote te avisa cuando hay un fantasma cerca, y vas encontrando recuerdos de la gente que ya no esta.</div><div class="n-line">Es un juego triste, melancolico, que se gano un grupo de fans muy fiel. En su epoca vendio poco, y nunca se relanzo. Por eso hoy vale.</div><div class="n-line">Precio: USD 125 CIB (PriceCharting, 2026-12-03).</div><div class="n-line">Mismo hilo de XSEED que Ju-On (#10) y Pandora's Tower (#6).</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Fragile Dreams: Farewell Ruins of the Moon).</div><div class="n-cue">CUE: dejar sonar 10 segundos de la musica del juego antes de pasar al #4.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">09</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/silent-hill-shattered-memories.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip cur">4</div><div class="g-pip f">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy"><span class="hash">#</span>4</div><div class="game-price">USD 125</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7143">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/silent-hill-shattered-memories.png" alt="" aria-hidden="true"><img src="img/wii-top-precios/silent-hill-shattered-memories.png" alt="SILENT HILL: SHATTERED MEMORIES box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 04</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">SILENT HILL: SHATTERED MEMORIES</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2009</span><span class="g-chip">KONAMI</span></div><div class="game-meta g-extra">DEV. CLIMAX STUDIOS · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>Una nueva version del primer Silent Hill que te hace un perfil psicologico mientras juegas y cambia segun tus respuestas. Sin armas: solo escapar. Completo ronda los 125 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL JUEGO QUE TE PSICOANALIZA</h4><div class="n-line">Numero cuatro: Silent Hill, Shattered Memories. Completo, unos ciento veinticinco dolares.</div><div class="n-line">No es una remasterizacion del primer Silent Hill: es otra forma de contar la misma idea. Harry Mason busca a su hija Cheryl despues de un accidente de auto en Silent Hill, en pleno invierno.</div><div class="n-line">Lo hizo Climax Studios, un estudio ingles, y salio primero en Wii, el 8 de diciembre de 2009. Despues llego a PS2 y PSP.</div><div class="n-line">Como se juega: no hay armas. Cuando el mundo se congela y aparecen los monstruos, solo puedes arrancar, esconderte y empujarlos. La linterna la apuntas con el Wii Remote, y el celular de Harry suena por el parlante del control.</div><div class="n-line">Y lo mas especial: entre capitulo y capitulo estas en la consulta de un psicologo, el doctor Kaufmann, que te hace preguntas y pruebas. El juego va armando un perfil tuyo y cambia cosas segun lo que respondes y como juegas: la ropa de los personajes, algunas escenas y hasta el final.</div><div class="n-line">Ojo: la version de PS2 de este mismo juego ya aparecio en el Top Precios de PS2. Esta es otra consola, otra caja y otro precio, asi que no cuenta como repetido.</div><div class="n-line">Precio: USD 125,44 CIB (PriceCharting, 2026-12-03).</div><div class="n-line">Regla de Luis (2026-12-07): repetido es solo el mismo caso y el mismo precio. Decirlo al aire.</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Silent Hill: Shattered Memories).</div><div class="n-cue">CUE: Coco responde una de las preguntas del doctor Kaufmann en camara.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">10</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/rhythm-heaven-fever.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip cur">3</div><div class="g-pip f">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos mg"><span class="hash">#</span>3</div><div class="game-price">USD 160</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7119">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/rhythm-heaven-fever.png" alt="" aria-hidden="true"><img src="img/wii-top-precios/rhythm-heaven-fever.png" alt="RHYTHM HEAVEN FEVER box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">RHYTHM HEAVEN FEVER</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2012</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">DEV. NINTENDO SPD Y TNX · CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>El juego de ritmo de Nintendo que se juega con solo dos botones. Metacritic 83, encanto puro... y una tirada que no alcanzo. Completo ronda los 160 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · DOS BOTONES Y MUCHO RITMO</h4><div class="n-line">Numero tres: Rhythm Heaven Fever. Completo, unos ciento sesenta dolares.</div><div class="n-line">Este es de los buenos de verdad: ochenta y tres en Metacritic. Lo hizo Nintendo junto a Tsunku, un productor musical japones muy famoso, que compuso buena parte de la musica. En Japon salio en 2011 y en America el 13 de febrero de 2012.</div><div class="n-line">Como se juega: es lo mas simple del mundo. Solo usas dos botones, el A y el B, y nada de agitar el control. Cada nivel es un minijuego distinto con su propia cancion: un mono que aplaude, unos luchadores que responden entrevistas, un badminton entre un gato y un perro en avion. Tienes que apretar justo al ritmo, y el juego te avisa con sonidos, no solo con la imagen.</div><div class="n-line">La gracia es que si cierras los ojos, igual puedes jugar. Es un juego para el oido.</div><div class="n-line">Por que vale: salio en 2012, cuando la Wii ya iba de salida y la Wii U estaba por llegar. Se imprimio poco, y los fans de la saga, que es muy querida, lo buscan hasta hoy.</div><div class="n-line">Este es para Coco: si alguien en Retrotarros tiene ritmo, es el.</div><div class="n-line">Precio: USD 160 CIB (PriceCharting, 2026-12-03).</div><div class="n-line">Saga: Rhythm Tengoku (GBA, solo Japon), Rhythm Heaven (DS), Fever (Wii) y Megamix (3DS). Mas nostalgia: Rhythm Heaven Groove (Switch) anunciado para 2026 (por confirmar si ya salio).</div><div class="n-line">Fuentes: PriceCharting; Metacritic; Wikipedia (Rhythm Heaven Fever).</div><div class="n-cue">RETO 30 SEG: Coco juega un nivel con los ojos cerrados (o lo marca en la bateria).</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">11</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/veggy-world.png)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip cur">2</div><div class="g-pip f">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos mg"><span class="hash">#</span>2</div><div class="game-price">USD 177</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7119">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/veggy-world.png" alt="" aria-hidden="true"><img src="img/wii-top-precios/veggy-world.png" alt="VEGGY WORLD box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">VEGGY WORLD</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2010</span><span class="g-chip">MAXIMUM GAMES</span></div><div class="game-meta g-extra">CIB · NTSC USA</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>Frutas y verduras contra un ejercito de plantas malvadas. Un juego chico de Maximum Games que casi nadie compro en 2010... y que por eso hoy completo ronda los 177 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA VERDURA MAS CARA DE LA FERIA</h4><div class="n-line">Numero dos: Veggy World. Completo, unos ciento setenta y siete dolares.</div><div class="n-line">Seguro nunca lo escuchaste nombrar, y esa es justamente la razon del precio. Veggy World es un juego chico, para niños, que en America saco Maximum Games el 18 de mayo de 2010.</div><div class="n-line">Como se juega: eres una fruta o una verdura, que puedes personalizar, y peleas contra un ejercito de plantas malvadas que invade tu mundo. Son veintiun niveles, bajo el agua, en la nieve y en el desierto. Con la plata que juntas compras y mejoras armas, como un torpedo de champiñon, y tienes un ataque especial, el Golpe de Trueno, que limpia todo a tu alrededor.</div><div class="n-line">No tuvo publicidad ni casi criticas, y se imprimio en poca cantidad. Y en el mundo de los coleccionistas eso es lo que manda: quien quiere completar toda la coleccion de Wii, con todas las cajas, tarde o temprano tiene que pasar por Veggy World. Y como hay tan pocos completos, el precio subio.</div><div class="n-line">Es el caso perfecto de juego caro por escaso, no por bueno ni por famoso.</div><div class="n-line">Precio: USD 177 CIB (PriceCharting, 2026-12-03).</div><div class="n-line">Por confirmar: desarrollador (MobyGames no lo nombra; la version de Wii dice copyright 2008, probablemente salio antes en Europa).</div><div class="n-line">Fuentes: PriceCharting; MobyGames (Veggy World).</div><div class="n-cue">CHISTE: 'la unica verdura que los niños si quieren... y no la encuentran'.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">12</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/atrevete-a-sonar.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip cur">1</div><div class="g-sep"></div><div class="g-pip rr f">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos mg"><span class="hash">#</span>1</div><div class="game-price">USD 255</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7119">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/atrevete-a-sonar.jpg" alt="" aria-hidden="true"><img src="img/wii-top-precios/atrevete-a-sonar.jpg" alt="ATREVETE A SOÑAR box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">ATREVETE A SOÑAR</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2011</span><span class="g-chip">TELEVISA</span></div><div class="game-meta g-extra">DEV. SABARASA · EDICION MEXICO · CIB · NTSC</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE VALE</span>El juego de la telenovela de Televisa con Danna Paola, que solo se vendio en Mexico y traia microfono para cantar. Es el juego de tienda mas caro de la Wii: completo ronda los 255 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA TELENOVELA QUE SE VOLVIO JOYA</h4><div class="n-line">Y el numero uno del top de tienda: Atrevete a Soñar. Completo, unos doscientos cincuenta y cinco dolares.</div><div class="n-line">Si creciste viendo tele en Latinoamerica, esto te suena. Atrevete a Soñar fue una telenovela juvenil de Televisa, de 2009, con Danna Paola como Patito. Era la version mexicana de Patito Feo, la telenovela argentina.</div><div class="n-line">Y tuvo su juego de Wii. Lo hizo Sabarasa, un estudio argentino, y se vendio solo en Mexico, con licencia de Televisa. Se anuncio para fines de 2010, se atraso varias veces y llego a las tiendas en 2011.</div><div class="n-line">Como se juega: es un juego de musica y karaoke. La caja traia un microfono para cantar las canciones de la telenovela, y tambien hay bailes y minijuegos con el Wii Remote.</div><div class="n-line">Por que es el mas caro: salio en un solo pais, para un publico muy especifico, y cuando la telenovela ya habia terminado. Se imprimio poco, y la caja completa, con el microfono, es muy dificil de encontrar. Ademas, como no hay muchos juegos de Wii hechos solo para Latinoamerica, los coleccionistas de todo el mundo lo buscan.</div><div class="n-line">Y aqui va una aclaracion: en el canal siempre usamos precios de la edicion de Estados Unidos. Este es la excepcion, porque nunca salio en Estados Unidos. Es NTSC, como la de alla, pero mexicano.</div><div class="n-line">Precio: USD 255 CIB (PriceCharting, 2026-12-03). PriceCharting lo lista en Wii NTSC con fecha 2 de junio de 2011.</div><div class="n-line">DECISION PARA LUIS: es la unica excepcion a la regla NTSC USA (es edicion mexicana). Si prefiere solo NTSC USA, sale, todos suben un puesto y entra el siguiente de la lista de PriceCharting (por revisar cual).</div><div class="n-line">Por confirmar: si el microfono venia en todas las cajas o en un pack aparte; fecha exacta de salida (PriceCharting: 2 de junio de 2011).</div><div class="n-line">Danna Paola protagonizo la telenovela (Patito); la version argentina original, Patito Feo (2007), la protagonizo Laura Esquivel.</div><div class="n-line">Fuentes: PriceCharting; Wikipedia (Atrevete a soñar).</div><div class="n-cue">CUE: Coco canta (o toca en la bateria) el coro de la cancion principal de la telenovela.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-mg">
+    <span class="slide-num">13</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/wii-top-precios/silent-hill-shattered-memories.png)"></i><i style="background-image:url(img/wii-top-precios/epic-mickey-nfr.jpg)"></i><i style="background-image:url(img/wii-top-precios/metroid-prime-trilogy.png)"></i><i style="background-image:url(img/wii-top-precios/veggy-world.png)"></i><i style="background-image:url(img/wii-top-precios/atrevete-a-sonar.jpg)"></i><i style="background-image:url(img/wii-top-precios/zelda-tp-nfr.jpg)"></i><i style="background-image:url(img/wii-top-precios/ju-on.jpg)"></i><i style="background-image:url(img/wii-top-precios/club-penguin-le.jpg)"></i><i style="background-image:url(img/wii-top-precios/pandoras-tower.png)"></i><i style="background-image:url(img/wii-top-precios/coraline.png)"></i></div>
+    <div class="divider">
+      <div class="pre mg">FUERA DE LAS TIENDAS</div>
+      <div class="title mg">RAREZAS</div>
+      <div class="sub">Esto no se vendio en una estanteria: discos que venian dentro de las Wii de exhibicion de las tiendas, marcados No para la venta. Hay pocas ventas registradas, asi que son precios de referencia.</div>
+    </div>
+<aside class="notas"><h4>RAREZAS · CONTEXTO</h4><div class="n-line">Las dos son no-retail de verdad: discos de kiosco NFR (Twilight Princess y Epic Mickey). Decir 'se ha vendido en', no precio fijo.</div><div class="n-line">Fuera: Metroid Prime Trilogy (se vendio en tiendas, va en el top retail #9) y el NFR de Skyward Sword (franquicia repetida).</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">14</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/zelda-tp-nfr.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip r">1</div><div class="g-sep"></div><div class="g-pip rr cur">R</div><div class="g-pip rr f">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos cy" style="font-size:24px;letter-spacing:2px;line-height:1.15;">NO-RETAIL · DISCO DE KIOSCO</div><div class="game-price">USD 300</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:255px;--ar:1.3333">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/zelda-tp-nfr.jpg" alt="" aria-hidden="true"><img src="img/wii-top-precios/zelda-tp-nfr.jpg" alt="ZELDA: TWILIGHT PRINCESS (DISCO DE KIOSCO) box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">ZELDA: TWILIGHT PRINCESS (DISCO DE KIOSCO)</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2006</span><span class="g-chip">NINTENDO</span></div><div class="game-meta g-extra">DISCO NFR · DEMO DE TIENDA · SOLO DISCO</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>El disco que venia dentro de las Wii de exhibicion en las tiendas, marcado No para la venta. Nunca se vendio al publico. Las pocas ventas registradas rondan los 300 dolares.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · EL ZELDA DE LA VITRINA</h4><div class="n-line">Rareza numero uno: el disco de kiosco de Zelda, Twilight Princess. Unos trescientos dolares.</div><div class="n-line">Te acuerdas de las Wii de exhibicion en las tiendas, esas en un mueble con la pantalla y el control amarrado? Adentro tenian discos especiales, que Nintendo mandaba solo a las tiendas, marcados Not For Resale, no para la venta.</div><div class="n-line">Este es el disco de Twilight Princess, el juego que acompaño el lanzamiento de la Wii en 2006. Ojo que Twilight Princess esta en el numero dos del Top Mundial de Wii: aca no hablamos del juego, sino de este disco especial, que es otro objeto.</div><div class="n-line">Nunca se vendio en una estanteria. Las tiendas los devolvian o los botaban cuando cambiaban la demo, y algunos terminaron en manos de empleados o coleccionistas.</div><div class="n-line">Por eso hay tan pocas ventas registradas: una en 2022 por trescientos dolares, y otra en 2024 por casi lo mismo. Es un precio de referencia, no un precio fijo.</div><div class="n-line">Precio: ventas registradas en PriceCharting: USD 300 (2022) y USD 299,99 (2024). Solo disco.</div><div class="n-line">Fuera por franquicia: el disco NFR de Skyward Sword (USD 157,50); mencionarlo al pasar.</div><div class="n-line">Por confirmar: si el disco trae el juego completo o una version de demostracion recortada.</div><div class="n-line">Fuentes: PriceCharting (ficha y ventas).</div><div class="n-cue">CUE: preguntar a la audiencia si alguna vez jugaron en una Wii de tienda.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">15</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/epic-mickey-nfr.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip r">1</div><div class="g-sep"></div><div class="g-pip rr r">R</div><div class="g-pip rr cur">R</div><div class="g-sep"></div><div class="g-pip gg f">★</div></div><div class="game-pos mg" style="font-size:24px;letter-spacing:2px;line-height:1.15;">NO-RETAIL · DEMO DE KIOSCO</div><div class="game-price">USD 79</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:347px;--ar:0.9798">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/epic-mickey-nfr.jpg" alt="" aria-hidden="true"><img src="img/wii-top-precios/epic-mickey-nfr.jpg" alt="EPIC MICKEY (DEMO DE KIOSCO) box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">EPIC MICKEY (DEMO DE KIOSCO)</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2010</span><span class="g-chip">DISNEY INTERACTIVE</span></div><div class="game-meta g-extra">DISCO NFR · DEMO DE TIENDA · SOLO DISCO</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>La demo de tienda del Mickey de Warren Spector, con pintura y diluyente para cambiar el mundo. Otro disco que nunca se vendio: hay una sola venta registrada.</div>
+    </div>
+<aside class="notas"><h4>DATO EXTRA · LA PINTURA DE LA VITRINA</h4><div class="n-line">Rareza numero dos: la demo de kiosco de Epic Mickey. Unos ochenta dolares.</div><div class="n-line">Epic Mickey fue un juego muy esperado: lo dirigio Warren Spector, el de Deus Ex, y lo hizo Junction Point para Disney, en exclusiva para Wii, a fines de 2010.</div><div class="n-line">La idea: Mickey cae en el Paramo, un mundo de personajes de Disney olvidados, y tiene un pincel magico con pintura para construir cosas y diluyente para borrarlas. Lo que eliges hacer cambia el mundo.</div><div class="n-line">Para promocionarlo, Disney mando a las tiendas un disco de demostracion marcado no para la venta, para las consolas de exhibicion.</div><div class="n-line">Es tan raro que tiene una sola venta registrada, en 2025, por sesenta y un dolares; el precio de referencia anda cerca de ochenta. Es la rareza mas barata del episodio, pero de las mas dificiles de encontrar.</div><div class="n-line">Precio: USD 79,30 de referencia en PriceCharting; unica venta registrada: USD 61 suelto (2025).</div><div class="n-line">Oswald el conejo afortunado, el primer personaje de Walt Disney, es clave en la historia: buen dato para improvisar.</div><div class="n-line">Fuentes: PriceCharting (ficha y venta); Wikipedia (Epic Mickey).</div><div class="n-cue">CUE: comparar con el disco de Zelda: misma idea, un cuarto del precio.</div></aside>  </section>
+
+  <section class="slide g-nueva">
+    <span class="slide-num">16</span>
+    <div class="g-bg" style="background-image:url(img/wii-top-precios/club-penguin-le.jpg)"></div>
+    <div class="slide-hybrid box-alta">
+      <div class="hybrid-head"><div class="g-barra" style="--u:40px;--dx:0px"><div class="g-pip r">10</div><div class="g-pip r">9</div><div class="g-pip r">8</div><div class="g-pip r">7</div><div class="g-pip r">6</div><div class="g-pip r">5</div><div class="g-pip r">4</div><div class="g-pip r">3</div><div class="g-pip r">2</div><div class="g-pip r">1</div><div class="g-sep"></div><div class="g-pip rr r">R</div><div class="g-pip rr r">R</div><div class="g-sep"></div><div class="g-pip gg cur">★</div></div><div class="game-pos mg" style="font-size:34px;letter-spacing:3px;"><span class="hash" style="font-size:14px;">HOLY</span> GRAIL</div><div class="game-price">USD 748</div></div>
+      <div class="hybrid-body">
+        <div class="cart-wrap"><div class="cart" style="--bh:420px;--ar:0.7095">
+          <div class="cart-img-wrap lb-default"><img class="cart-img-bg" src="img/wii-top-precios/club-penguin-le.jpg" alt="" aria-hidden="true"><img src="img/wii-top-precios/club-penguin-le.jpg" alt="CLUB PENGUIN: GAME DAY! (5TH ANNIVERSARY LIMITED EDITION) box art"></div>
+          <div class="cart-console">WII</div>
+        </div></div>
+        <div class="tv-wrap"><div class="tarrovision">
+          <div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div>
+          <div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui</div></div></div></div>
+          <div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div></div>
+        </div></div>
+      </div>
+      <div class="hybrid-title"><div class="game-title">CLUB PENGUIN: GAME DAY! (5TH ANNIVERSARY LIMITED EDITION)</div><div class="game-meta g-chips"><span class="g-chip">WII</span><span class="g-chip y">2010</span><span class="g-chip">DISNEY INTERACTIVE</span></div><div class="game-meta g-extra">EDICION PARA EL EQUIPO DE CLUB PENGUIN · DEV. ARTOON · CIB</div></div>
+      <div class="game-why"><span class="lbl">▶ POR QUE</span>Una edicion especial con el logo de Wii en negro, hecha para el equipo de Club Penguin en el quinto aniversario del juego. Nunca llego a una tienda. Completa ronda los 748 dolares: el juego mas caro de la Wii.</div>
+    </div>
+<aside class="notas"><h4>SANTO GRIAL · EL PINGUINO DE ORO</h4><div class="n-line">Y el santo grial de la Wii: Club Penguin, Game Day, en su edicion limitada del quinto aniversario. Unos setecientos cuarenta y ocho dolares completa.</div><div class="n-line">Si estuviste en internet a fines de los dos mil, te acuerdas de Club Penguin: el juego en linea de Disney donde eras un pinguino, decorabas tu iglu y conversabas con amigos. Salio en 2005 y llego a tener millones de jugadores, sobre todo niños.</div><div class="n-line">En 2010 tuvo su juego de Wii: Club Penguin, Game Day, hecho por Artoon y publicado por Disney, el 21 de septiembre de 2010 en Estados Unidos. Era un juego de fiesta por equipos, con carreras de sacos, guerras de bolas de nieve y otros juegos del mundo de Club Penguin.</div><div class="n-line">La version normal vale poco. Pero existe una edicion especial, con el logo de Wii en negro, hecha para el equipo de Club Penguin por el quinto aniversario del juego, en octubre de 2010. No se vendio en tiendas.</div><div class="n-line">Las ventas recientes de copias completas van de cuatrocientos cuarenta a setecientos ocho dolares, y las nuevas, selladas, hasta setecientos cincuenta. Es lo mas caro de este episodio: mas que Atrevete a Soñar y que cualquier disco de kiosco.</div><div class="n-line">Asi que si alguien de tu familia trabajo en Club Penguin, revisa los cajones.</div><div class="n-line">Precio: USD 748 CIB de referencia (PriceCharting, 2026-12-03). Ventas completas: USD 708,59 y 555,80 (9 dic 2025), 440,75 (31 ene 2026). Nuevo: 637 a 750.</div><div class="n-line">No es una copia sellada y graduada: es una edicion especial. Decirlo para que no se confunda con el boom de copias graduadas.</div><div class="n-line">Por confirmar: cuantas copias se hicieron y a quienes se entregaron exactamente (la ficha de PriceCharting la describe como exclusiva para el equipo; no hay fuente oficial).</div><div class="n-line">Regla de Luis (2026-12-04): el grial es un juego, no hardware. Por eso quedan fuera los kits de desarrollo (RVT-H, NDEV) y los packs de consola.</div><div class="n-line">Fuentes: PriceCharting (ficha y ventas); TCRF (fechas y desarrollador de Club Penguin: Game Day!).</div><div class="n-cue">Cierre del grial: redoble de Coco y mostrar la caja en pantalla completa.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-cy">
+    <span class="slide-num">17</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/wii-top-precios/silent-hill-shattered-memories.png)"></i><i style="background-image:url(img/wii-top-precios/epic-mickey-nfr.jpg)"></i><i style="background-image:url(img/wii-top-precios/metroid-prime-trilogy.png)"></i><i style="background-image:url(img/wii-top-precios/veggy-world.png)"></i><i style="background-image:url(img/wii-top-precios/atrevete-a-sonar.jpg)"></i><i style="background-image:url(img/wii-top-precios/zelda-tp-nfr.jpg)"></i><i style="background-image:url(img/wii-top-precios/ju-on.jpg)"></i><i style="background-image:url(img/wii-top-precios/club-penguin-le.jpg)"></i><i style="background-image:url(img/wii-top-precios/pandoras-tower.png)"></i><i style="background-image:url(img/wii-top-precios/coraline.png)"></i></div>
+    <div class="divider">
+      <div class="pre cy">ANALISIS DEL TOP</div>
+      <div class="title cy">LO ESCASO COTIZA</div>
+      <div class="sub">En una consola de mas de 100 millones, lo caro es lo que casi nadie compro: tres juegos de XSEED, juegos que salieron cuando la Wii ya iba de salida y una telenovela mexicana. Y el grial es un pinguino que nunca llego a una tienda.</div>
+    </div>
+<aside class="notas"><h4>ANALISIS · HILOS QUE SE CIERRAN</h4><div class="n-line">Hilo XSEED: Ju-On (#10), Pandora's Tower (#6) y Fragile Dreams (#5). Editora chica, tiradas cortas, juegos japoneses de nicho.</div><div class="n-line">Hilo del momento: Rhythm Heaven Fever (2012) y Pandora's Tower (2013) llegaron con la Wii U encima.</div><div class="n-line">Hilo de la calidad: Rhythm Heaven Fever (83) y Fire Emblem son buenos; Coraline y Ju-On no. Precio no es calidad.</div><div class="n-line">Hilo con el Top Mundial: Twilight Princess (#2 de la critica) aparece aca como disco de kiosco, y Metroid Prime 3 viene dentro de la Trilogy.</div><div class="n-line">Auditoria canon (2026-12-10): el grial (USD 748) supera al #1 retail (255) y a las dos rarezas (300 y 79); las rarezas son no-retail (discos de kiosco NFR); precios de la ficha de cada juego en PriceCharting (copias leidas el 2026-12-03). El grial no es copia graduada: es una edicion especial; cuantas se hicieron queda por confirmar.</div></aside>  </section>
+
+  <section class="slide g-nueva g-div g-mg">
+    <span class="slide-num">18</span>
+    <div class="g-mos tenue"><i style="background-image:url(img/wii-top-precios/silent-hill-shattered-memories.png)"></i><i style="background-image:url(img/wii-top-precios/epic-mickey-nfr.jpg)"></i><i style="background-image:url(img/wii-top-precios/metroid-prime-trilogy.png)"></i><i style="background-image:url(img/wii-top-precios/veggy-world.png)"></i><i style="background-image:url(img/wii-top-precios/atrevete-a-sonar.jpg)"></i><i style="background-image:url(img/wii-top-precios/zelda-tp-nfr.jpg)"></i><i style="background-image:url(img/wii-top-precios/ju-on.jpg)"></i><i style="background-image:url(img/wii-top-precios/club-penguin-le.jpg)"></i><i style="background-image:url(img/wii-top-precios/pandoras-tower.png)"></i><i style="background-image:url(img/wii-top-precios/coraline.png)"></i></div>
+    <div class="divider">
+      <div class="pre mg">TU TURNO</div>
+      <div class="title mg">¿TENIAS IDEA?</div>
+      <div class="sub">¿Tienes un Atrevete a Soñar o un Rhythm Heaven Fever guardado en el cajon? Cuentanos en los comentarios y suscribete a Retrotarros. Falta el ultimo del pack: las joyas ocultas de Wii.</div>
+    </div>
+<aside class="notas"><h4>CIERRE · TU TURNO</h4><div class="n-line">Cierre con Coco en bateria (sugerencia: un tema de Rhythm Heaven Fever, conecta con el #3).</div><div class="n-line">Gancho: que cuenten que juego de Wii tienen guardado. Anunciar Joyas ocultas de Wii.</div></aside>  </section>
+
+</div>
+
+<nav class="footer">
+  <button class="nav-btn" id="prevBtn">◀ ANTERIOR</button>
+  <div class="nav-center">
+    <div class="nav-counter" id="counter">01 / 14</div>
+    <div class="nav-progress"><div class="bar" id="bar"></div></div>
+  </div>
+  <div class="nav-hint"><kbd>←</kbd> <kbd>→</kbd> NAVEGAR · <kbd id="notasBtn" style="cursor:pointer" title="Mostrar/ocultar notas">N</kbd> NOTAS</div>
+  <button class="nav-btn" id="nextBtn">SIGUIENTE ▶</button>
+</nav>
+
+<script>
+const slides = document.querySelectorAll('.slide');
+const prevBtn = document.getElementById('prevBtn');
+const nextBtn = document.getElementById('nextBtn');
+const counter = document.getElementById('counter');
+const bar = document.getElementById('bar');
+let current = 0;
+const total = slides.length;
+function pad(n) { return String(n).padStart(2, '0'); }
+function go(i) {
+  if (i < 0 || i >= total) return;
+  slides[current].classList.remove('active');
+  current = i;
+  slides[current].classList.add('active');
+  prevBtn.disabled = current === 0;
+  nextBtn.disabled = current === total - 1;
+  counter.textContent = pad(current + 1) + ' / ' + pad(total);
+  bar.style.width = ((current + 1) / total * 100) + '%';
+}
+prevBtn.addEventListener('click', () => go(current - 1));
+nextBtn.addEventListener('click', () => go(current + 1));
+document.addEventListener('keydown', (e) => {
+  if (e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); go(current + 1); }
+  if (e.key === 'ArrowLeft') { e.preventDefault(); go(current - 1); }
+  if (e.key === 'Home') { go(0); }
+  if (e.key === 'End') { go(total - 1); }
+  if (e.key === 'n' || e.key === 'N') { setRead(!document.body.classList.contains('read-mode')); }
+});
+function setRead(on) { document.body.classList.toggle('read-mode', on); }
+if (new URLSearchParams(location.search).get('notas') === '1') setRead(true);
+const notasBtn = document.getElementById('notasBtn');
+if (notasBtn) notasBtn.addEventListener('click', () => setRead(!document.body.classList.contains('read-mode')));
+const deckEl = document.getElementById('deck');
+deckEl.addEventListener('click', (e) => {
+  if (e.target.closest('.notas, button, a, kbd, input, textarea, select')) return;
+  const w = window.innerWidth;
+  if (e.clientX < w * 0.2) { go(current - 1); }
+  else if (e.clientX > w * 0.8) { go(current + 1); }
+});
+go(0);
+</script>
+
+</body>
+</html>

@@ -6,6 +6,16 @@
 
 TarroDL, TarroStudio, TarroBot y TarroLauncher tienen repo propio en `D:\Recursos Retrotarros\TarroTools\` (ver la tabla en `CLAUDE.md` y `docs/tarrobot/plan-separacion-tarrobot-studio.md`). **Trabajo sobre una herramienta = sesión aparte en su repo.** Este repo es solo contenido. Quedan aquí `tarrobot.py`, `capture-slides.py` y `_studio_layout.py`. El sync `sync-tarrobot-to-drive.ps1` lleva solo datos; el panel se publica con `publicar-en-drive.ps1` de TarroStudio.
 
+## Pack de rankings de Wii (2026-12-10): los cuatro armados
+
+**Hecho (rama `claude/project-thread-j3u8m0`, PR a master; merge y syncs solo con el dale de Luis):** Luis pidió el pack de Wii. Los cuatro van con gráfica nueva, caja alta, letra grande, pauta, discusión, kit, `.tarrobot.json` y teleprompter; tablero en `docs/arcos/wii.md`.
+- `wii-top-mundial`: #1 Super Mario Galaxy 2 (98). Luis mandó Zack & Wiki, Little King's Story y Sin & Punishment a Joyas ocultas.
+- `wii-top-peores`: #1 Action Girlz Racing (IGN 0,8), cuatro de Data Design Interactive, menciones (des)honrosas.
+- `wii-top-precios`: #1 Atrévete a Soñar (USD 255, mexicano: por decidir), rarezas de kiosco, grial Club Penguin 5º aniversario (USD 748).
+- `wii-joyas-ocultas`: #1 Little King's Story (87).
+
+**Falta:** decisiones abiertas en las discusiones; merge y syncs (`sync-to-drive.ps1 -Episodios wii-top-mundial,wii-top-peores,wii-top-precios,wii-joyas-ocultas` y `sync-tarrobot-to-drive.ps1 -Rapido`); capturas hechas en la nube, regenerarlas en el PC; lo "por confirmar" de las pautas. Drivers en `/mnt/project-files/rankings/wii/` del proyecto.
+
 ## Pack de rankings de PS2 (2026-12-04): Top Peores, Top Precios y Joyas ocultas armados
 
 **Hecho (rama `claude/project-thread-uk9uxy`, PR a master; merge y syncs solo con el dale de Luis):** Luis pidió el pack de PS2 con el molde de Xbox 360 (el Top Mundial ya existía desde el 2026-10-22). Los tres van con gráfica nueva, caja alta, letra grande, pauta, discusión, kit y `.tarrobot.json`; tablero en `docs/arcos/ps2.md`.

@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "slug": "wii-top-precios",
+  "episodio": "Top 10 Wii los juegos más caros",
+  "creado": "2026-12-10",
+  "actualizado": "2026-12-10",
+  "voz": "es-CL-CatalinaNeural",
+  "pitch": "+12Hz",
+  "rate": "+0%",
+  "top": 10,
+  "datos": [
+    {
+      "id": "wii-top-precios-1",
+      "tema": "Atrévete a Soñar",
+      "texto": "Atrévete a Soñar, el juego de la telenovela de Televisa, que solo se vendió en México. Traía micrófono para cantar. Completo ronda los doscientos cincuenta y cinco dólares: es el juego de tienda más caro de la Wii.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2011,
+      "editor": "Televisa",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Patito se atrevió a soñar... y el precio también."
+    },
+    {
+      "id": "wii-top-precios-2",
+      "tema": "Veggy World",
+      "texto": "Veggy World, dos mil diez. Frutas y verduras contra plantas malvadas. Casi nadie lo compró, y por eso completo ronda los ciento setenta y siete dólares.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2010,
+      "editor": "Maximum Games",
+      "fuente": "pauta-manual",
+      "reaccion_short": "La verdura más cara de la feria."
+    },
+    {
+      "id": "wii-top-precios-3",
+      "tema": "Rhythm Heaven Fever",
+      "texto": "Rhythm Heaven Fever, de Nintendo, dos mil doce. Ritmo puro con solo dos botones. Completo, unos ciento sesenta dólares.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2012,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Dos botones, mucho ritmo y un precio que no baja."
+    },
+    {
+      "id": "wii-top-precios-4",
+      "tema": "Silent Hill: Shattered Memories",
+      "texto": "Silent Hill, Shattered Memories, dos mil nueve. Un juego que te hace un perfil psicológico mientras juegas. Completo, unos ciento veinticinco dólares.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2009,
+      "editor": "Konami",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El juego te psicoanaliza... y el precio también."
+    },
+    {
+      "id": "wii-top-precios-5",
+      "tema": "Fragile Dreams",
+      "texto": "Fragile Dreams, dos mil diez. Un muchacho solo en un Tokio en ruinas, con una linterna. Completo, unos ciento veinticinco dólares.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2010,
+      "editor": "XSEED Games",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Un sueño frágil... con un precio bien firme."
+    },
+    {
+      "id": "wii-top-precios-6",
+      "tema": "Pandora's Tower",
+      "texto": "Pandora's Tower, dos mil trece. Llegó a América gracias a una campaña de fans. Completo, unos ciento veinte dólares.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2013,
+      "editor": "XSEED Games",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Los fans lo pidieron... y ahora lo pagan."
+    },
+    {
+      "id": "wii-top-precios-7",
+      "tema": "Coraline",
+      "texto": "Coraline, dos mil nueve. El juego de la película de stop motion. A la crítica no le gustó, pero completo vale unos ciento veinte dólares.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2009,
+      "editor": "D3 Publisher",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Te cobra un ojo de la cara... o un botón."
+    },
+    {
+      "id": "wii-top-precios-8",
+      "tema": "Fire Emblem: Radiant Dawn",
+      "texto": "Fire Emblem, Radiant Dawn, dos mil siete. El único Fire Emblem de Wii. Completo, unos ciento veinte dólares.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2007,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Si una unidad muere, muere para siempre. El precio, en cambio, sigue vivo."
+    },
+    {
+      "id": "wii-top-precios-9",
+      "tema": "Metroid Prime Trilogy",
+      "texto": "Metroid Prime Trilogy, dos mil nueve. Los tres Metroid Prime en una caja metálica de coleccionista. Completo, unos ciento veinte dólares.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2009,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Tres juegos, una caja metálica... y ojo con los rayones."
+    },
+    {
+      "id": "wii-top-precios-10",
+      "tema": "Ju-On: The Grudge",
+      "texto": "Ju-On, The Grudge, dos mil nueve. Un simulador de casa embrujada con una linterna. Completo, unos ciento dieciséis dólares.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2009,
+      "editor": "XSEED Games",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Lo que asusta no es el fantasma: es quedarse sin pilas."
+    }
+  ]
+}
