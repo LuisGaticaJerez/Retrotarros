@@ -25,8 +25,8 @@ Diez juegos de Wii U que la crítica quiso y que casi nadie jugó, ordenados por
 
 ## Decisiones, a confirmar con ustedes
 
-1. **Tres pasan el millón:** LEGO City (1,15), Yoshi (1,37) y Hyrule Warriors (1,0). Están bajo el umbral de 2 millones del canal, pero en la Wii U un millón es harto. Los dejé porque casi nadie los nombra entre los grandes de la consola. **Si prefieren sacarlos, entran los siguientes por nota en disco y nacidos en Wii U (por revisar; quedan pocos sobre 70).**
-2. **Star Fox Zero tiene 69**, la nota más baja de todas las Joyas que hemos hecho. Entra porque la Wii U tuvo pocos juegos en disco sobre 70 que no fueran éxitos. Se dice con honestidad: joya para fans pacientes.
+1. **Resuelto por Luis (2026-12-10): se quedan.** Tres pasan el millón: LEGO City (1,15), Yoshi (1,37) y Hyrule Warriors (1,0). Están bajo el umbral de 2 millones del canal, pero en la Wii U un millón es harto. Los dejé porque casi nadie los nombra entre los grandes de la consola. **Si prefieren sacarlos, entran los siguientes por nota en disco y nacidos en Wii U (por revisar; quedan pocos sobre 70).**
+2. **Resuelto por Luis (2026-12-10): se queda.** Star Fox Zero tiene 69, la nota más baja de todas las Joyas que hemos hecho. Entra porque la Wii U tuvo pocos juegos en disco sobre 70 que no fueran éxitos. Se dice con honestidad: joya para fans pacientes.
 3. **Runbow** salió primero en eShop (2015), pero tiene disco desde 2016 (Deluxe Edition de Nighthawk). Por eso entra.
 4. **Empates:** 80 (Tokyo Mirage sobre LEGO City), 78 (Wonderful 101 sobre Yoshi) y 76 (Color Splash sobre Hyrule Warriors). Sube el que vendió menos.
 5. **Fuera por formato:** Pokkén Tournament (venía del arcade), Monster Hunter 3 Ultimate (puerto), Fatal Frame: Maiden of Black Water (solo digital en América), Shovel Knight y Axiom Verge (salieron a la vez en varias consolas).

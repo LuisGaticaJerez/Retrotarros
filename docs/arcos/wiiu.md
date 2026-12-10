@@ -33,11 +33,11 @@ Los cuatro traen teleprompter (`studio/rankings/<tipo>/teleprompter/`, guion en 
 1. **Top Mundial:** Metacritic Wii U, solo juegos nacidos en Wii U (fuera multiplataforma simultáneos, remasterizaciones, ports y eShop), una entrada por franquicia. #1 Super Mario 3D World (93), #10 Captain Toad (81). Breath of the Wild (96) fuera por salir a la vez en Switch: decisión de Luis (2026-12-10), se dice al aire.
 2. **Top Peores:** dos o más de cinco listas de peores, orden por Metacritic Wii U (sin nota, Nintendo Life). #1 Family Party: 30 Great Games Obstacle Arcade (11). Menciones (des)honrosas con seis TarroVision.
 3. **Top Precios:** PriceCharting CIB (copias de noviembre y diciembre de 2026). #1 Wind Waker HD edición limitada (USD 250). Rarezas: Axiom Verge Multiverse (venta directa) y la caja roja NFR de Super Mario 3D World. Grial: Mario Kart 8 Limited Edition (USD 968, solo Nintendo World Store de Nueva York).
-4. **Joyas ocultas:** criterio de Luis (buena nota, pocas ventas). #1 Runbow (82). Abierto: LEGO City, Yoshi y Hyrule Warriors pasan el millón.
+4. **Joyas ocultas:** criterio de Luis (buena nota, pocas ventas). #1 Runbow (82). LEGO City, Yoshi y Hyrule Warriors (más de un millón) y Star Fox Zero (69) se quedan por decisión de Luis (2026-12-10).
 
 ## Pendientes
 
-- Decisiones abiertas en las discusiones (Bayonetta 2 y Xenoblade X en el Mundial, Wii Party U y la caja roja en Precios, los tres del millón y Star Fox Zero en Joyas).
+- Decisiones abiertas en las discusiones (Bayonetta 2 y Xenoblade X en el Mundial, Wii Party U y la caja roja en Precios).
 - Merge del PR; después, capturas regeneradas en el PC y los dos syncs (lo hace el mismo hilo, regla de Luis del 2026-12-10).
 
 ## Próximo paso
