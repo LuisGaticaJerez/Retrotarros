@@ -90,6 +90,20 @@
    ]
   },
   "08": {
+   "minutos": 2.5,
+   "guion": [
+    "Ahora, trucos y tecnicas. Y como este es un pedido de la comunidad, vamos con los que mas se buscaban.",
+    "El primero: los personajes ocultos. En el arcade, en la pantalla de seleccion, mantienes apretado Start, te pones sobre DIO y aprietas arriba tres veces. Y aparece DIO en su version mas oscura, el que en el manga es puro villano.",
+    "Lo mismo sobre Joseph, y sale Joseph joven, el de la segunda parte. Y hay mas escondidos: Rubber Soul, Khan, Hol Horse con Boingo.",
+    "[PAUSA: mostrar la seleccion del personaje oculto]",
+    "El segundo es de los que juegan en serio: cancelar al Stand. Tu Stand a veces ataca solo con una rafaga. Si en medio de eso metes una tecnica especial, cortas la rafaga y sigues el combo a tu manera.",
+    "Y con una barra de super llena tienes el Tandem Attack: el Stand repite lo que tu aprietas mientras tu tambien atacas. Dos atacando a la vez.",
+    "Y el tercero, el que mas cuesta aprender: cuida a tu Stand. Si lo mandas lejos y a ti te pegan, el daño es doble. Y si le pegan al Stand y se le acaba el medidor, quedas aturdido.",
+    "O sea, aca no basta con atacar. Hay que saber donde esta tu Stand todo el tiempo. Muy JoJo.",
+    "[PAUSA: dedicarle el truco a quien pidio la reseña]"
+   ]
+  },
+  "09": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -104,7 +118,7 @@
     "[PAUSA: dejar sonar un tema del juego]"
    ]
   },
-  "09": {
+  "10": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -114,7 +128,7 @@
     "Nuestro veredicto: JUEGAZO."
    ]
   },
-  "10": {
+  "11": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿con quien jugabas? ¿Jotaro, Dio, Polnareff? ¿Y cual es tu parte favorita del manga?",
@@ -124,6 +138,7 @@
  },
  "fuentes": [
   "https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure_(video_game)",
-  "https://jojowiki.com/Heritage_for_the_Future"
+  "https://jojowiki.com/Heritage_for_the_Future",
+  "https://capcom.fandom.com/wiki/JoJo%27s_Bizarre_Adventure:_Heritage_for_the_Future"
  ]
 }

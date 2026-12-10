@@ -868,5 +868,273 @@
    "https://almarsguides.com/retro/walkthroughs/snes/games/starfox/",
    "https://www.hardcoregaming101.net/star-fox/"
   ]
+ },
+ "resena-fatal-fury": {
+  "trucos": [
+   [
+    "DOS CONTRA UNO",
+    "Si entra un amigo a mitad de pelea, los dos le pegan a la consola"
+   ],
+   [
+    "EL PULSEO",
+    "Entre peleas: aprieta A lo mas rapido posible y gana el brazo"
+   ],
+   [
+    "ATAQUE DE PLANO",
+    "Golpea desde el otro plano y caes encima del rival"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Dos contra uno: si un segundo jugador entra durante una pelea de un jugador, el juego los junta a los dos contra el rival de la consola (Wikipedia, Fatal Fury: King of Fighters). Hardcore Gaming 101 dice que era el gran atractivo del arcade.",
+    "Pulseo: despues de cada dos peleas de un jugador hay un bonus de pulseo contra una maquina; se gana apretando A muy rapido (Wikipedia; Hardcore Gaming 101 lo describe como un juego de pulseo de arcade).",
+    "Las tecnicas especiales no venian en el mueble: el propio juego te las ensena en pantalla despues de los bonus (Wikipedia).",
+    "Ataque de plano: cuando los peleadores estan en planos distintos, un ataque normal se vuelve ataque de plano y te lleva al otro plano encima del rival (StrategyWiki, Fatal Fury/Gameplay). Algunos escenarios tienen un solo plano (Hardcore Gaming 101).",
+    "Ojo version SNES: no tiene los dos planos y cambia el pulseo por un bonus de golpear neumaticos (Wikipedia). Si se graba con SNES, decirlo asi."
+   ],
+   "cue": "Mostrar el pulseo o un ataque saltando de un plano al otro."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Y Fatal Fury tenia cosas que en 1991 no hacia ningun otro juego de pelea.",
+   "La primera: dos contra uno. Si estabas jugando solo y un amigo echaba una ficha a mitad de pelea, el juego no los ponia a pelear entre ustedes. Los juntaba a los dos contra el rival de la maquina.",
+   "O sea, el clasico: llega tu amigo al arcade y te salva la pelea. Eso era el gran gancho del mueble.",
+   "[PAUSA: preguntarle a Coco si alguna vez le pidio ayuda a un desconocido en el arcade]",
+   "La segunda: el pulseo. Entre peleas aparecia un bonus donde le hacias un gallito a una maquina. La tecnica era una sola: apretar el boton A lo mas rapido posible, sin piedad.",
+   "Y despues del bonus, el juego te mostraba en pantalla como hacer las tecnicas especiales. No venian escritas en el mueble: te las ganabas.",
+   "Y la tercera, la firma de la saga: el ataque de plano. Si tu rival esta en el otro plano del escenario, un golpe normal te lanza hacia alla y caes encima de el.",
+   "Sirve para escapar y para sorprender. En la version de Super Nintendo no esta, asi que esto es puro arcade.",
+   "[PAUSA: mostrar un ataque de plano en la TarroVision]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters",
+   "https://www.hardcoregaming101.net/fatal-fury/",
+   "https://strategywiki.org/wiki/Fatal_Fury/Gameplay"
+  ]
+ },
+ "resena-jojos-bizarre-adventure-pedido": {
+  "trucos": [
+   [
+    "PERSONAJES OCULTOS",
+    "Manten Start sobre DIO o Joseph y aprieta arriba tres veces"
+   ],
+   [
+    "CANCELA AL STAND",
+    "Una tecnica especial corta la rafaga del Stand y sigue el combo"
+   ],
+   [
+    "CUIDA A TU STAND",
+    "Si te pegan con el Stand lejos, el daño es doble"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Personajes ocultos (arcade): manteniendo Start, te pones sobre DIO y aprietas arriba tres veces para Evil Incarnate DIO (Shadow DIO); lo mismo sobre Joseph para Proud Lineage Joseph (Joseph joven). Tambien se abren solos con el tiempo en el mueble (JoJo Wiki, Heritage for the Future).",
+    "Otros ocultos: Rubber Soul, Khan, Hol Horse y Boingo y el Kakyoin nuevo. En Dreamcast se abren terminando el modo Challenge con ciertos personajes (JoJo Wiki; Capcom Database).",
+    "Stand Cancel: si haces una tecnica especial mientras el Stand ataca solo, cortas esa rafaga antes y sigues con lo tuyo. Los Stands de arma (Alessi, Chaka, Joseph) usan otro sistema (JoJo Wiki).",
+    "Tandem Attack: gasta una barra de super; durante el destello, lo que aprietas lo hace el Stand y tu atacas al mismo tiempo (JoJo Wiki).",
+    "Si el Stand esta lejos y te pegan a ti, el daño se duplica; y si le pegan al Stand, el usuario tambien sufre. Si el medidor del Stand llega a cero, Stand Break: quedas aturdido (Capcom Database; JoJo Wiki).",
+    "Para quien lo pidio: en PlayStation esta el Super Story Mode, que sigue el manga con minijuegos (Wikipedia)."
+   ],
+   "cue": "Mostrar la seleccion de Shadow DIO o un Tandem Attack."
+  },
+  "guion": [
+   "Ahora, trucos y tecnicas. Y como este es un pedido de la comunidad, vamos con los que mas se buscaban.",
+   "El primero: los personajes ocultos. En el arcade, en la pantalla de seleccion, mantienes apretado Start, te pones sobre DIO y aprietas arriba tres veces. Y aparece DIO en su version mas oscura, el que en el manga es puro villano.",
+   "Lo mismo sobre Joseph, y sale Joseph joven, el de la segunda parte. Y hay mas escondidos: Rubber Soul, Khan, Hol Horse con Boingo.",
+   "[PAUSA: mostrar la seleccion del personaje oculto]",
+   "El segundo es de los que juegan en serio: cancelar al Stand. Tu Stand a veces ataca solo con una rafaga. Si en medio de eso metes una tecnica especial, cortas la rafaga y sigues el combo a tu manera.",
+   "Y con una barra de super llena tienes el Tandem Attack: el Stand repite lo que tu aprietas mientras tu tambien atacas. Dos atacando a la vez.",
+   "Y el tercero, el que mas cuesta aprender: cuida a tu Stand. Si lo mandas lejos y a ti te pegan, el daño es doble. Y si le pegan al Stand y se le acaba el medidor, quedas aturdido.",
+   "O sea, aca no basta con atacar. Hay que saber donde esta tu Stand todo el tiempo. Muy JoJo.",
+   "[PAUSA: dedicarle el truco a quien pidio la reseña]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://jojowiki.com/Heritage_for_the_Future",
+   "https://capcom.fandom.com/wiki/JoJo%27s_Bizarre_Adventure:_Heritage_for_the_Future",
+   "https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure_(video_game)"
+  ]
+ },
+ "resena-michael-jacksons-moonwalker": {
+  "trucos": [
+   [
+    "ELIGE TU RONDA",
+    "Mega Drive: arriba, izquierda y A en el control 2, y Start en el 1"
+   ],
+   [
+    "15 VIDAS",
+    "Mega Drive, al inicio: arriba, arriba, abajo, izquierda, derecha, A, A, C"
+   ],
+   [
+    "EL BAILE CUESTA",
+    "El Dance Attack limpia la pantalla pero gasta energia"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Seleccion de ronda (Mega Drive): mantienes arriba, izquierda y A en el control 2; en el titulo aprietas Start en el control 1 y eliges un jugador. Aparece ROUND 1: izquierda o derecha para cambiar y Start. Sirve para rondas, no para las subsecciones (Cheat Happens; Almar's Guides; TCRF).",
+    "15 vidas: en la pantalla de inicio, arriba, arriba, abajo, izquierda, derecha, A, A, C (Cheat Happens; Almar's Guides).",
+    "Dance Attack: manteniendo el boton mas tiempo, todos los enemigos en pantalla bailan con Michael y al final quedan dañados o eliminados. Cuesta energia: con la carga completa se va hasta la mitad de la barra (Wikipedia). Guardarlo para las piezas llenas.",
+    "Soltar antes el boton tira el sombrero, que elimina al tiro a los enemigos que toca (Wikipedia). Mas barato que el baile.",
+    "El robot: rescatando a cierto niño cae una estrella fugaz; si la tomas, Michael se vuelve robot (Wikipedia).",
+    "TCRF menciona que en las primeras revisiones se podia caer por varias plataformas atacando en el aire; es un error, no se recomienda al aire."
+   ],
+   "cue": "Mostrar la pantalla ROUND 1 del selector o un Dance Attack con toda la pieza bailando."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Y Moonwalker tiene dos codigos que en los noventa eran oro.",
+   "El primero: elegir la ronda. Agarras el segundo control y mantienes arriba, izquierda y el boton A. En el titulo, con el primer control, aprietas Start. Y aparece ROUND 1: con izquierda y derecha eliges donde partir.",
+   "El segundo, para los que sufrian: quince vidas. En la pantalla de inicio marcas arriba, arriba, abajo, izquierda, derecha, A, A, C. Con eso el juego se vuelve otra cosa.",
+   "[PAUSA: mostrar el selector de ronda]",
+   "Y el tercero no es codigo, es tecnica: el baile cuesta. Si mantienes el boton especial harto rato, Michael hace que todos los enemigos de la pantalla bailen con el, y al final caen todos.",
+   "Pero ese baile gasta energia, hasta la mitad de la barra. Asi que el truco es guardarlo para cuando la pieza esta llena de enemigos.",
+   "Si sueltas antes, Michael tira el sombrero, que elimina al enemigo que toca. Para los de a uno, sombrero. Para la multitud, baile.",
+   "Es probablemente el unico juego donde la mejor estrategia es ponerse a bailar.",
+   "[PAUSA: preguntarle a Coco si jugo con el codigo de las vidas]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.cheathappens.com/9580-Genesis-Michael_Jacksons_Moonwalker_cheats",
+   "https://almarsguides.com/retro/walkthroughs/Genesis/Games/MichaelJacksonsMoonwalker/",
+   "https://tcrf.net/Michael_Jackson's_Moonwalker_(Genesis)",
+   "https://en.wikipedia.org/wiki/Michael_Jackson%27s_Moonwalker"
+  ]
+ },
+ "resena-snow-bros": {
+  "trucos": [
+   [
+    "UNA BOLA PARA TODOS",
+    "Limpia el piso con una sola bola y llueve dinero"
+   ],
+   [
+    "ATURDE Y ESPERA",
+    "Cubre a medias para frenar al enemigo y junta mas"
+   ],
+   [
+    "NO TE DEMORES",
+    "Si tardas sale una calabaza invencible: aturdela con nieve"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Una bola para todos: si eliminas a todos los enemigos del piso con una sola bola pateada (que puede rebotar y llevarse a otros), cae dinero del cielo (Wikipedia). VidaExtra lo compara con una chuza de bolos.",
+    "Aturdir y esperar: cubrir a un enemigo solo en parte lo deja quieto un rato; se espera a que se junten mas cerca antes de armar la bola y patear (VidaExtra). Si lo dejas mucho rato, se sacude la nieve y se libera.",
+    "La bola tambien se puede empujar despacio, sin patearla, para acomodarla antes del tiro (VidaExtra).",
+    "Calabaza: si te demoras en un piso aparece una calabaza malvada que no se puede matar, pero si la aturdes con nieve desaparece y reaparece en otro lado; despues suelta fantasmas que no se pueden matar ni aturdir (Wikipedia).",
+    "Letras SNOW: ciertos enemigos sueltan letras; formando SNOW se gana una vida extra (VidaExtra).",
+    "Cada diez pisos hay jefe (Wikipedia)."
+   ],
+   "cue": "Mostrar una bola que limpia todo el piso y la lluvia de dinero."
+  },
+  "guion": [
+   "Ahora, trucos y tecnicas. Y Snow Bros parece simple, pero los que lo jugaban harto sabian como sacarle el jugo.",
+   "El primero: una bola para todos. Si con una sola bola que pateas eliminas a todos los enemigos del piso, cae dinero del cielo. Y la bola rebota en las paredes, asi que con buena punteria limpias todo de una.",
+   "Es como sacar una chuza en el bowling. Y la recompensa vale la pena.",
+   "[PAUSA: mostrar la lluvia de dinero en la TarroVision]",
+   "El segundo, para lograr lo primero: aturde y espera. No cubras al enemigo entero de inmediato. Si lo dejas a medio cubrir, queda quieto un rato, y tu esperas a que se acerquen los demas.",
+   "Ahi armas la bola y la pateas con todos juntos. Paciencia, y el juego te premia.",
+   "Y el tercero: no te demores. Si te quedas mucho rato en un piso, aparece una calabaza que no se puede matar. Pero si le tiras nieve, la aturdes y desaparece un rato.",
+   "Y si sigues tardando, salen fantasmas que ni se aturden. Asi que el mensaje es claro: paciencia si, pero no tanta.",
+   "[PAUSA: preguntarle a Coco quien pateaba y quien congelaba cuando jugaban de a dos]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Snow_Bros.",
+   "https://www.vidaextra.com/analisis/snow-bros-analisis-review-video-experiencia-juego-para-mega-drive-arcade"
+  ]
+ },
+ "resena-tumble-pop": {
+  "trucos": [
+   [
+    "ARMA LA CADENA",
+    "Aspira varios enemigos antes de soltar: la bola arrasa mas"
+   ],
+   [
+    "NO LO GUARDES TANTO",
+    "Si lo tienes mucho rato en la mochila, se te escapa"
+   ],
+   [
+    "APURA EL PASO",
+    "Si te demoras sale un monstruo invencible"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Cadena: puedes seguir aspirando enemigos antes de soltar para que la cadena sea mayor; al soltar, sale una bola que rebota en las paredes y se lleva a los que toca (VidaExtra; Wikipedia).",
+    "Los enemigos que caen por una bola sueltan premios escondidos: gemas, dinero o mejoras (Wikipedia). Mas grande la cadena, mas premios.",
+    "El riesgo: Wikipedia dice que si guardas al enemigo demasiado rato se escapa y te mata; VidaExtra dice que la bolsa explota. Por confirmar cual de las dos al aire; lo seguro es: no guardarlo mucho.",
+    "El rayo de la aspiradora tambien aturde enemigos sin aspirarlos (Wikipedia): sirve para frenar a uno mientras juntas otros.",
+    "Si tardas mucho en un nivel aparece una bestia tipo vampiro invencible que te persigue (Wikipedia).",
+    "Movimiento: bajar saltando a traves de las plataformas hace el juego mucho mas agil (VidaExtra). Las letras TUMBLEPOP dan el bonus con vida extra, hasta tres veces por partida (VidaExtra)."
+   ],
+   "cue": "Mostrar una cadena larga rodando por la pantalla."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Y en Tumble Pop todo gira alrededor de la mochila aspiradora.",
+   "El primero: arma la cadena. No sueltes al primer enemigo que aspiras. Sigue aspirando a otros, y cuando sueltes, sale una bola mas grande que rebota en las paredes y se lleva todo lo que toca.",
+   "Y cada enemigo que cae asi suelta premios: gemas, plata o mejoras. Mientras mas larga la cadena, mas cosas.",
+   "[PAUSA: mostrar una cadena rodando en la TarroVision]",
+   "El segundo es el equilibrio: no lo guardes tanto. Si te quedas con los enemigos en la mochila demasiado rato, se te escapan y te pueden matar. Hay que medir el momento justo para soltar.",
+   "Y un truco de movimiento: bajar saltando a traves de las plataformas te hace mucho mas rapido. El nivel se recorre en segundos.",
+   "Y el tercero: apura el paso. Si te demoras mucho en un nivel, aparece un monstruo tipo vampiro que no se puede matar y te persigue.",
+   "Asi que la formula es aspirar, encadenar y soltar, rapido. Y si juegan de a dos, uno aturde con el rayo y el otro aspira.",
+   "[PAUSA: preguntarle a Coco si jugaba cooperativo o competia por los puntos]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Tumblepop",
+   "https://www.vidaextra.com/analisis/tumblepop-analisis-review-experiencia-juego"
+  ]
+ },
+ "resena-the-house-of-the-dead": {
+  "trucos": [
+   [
+    "SALVA A LOS REHENES",
+    "Cada rescate suma vida al final del capitulo y abre caminos"
+   ],
+   [
+    "PERSONAJES SECRETOS",
+    "Saturn: manten L y R y aprieta arriba, abajo, X, Y, Z"
+   ],
+   [
+    "MENU SECRETO",
+    "Saturn: L, R, R, L, L, R en el menu principal"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Rehenes: ganas puntos extra por disparar a la cabeza, rescatar rehenes y encontrar objetos ocultos; al final de cada nivel puedes ganar vida extra segun cuantos rehenes salvaste. Salvarlos o no cambia la ruta (Wikipedia; ya esta en JUGABILIDAD, aca se enfoca como tecnica).",
+    "Personajes secretos (Saturn, modo Saturn): en la seleccion de personaje, mantienes L y R y aprietas arriba, abajo, X, Y, Z. Suena un sonido y se abren Sophie y una de las investigadoras (Ethereal Games).",
+    "Balas infinitas (Saturn): durante el juego, L+R y Y, Y, Y; ya no hay que recargar. Puntaje en pantalla: L+R y X tres veces (Ethereal Games).",
+    "Menu secreto (Saturn): en la pantalla donde eliges modo Arcade o Saturn, L, R, R, L, L, R; si suena una melodia, mantienes L+R, eliges modo y Start. Trae seleccion de nivel, numero de vidas y color de la sangre (TCRF, The House of the Dead (Saturn)).",
+    "TCRF agrega que las opciones del menu, salvo la seleccion de nivel, quedaron despues como opciones normales en la version de PC.",
+    "Todos los codigos son de Saturn: en el arcade no aplican."
+   ],
+   "cue": "Mostrar a Sophie elegida en la seleccion de personaje o el rescate de un rehen."
+  },
+  "guion": [
+   "Ahora, trucos y tecnicas. Y en House of the Dead el mejor truco parte por no ser el mas apurado.",
+   "El primero: salva a los rehenes. Cada cientifico que rescatas suma puntos, y al final del capitulo te puede dar vida extra. Y ademas, salvarlos o no cambia el camino que toma el juego.",
+   "O sea, la punteria fina paga dos veces: te da vida y te abre rutas nuevas. Y los disparos a la cabeza tambien suman puntos.",
+   "[PAUSA: mostrar el rescate de un rehen en la TarroVision]",
+   "El segundo es para los que tenian la Saturn: personajes secretos. En la seleccion de personaje mantienes L y R y aprietas arriba, abajo, X, Y, Z. Suena un sonido y puedes jugar con Sophie, la que hay que rescatar en la historia.",
+   "Y en la misma Saturn, durante el juego, L y R con Y tres veces y te olvidas de recargar. Balas infinitas.",
+   "Y el tercero, el menu secreto: en la pantalla donde eliges modo, L, R, R, L, L, R. Si suena una melodia, entras a un menu con seleccion de nivel, numero de vidas y hasta el color de la sangre.",
+   "Eso si, todos estos codigos son de la Saturn. En el arcade lo unico que te salvaba era la punteria.",
+   "[PAUSA: preguntarle a Coco si lo jugo en arcade o en la Saturn]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/The_House_of_the_Dead_(video_game)",
+   "https://etherealgames.com/sega-saturn/t/the-house-of-the-dead/cheats-secrets-tips-tricks/",
+   "https://tcrf.net/The_House_of_the_Dead_(Saturn)"
+  ]
  }
 }

@@ -85,6 +85,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Vamos con trucos y tecnicas. Y en Tumble Pop todo gira alrededor de la mochila aspiradora.",
+    "El primero: arma la cadena. No sueltes al primer enemigo que aspiras. Sigue aspirando a otros, y cuando sueltes, sale una bola mas grande que rebota en las paredes y se lleva todo lo que toca.",
+    "Y cada enemigo que cae asi suelta premios: gemas, plata o mejoras. Mientras mas larga la cadena, mas cosas.",
+    "[PAUSA: mostrar una cadena rodando en la TarroVision]",
+    "El segundo es el equilibrio: no lo guardes tanto. Si te quedas con los enemigos en la mochila demasiado rato, se te escapan y te pueden matar. Hay que medir el momento justo para soltar.",
+    "Y un truco de movimiento: bajar saltando a traves de las plataformas te hace mucho mas rapido. El nivel se recorre en segundos.",
+    "Y el tercero: apura el paso. Si te demoras mucho en un nivel, aparece un monstruo tipo vampiro que no se puede matar y te persigue.",
+    "Asi que la formula es aspirar, encadenar y soltar, rapido. Y si juegan de a dos, uno aturde con el rayo y el otro aspira.",
+    "[PAUSA: preguntarle a Coco si jugaba cooperativo o competia por los puntos]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -99,7 +113,7 @@
     "Y el sonido de la aspiradora y de las bolas rompiendose contra la pared es lo que mas se recuerda. ¿Ustedes se acuerdan?"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -110,7 +124,7 @@
     "Nuestro veredicto: MEMORABLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿en que maquina o en que lugar jugaste Tumble Pop por primera vez? ¿Y con quien?",
