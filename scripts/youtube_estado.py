@@ -3,8 +3,11 @@
 Guarda data/youtube/estado-canal.json (el ultimo) y una copia por dia en data/youtube/historial/estado-AAAA-MM-DD.json, y muestra los
 cambios contra la corrida anterior (videos nuevos publicados, nuevos programados, fechas que cambiaron).
 Usa el token de .cache/youtube/token.json (el de youtube_aplicar.py). Si caduco, vuelve a abrir el navegador para autorizar.
-Al terminar hace un commit local (sin push) solo del estado y su historial, para que no quede huerfano. --no-commit lo omite.
-Uso: python scripts/youtube_estado.py [--no-commit]
+Al terminar hace un commit local solo del estado y su historial, para que no quede huerfano. --no-commit lo omite.
+Con --push ademas lo sube a origin/master, pero solo si es seguro: la rama es master, el unico commit local sin subir es el
+del estado y trae solo sus archivos. Si master esta atrasado, primero rebasa ese commit sobre origin/master (solo con el arbol
+limpio y sin conflictos). Si algo no cuadra, no sube nada y lo dice con la razon. Nunca fuerza.
+Uso: python scripts/youtube_estado.py [--no-commit] [--push]
 """
 import json
 import sys
@@ -69,6 +72,8 @@ def main() -> None:
         print("\n(primera corrida: sin base para comparar)")
     if "--no-commit" not in sys.argv:
         commitear(hoy)
+        if "--push" in sys.argv:
+            subir(hoy)
 
 
 def commitear(hoy: str) -> None:
@@ -87,6 +92,64 @@ def commitear(hoy: str) -> None:
         print("\nCommit local hecho:", git("log", "-1", "--format=%h %s").stdout.strip(), "(sin push)")
     else:
         print("\nNo pude commitear el estado:", (c.stderr or c.stdout).strip())
+
+
+RUTAS_ESTADO = ("data/youtube/estado-canal.json", "data/youtube/historial/")
+
+
+def _git(*a):
+    import subprocess
+    return subprocess.run(["git", *a], cwd=REPO, capture_output=True, text=True, encoding="utf-8")
+
+
+def motivo_para_no_subir(rama: str, locales: list[tuple[str, str, list[str]]], arbol_sucio: bool, atrasado: int) -> str | None:
+    """Devuelve la razon para NO subir, o None si es seguro. locales = [(sha, asunto, archivos)] de origin/master..HEAD."""
+    if rama != "master":
+        return f"la rama actual es {rama!r}, no master"
+    if not locales:
+        return "no hay commit local que subir"
+    if len(locales) > 1:
+        return "hay otros commits locales sin subir: " + "; ".join(f"{h[:7]} {a}" for h, a, _ in locales)
+    _, asunto, archivos = locales[0]
+    if not asunto.startswith("chore(canal): estado del canal"):
+        return f"el commit local no es el del estado: {asunto!r}"
+    ajenos = [f for f in archivos if not f.startswith(RUTAS_ESTADO)]
+    if ajenos:
+        return "el commit trae archivos que no son del estado: " + ", ".join(ajenos)
+    if atrasado and arbol_sucio:
+        return "master esta atrasado y hay cambios sin commitear: no rebaso con el arbol sucio"
+    return None
+
+
+def subir(hoy: str) -> None:
+    """Sube el commit del estado a origin/master solo si es seguro (ver motivo_para_no_subir)."""
+    f = _git("fetch", "origin", "master")
+    if f.returncode != 0:
+        print("\nPush: no pude hacer fetch, no subo:", f.stderr.strip())
+        return
+    rama = _git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
+    locales = []
+    for linea in _git("log", "--format=%H%x09%s", "origin/master..HEAD").stdout.splitlines():
+        h, a = linea.split("\t", 1)
+        archivos = _git("show", "--name-only", "--format=", h).stdout.split()
+        locales.append((h, a, archivos))
+    sucio = bool(_git("status", "--porcelain", "--untracked-files=no").stdout.strip())
+    atrasado = int(_git("rev-list", "--count", "HEAD..origin/master").stdout.strip() or 0)
+    motivo = motivo_para_no_subir(rama, locales, sucio, atrasado)
+    if motivo:
+        print("\nPush: NO subo,", motivo + ". Queda el commit local para revisarlo.")
+        return
+    if atrasado:
+        r = _git("rebase", "origin/master")
+        if r.returncode != 0:
+            _git("rebase", "--abort")
+            print("\nPush: NO subo, el rebase sobre origin/master tuvo conflicto (lo deshice):", (r.stderr or r.stdout).strip())
+            return
+    p = _git("push", "origin", "HEAD:master")
+    if p.returncode == 0:
+        print("\nPush hecho:", _git("log", "-1", "--format=%h %s").stdout.strip(), "-> origin/master")
+    else:
+        print("\nPush: fallo, el commit queda local:", (p.stderr or p.stdout).strip())
 
 
 if __name__ == "__main__":

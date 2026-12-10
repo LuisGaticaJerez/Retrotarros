@@ -17,7 +17,7 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ```
 La Mega Drive tuvo juegos buenísimos con tiradas cortas, y hoy cuestan una fortuna 💰 Repasamos los 10 más caros en versión completa, NTSC USA, con precios de PriceCharting de octubre de 2026.
 
-Del piso al techo: The Punisher, Sparkster, Skeleton Krew, Trouble Shooter, Elemental Master, Aero the Acro-Bat 2, Zero the Kamikaze Squirrel, MUSHA, la edición de coleccionista de Spider-Man: Maximum Carnage que vendía QVC y el trono: Crusader of Centy, el "Zelda" de Genesis.
+Del piso al techo: Splatterhouse 3, The Punisher, Sparkster, Skeleton Krew, Trouble Shooter, Elemental Master, Zero the Kamikaze Squirrel, MUSHA, la edición de coleccionista de Spider-Man: Maximum Carnage que vendía QVC y el trono: Crusader of Centy, el "Zelda" de Genesis.
 
 Después, dos rarezas que nunca se vendieron en tiendas: Outback Joey, un juego que venía con una máquina de ejercicio, y el cartucho del torneo de Blockbuster. Y el santo grial: el Tetris de Mega Drive que Sega canceló y destruyó en 1989, del que sobreviven unas 12 copias.
 
@@ -29,12 +29,12 @@ Valores aproximados, fluctúan y nunca son consejo de inversión.
 
 00:00 Cold open
 00:30 Contexto: lo caro no es lo famoso
-01:30 #10 The Punisher (~$260)
-02:45 #9 Sparkster (~$262)
-04:00 #8 Skeleton Krew (~$281)
-05:15 #7 Trouble Shooter (~$282)
-06:30 #6 Elemental Master (~$298)
-07:45 #5 Aero the Acro-Bat 2 (~$331)
+01:30 #10 Splatterhouse 3 (~$255)
+02:45 #9 The Punisher (~$260)
+04:00 #8 Sparkster (~$262)
+05:15 #7 Skeleton Krew (~$281)
+06:30 #6 Trouble Shooter (~$282)
+07:45 #5 Elemental Master (~$298)
 09:00 #4 Zero the Kamikaze Squirrel (~$430)
 10:15 #3 MUSHA (~$900)
 11:30 #2 Spider-Man: Maximum Carnage QVC (~$988)

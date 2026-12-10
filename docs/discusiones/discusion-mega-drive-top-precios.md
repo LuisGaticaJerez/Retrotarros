@@ -6,12 +6,12 @@ Para Luis y Coco antes de grabar. Corresponde a `docs/pautas/pauta-mega-drive-to
 
 | # | Juego | CIB aprox. |
 |---|---|---|
-| 10 | The Punisher | USD 260 |
-| 9 | Sparkster | USD 262 |
-| 8 | Skeleton Krew | USD 281 |
-| 7 | Trouble Shooter | USD 282 |
-| 6 | Elemental Master | USD 298 |
-| 5 | Aero the Acro-Bat 2 | USD 331 |
+| 10 | Splatterhouse 3 | USD 255 |
+| 9 | The Punisher | USD 260 |
+| 8 | Sparkster | USD 262 |
+| 7 | Skeleton Krew | USD 281 |
+| 6 | Trouble Shooter | USD 282 |
+| 5 | Elemental Master | USD 298 |
 | 4 | Zero the Kamikaze Squirrel | USD 430 |
 | 3 | MUSHA | USD 900 |
 | 2 | Spider-Man: Maximum Carnage [QVC Collector's Edition] | USD 988 |
@@ -20,6 +20,13 @@ Para Luis y Coco antes de grabar. Corresponde a `docs/pautas/pauta-mega-drive-to
 Rarezas: Outback Joey (USD 5.054) y Blockbuster World Video Game Championship II (USD 5.232, suelto).
 
 Santo grial: Tetris de Mega Drive (Japon, 1989), USD 16.000 a 30.000 documentados.
+
+## Correccion del 2026-12-07 (reglas de Luis)
+
+- Sale Aero the Acro-Bat 2 (era el #5): una entrada por franquicia, y Zero the Kamikaze Squirrel (#4) es spin-off de la serie Aero. Entra Splatterhouse 3 (USD 255 en octubre, era el #11) en el #10, y del Punisher al Elemental Master bajan un puesto.
+- Splatterhouse 2 (unos USD 235) no entra aunque le sigue en precio: misma saga que Splatterhouse 3.
+- En diciembre Splatterhouse 3 marca entre USD 250 y 262 completo: releer antes de grabar.
+- Spider-Man: Maximum Carnage [QVC] se queda: el Top Precios de SNES tiene otra edicion (Collector's Edition de SNES) con otra caja y otro precio. Criterio de Luis (2026-12-07): repetido es solo si es el mismo caso y el mismo precio.
 
 ## Que cambio y por que
 
@@ -31,7 +38,7 @@ Santo grial: Tetris de Mega Drive (Japon, 1989), USD 16.000 a 30.000 documentado
 
 - Dejamos fuera lanzamientos modernos aunque tengan precio alto: Paprium [Limited Edition] (USD 908, 2020), Toaplan Shooters Collector's Edition (USD 417), Pier Solar (USD 300) y Star Odyssey (USD 270, version de 2011). No son de la epoca de la consola. ¿Estan de acuerdo, o prefieren una mencion rapida en camara como "lo moderno tambien sube"?
 - Tambien quedan fuera por no ser juegos: New Leaf (USD 1.100, un flash drive), Miracle Piano (USD 1.300, venta aislada de un set con teclado) y las consolas y accesorios.
-- Splatterhouse 3 queda #11 con USD 255, muy cerca del #10.
+- Splatterhouse 3 era el #11 con USD 255 y entro al #10 el 2026-12-07.
 - El Spider-Man QVC: aclarar en camara que es el box set, no solo el cartucho rojo.
 - Tetris: contar la cifra del millon como leyenda de subasta, no como venta real.
 

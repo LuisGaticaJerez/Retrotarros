@@ -18,13 +18,13 @@ Consenso critico + impacto historico + legado -no ventas puras. Se prioriza el c
 |---|---|---|---|---|
 | 10 | Boulder Dash | 1984 | First Star Software | Clasico de excavar/esquivar que definio el genero puzzle-accion |
 | 9 | Eastern Front (1941) | 1981 | Chris Crawford / Atari | Wargame pionero, empezo en APX, vendio 60k+ copias |
-| 8 | Alley Cat | 1983 | Synapse Software | Plataformero sandbox preinstalado de fabrica en muchas 800XL/65XE |
-| 7 | Rescue on Fractalus! | 1985 | LucasFilm Games | Primer juego de LucasFilm Games, graficos pseudo-3D pioneros |
+| 8 | Alley Cat | 1983 | Synapse Software | Plataformero de un gato que entra por las ventanas; cada departamento es un minijuego |
+| 7 | Rescue on Fractalus! | 1985 | LucasFilm Games | Uno de los dos primeros juegos de LucasFilm Games (con Ballblazer), montañas fractales |
 | 6 | Ballblazer | 1985 | LucasFilm Games | Deporte futurista a pantalla dividida, otro fundacional de LucasFilm Games |
 | 5 | Archon: The Light and the Dark | 1983 | Free Fall Associates | Ajedrez fantastico + combate en tiempo real |
 | 4 | Miner 2049er | 1982 | Big Five Software | Plataformero de pantalla multiple pionero |
 | 3 | Pitfall II: Lost Caverns | 1984 | Activision (David Crane) | Sistema de checkpoints innovador, version definitiva |
-| 2 | Star Raiders | 1979 | Atari | El killer app original que vendio la linea completa |
+| 2 | Star Raiders | 1980 | Atari | El killer app original que vendio la linea completa |
 | 1 | M.U.L.E. | 1983 | Ozark Softscape / EA | Estrategia economica 4 jugadores, uno de los diseños mas creativos de la historia |
 
 ## Puntos polemicos (para comentarios)

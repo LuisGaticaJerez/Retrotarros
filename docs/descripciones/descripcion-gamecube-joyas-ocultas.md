@@ -6,37 +6,37 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 
 ## Títulos sugeridos (elegir uno)
 
-1. **10 juegos de GameCube muy buenos que casi nadie recuerda** — 55 chars. (Recomendado)
-2. **GameCube joyas ocultas: los que la prensa amó y nadie nombra** — 59 chars.
-3. **Los mejores juegos de GameCube que no son Metroid Prime ni Zelda** — 63 chars.
+1. **10 joyas de GameCube que casi nadie compró** — 43 chars. (Recomendado)
+2. **GameCube joyas ocultas: buenísimos y poco vendidos** — 50 chars.
+3. **Los juegos de GameCube que la crítica amó y las tiendas no** — 58 chars.
 
 ---
 
 ## Descripción (copiar/pegar)
 
 ```
-Metroid Prime, Resident Evil 4 y The Wind Waker los conoce todo el mundo. Pero la GameCube tuvo juegos que la prensa puso muy arriba y que hoy casi nadie nombra 🎮 Estos son diez que merecían más reconocimiento.
+Nos preguntaron si las joyas ocultas eran de verdad ocultas. Esta lista es la respuesta: diez juegos de GameCube con notas de 83 a 93 en Metacritic que vendieron poco o que casi nadie nombra 🎮 Los famosos que vendieron millones no entran, aunque sean buenísimos.
 
-Del #10 al #1: NBA Street Vol. 2, Burnout 2, Pikmin 2, Rogue Squadron II: Rogue Leader, Tony Hawk's Pro Skater 4, Resident Evil (remake), Prince of Persia: The Sands of Time, Metroid Prime 2: Echoes, Soulcalibur II y Viewtiful Joe. Todos salieron en NTSC USA y cada uno tiene un respaldo de la crítica: notas de 88 a 93 en Metacritic y premios de Juego del Año. El orden pesa primero la fuerza de la crítica, y esperamos que lo discutas 😉
+Del #10 al #1: Metal Arms: Glitch in the System, Sega Soccer Slam, Ikaruga, Tales of Symphonia, Super Monkey Ball 2, NBA Street Vol. 2, TimeSplitters 2, Aggressive Inline, Burnout 2 y Viewtiful Joe. Shooters de robots, fútbol sin reglas, una nave que cambia de color, rol, monos en bolas, patines, choques y un héroe de cine. Manda la nota de la crítica, y en los empates sube el que vendió menos 😉
 
 ¿Cuál es tu joya olvidada de la GameCube? Cuéntanos en los comentarios 👇
 
 🔔 Suscríbete a RETROTARROS para más rankings y nostalgia retro.
 
 00:00 Cold open
-00:30 El criterio: buenos y olvidados
-01:30 #10 NBA Street Vol. 2
-03:00 #9 Burnout 2: Point of Impact
-04:30 #8 Pikmin 2
-06:00 #7 Rogue Squadron II: Rogue Leader
-07:30 #6 Tony Hawk's Pro Skater 4
-09:00 #5 Resident Evil (remake)
-10:30 #4 Prince of Persia: The Sands of Time
-12:00 #3 Metroid Prime 2: Echoes
-13:30 #2 Soulcalibur II
-15:00 #1 Viewtiful Joe
-16:30 Análisis del top
-17:30 Cierre
+00:30 El criterio: buenos y poco vendidos
+01:30 #10 Metal Arms: Glitch in the System
+04:30 #9 Sega Soccer Slam
+07:30 #8 Ikaruga
+10:30 #7 Tales of Symphonia
+13:30 #6 Super Monkey Ball 2
+16:30 #5 NBA Street Vol. 2
+19:30 #4 TimeSplitters 2
+22:30 #3 Aggressive Inline
+25:30 #2 Burnout 2: Point of Impact
+28:30 #1 Viewtiful Joe
+32:00 Análisis del top
+34:00 Cierre
 
 Retrotarros — Nostalgia + Juegos + Música.
 
@@ -48,7 +48,7 @@ Retrotarros — Nostalgia + Juegos + Música.
 ## Tags YouTube (keywords)
 
 ```
-mejores juegos de gamecube olvidados, juegos de gamecube infravalorados, juegos de gamecube que nadie recuerda, joyas ocultas gamecube, viewtiful joe, soulcalibur 2, metroid prime 2 echoes, resident evil remake gamecube, prince of persia sands of time gamecube, pikmin 2, rogue squadron 2 rogue leader, burnout 2, tony hawk 4, nba street vol 2, nintendo gamecube, top 10 gamecube, retrogaming, juegos retro, retrotarros
+joyas ocultas gamecube, juegos de gamecube poco vendidos, juegos de gamecube olvidados, mejores juegos de gamecube que nadie jugo, viewtiful joe, burnout 2, aggressive inline, timesplitters 2, nba street vol 2, super monkey ball 2, tales of symphonia, ikaruga, sega soccer slam, metal arms glitch in the system, nintendo gamecube, top 10 gamecube, retrogaming, retrotarros
 ```
 
 ---
@@ -56,16 +56,16 @@ mejores juegos de gamecube olvidados, juegos de gamecube infravalorados, juegos 
 ## Comentario fijado (copiar/pegar)
 
 ```
-¿Cuál es tu joya olvidada de la GameCube? ¿Cuál de estos diez ya conocías? Cuéntanos en los comentarios.
+¿Cuál es tu joya olvidada de la GameCube? ¿Cuál de estos diez ya conocías? Y si extrañas a Soulcalibur II o Pikmin 2: vendieron demasiado para ser joyas ocultas 😉
 ```
 
 ## Notas de producción
 
-- **Miniatura sugerida:** caja de Viewtiful Joe o Soulcalibur II (con Link) + texto "GAMECUBE JOYAS OCULTAS" + TarroBot.
+- **Miniatura sugerida:** caja de Viewtiful Joe o Ikaruga + texto "GAMECUBE JOYAS OCULTAS" + TarroBot.
 - Fuente de datos: `docs/pautas/pauta-gamecube-joyas-ocultas.md` y `docs/discusiones/discusion-gamecube-joyas-ocultas.md`.
 
 ---
 
 **Slug:** `gamecube-joyas-ocultas`
 **Formato:** Ranking de calidad (episodio largo, horizontal)
-**Última actualización:** 2026-10-22
+**Última actualización:** 2026-12-05

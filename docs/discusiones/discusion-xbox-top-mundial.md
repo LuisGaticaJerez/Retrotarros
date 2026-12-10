@@ -45,3 +45,8 @@ Para Luis y Coco antes de grabar. Corresponde a `docs/pautas/pauta-xbox-top-mund
 - **Panzer Dragoon Orta y el Smithsonian:** la exposicion "The Art of Video Games" (2011) lo incluyo; confirmar en la lista oficial del museo si lo van a decir como dato duro.
 - **Quotes de prensa en las notas** (Edge, GameSpot, IGN, EGM, 1UP): estan parafraseadas desde Wikipedia. Si van a citar textualmente, abrir la reseña original.
 - **Colección de Retrotarros:** sin cruzar todavia con la colección. Revisar antes de poner tags EN LA COLECCIÓN.
+
+## Teleprompter y actualizacion (2026-12-08)
+
+- Guion en `data/guiones/xbox-top-mundial.json`; teleprompter en `studio/rankings/top-mundial/teleprompter/`.
+- Prince of Persia y Soulcalibur II ya no estan en GameCube Joyas ocultas (ese ranking se rehizo el 2026-12-05 con juegos de pocas ventas). Ya no se repiten en ningun ranking del canal: se quitaron las advertencias de las notas.

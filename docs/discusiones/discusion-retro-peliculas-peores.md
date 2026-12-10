@@ -27,7 +27,7 @@ No hay un Metacritic de los peores, así que contamos en cuántas de 12 listas d
 
 ## Preguntas para discutir antes de grabar
 
-1. **E.T. y Friday the 13th ya están en otros rankings.** E.T. fue el #1 del Top Peores de Atari 2600 (ya publicado) y Friday the 13th es el #1 del Top Peores del NES (sin publicar). Aquí los contamos por la película. ¿Los dejamos, o los reemplazamos por los siguientes de 4 listas (Robocop de 2003 y Enter the Matrix)? E.T. como #1 es casi obligatorio: aparece en 10 de las 12 listas.
+1. **E.T. y Friday the 13th ya están en otros rankings.** E.T. es el #1 del Top Peores de Atari 2600 (sin publicar; el borrador decía "ya publicado" por error) y Friday the 13th es el #1 del Top Peores del NES (sin publicar). Aquí los contamos por la película. ¿Los dejamos, o los reemplazamos por los siguientes de 4 listas (Robocop de 2003 y Enter the Matrix)? E.T. como #1 es casi obligatorio: aparece en 10 de las 12 listas.
 2. **Friday the 13th no adapta una película concreta**, adapta la saga. ¿Cuenta como "juego de película"? Si no, sale y entra Robocop (2003).
 3. **Tomorrow Never Dies en el #10.** Es el menos malo del top (crítica mixta, más de 3 millones vendidos), pero está en 5 listas y es el puente con GoldenEye (#1 de los mejores). ¿Lo dejamos como el "peor entre comillas" o lo cambiamos por Robocop?
 4. **El desempate por GamesRadar.** Entre Street Fighter, Bad Boys y Catwoman (6 listas) y entre Total Recall, Friday the 13th y Tomorrow Never Dies (5), manda la posición en la lista de GamesRadar. ¿Les parece justo o prefieren ordenar por fama?
@@ -47,3 +47,7 @@ Con 4 listas: Robocop (2003), Home Alone y Enter the Matrix. Con 3: The Wizard o
 ## Lo que viene después
 
 Ya están los dos capítulos del especial (los mejores y los peores). Un posible tercero (otro top de mejores) solo si el banco de reservas llega a 10 juegos, y hoy no llega. El cierre de este deck deja abierta la pregunta a la audiencia sin prometer fecha ni consola.
+
+## Decisiones de Luis (2026-12-08)
+
+- **E.T. y Friday the 13th se quedan en los dos lugares**: aquí (por la película) y como #1 del Top Peores de su consola (Atari 2600 y NES). Es una excepción a la regla de no repetir juegos entre rankings y se dice al aire: el especial los cuenta por la película y cada top, por la consola.

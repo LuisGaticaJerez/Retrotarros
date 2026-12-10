@@ -17,7 +17,7 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ```
 El Sega Saturn duró poco en Norteamérica y vendió mucho menos que sus rivales, así que muchos de sus juegos tuvieron tiradas cortas, y hoy cuestan una fortuna 💰 Repasamos los 10 más caros en versión completa, NTSC USA, con precios de PriceCharting de octubre de 2026.
 
-Del piso al techo: Lunacy, Herc's Adventures, Mega Man X4, The House of the Dead, Saturn Bomberman, Mega Man 8 con sus dos jefes exclusivos, Burning Rangers, BattleSport (sí, casi 900 dólares), Magic Knight Rayearth de Working Designs y el trono: Panzer Dragoon Saga.
+Del piso al techo: Resident Evil, Lunacy, Herc's Adventures, The House of the Dead, Saturn Bomberman, Mega Man 8 con sus dos jefes exclusivos, Burning Rangers, BattleSport (sí, casi 900 dólares), Magic Knight Rayearth de Working Designs y el trono: Panzer Dragoon Saga.
 
 Y el santo grial: Daytona USA CCE NetLink Edition, una versión online que se pedía por correo directo a Sega y hoy cuesta unos 6.500 dólares.
 
@@ -29,9 +29,9 @@ Valores aproximados, fluctúan y nunca son consejo de inversión.
 
 00:00 Cold open
 00:30 Contexto: la consola que murió joven
-01:30 #10 Lunacy (~$390)
-02:45 #9 Herc's Adventures (~$403)
-04:00 #8 Mega Man X4 (~$406)
+01:30 #10 Resident Evil (~$370)
+02:45 #9 Lunacy (~$390)
+04:00 #8 Herc's Adventures (~$403)
 05:15 #7 The House of the Dead (~$445)
 06:30 #6 Saturn Bomberman (~$500)
 07:45 #5 Mega Man 8 (~$621)
