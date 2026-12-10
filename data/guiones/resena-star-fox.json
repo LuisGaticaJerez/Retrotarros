@@ -82,6 +82,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Vamos con trucos y tecnicas. Y Star Fox esconde dos de los secretos mas raros de la Super Nintendo.",
+    "El primero: el agujero negro. En la ruta uno, en el cinturon de asteroides, vas a ver grupos de rocas grises girando alrededor de una rojiza. Rompes la rojiza y pasas volando justo por el centro.",
+    "Haces eso tres veces y aparece un asteroide con cara. Le disparas, y se abre un agujero negro. Adentro hay tres portales: uno a Sector Y, otro a Sector Z, y otro directo a Venom.",
+    "[PAUSA: mostrar el asteroide con cara]",
+    "El segundo es todavia mas loco. En la ruta tres, en los asteroides, rompes el segundo asteroide gigante de la derecha y sale un pajaro de papel. No le dispares. Vuela directo a su pecho.",
+    "Y llegas a Fuera de esta Dimension. Un nivel con aviones de papel, colores raros, y una musica que no se parece a nada del resto del juego.",
+    "Y el tercero esta ahi mismo: el jefe es una maquina tragamonedas. No tiene barra de vida. La unica forma de ganarle es dispararle hasta que salgan tres sietes.",
+    "Y despues hay que dispararle a los creditos hasta que digan THE END. Los desarrolladores le dejaron un premio al que se atreviera a explorar.",
+    "[PAUSA: preguntarle a Coco si alguna vez llego a la tragamonedas]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -95,7 +109,7 @@
     "Y la portada tiene su historia: Miyamoto uso marionetas fotografiadas para el arte de la caja. Y para un video promocional, la empresa Shirogumi hizo marionetas grandes, que despues se destruyeron."
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -106,7 +120,7 @@
     "Nuestro veredicto: COLECCIONABLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿te acuerdas del do a barrel roll? ¿Y cual ruta elegias?",
@@ -116,6 +130,10 @@
  },
  "fuentes": [
   "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)",
-  "https://www.nintendo.com/en-gb/News/2017/September/Nintendo-Classic-Mini-SNES-developer-interview-Volume-1-Star-Fox-Star-Fox-2-1273086.html"
+  "https://www.nintendo.com/en-gb/News/2017/September/Nintendo-Classic-Mini-SNES-developer-interview-Volume-1-Star-Fox-Star-Fox-2-1273086.html",
+  "https://gameranx.com/features/id/122421/article/snes-classic-star-fox-how-to-access-secret-levels-easter-eggs-guide/",
+  "https://www.pughoofgaming.com/?p=846",
+  "https://almarsguides.com/retro/walkthroughs/snes/games/starfox/",
+  "https://www.hardcoregaming101.net/star-fox/"
  ]
 }

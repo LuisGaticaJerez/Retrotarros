@@ -84,6 +84,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Vamos con trucos y tecnicas. Y el primer Sonic tiene codigos que media generacion se sabia de memoria.",
+    "El primero: elegir el nivel. En la pantalla de titulo apretas arriba, abajo, izquierda, derecha. Suena un anillo. Despues mantienes A y le das Start, y puedes partir en la zona que quieras.",
+    "Perfecto para practicar esa zona que no te salia, sin tener que pasar todo el juego de nuevo.",
+    "[PAUSA: mostrar el menu de seleccion de nivel]",
+    "El segundo no es codigo, es tecnica: el anillo gigante. Si llegas al final del primer o segundo acto con cincuenta anillos o mas, aparece un anillo enorme. Saltas dentro y entras a la etapa especial, ese laberinto que gira.",
+    "Ahi estan las Esmeraldas del Caos. Y si juntas las seis, ves el final completo. Si te falta alguna, Robotnik aparece haciendo malabares con las que no tienes.",
+    "Y el tercero, el favorito de los curiosos: el modo debug. Con otro codigo en el titulo, Sonic se puede transformar en cualquier objeto del juego y ponerlo donde quiera. Anillos, resortes, enemigos.",
+    "Basicamente, te deja jugar a ser el disenador del nivel. En 1991. Una locura.",
+    "[PAUSA: preguntarle a Coco si alguna vez junto las seis esmeraldas]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -98,7 +112,7 @@
     "Y un secreto de Naka: escondio los nombres del equipo en letras negras sobre fondo negro, que solo se ven en el codigo del juego."
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -110,7 +124,7 @@
     "Nuestro veredicto: IMPRESCINDIBLE."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿este fue tu primer juego de Mega Drive? ¿Y cual es tu zona favorita?",
@@ -120,6 +134,8 @@
  },
  "fuentes": [
   "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
-  "https://www.gamesradar.com/the-making-of-sonic-the-hedgehog"
+  "https://www.gamesradar.com/the-making-of-sonic-the-hedgehog",
+  "https://www.tcrf.net/Sonic_the_Hedgehog_(Genesis)",
+  "https://www.sonicstadium.org/wiki/games/mainline/sonic-the-hedgehog-16-bit/"
  ]
 }

@@ -600,5 +600,273 @@
    "https://etherealgames.com/snes/e/earthworm-jim/cheats-secrets-tips-tricks/",
    "https://gamespot.com/games/earthworm-jim/cheats/"
   ]
+ },
+ "resena-earthbound": {
+  "trucos": [
+   [
+    "GANA SIN PELEAR",
+    "Si eres mucho mas fuerte, tocas al enemigo y ganas al tiro"
+   ],
+   [
+    "ATACA POR LA ESPALDA",
+    "Espiral verde: tu pegas primero. Roja: te pegan a ti"
+   ],
+   [
+    "CONDIMENTOS",
+    "Ketchup, sal o azucar hacen que la comida cure mas"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Victoria instantanea: cuando el grupo es muy superior, los enemigos del mapa arrancan de Ness. Si igual los tocas, la pelea se salta y recibes la experiencia y los premios al tiro (FandomSpot, guia de combate; Tropedia, EarthBound).",
+    "Espirales al entrar en batalla: verde si tocas al enemigo por la espalda (tu atacas primero), roja si el enemigo te pilla por detras (el ataca primero), azul si se encuentran de frente y parte el mas rapido (EarthBound Wiki, Enemies; Tropedia).",
+    "Condimentos: ketchup, sal, azucar, salsa picante y otros se combinan con la comida del inventario y suben lo que cura. La Delisauce combina con todo y deja la comida al maximo (Tropedia; FandomSpot).",
+    "Dato extra para conversar: si te pegan fuerte, el contador de vida baja rodando como el cuentakilometros de un auto. Alcanzas a curarte antes de que llegue a cero (ya esta en JUGABILIDAD HOY, aca sirve para enlazar).",
+    "Mas apuntes de StrategyWiki (Tips and Tricks): las mariposas que revolotean devuelven PP; si llamas a Mach Pizza, guardas y reinicias, la pizza llega al tiro."
+   ],
+   "cue": "Mostrar la espiral verde al tocar un enemigo por la espalda, o una victoria instantanea."
+  },
+  "guion": [
+   "Ahora vamos con trucos y tecnicas. Y EarthBound tiene varios que la comunidad se paso de mano en mano por anos.",
+   "El primero: ganar sin pelear. Cuando ya estas mucho mas fuerte que los enemigos de una zona, ellos mismos arrancan de ti. Pero si igual los alcanzas y los tocas, el juego se salta la pelea y te da la victoria al tiro, con experiencia y todo.",
+   "Eso hace que volver a zonas viejas no sea una lata. El juego entiende que ya eres mas fuerte y no te hace perder el tiempo.",
+   "[PAUSA: mostrar una victoria instantanea en la TarroVision]",
+   "El segundo: fijate en el color de la espiral cuando parte la batalla. Si es verde, tocaste al enemigo por la espalda y tu atacas primero. Si es roja, te pillaron a ti por detras y el enemigo pega primero.",
+   "Asi que el truco es acercarte por atras. En las zonas dificiles eso marca la diferencia entre ganar comodo y quedar en las ultimas.",
+   "Y el tercero, el mas EarthBound de todos: los condimentos. El ketchup, la sal, el azucar, la salsa picante. Si los llevas en el inventario, se combinan con la comida y hacen que cure bastante mas.",
+   "Hay uno, la Delisauce, que combina con cualquier cosa y deja la comida al maximo. Un RPG donde el ketchup es una estrategia. Eso es EarthBound.",
+   "[PAUSA: preguntarle a Coco si alguna vez le echo ketchup a la comida del juego]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.fandomspot.com/earthbound-combat-guide/",
+   "https://tropedia.fandom.com/wiki/EarthBound",
+   "https://earthbound.fandom.com/wiki/Enemies",
+   "https://strategywiki.org/wiki/EarthBound/Tips_and_Tricks"
+  ]
+ },
+ "resena-kirby-super-star": {
+  "trucos": [
+   [
+    "LA GUARDIA",
+    "Con L o R Kirby se cubre y no pierde su habilidad"
+   ],
+   [
+    "DOS DE UN BOCADO",
+    "Traga dos enemigos y escupe una estrella mas fuerte"
+   ],
+   [
+    "CAMBIO CON EL AYUDANTE",
+    "Pasale tu habilidad al ayudante o recuperala"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Guardia: en SNES se hace con L o R (el tutorial dice: Push L or R). Bloquea los golpes debiles, reduce el resto y Kirby no pierde la habilidad copiada. Solo funciona quieto y no sirve contra agarres ni viento o lava (WiKirby, Guard; StrategyWiki, Controls). Wikipedia lo destaca como novedad del juego.",
+    "Doble trago: si Kirby inhala dos enemigos a la vez, la estrella que escupe es mas fuerte y atraviesa varios enemigos. Si los dos tenian habilidad, te tocan al azar (StrategyWiki, Controls; WiKirby, Inhale: Blaster Bullet).",
+    "Ayudante: con una habilidad y sin ayudante, el boton A convierte la habilidad en ayudante. Si ya tienes los dos, A deja la habilidad como icono: el ayudante la toma o Kirby la vuelve a tragar (StrategyWiki; Wikipedia: el ayudante lo maneja la consola o un segundo jugador).",
+    "Truco de equipo: apretar arriba justo antes de caer sobre la cabeza del ayudante hace que Kirby salte mas alto (StrategyWiki, Controls).",
+    "El SNES tenia guardia en L y R porque el control tenia botones de sobra; en DS paso al boton B."
+   ],
+   "cue": "Mostrar a Kirby cubriendose de un jefe y luego cambiando la habilidad con el ayudante."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Y aunque Kirby parece un juego facil, tiene tecnicas que cambian todo cuando las conoces.",
+   "La primera: la guardia. En Super Nintendo apretas L o R y Kirby se cubre. Los golpes debiles no le hacen nada, los fuertes le hacen menos, y lo mejor: no pierdes la habilidad que copiaste.",
+   "Mucha gente jugo este juego entero sin saber que se podia cubrir. Con la guardia, los jefes se vuelven otra cosa.",
+   "[PAUSA: mostrar a Kirby cubriendose de un jefe]",
+   "La segunda: dos de un bocado. Si Kirby traga dos enemigos al mismo tiempo, la estrella que escupe sale mas fuerte y atraviesa a varios en linea.",
+   "Y si los dos tenian poder, te toca uno al azar. Es como una ruleta de habilidades.",
+   "La tercera es pura estrategia: el cambio con el ayudante. Si ya tienes ayudante, apretas A y tu habilidad queda flotando como un icono. El ayudante la puede tomar, o Kirby se la vuelve a tragar.",
+   "O sea, puedes ir rotando los poderes segun lo que pida cada zona, sin perder ninguno. Y si juegan de a dos, es un trabajo en equipo de verdad.",
+   "[PAUSA: preguntarle a Coco con que habilidad se quedaba siempre]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.wikirby.com/wiki/Guard",
+   "https://strategywiki.org/wiki/Kirby_Super_Star/Controls",
+   "https://www.wikirby.com/wiki/Inhale",
+   "https://en.wikipedia.org/wiki/Kirby_Super_Star"
+  ]
+ },
+ "resena-link-to-the-past": {
+  "trucos": [
+   [
+    "EL GIRO DE ESPADA",
+    "Manten B, suelta y Link gira golpeando todo alrededor"
+   ],
+   [
+    "HADA EN LA BOTELLA",
+    "Si se te acaban los corazones, el hada te revive"
+   ],
+   [
+    "LAS FUENTES DE LAS HADAS",
+    "Tira objetos o rupias y vuelven mejorados"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Giro de espada: el tio de Link lo ensena al principio, en el castillo: Hold the B Button to focus power in your blade. Release it to unleash the power. Debuto en este juego y esta en todos los Zelda principales desde entonces (Zelda Wiki, Spin Attack).",
+    "Hada en botella: se atrapan con la red. Curan corazones y, si la vida llega a cero, reviven a Link hasta con 8 corazones (Zelda Dungeon, A Link to the Past Items). Truco extra: polvo magico sobre las vasijas con forma de calavera en mazmorras del Mundo Oscuro suelta un hada (GamesRadar).",
+    "Cascada de los Deseos (con las aletas): tiras el bumeran y te devuelven el Bumeran Magico, que llega hasta el borde de la pantalla; con el escudo sale uno mejor; una botella vacia vuelve con pocion (Zelda Dungeon; GamesRadar).",
+    "Laguna de la Felicidad (Lago Hylia): tiras rupias hasta juntar 100 y el hada sube la capacidad de bombas (hasta 50) o flechas (hasta 70) (Zelda Dungeon, Upgrades; GamesRadar).",
+    "Hada de la Piramide: con la Super Bomba abres la grieta; ahi el arco vuelve con flechas de plata y la espada templada vuelve como Espada Dorada. Ojo con spoilers del final si alguien no lo ha jugado.",
+    "Para el humor: pegarle a las gallinas de Kakariko hace que llegue una bandada a atacarte (GamesRadar)."
+   ],
+   "cue": "Mostrar el giro de espada o la escena de tirar el bumeran en la cascada."
+  },
+  "guion": [
+   "Ahora, trucos y tecnicas. Y A Link to the Past esta lleno de secretos que se pasaban de boca en boca en el colegio.",
+   "El primero te lo ensenan apenas parte el juego: el giro de espada. Mantienes apretado el B, la espada brilla, la sueltas y Link gira golpeando todo a su alrededor.",
+   "Este movimiento debuto aca, en este juego, y desde ahi esta en todos los Zelda principales. Cuando te rodean, es tu mejor amigo.",
+   "[PAUSA: mostrar el giro de espada en la TarroVision]",
+   "El segundo: el hada en la botella. Atrapas un hada con la red y la guardas. Si se te acaban los corazones, el hada sale sola y te revive. Es como andar con una vida extra en el bolsillo.",
+   "Y el tercero: las fuentes de las hadas. En la Cascada de los Deseos tiras tu bumeran al agua, el hada te pregunta si se te cayo, le dices la verdad, y te devuelve el Bumeran Magico, que llega mucho mas lejos.",
+   "En la Laguna de la Felicidad le tiras rupias, y cuando juntas cien, te sube la capacidad de bombas o de flechas.",
+   "O sea, el juego premia al que explora y se tira al agua. Literal.",
+   "[PAUSA: preguntarle a Coco si encontro las fuentes solo o con una revista]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://zeldawiki.wiki/wiki/Spin_Attack",
+   "https://zeldadungeon.net/wiki/A_Link_to_the_Past_Items",
+   "https://www.zeldadungeon.net/Zelda03WeaponUpgrades.php",
+   "https://www.gamesradar.com/the-legend-of-zelda-a-link-to-the-past-cheats"
+  ]
+ },
+ "resena-sonic-the-hedgehog": {
+  "trucos": [
+   [
+    "ELIGE TU NIVEL",
+    "Arriba, abajo, izquierda, derecha en el titulo, luego A + Start"
+   ],
+   [
+    "EL ANILLO GIGANTE",
+    "Llega al final del acto con 50 anillos y entras a la etapa especial"
+   ],
+   [
+    "MODO DEBUG",
+    "Sonic se transforma en objetos y los pone donde quieras"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Seleccion de nivel (Genesis): en la pantalla de titulo, arriba, abajo, izquierda, derecha; suena un anillo; despues mantienes A y aprietas Start. En una consola japonesa con el juego japones son tres abajo (TCRF; Sonic Stadium).",
+    "Etapa especial: si terminas el acto 1 o 2 de una zona con 50 anillos o mas, aparece un anillo gigante; saltas dentro y entras al laberinto giratorio donde esta la Esmeralda del Caos. Cada 50 anillos dentro de la etapa dan un continue (Wikipedia; Sonic Stadium).",
+    "Final bueno: con las seis esmeraldas (el juego tiene seis, no siete) se ve el final completo; si te falta alguna, Robotnik sale haciendo malabares con las que no juntaste (Wikipedia; Sonic Stadium).",
+    "Modo debug (version internacional): en el titulo, arriba, C, abajo, C, izquierda, C, derecha, C; luego A mantenido + Start hasta que aparezca Sonic. En el nivel, B transforma a Sonic en objeto, A cambia el objeto y C lo pone (TCRF; Sonic Stadium).",
+    "Se pueden combinar: primero el codigo de seleccion de nivel, una direccion tras el sonido del anillo, y luego el del debug (TCRF)."
+   ],
+   "cue": "Mostrar el anillo gigante al final de Green Hill acto 1, o Sonic convertido en un anillo en modo debug."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Y el primer Sonic tiene codigos que media generacion se sabia de memoria.",
+   "El primero: elegir el nivel. En la pantalla de titulo apretas arriba, abajo, izquierda, derecha. Suena un anillo. Despues mantienes A y le das Start, y puedes partir en la zona que quieras.",
+   "Perfecto para practicar esa zona que no te salia, sin tener que pasar todo el juego de nuevo.",
+   "[PAUSA: mostrar el menu de seleccion de nivel]",
+   "El segundo no es codigo, es tecnica: el anillo gigante. Si llegas al final del primer o segundo acto con cincuenta anillos o mas, aparece un anillo enorme. Saltas dentro y entras a la etapa especial, ese laberinto que gira.",
+   "Ahi estan las Esmeraldas del Caos. Y si juntas las seis, ves el final completo. Si te falta alguna, Robotnik aparece haciendo malabares con las que no tienes.",
+   "Y el tercero, el favorito de los curiosos: el modo debug. Con otro codigo en el titulo, Sonic se puede transformar en cualquier objeto del juego y ponerlo donde quiera. Anillos, resortes, enemigos.",
+   "Basicamente, te deja jugar a ser el disenador del nivel. En 1991. Una locura.",
+   "[PAUSA: preguntarle a Coco si alguna vez junto las seis esmeraldas]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.tcrf.net/Sonic_the_Hedgehog_(Genesis)",
+   "https://www.sonicstadium.org/wiki/games/mainline/sonic-the-hedgehog-16-bit/",
+   "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)"
+  ]
+ },
+ "resena-sonic-the-hedgehog-2": {
+  "trucos": [
+   [
+    "POSTES CON 50 ANILLOS",
+    "Toca un poste con 50 anillos y salta a la etapa especial"
+   ],
+   [
+    "SUPER SONIC",
+    "Con las 7 esmeraldas, junta 50 anillos y salta"
+   ],
+   [
+    "EL MENU SECRETO",
+    "En el test de sonido: 19, 65, 09, 17 y Start"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Etapa especial: en Sonic 2 se entra pasando por un poste de control (star post) con 50 anillos o mas; aparecen estrellas girando encima y saltas dentro. Al terminar vuelves al mismo poste (Wikipedia, Sonic 2).",
+    "Super Sonic: con las siete Esmeraldas del Caos, juntas 50 anillos y saltas. Pierde un anillo por segundo, asi que hay que seguir recogiendo (Wikipedia; Fanatical; StrategyWiki).",
+    "Seleccion de nivel: en Opciones, Sound Test, tocas 19, 65, 09, 17, Start; vuelves al titulo y mantienes A + Start (StrategyWiki, Cheats; Fanatical).",
+    "Desde la seleccion de nivel, tocar 04, 01, 02, 06 en el test de sonido da las siete esmeraldas sin ganarlas (StrategyWiki; Fanatical). Debug: 01, 09, 09, 02, 01, 01, 02, 04 y B + Start al elegir zona (StrategyWiki)."
+   ],
+   "cue": "Mostrar a Sonic transformandose en Super Sonic, o las estrellas sobre un poste con 50 anillos."
+  },
+  "guion": [
+   "Trucos y tecnicas. Y Sonic 2 tiene uno de los secretos mas famosos de toda la Mega Drive.",
+   "Primero lo basico: los postes. Cada vez que pasas por un poste de control con cincuenta anillos o mas, aparecen unas estrellas girando encima. Saltas dentro y entras a la etapa especial, la del tubo en 3D.",
+   "Asi que el truco es cuidar los anillos hasta el poste, no gastarlos. Y despues de la etapa vuelves al mismo poste.",
+   "[PAUSA: mostrar las estrellas sobre el poste]",
+   "Y eso lleva al segundo: Super Sonic. Si juntas las siete Esmeraldas del Caos, juntas cincuenta anillos y saltas, Sonic se pone dorado, mas rapido y casi invencible.",
+   "Eso si, pierde un anillo por segundo. Asi que tienes que seguir corriendo y recogiendo, o se te acaba.",
+   "Y el tercero, el de los que no tenian paciencia: el menu secreto. En el test de sonido tocas el 19, el 65, el 09 y el 17, y le das Start. Vuelves al titulo, mantienes A, Start, y aparece la seleccion de nivel.",
+   "Y desde ahi hay otro codigo que te da las siete esmeraldas de una. Super Sonic sin sufrir.",
+   "[PAUSA: preguntarle a Coco si lo saco a la buena o con el codigo]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2",
+   "https://strategywiki.org/wiki/Sonic_the_Hedgehog_2/Cheats",
+   "https://www.fanatical.com/en/blog/how-to-get-super-sonic-cheat"
+  ]
+ },
+ "resena-star-fox": {
+  "trucos": [
+   [
+    "EL AGUJERO NEGRO",
+    "En los asteroides de la ruta 1, rompe los rojos y pasa por el centro"
+   ],
+   [
+    "FUERA DE ESTA DIMENSION",
+    "Ruta 3: rompe el segundo asteroide gigante y vuela al pajaro"
+   ],
+   [
+    "LA TRAGAMONEDAS",
+    "El jefe secreto solo cae si le sacas tres sietes"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Agujero negro (ruta 1, cinturon de asteroides): hay grupos de asteroides grises girando alrededor de uno rojizo. Rompes el rojizo y pasas por el centro; despues del tercero aparece un asteroide con cara. Le disparas y se abre el agujero negro (gameranx; Pughoof Gaming; Almar's Guides).",
+    "Dentro del agujero negro hay tres portales: a Sector Y (ruta 2), a Sector Z (ruta 3) y directo a Venom. Si no entras a ninguno, el nivel se repite (Pughoof Gaming; gameranx).",
+    "Out of This Dimension (ruta 3, cinturon de asteroides): rompes el segundo asteroide gigante de la derecha y sale un pajaro de papel. No le dispares: vuela directo a su pecho (gameranx; Pughoof Gaming). Almar's Guides dice que conviene tener el cannon de plasma.",
+    "Adentro: aviones de papel y un jefe que es una maquina tragamonedas sin barra de vida; solo cae con 7-7-7. Despues los creditos hay que dispararlos hasta formar THE END (gameranx; Hardcore Gaming 101).",
+    "El nivel secreto no tiene final normal: es un guino de los desarrolladores a los que exploraban."
+   ],
+   "cue": "Mostrar el asteroide con cara o la tragamonedas en la TarroVision."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Y Star Fox esconde dos de los secretos mas raros de la Super Nintendo.",
+   "El primero: el agujero negro. En la ruta uno, en el cinturon de asteroides, vas a ver grupos de rocas grises girando alrededor de una rojiza. Rompes la rojiza y pasas volando justo por el centro.",
+   "Haces eso tres veces y aparece un asteroide con cara. Le disparas, y se abre un agujero negro. Adentro hay tres portales: uno a Sector Y, otro a Sector Z, y otro directo a Venom.",
+   "[PAUSA: mostrar el asteroide con cara]",
+   "El segundo es todavia mas loco. En la ruta tres, en los asteroides, rompes el segundo asteroide gigante de la derecha y sale un pajaro de papel. No le dispares. Vuela directo a su pecho.",
+   "Y llegas a Fuera de esta Dimension. Un nivel con aviones de papel, colores raros, y una musica que no se parece a nada del resto del juego.",
+   "Y el tercero esta ahi mismo: el jefe es una maquina tragamonedas. No tiene barra de vida. La unica forma de ganarle es dispararle hasta que salgan tres sietes.",
+   "Y despues hay que dispararle a los creditos hasta que digan THE END. Los desarrolladores le dejaron un premio al que se atreviera a explorar.",
+   "[PAUSA: preguntarle a Coco si alguna vez llego a la tragamonedas]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://gameranx.com/features/id/122421/article/snes-classic-star-fox-how-to-access-secret-levels-easter-eggs-guide/",
+   "https://www.pughoofgaming.com/?p=846",
+   "https://almarsguides.com/retro/walkthroughs/snes/games/starfox/",
+   "https://www.hardcoregaming101.net/star-fox/"
+  ]
  }
 }

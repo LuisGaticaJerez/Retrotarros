@@ -81,6 +81,20 @@
    ]
   },
   "07": {
+   "minutos": 2.5,
+   "guion": [
+    "Trucos y tecnicas. Y Sonic 2 tiene uno de los secretos mas famosos de toda la Mega Drive.",
+    "Primero lo basico: los postes. Cada vez que pasas por un poste de control con cincuenta anillos o mas, aparecen unas estrellas girando encima. Saltas dentro y entras a la etapa especial, la del tubo en 3D.",
+    "Asi que el truco es cuidar los anillos hasta el poste, no gastarlos. Y despues de la etapa vuelves al mismo poste.",
+    "[PAUSA: mostrar las estrellas sobre el poste]",
+    "Y eso lleva al segundo: Super Sonic. Si juntas las siete Esmeraldas del Caos, juntas cincuenta anillos y saltas, Sonic se pone dorado, mas rapido y casi invencible.",
+    "Eso si, pierde un anillo por segundo. Asi que tienes que seguir corriendo y recogiendo, o se te acaba.",
+    "Y el tercero, el de los que no tenian paciencia: el menu secreto. En el test de sonido tocas el 19, el 65, el 09 y el 17, y le das Start. Vuelves al titulo, mantienes A, Start, y aparece la seleccion de nivel.",
+    "Y desde ahi hay otro codigo que te da las siete esmeraldas de una. Super Sonic sin sufrir.",
+    "[PAUSA: preguntarle a Coco si lo saco a la buena o con el codigo]"
+   ]
+  },
+  "08": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido.",
@@ -95,7 +109,7 @@
     "Y el sonido de los anillos cayendo es reconocible para cualquiera que haya jugado un Sonic, de cualquier generacion."
    ]
   },
-  "08": {
+  "09": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -107,7 +121,7 @@
     "Nuestro veredicto: JUEGAZO."
    ]
   },
-  "09": {
+  "10": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿lo jugaste en Mega Drive o en Master System? ¿Y quien era Tails cuando jugaban de a dos?",
@@ -117,6 +131,8 @@
  },
  "fuentes": [
   "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2",
-  "https://gameinformer.com/b/features/archive/2017/11/21/the-behind-the-scenes-story-of-how-sonic-2-became-sega-ace-in-the-hole.aspx"
+  "https://gameinformer.com/b/features/archive/2017/11/21/the-behind-the-scenes-story-of-how-sonic-2-became-sega-ace-in-the-hole.aspx",
+  "https://strategywiki.org/wiki/Sonic_the_Hedgehog_2/Cheats",
+  "https://www.fanatical.com/en/blog/how-to-get-super-sonic-cheat"
  ]
 }
