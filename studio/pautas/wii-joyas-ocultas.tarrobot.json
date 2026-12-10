@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "slug": "wii-joyas-ocultas",
+  "episodio": "Joyas ocultas de Wii",
+  "creado": "2026-12-10",
+  "actualizado": "2026-12-10",
+  "voz": "es-CL-CatalinaNeural",
+  "pitch": "+12Hz",
+  "rate": "+0%",
+  "top": 10,
+  "datos": [
+    {
+      "id": "wii-joyas-ocultas-1",
+      "tema": "Little King's Story",
+      "texto": "Little King's Story, dos mil nueve. Un niño encuentra una corona y se vuelve rey. Ochenta y siete en Metacritic, y vendió poquísimo.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2009,
+      "editor": "XSEED Games",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El rey más chico... con la nota más grande."
+    },
+    {
+      "id": "wii-joyas-ocultas-2",
+      "tema": "Sin & Punishment: Star Successor",
+      "texto": "Sin and Punishment, Star Successor, de Treasure, dos mil diez. Disparos sin parar con el Wii Remote. Ochenta y siete en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2010,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "La secuela de un juego que en América casi nadie conoció."
+    },
+    {
+      "id": "wii-joyas-ocultas-3",
+      "tema": "Zack & Wiki",
+      "texto": "Zack and Wiki, de Capcom, dos mil siete. Un niño pirata y su mono que se convierte en campana. Ochenta y siete en Metacritic... y casi nadie lo compró.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2007,
+      "editor": "Capcom",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El pirata que nadie abordó."
+    },
+    {
+      "id": "wii-joyas-ocultas-4",
+      "tema": "Boom Blox Bash Party",
+      "texto": "Boom Blox Bash Party, dos mil nueve. El juego de bloques que ayudó a crear Steven Spielberg. Ochenta y seis en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2009,
+      "editor": "Electronic Arts",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Spielberg hizo un juego... y casi nadie lo vio."
+    },
+    {
+      "id": "wii-joyas-ocultas-5",
+      "tema": "Tatsunoko vs. Capcom",
+      "texto": "Tatsunoko versus Capcom, dos mil diez. Ryu contra los héroes del anime japonés. Ochenta y cinco en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2010,
+      "editor": "Capcom",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Ryu contra Gatchaman: el crossover que casi no sale de Japón."
+    },
+    {
+      "id": "wii-joyas-ocultas-6",
+      "tema": "No More Heroes 2",
+      "texto": "No More Heroes dos, dos mil diez. Travis Touchdown y su espada láser. Ochenta y cuatro en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2010,
+      "editor": "Ubisoft",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Agita el control para recargar la espada."
+    },
+    {
+      "id": "wii-joyas-ocultas-7",
+      "tema": "Dead Space: Extraction",
+      "texto": "Dead Space Extraction, dos mil nueve. La precuela de Dead Space, solo para Wii. Ochenta y dos en Metacritic, y nueve mil copias en su primera semana.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2009,
+      "editor": "Electronic Arts",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Terror en la consola de Wii Sports."
+    },
+    {
+      "id": "wii-joyas-ocultas-8",
+      "tema": "Trauma Team",
+      "texto": "Trauma Team, de Atlus, dos mil diez. Seis doctores, seis formas de jugar. Ochenta y dos en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2010,
+      "editor": "Atlus",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El Wii Remote como bisturí."
+    },
+    {
+      "id": "wii-joyas-ocultas-9",
+      "tema": "de Blob",
+      "texto": "de Blob, dos mil ocho. Una gota de pintura que le devuelve el color a una ciudad gris. Ochenta y dos en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2008,
+      "editor": "THQ",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Cada color, un instrumento."
+    },
+    {
+      "id": "wii-joyas-ocultas-10",
+      "tema": "Muramasa",
+      "texto": "Muramasa, The Demon Blade, de Vanillaware, dos mil nueve. Acción en dos D dibujada a mano. Ochenta y uno en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2009,
+      "editor": "Ignition",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Un grabado japonés que se mueve."
+    }
+  ]
+}

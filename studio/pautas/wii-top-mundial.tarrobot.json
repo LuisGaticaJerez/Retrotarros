@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "slug": "wii-top-mundial",
+  "episodio": "Top 10 Wii los mejores juegos segun la critica",
+  "creado": "2026-12-10",
+  "actualizado": "2026-12-10",
+  "voz": "es-CL-CatalinaNeural",
+  "pitch": "+12Hz",
+  "rate": "+0%",
+  "top": 10,
+  "datos": [
+    {
+      "id": "wii-top-mundial-1",
+      "tema": "Super Mario Galaxy 2",
+      "texto": "Super Mario Galaxy dos, de Nintendo, dos mil diez. Iba a ser una expansión chica y terminó siendo una secuela completa, con Yoshi de vuelta. Noventa y ocho en Metacritic: la nota más alta de toda la Wii.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2010,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Querían hacer un Galaxy y medio... y les salió un Galaxy dos entero."
+    },
+    {
+      "id": "wii-top-mundial-2",
+      "tema": "The Legend of Zelda: Twilight Princess",
+      "texto": "Zelda, Twilight Princess, dos mil seis. Link convertido en lobo, y en Wii el mapa está al revés, como en un espejo, para que el espadazo fuera con la mano derecha. Noventa y cinco en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2006,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Link es zurdo... pero en Wii le dieron vuelta el mundo entero."
+    },
+    {
+      "id": "wii-top-mundial-3",
+      "tema": "Super Smash Bros. Brawl",
+      "texto": "Super Smash Bros Brawl, dos mil ocho. El Smash que trajo a Sonic y a Solid Snake. Famitsu le dio cuarenta de cuarenta, y vendió más de trece millones.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2008,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Mario y Sonic en el mismo ring: en los noventa nadie te lo creía."
+    },
+    {
+      "id": "wii-top-mundial-4",
+      "tema": "Xenoblade Chronicles",
+      "texto": "Xenoblade Chronicles, de Monolith Soft. Un mundo sobre dos titanes gigantes. En América no iba a salir, y una campaña de fans lo trajo en dos mil doce. Noventa y dos en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2012,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Los fans pidieron tanto que la lluvia llegó."
+    },
+    {
+      "id": "wii-top-mundial-5",
+      "tema": "Metroid Prime 3: Corruption",
+      "texto": "Metroid Prime tres, Corruption, de Retro Studios, dos mil siete. Samus apuntando con el Wii Remote en la mano. Ajustar los controles les tomó casi un año. Noventa en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2007,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Apuntar con la mano: en dos mil siete eso era ciencia ficción."
+    },
+    {
+      "id": "wii-top-mundial-6",
+      "tema": "Donkey Kong Country Returns",
+      "texto": "Donkey Kong Country Returns, de Retro Studios, dos mil diez. Miyamoto les dijo: Donkey Kong es mi hijo, más les vale hacerlo bien. Ochenta y siete en Metacritic y más de seis millones vendidos.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2010,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Miyamoto les encargó a su hijo... y se lo devolvieron campeón."
+    },
+    {
+      "id": "wii-top-mundial-7",
+      "tema": "Kirby's Epic Yarn",
+      "texto": "Kirby's Epic Yarn, dos mil diez. Un mundo de lana donde Kirby no puede morir. Empezó como el juego de otro personaje, el príncipe Fluff. Ochenta y seis en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2010,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Kirby de lana: el único juego que da ganas de tejer."
+    },
+    {
+      "id": "wii-top-mundial-8",
+      "tema": "Punch-Out!!",
+      "texto": "Punch Out, dos mil nueve. Little Mac vuelve al ring después de quince años, con Glass Joe, King Hippo y Donkey Kong de rival secreto. Ochenta y seis en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2009,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Glass Joe sigue perdiendo... pero ahora en alta definición."
+    },
+    {
+      "id": "wii-top-mundial-9",
+      "tema": "Super Paper Mario",
+      "texto": "Super Paper Mario, dos mil siete. Iba a ser de GameCube y terminó siendo el primer Mario de Wii. Mario de papel que se da vuelta de dos de a tres de. Ochenta y cinco en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2007,
+      "editor": "Nintendo",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Mario de papel: cuidado con dejarlo cerca de la estufa."
+    },
+    {
+      "id": "wii-top-mundial-10",
+      "tema": "Monster Hunter Tri",
+      "texto": "Monster Hunter Tri, de Capcom, dos mil diez. Iba a ser de PlayStation tres y terminó en Wii. Famitsu le dio cuarenta de cuarenta, y trajo la caza bajo el agua. Ochenta y cuatro en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2010,
+      "editor": "Capcom",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Cazar el mismo monstruo veinte veces... y querer cazarlo una más."
+    }
+  ]
+}

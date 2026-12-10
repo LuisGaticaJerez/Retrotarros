@@ -1,0 +1,123 @@
+{
+  "version": 1,
+  "slug": "wii-top-peores",
+  "episodio": "Top 10 Wii los peores juegos",
+  "creado": "2026-12-10",
+  "actualizado": "2026-12-10",
+  "voz": "es-CL-CatalinaNeural",
+  "pitch": "+12Hz",
+  "rate": "+0%",
+  "top": 10,
+  "datos": [
+    {
+      "id": "wii-top-peores-1",
+      "tema": "Action Girlz Racing",
+      "texto": "Action Girlz Racing, dos mil ocho. Carreras de autos y motos de agua de un juego europeo viejo. IGN le puso cero coma ocho de diez, y lo llamó posiblemente el peor juego de Wii de ese año.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2008,
+      "editor": "Conspiracy",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Cero coma ocho... y el coma ocho fue por la caja."
+    },
+    {
+      "id": "wii-top-peores-2",
+      "tema": "Balls of Fury",
+      "texto": "Balls of Fury, dos mil siete. El juego de la comedia de ping pong. En DS sacó seis coma cinco en IGN... en Wii, uno coma dos. Diecinueve en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2007,
+      "editor": "Black Lantern",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Perdió el partido de ping pong contra Wii Play, que venía de regalo."
+    },
+    {
+      "id": "wii-top-peores-3",
+      "tema": "Anubis II",
+      "texto": "Anubis dos, dos mil siete. Se llama Anubis dos, pero nunca existió un Anubis uno. La crítica dijo que era una copia de Ninjabread Man. Diecinueve en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2007,
+      "editor": "Conspiracy",
+      "fuente": "pauta-manual",
+      "reaccion_short": "La secuela de nada: el único dos que no tiene uno."
+    },
+    {
+      "id": "wii-top-peores-4",
+      "tema": "Ninjabread Man",
+      "texto": "Ninjabread Man, dos mil siete. Un ninja de galleta de jengibre, con solo tres niveles. Veinte en Metacritic, y para WatchMojo, el peor juego de toda la Wii.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2007,
+      "editor": "Conspiracy",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El único ninja que se rompe si lo mojas en la leche."
+    },
+    {
+      "id": "wii-top-peores-5",
+      "tema": "Billy the Wizard",
+      "texto": "Billy the Wizard, dos mil siete. Un niño mago con anteojos que corre en escoba. Se iba a llamar Barry Hatter. IGN le puso dos de diez.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2007,
+      "editor": "Conspiracy",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Barry Hatter no pasó el examen de la escuela de magia."
+    },
+    {
+      "id": "wii-top-peores-6",
+      "tema": "Game Party",
+      "texto": "Game Party, de Midway, dos mil siete. Dardos y hockey de mesa para toda la familia. Eurogamer le puso uno de diez... y la serie vendió más de tres millones.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2007,
+      "editor": "Midway",
+      "fuente": "pauta-manual",
+      "reaccion_short": "La crítica perdió, y la caja ganó."
+    },
+    {
+      "id": "wii-top-peores-7",
+      "tema": "Cruis'n",
+      "texto": "Cruisn, de Midway, dos mil siete. Iba a ser el juego de Rápido y Furioso, pero no consiguieron la licencia. Veinticinco en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2007,
+      "editor": "Midway",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Rápido y Furioso sin licencia: quedó lento y molesto."
+    },
+    {
+      "id": "wii-top-peores-8",
+      "tema": "Chicken Shoot",
+      "texto": "Chicken Shoot, dos mil siete. Un juego gratis de computador, vendido en caja para Wii siete años después. Veintisiete en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2007,
+      "editor": "DSI Games",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El pollo era gratis... y en Wii lo cobraron a precio de pollo asado."
+    },
+    {
+      "id": "wii-top-peores-9",
+      "tema": "Alvin and the Chipmunks",
+      "texto": "Alvin y las ardillas, dos mil siete. Un juego de ritmo con cuarenta canciones cantadas con voz acelerada. Treinta en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2007,
+      "editor": "Brash Entertainment",
+      "fuente": "pauta-manual",
+      "reaccion_short": "Alvin pidió silencio... y la crítica se lo dio."
+    },
+    {
+      "id": "wii-top-peores-10",
+      "tema": "Major Minor's Majestic March",
+      "texto": "Major Minor's Majestic March, dos mil nueve. Del creador de PaRappa: diriges una banda con el Wii Remote como bastón. El control no seguía el ritmo. Cuarenta y seis en Metacritic.",
+      "estado": "talking",
+      "consola": "Wii",
+      "ano": 2009,
+      "editor": "Majesco",
+      "fuente": "pauta-manual",
+      "reaccion_short": "El tambor mayor perdió el compás."
+    }
+  ]
+}
