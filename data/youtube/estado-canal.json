@@ -1,7 +1,17 @@
 {
-  "fecha": "2026-12-09",
-  "generado": "2026-12-09T12:44:29+00:00",
+  "fecha": "2026-12-11",
+  "generado": "2026-12-11T12:39:41+00:00",
   "videos": [
+    {
+      "id": "nWf2887pcXs",
+      "titulo": "The Lost Vikings (1993): ¿sigue siendo ingenioso jugar con tres vikingos a la vez? | Retroreseñas",
+      "estado": "publicado",
+      "privacidad": "public",
+      "publicacion_programada": null,
+      "subido": "2026-12-10T23:30:35Z",
+      "vistas": 24,
+      "duracion": "PT33M10S"
+    },
     {
       "id": "tntAoYODFKs",
       "titulo": "Top 10 PS1 Más Caros: los mas caros del 2026",
@@ -9,7 +19,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-06T23:30:14Z",
-      "vistas": 450,
+      "vistas": 561,
       "duracion": "PT45M44S"
     },
     {
@@ -19,7 +29,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-03T23:30:30Z",
-      "vistas": 118,
+      "vistas": 191,
       "duracion": "PT26M9S"
     },
     {
@@ -29,7 +39,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-01T23:30:18Z",
-      "vistas": 712,
+      "vistas": 756,
       "duracion": "PT22M47S"
     },
     {
@@ -39,7 +49,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-30T02:18:47Z",
-      "vistas": 927,
+      "vistas": 1007,
       "duracion": "PT41M18S"
     },
     {
@@ -59,7 +69,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-24T23:30:03Z",
-      "vistas": 539,
+      "vistas": 633,
       "duracion": "PT31M32S"
     },
     {
@@ -69,7 +79,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-22T23:30:13Z",
-      "vistas": 423,
+      "vistas": 425,
       "duracion": "PT43M37S"
     },
     {
@@ -79,7 +89,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-19T23:30:37Z",
-      "vistas": 168,
+      "vistas": 170,
       "duracion": "PT23M21S"
     },
     {
@@ -99,7 +109,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-15T23:30:03Z",
-      "vistas": 312,
+      "vistas": 370,
       "duracion": "PT35M2S"
     },
     {
@@ -119,7 +129,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-11T02:31:31Z",
-      "vistas": 890,
+      "vistas": 891,
       "duracion": "PT23M21S"
     },
     {
@@ -159,7 +169,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-29T23:30:36Z",
-      "vistas": 201,
+      "vistas": 202,
       "duracion": "PT29M36S"
     },
     {
@@ -209,7 +219,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-18T23:30:00Z",
-      "vistas": 1650,
+      "vistas": 1651,
       "duracion": "PT39M53S"
     },
     {
@@ -449,7 +459,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-08-28T22:01:46Z",
-      "vistas": 27921,
+      "vistas": 27923,
       "duracion": "PT1M2S"
     },
     {
@@ -493,14 +503,14 @@
       "duracion": "PT12M31S"
     },
     {
-      "id": "jI2DI6ow8mU",
-      "titulo": "Super Metroid: ¿envejeció bien el original metroidvania? | RetroReseñas",
+      "id": "RkRTO4KBRBg",
+      "titulo": "Zombies Ate My Neighbors: ¿envejeció bien el shooter de LucasArts? | Retroreseñas",
       "estado": "publicado",
       "privacidad": "public",
       "publicacion_programada": null,
-      "subido": "2026-08-19T00:30:38Z",
-      "vistas": 297,
-      "duracion": "PT12M49S"
+      "subido": "2026-08-21T00:30:02Z",
+      "vistas": 3971,
+      "duracion": "PT12M31S"
     },
     {
       "id": "cY86g2u0rV0",
@@ -809,7 +819,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-06-13T04:44:51Z",
-      "vistas": 117,
+      "vistas": 118,
       "duracion": "PT38M11S"
     },
     {
@@ -989,7 +999,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-05-22T02:00:21Z",
-      "vistas": 82,
+      "vistas": 83,
       "duracion": "PT28M16S"
     },
     {
