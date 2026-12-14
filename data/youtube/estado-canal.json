@@ -1,7 +1,17 @@
 {
-  "fecha": "2026-12-11",
-  "generado": "2026-12-11T12:39:41+00:00",
+  "fecha": "2026-12-14",
+  "generado": "2026-12-14T19:06:40+00:00",
   "videos": [
+    {
+      "id": "ZZwq09BZunQ",
+      "titulo": "Los 10 mejores juegos de PS2 según la crítica (Top 10 mundial)",
+      "estado": "publicado",
+      "privacidad": "public",
+      "publicacion_programada": null,
+      "subido": "2026-12-13T23:30:32Z",
+      "vistas": 78,
+      "duracion": "PT43M10S"
+    },
     {
       "id": "nWf2887pcXs",
       "titulo": "The Lost Vikings (1993): ¿sigue siendo ingenioso jugar con tres vikingos a la vez? | Retroreseñas",
@@ -9,7 +19,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-10T23:30:35Z",
-      "vistas": 24,
+      "vistas": 195,
       "duracion": "PT33M10S"
     },
     {
@@ -19,7 +29,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-06T23:30:14Z",
-      "vistas": 561,
+      "vistas": 570,
       "duracion": "PT45M44S"
     },
     {
@@ -29,7 +39,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-03T23:30:30Z",
-      "vistas": 191,
+      "vistas": 311,
       "duracion": "PT26M9S"
     },
     {
@@ -39,7 +49,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-01T23:30:18Z",
-      "vistas": 756,
+      "vistas": 826,
       "duracion": "PT22M47S"
     },
     {
@@ -49,7 +59,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-30T02:18:47Z",
-      "vistas": 1007,
+      "vistas": 1155,
       "duracion": "PT41M18S"
     },
     {
@@ -59,7 +69,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-26T23:30:30Z",
-      "vistas": 158,
+      "vistas": 159,
       "duracion": "PT24M26S"
     },
     {
@@ -69,7 +79,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-24T23:30:03Z",
-      "vistas": 633,
+      "vistas": 742,
       "duracion": "PT31M32S"
     },
     {
@@ -79,7 +89,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-22T23:30:13Z",
-      "vistas": 425,
+      "vistas": 427,
       "duracion": "PT43M37S"
     },
     {
@@ -89,7 +99,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-19T23:30:37Z",
-      "vistas": 170,
+      "vistas": 172,
       "duracion": "PT23M21S"
     },
     {
@@ -109,7 +119,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-15T23:30:03Z",
-      "vistas": 370,
+      "vistas": 470,
       "duracion": "PT35M2S"
     },
     {
@@ -119,7 +129,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-12T23:30:22Z",
-      "vistas": 125,
+      "vistas": 127,
       "duracion": "PT17M40S"
     },
     {
@@ -129,7 +139,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-11T02:31:31Z",
-      "vistas": 891,
+      "vistas": 892,
       "duracion": "PT23M21S"
     },
     {
@@ -139,7 +149,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-08T23:30:39Z",
-      "vistas": 77,
+      "vistas": 79,
       "duracion": "PT41M21S"
     },
     {
@@ -149,7 +159,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-06T00:03:10Z",
-      "vistas": 270,
+      "vistas": 272,
       "duracion": "PT32M15S"
     },
     {
@@ -159,7 +169,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-03T23:30:18Z",
-      "vistas": 75,
+      "vistas": 76,
       "duracion": "PT18M36S"
     },
     {
@@ -169,7 +179,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-29T23:30:36Z",
-      "vistas": 202,
+      "vistas": 205,
       "duracion": "PT29M36S"
     },
     {
@@ -179,7 +189,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-27T23:30:23Z",
-      "vistas": 293,
+      "vistas": 294,
       "duracion": "PT22M14S"
     },
     {
@@ -189,7 +199,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-25T23:30:35Z",
-      "vistas": 242,
+      "vistas": 243,
       "duracion": "PT40M47S"
     },
     {
@@ -229,7 +239,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-15T23:30:25Z",
-      "vistas": 413,
+      "vistas": 414,
       "duracion": "PT19M43S"
     },
     {
@@ -269,7 +279,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-07T01:00:11Z",
-      "vistas": 448,
+      "vistas": 449,
       "duracion": "PT17M40S"
     },
     {
@@ -333,6 +343,16 @@
       "duracion": "PT13M47S"
     },
     {
+      "id": "FV5PEI6LaHs",
+      "titulo": "Street Fighter 2: El juego que Capcom no le tenia Fe | RetroReseñas",
+      "estado": "publicado",
+      "privacidad": "public",
+      "publicacion_programada": null,
+      "subido": "2026-09-22T23:30:26Z",
+      "vistas": 700,
+      "duracion": "PT13M47S"
+    },
+    {
       "id": "Pd1kHoB4cx0",
       "titulo": "Top 10 juegos Game Boy Más Caros: no te los imaginas!!!",
       "estado": "publicado",
@@ -369,7 +389,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-09-13T23:30:35Z",
-      "vistas": 1120,
+      "vistas": 1121,
       "duracion": "PT37M38S"
     },
     {
@@ -503,16 +523,6 @@
       "duracion": "PT12M31S"
     },
     {
-      "id": "RkRTO4KBRBg",
-      "titulo": "Zombies Ate My Neighbors: ¿envejeció bien el shooter de LucasArts? | Retroreseñas",
-      "estado": "publicado",
-      "privacidad": "public",
-      "publicacion_programada": null,
-      "subido": "2026-08-21T00:30:02Z",
-      "vistas": 3971,
-      "duracion": "PT12M31S"
-    },
-    {
       "id": "cY86g2u0rV0",
       "titulo": "PS Vita: el Top 10 mundial según la crítica (2026)",
       "estado": "publicado",
@@ -559,7 +569,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-08-08T02:00:22Z",
-      "vistas": 780,
+      "vistas": 781,
       "duracion": "PT14M17S"
     },
     {
@@ -569,7 +579,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-08-06T02:00:34Z",
-      "vistas": 132,
+      "vistas": 134,
       "duracion": "PT11M39S"
     },
     {
@@ -889,7 +899,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-06-08T02:00:08Z",
-      "vistas": 251,
+      "vistas": 258,
       "duracion": "PT35M2S"
     },
     {
@@ -999,7 +1009,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-05-22T02:00:21Z",
-      "vistas": 83,
+      "vistas": 85,
       "duracion": "PT28M16S"
     },
     {
@@ -1019,7 +1029,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-05-16T03:13:21Z",
-      "vistas": 149,
+      "vistas": 150,
       "duracion": "PT28M52S"
     },
     {
@@ -1029,7 +1039,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-05-16T02:00:06Z",
-      "vistas": 356,
+      "vistas": 361,
       "duracion": "PT25M28S"
     },
     {
