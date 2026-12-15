@@ -123,6 +123,9 @@ def revisar(data: dict, out_slug: str) -> tuple[list[str], list[str]]:
     grafica = data.get("grafica")
     if grafica is not None and grafica not in GRAFICAS:
         errores.append(f"grafica '{grafica}' fuera de {GRAFICAS}")
+    cmp_formato = data.get("comparativa_formato")
+    if cmp_formato is not None and cmp_formato not in ("4:3", "16:9"):
+        errores.append(f"comparativa_formato '{cmp_formato}' debe ser '4:3' o '16:9'")
 
     vinetas = data.get("jugabilidad_vinetas")
     if vinetas is not None:
@@ -239,6 +242,8 @@ def _avisos(data: dict) -> list[str]:
             avisos.append("grafica nueva con varias plataformas y falta el campo plataformas (chips sin año)")
         if not data.get("trama") and not data.get("sin_trama"):
             avisos.append("grafica nueva sin slide LA TRAMA (es estandar desde 2026-11-30): agrega `trama` al DATA o una entrada en data/resenas/trama.json; si el juego no tiene trama, avisale a Luis y marca sin_trama=True solo con su ok")
+        if not data.get("comparativa_formato"):
+            avisos.append('grafica nueva sin comparativa_formato (estandar desde 2026-12-15): "4:3" hasta la generacion de PS1, "16:9" despues')
         if not data.get("trucos") and not data.get("sin_trucos"):
             avisos.append("grafica nueva sin slide TRUCOS Y TECNICAS (estandar desde 2026-12-05): agrega `trucos` al DATA o una entrada en data/resenas/trucos.json; si el juego no tiene trucos que valgan la pena, avisale a Luis y marca sin_trucos solo con su ok")
 
