@@ -55,6 +55,7 @@ import re
 from pathlib import Path
 
 import tarrovision as TV
+import comparativa as CMP
 from resena_lint import ESCALA_VEREDICTO, formatear, revisar
 from resena_teleprompter import generar_teleprompter, tiene_guion
 
@@ -438,6 +439,9 @@ def _slide_tarrovision_dual(num: int, ch_a: int, ch_b: int, notas_bloque, data: 
     (regla Luis 2026-07-26, ajuste post-captura: "es mejor ocuparlo en mostrar
     gameplay"). Las namebox quedan VACIAS a proposito -- el nombre se escribe
     encima en la edicion posterior, no se hardcodea."""
+    if data.get("comparativa_formato"):
+        # Comparativa nueva (Luis 2026-12-15): solo el titulo, TV nuevas a todo el ancho, 4:3 o 16:9.
+        return CMP.slide(num, data["comparativa_formato"], _notas(notas_bloque))
     v = TV.variante(data)
     return (
         f'<section class="slide"><span class="slide-num">{num:02d}</span>'
@@ -852,6 +856,8 @@ def generar_resena(data: dict, out_slug: str, lint: bool = True, teleprompter: b
         css += CSS_TRAMA
         if _con_tv(_trama(data)) and TV.variante(data) != "ancha":
             css += TV.css("ancha")   # la cinematica usa siempre la TV 16:9
+    if data.get("comparativa_formato"):
+        css += CMP.css(data["comparativa_formato"])
     if data.get("por_confirmar"):
         css += CSS_POR_CONFIRMAR
     if data.get("en_coleccion") == "familia" and data.get("familia_texto"):
