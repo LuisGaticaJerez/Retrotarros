@@ -966,6 +966,10 @@ nav.footer {
 .comp .dual-grid.w .dual-cell{gap:8px}
 .comp .dual-grid.w .dual-cell .tarrovision.ancha{width:calc((1920px - 40px)/2);max-height:none}
 .comp .dual-grid.w .dual-cell .tarrovision.cuatro3{width:min(calc((1920px - 40px)/2),calc((1080px - 56px - 64px - 12px - 46px - 10px - 62px - 118px)*4/3 + 56px));max-height:none}
+/* Etiquetas de nombre sin marco (Luis 2026-12-15): el espacio queda, el marco no,
+   asi el nombre se escribe al editar con el tamano de letra que haga falta. */
+.tv-namebox,.tv-namebox.ye,.tv-namebox.mg{border-color:transparent!important;background:none!important}
+.tv-namebox::before,.tv-namebox::after{display:none!important}
 </style>
 </head>
 <body>
