@@ -43,7 +43,8 @@ _TILDES = re.compile("[áéíóúüÁÉÍÓÚÜ]")
 def _bloques_notas(data: dict) -> tuple[str, ...]:
     """Bloques de notas esperados: los de siempre y, si la reseña trae slide de trama, `trama`."""
     return (BLOQUES_NOTAS + (("trama",) if data.get("trama") else ())
-            + (("trucos",) if data.get("trucos") else ()))
+            + (("trucos",) if data.get("trucos") else ())
+            + (("expansion",) if data.get("expansion") else ()))
 
 
 def _errores_trucos(data: dict) -> list[str]:
@@ -187,6 +188,14 @@ def _textos_nuevos(data: dict) -> list[tuple[str, str]]:
         for i, v in enumerate(trucos):
             if isinstance(v, (list, tuple)):
                 pares += [(f"trucos[{i}]", x) for x in v[:2] if isinstance(x, str)]
+    e = data.get("expansion")
+    if isinstance(e, dict):
+        for k in ("nombre", "titulo"):
+            if isinstance(e.get(k), str):
+                pares.append((f"expansion.{k}", e[k]))
+        for i, v in enumerate(e.get("vinetas") or []):
+            if isinstance(v, (list, tuple)):
+                pares += [(f"expansion.vinetas[{i}]", x) for x in v[:2] if isinstance(x, str)]
     t = data.get("trama")
     if isinstance(t, dict):
         for k in ("titulo", "premisa"):

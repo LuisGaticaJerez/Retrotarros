@@ -1,0 +1,96 @@
+{
+  "titulo": "Saga Warcraft · ranking",
+  "slides": {
+    "01": {
+      "minutos": 1,
+      "guion": [
+        "Bienvenidos al cierre de la miniserie de Warcraft.",
+        "Todo partio con un comentario de @ginko2218 en nuestra reseña de Diablo: 'seria pulento que reseñaran la saga de Warcraft, 1, 2 y 3, mas expansion'.",
+        "Hicimos las tres reseñas. Y hoy, como prometimos, armamos el ranking de la saga y vemos lado a lado como cambio en ocho años.",
+        "Gracias otra vez, ginko."
+      ]
+    },
+    "02": {
+      "minutos": 1,
+      "guion": [
+        "Antes del ranking, el criterio.",
+        "Manda el veredicto que le dimos a cada juego en su reseña: IMPRESCINDIBLE, JUEGAZO o MEMORABLE.",
+        "Despues pesa el legado: que dejo cada juego para la saga y para los videojuegos en general.",
+        "Y las expansiones cuentan junto a su juego: Beyond the Dark Portal va con el dos y The Frozen Throne va con el tres.",
+        "World of Warcraft no entra al ranking: es otro genero, y ademas tiene su propia reseña, que tambien nos pidieron."
+      ]
+    },
+    "03": {
+      "minutos": 2,
+      "guion": [
+        "Antes del ranking, miremos la evolucion. Tres pantallas, tres juegos, ocho años.",
+        "A la izquierda, 1994: Warcraft, Orcs and Humans, a 320 por 200 pixeles. Cuatro unidades por seleccion y caminos para construir.",
+        "Al medio, 1995: Warcraft II, a 640 por 480. Llegan el mar, el aire y la niebla de guerra.",
+        "Y a la derecha, 2002: Warcraft III, en 3D, con camara que se acerca, heroes y ciclo de dia y noche.",
+        "[PAUSA: dejar correr las tres pantallas y comentar que cambio]",
+        "En ocho años la saga paso del pixel al 3D. Y el estilo colorido, casi de comic, se mantuvo en los tres."
+      ]
+    },
+    "04": {
+      "minutos": 1.5,
+      "guion": [
+        "En el tercer lugar, el que partio todo: Warcraft, Orcs and Humans, de 1994.",
+        "Que quede claro: tercero no es ultimo. Sin este juego no existe ninguno de los otros dos.",
+        "Aqui nacieron Azeroth, Ventormenta, Medivh, el Portal Oscuro y la guerra entre orcos y humanos.",
+        "Lo hizo un equipo de unas veinte personas, tomando la idea de Dune II y sumando dos bandos con personalidad y el juego contra un amigo.",
+        "En la reseña le dimos MEMORABLE. Hoy se juega con la paciencia de 1994: cuatro unidades a la vez y caminos para construir. Pero con el remaster del 2024 se disfruta harto mas.",
+        "[PAUSA: mostrar el gameplay del original y comentar el recuerdo de cada uno]"
+      ]
+    },
+    "05": {
+      "minutos": 1.5,
+      "guion": [
+        "En el segundo lugar: Warcraft II, Tides of Darkness, de 1995, con su expansion Beyond the Dark Portal.",
+        "Este fue el juego que hizo grande a Blizzard. Lo hicieron en diez meses y vendio medio millon de copias en tres meses.",
+        "Trajo el petroleo, los barcos, los dragones, la magia y ocho jugadores en red. Y con la expansion, los primeros heroes con nombre propio.",
+        "En la reseña le dimos JUEGAZO.",
+        "Ojo, que fue una pelea cerrada. Si nos guiamos solo por la nota de la critica de la epoca, Warcraft II tiene incluso un promedio mas alto que el tres.",
+        "Pero el uno quedo un poco mas arriba por lo que vino despues. Ya van a ver.",
+        "[PAUSA: Luis y Coco discuten si el dos merecia el primer lugar]"
+      ]
+    },
+    "06": {
+      "minutos": 2,
+      "guion": [
+        "Y el numero uno de la saga: Warcraft III, Reign of Chaos, de 2002, con The Frozen Throne.",
+        "Cuatro razas que se juegan distinto, heroes que suben de nivel y una historia con Arthas, Thrall, Jaina e Illidan que todavia se cuenta.",
+        "Vendio mas de un millon de copias en su primer mes y GameSpot lo eligio juego del año.",
+        "Pero lo que lo pone arriba es el legado. De su editor de mapas salio Defense of the Ancients, y de ahi Dota 2 y League of Legends.",
+        "Y sus personajes son el corazon de World of Warcraft.",
+        "En la reseña le dimos IMPRESCINDIBLE. Es el mejor juego de la saga clasica.",
+        "[PAUSA: mostrar la cinematica de Arthas o un pedazo de gameplay]"
+      ]
+    },
+    "07": {
+      "minutos": 1,
+      "guion": [
+        "Y lo que vino despues es enorme.",
+        "En 2004, Blizzard llevo Azeroth a un mundo en linea: World of Warcraft. Con los personajes y el estilo de Warcraft III.",
+        "Despues vinieron Hearthstone, el juego de cartas, y Heroes of the Storm, que junta personajes de todas las sagas de Blizzard y que ya reseñamos en el canal.",
+        "Y en noviembre de 2024, para los treinta años, Blizzard saco los remasters del uno y del dos, y una gran actualizacion de Warcraft III.",
+        "Treinta años despues, la guerra entre orcos y humanos sigue."
+      ]
+    },
+    "08": {
+      "minutos": 0.5,
+      "guion": [
+        "Y para cerrar: la historia no termina aqui.",
+        "En la proxima reseña nos vamos a World of Warcraft, el juego que llevo Azeroth a millones de personas, y que tambien nos pidio la comunidad.",
+        "Cuentanos en los comentarios si estas de acuerdo con el ranking, o si para ti el dos era el numero uno.",
+        "Suscribete, activa la campana, y nos vemos en la proxima reseña retrotarristica."
+      ]
+    }
+  },
+  "fuentes": [
+    "https://en.wikipedia.org/wiki/Warcraft_II:_Tides_of_Darkness",
+    "https://en.wikipedia.org/wiki/Warcraft_III:_Reign_of_Chaos",
+    "https://www.gamesradar.com/making-of-warcraft-orcs-and-humans",
+    "https://kotaku.com/the-inside-story-of-the-making-of-warcraft-part-2-5935230",
+    "https://news.blizzard.com/en-us/article/24148499/catch-up-on-the-future-of-warcraft-with-the-warcraft-30th-anniversary-direct"
+  ]
+}

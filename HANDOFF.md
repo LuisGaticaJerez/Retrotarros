@@ -6,6 +6,12 @@
 
 TarroDL, TarroStudio, TarroBot y TarroLauncher tienen repo propio en `D:\Recursos Retrotarros\TarroTools\` (ver la tabla en `CLAUDE.md` y `docs/tarrobot/plan-separacion-tarrobot-studio.md`). **Trabajo sobre una herramienta = sesión aparte en su repo.** Este repo es solo contenido. Quedan aquí `tarrobot.py`, `capture-slides.py` y `_studio_layout.py`. El sync `sync-tarrobot-to-drive.ps1` lleva solo datos; el panel se publica con `publicar-en-drive.ps1` de TarroStudio.
 
+## Miniserie Warcraft (2026-12-16): tres reseñas pedidas + cierre
+
+**Hecho (rama `claude/project-thread-cxdgui`, PR a master):** pedido de @ginko2218 en la reseña de Diablo; Luis eligió la miniserie. `resena-warcraft-orcs-and-humans-pedido`, `resena-warcraft-ii-tides-of-darkness-pedido` (con Beyond the Dark Portal) y `resena-warcraft-iii-reign-of-chaos-pedido` (con The Frozen Throne), con gráfica nueva, trama, trucos, comparativa nueva, teleprompter y kit; y el cierre `saga-warcraft` (top_deck en `studio/sagas/` + slide LA EVOLUCIÓN con tres TarroVision, guion en `data/guiones/saga-warcraft.json`). Nueva slide opcional **LA EXPANSIÓN** en `resena_deck.py` (campo `expansion`), con pruebas en `scripts/test_resena_expansion.py`. Pauta y discusión en `pauta-saga-warcraft.md` / `discusion-saga-warcraft.md`. Drivers en `.cache/` (copia en `/mnt/project-files/resenas/drivers/` del proyecto).
+
+**Falta:** decisiones de la discusión (orden del ranking, conductor de cada parte); merge; después del merge, capturas en el PC y `sync-to-drive.ps1 -Episodios` de los cuatro slugs.
+
 ## Pack de rankings de Wii U (2026-12-10): los cuatro armados
 
 **Hecho (rama `claude/project-thread-swdtlz`, PR a master):** Luis pidió el pack de Wii U con el molde del de Wii. Los cuatro van con gráfica nueva, caja alta, letra grande, pauta, discusión, kit, `.tarrobot.json` y teleprompter; tablero en `docs/arcos/wiiu.md`.
