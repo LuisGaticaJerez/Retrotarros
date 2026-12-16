@@ -430,6 +430,37 @@ def _slide_trucos(num: int, ch: int, data: dict) -> str:
                               reemplazo=_vinetas(data, "trucos"))
 
 
+def _expansion(data: dict) -> dict | None:
+    """Datos de la slide LA EXPANSION (opcional, Luis 2026-12-16: en una miniserie de saga cada reseña
+    cierra con su expansion). Forma: {"nombre": str, "anio": str, "vinetas": [[titulo, texto] x3],
+    "titulo": "LA EXPANSION" (opcional)}. None si falta o esta mal formada: sin ella no cambia nada."""
+    e = data.get("expansion")
+    if not isinstance(e, dict) or not isinstance(e.get("nombre"), str) or not e["nombre"].strip():
+        return None
+    if not _vinetas(e, "vinetas"):
+        return None
+    return e
+
+
+def _slide_expansion(num: int, ch: int, data: dict) -> str:
+    """Slide LA EXPANSION: despues de GRAFICOS Y SONIDO HOY y antes del VEREDICTO. Misma forma que
+    JUGABILIDAD HOY (TarroVision para el gameplay de la expansion y tres viñetas), con el nombre y el
+    año de la expansion en la cabecera."""
+    e = _expansion(data)
+    v = TV.variante(data)
+    meta = " · ".join(x for x in (_esc(e["nombre"]).upper(), _esc(str(e.get("anio") or ""))) if x)
+    return (
+        f'<section class="slide"><span class="slide-num">{num:02d}</span>'
+        f'<div class="gp-head"><div class="gp-title">{_esc(str(e.get("titulo") or "LA EXPANSION").upper())}</div>'
+        f'<div class="gp-meta">{meta} · GAMEPLAY</div></div>'
+        '<div class="gp-body">'
+        f'<div class="gp-tv{TV.clase_contenedor(v)}">{_tv(ch, v)}</div>'
+        f'<div class="gp-side">{_vinetas(e, "vinetas")}</div></div>'
+        f'{_notas(data.get("notas", {}).get("expansion"))}'
+        '</section>'
+    )
+
+
 def _slide_tarrovision_dual(num: int, ch_a: int, ch_b: int, notas_bloque, data: dict) -> str:
     """Slide de comparativa (2 TarroVision lado a lado + VS al medio), para
     contexto historico (ej. arcade vs puerto casero, original vs secuela).
@@ -845,6 +876,9 @@ def generar_resena(data: dict, out_slug: str, lint: bool = True, teleprompter: b
         num, "GRAFICOS Y SONIDO HOY", ch, data["audiovisual_dato"], data.get("notas", {}).get("audiovisual"), data,
         extra=_compositor(data) if _nueva(data) else ""))
     num += 1
+    if _expansion(data):
+        slides.append(_slide_expansion(num, ch + 1, data))
+        num += 1
     slides.append(_slide_veredicto(num, data))
     num += 1
     slides.append(_slide_cierre(num, data))

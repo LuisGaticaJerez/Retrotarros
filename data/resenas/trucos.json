@@ -1404,5 +1404,139 @@
    "https://almarsguides.com/retro/walkthroughs/snes/games/thelostvikings/",
    "https://tcrf.net/The_Lost_Vikings_(SNES)"
   ]
+ },
+ "resena-warcraft-orcs-and-humans-pedido": {
+  "trucos": [
+   [
+    "ATRAE Y RETROCEDE",
+    "Un caballero provoca al enemigo y lo trae hasta tu linea"
+   ],
+   [
+    "EL PUENTE ES TUYO",
+    "Arqueros adelante, catapulta atras y un clerigo curando"
+   ],
+   [
+    "CORWIN OF AMBER",
+    "La clave secreta que abria los demas codigos"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Atraer al enemigo: acercar un caballero hasta que salgan dos grunts y un jinete, y retroceder para que lo sigan hasta la formacion (guia de Warcraft de PC Gamer, en textfiles.com). En el foro de GOG lo mismo: el enemigo va derecho a tu base, asi que conviene salirle al paso con pocos cuerpo a cuerpo, tiradores y una o dos catapultas.",
+    "Puentes como embudo: arqueros sobre el puente, la catapulta detras y el clerigo al fondo curando; la catapulta es muy buena contra grupos de lanceros (PC Gamer). El foro de GOG: dos caballeros o jinetes tapan el paso y los tiradores flanquean la catapulta.",
+    "Muro de arboles (foro de GOG): dejar que los campesinos corten de forma que quede un muro de bosque y poner los tiradores detras.",
+    "Codigos (warcraft.wiki y StrategyWiki): se escriben con Enter durante la partida. CORWIN OF AMBER habilita los codigos marcados, como ORC o HUMAN mas un numero para saltar de mision. POT OF GOLD da 10 mil de oro y 5 mil de madera; EYE OF NEWT, todos los hechizos; IRON FORGE, todas las mejoras; SALLY SHEARS, todo el mapa. En partidas de dos jugadores afectan a ambos. Corwin of Amber es un guiño al protagonista de las novelas de Amber, de Roger Zelazny."
+   ],
+   "cue": "Mostrar el caballero atrayendo enemigos o la defensa del puente."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Y en un juego de 1994, sin internet, estos se pasaban de boca en boca o salian en las revistas.",
+   "El primero: atrae y retrocede. La computadora defiende en grupos. Si te lanzas con todo, te come. Lo que hacian los que sabian era acercar un caballero, despertar a dos o tres enemigos y volver corriendo.",
+   "Los enemigos lo siguen y caen justo donde tienes a tus arqueros y tu catapulta esperando.",
+   "[PAUSA: mostrar el caballero atrayendo enemigos en la TarroVision]",
+   "El segundo: el puente es tuyo. Los mapas estan llenos de rios y puentes, y un puente es un embudo. Arqueros encima del puente, la catapulta detras y un clerigo al fondo curando. Por ahi no pasa nadie.",
+   "Y hasta se podia hacer un muro con el bosque: cortabas los arboles de forma que quedara una pared, y detras ponias a tus tiradores.",
+   "Y el tercero, para los que querian ver el final sin sufrir: los codigos. Escribias pot of gold y te llovia oro y madera. Pero el mas famoso era corwin of amber, la clave que abria el resto de los codigos, como saltar directo a cualquier mision.",
+   "Corwin of Amber, por si alguien se lo pregunto, es el protagonista de las novelas de Amber, de Roger Zelazny. Los de Blizzard eran lectores."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://discmaster.textfiles.com/file/23663/PCGAMER43.bin/walkthru/warcraft.txt",
+   "https://www.gog.com/forum/warcraft_orcs_and_humans/a_few_campaign_tips/post7",
+   "https://warcraft.wiki.gg/wiki/Warcraft:_Orcs_%26_Humans_cheat_codes",
+   "https://strategywiki.org/wiki/Warcraft:_Orcs_%26_Humans/Cheats"
+  ]
+ },
+ "resena-warcraft-ii-tides-of-darkness-pedido": {
+  "trucos": [
+   [
+    "EL MURO DE GRANJAS",
+    "Granjas y cuarteles cierran la base y protegen a los peones"
+   ],
+   [
+    "OJO CON LOS ZAPADORES",
+    "Desde la fortaleza los goblins vuelan cualquier muro"
+   ],
+   [
+    "IT IS A GOOD DAY TO DIE",
+    "El codigo de la invencibilidad... y el rango Cheater!"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Muro de granjas (guia de estrategia de Battle.net, espejo en Hive Workshop): la idea es proteger a los peones que sacan oro y madera. Las granjas son la pieza basica (400 de vida, 20 de armadura) y los peones las reparan en el lugar. Los cuarteles son un muro mas fuerte y ademas producen tropas: orientar la salida hacia afuera, porque las unidades salen en sentido antihorario desde arriba a la izquierda.",
+    "Consejos de la misma guia: dejar un peon afuera para seguir expandiendo, no dejar hoyos, no cortar los arboles que forman parte del muro y tener torres adentro por si te cortan el paso.",
+    "Limite: el muro sirve hasta mas o menos la etapa de fortaleza, cuando aparecen los zapadores goblin (o la escuadra de demolicion enana): un zapador vuela una granja y un cuartel necesita dos. Por eso se recomienda dejar espacio entre granjas.",
+    "Para romper un muro: hachas arrojadizas (axe throwers) que le peguen a los peones que reparan las granjas (misma guia).",
+    "Codigos (warcraft.wiki): Enter, escribir y Enter. IT IS A GOOD DAY TO DIE hace casi invencible (salvo Ventisca, Torbellino y Muerte y Descomposicion) y pega mas fuerte; GLITTERING PRIZES da 10 mil de oro, 5 mil de madera y 5 mil de petroleo; ON SCREEN muestra el mapa; TIGERLILY permite saltar de mision; DISCO toca la cancion oculta I'm a Medieval Man. Si usas cualquier codigo, al final te califican como 'Cheater!'.",
+    "En multijugador los codigos afectan a todos por igual (warcraft.wiki)."
+   ],
+   "cue": "Mostrar una base amurallada con granjas o la pantalla final con el rango Cheater."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Warcraft II fue el juego de los cibercafes y las redes de la oficina, y ahi la comunidad invento sus propias reglas.",
+   "La primera tecnica es la mas clasica: el muro de granjas. Si te atacan temprano, lo que mas duele es perder a los peones que sacan oro y madera.",
+   "Asi que la gente levantaba granjas y cuarteles pegados, cerrando la base como una muralla. Las granjas aguantan harto y los peones las reparan ahi mismo. Y el cuartel, ademas de muro, saca soldados.",
+   "[PAUSA: mostrar una base cerrada con granjas en la TarroVision]",
+   "El detalle fino: dejar un peon afuera para seguir expandiendo, y nunca cortar los arboles que son parte de tu muro.",
+   "La segunda es saber cuando el muro deja de servir: cuando el rival llega a la fortaleza y saca zapadores. Los goblins de los orcos, o los enanos de la escuadra de demolicion. Un zapador vuela una granja entera. Por eso los que sabian dejaban espacio entre granjas, para que uno solo no se llevara tres.",
+   "Y la tercera, la que todos probamos alguna vez: los codigos. Apretabas Enter y escribias it is a good day to die, que en ingles quiere decir hoy es un buen dia para morir, y tus unidades se volvian casi invencibles.",
+   "O glittering prizes, para llenarte de oro, madera y petroleo. Pero ojo, que el juego te pillaba: al terminar la mision, tu rango decia Cheater. Tramposo, en ingles.",
+   "Y uno escondido: si escribias disco, sonaba una cancion secreta llamada I'm a Medieval Man. Una parodia de una cancion de Command and Conquer."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://classic.hiveworkshop.com/war2/gs/wallin.shtml",
+   "https://classic.battle.net/war2/gs/build.shtml",
+   "https://warcraft.wiki.gg/wiki/Warcraft_II_cheat_codes",
+   "https://en.wikipedia.org/wiki/Warcraft_II:_Beyond_the_Dark_Portal"
+  ]
+ },
+ "resena-warcraft-iii-reign-of-chaos-pedido": {
+  "trucos": [
+   [
+    "EL ARTE DEL CREEPEO",
+    "Limpia campamentos neutrales para subir al heroe y ganar objetos"
+   ],
+   [
+    "SALVA AL HEROE",
+    "Retira al herido, cura y usa el pergamino de portal"
+   ],
+   [
+    "WHOSYOURDADDY",
+    "Los codigos que eran citas de peliculas"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Creepeo (guia oficial de Battle.net, Creeping): atacar campamentos de monstruos neutrales da experiencia, objetos y algo de oro. Medir el campamento con los colores del minimapa (verde, naranjo, rojo), mandar primero a las invocaciones para que absorban el golpe, inmovilizar al creep mas fuerte (Raices, Sueño, Martillo de tormenta) y matar primero a los que curan.",
+    "Limite clave: despues del nivel 5 un heroe ya no gana experiencia de los creeps (misma guia). Heroes buenos para creepear: Cazador de demonios, Maestro de espadas y Señor de las bestias.",
+    "Cuidar al heroe (guia oficial, Hero Control): retirarlo apenas lo ataquen, poner otra unidad en medio para que cambien de objetivo, usar el Pergamino de Portal para volver a la base y pociones para curar. Un heroe muerto deja de ganar experiencia y su aura deja de ayudar al ejercito.",
+    "Gastar los puntos de habilidad al tiro; F1, F2 y F3 llevan la camara a cada heroe (Hero Control).",
+    "Codigos (warcraft.wiki): solo en un jugador y mapas personalizados. WhosYourDaddy (invencible), ISeeDeadPeople (todo el mapa, de El sexto sentido), GreedIsGood (oro y madera, de Wall Street), ThereIsNoSpoon (mana infinito, de Matrix), WarpTen (construir rapido, de Star Trek), StrengthAndHonor (de Gladiador), AllYourBaseAreBelongToUs (victoria, del meme de Zero Wing), TenthLevelTaurenChieftain (toca la cancion Power of the Horde)."
+   ],
+   "cue": "Mostrar un heroe limpiando un campamento de creeps o la pantalla de codigos."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Y en Warcraft III la comunidad aprendio un idioma entero.",
+   "La primera palabra de ese idioma es creepear. En el mapa hay campamentos de monstruos neutrales, los creeps. Si los limpias, tu heroe sube de nivel, consigue objetos y algo de oro.",
+   "Los que sabian lo hacian como arte: miraban el color del campamento en el minimapa, verde, naranjo o rojo. Mandaban primero a las invocaciones para que se comieran el golpe, dormian o amarraban al monstruo mas fuerte y mataban primero a los que curan.",
+   "Y un dato de oro: despues del nivel cinco, tu heroe ya no gana experiencia de los creeps. Desde ahi hay que ir a buscar al rival.",
+   "[PAUSA: mostrar a un heroe limpiando un campamento en la TarroVision]",
+   "La segunda: salva al heroe. Un heroe muerto deja de ganar experiencia y su aura deja de ayudar al ejercito. Asi que apenas lo atacan, se retira. Pones otra unidad en el medio para que los enemigos cambien de objetivo, tomas una pocion, y si la cosa se pone fea, pergamino de portal y de vuelta a la base.",
+   "Y la tercera, la mas divertida: los codigos. Aqui Blizzard se paso. Casi todos son citas de peliculas.",
+   "Whosyourdaddy te hace invencible. Iseedeadpeople, de El sexto sentido, muestra todo el mapa. Greedisgood, de Wall Street, te da oro. Thereisnospoon, de Matrix, mana infinito. Y para ganar la mision de una, allyourbasearebelongtous, el meme mas viejo de internet.",
+   "Eso si, solo funcionan jugando solo. En linea, nada de codigos."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://classic.battle.net/war3/basics/creeping.shtml",
+   "https://classic.battle.net/war3/basics/herocontrol.shtml",
+   "https://warcraft.wiki.gg/wiki/Warcraft_III_cheat_codes",
+   "https://liquipedia.net/warcraft/Definitions"
+  ]
  }
 }
