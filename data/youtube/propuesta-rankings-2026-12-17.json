@@ -1,0 +1,149 @@
+{
+ "descripcion": "Hashtags corregidos a mano para 12 rankings antiguos (receta de guia-youtube-viral.md seccion 4). etiquetas_nuevas=null deja las etiquetas reales del video. Aplicar con: python scripts/youtube_aplicar.py --propuesta data/youtube/propuesta-rankings-2026-12-17.json --numeros [--aplicar]",
+ "videos": [
+  {
+   "id": "2MHSObcJmys",
+   "nombre": "PS1 Top Mundial",
+   "hashtags_nuevos": [
+    "#Top10",
+    "#PS1",
+    "#Retrogaming",
+    "#Videojuegos",
+    "#Retrotarros"
+   ],
+   "etiquetas_nuevas": null
+  },
+  {
+   "id": "ZZwq09BZunQ",
+   "nombre": "PS2 Top Mundial",
+   "hashtags_nuevos": [
+    "#Top10",
+    "#PS2",
+    "#Retrogaming",
+    "#Videojuegos",
+    "#Retrotarros"
+   ],
+   "etiquetas_nuevas": null
+  },
+  {
+   "id": "zkJeECVE3x0",
+   "nombre": "SNES Top Mundial",
+   "hashtags_nuevos": [
+    "#Top10",
+    "#SNES",
+    "#Retrogaming",
+    "#Videojuegos",
+    "#Retrotarros"
+   ],
+   "etiquetas_nuevas": null
+  },
+  {
+   "id": "Cpzu3qUQZnQ",
+   "nombre": "Dreamcast Top Mundial",
+   "hashtags_nuevos": [
+    "#Top10",
+    "#Dreamcast",
+    "#Retrogaming",
+    "#Videojuegos",
+    "#Retrotarros"
+   ],
+   "etiquetas_nuevas": null
+  },
+  {
+   "id": "cY86g2u0rV0",
+   "nombre": "PS Vita Top Mundial",
+   "hashtags_nuevos": [
+    "#Top10",
+    "#PSVita",
+    "#Retrogaming",
+    "#Videojuegos",
+    "#Retrotarros"
+   ],
+   "etiquetas_nuevas": null
+  },
+  {
+   "id": "tntAoYODFKs",
+   "nombre": "PS1 Top Precios",
+   "hashtags_nuevos": [
+    "#Coleccionismo",
+    "#PS1",
+    "#Retrogaming",
+    "#Top10",
+    "#Retrotarros"
+   ],
+   "etiquetas_nuevas": null
+  },
+  {
+   "id": "Pd1kHoB4cx0",
+   "nombre": "Game Boy Top Precios",
+   "hashtags_nuevos": [
+    "#Coleccionismo",
+    "#GameBoy",
+    "#Retrogaming",
+    "#Top10",
+    "#Retrotarros"
+   ],
+   "etiquetas_nuevas": null
+  },
+  {
+   "id": "RKvfSx1UK6o",
+   "nombre": "PS1 Top Peores",
+   "hashtags_nuevos": [
+    "#Top10",
+    "#PS1",
+    "#Retrogaming",
+    "#Videojuegos",
+    "#Retrotarros"
+   ],
+   "etiquetas_nuevas": null
+  },
+  {
+   "id": "jVDZDOBn9u8",
+   "nombre": "SNES Top Peores",
+   "hashtags_nuevos": [
+    "#Top10",
+    "#SNES",
+    "#Retrogaming",
+    "#Videojuegos",
+    "#Retrotarros"
+   ],
+   "etiquetas_nuevas": null
+  },
+  {
+   "id": "SXdGEd-uKdg",
+   "nombre": "N64 Top Peores",
+   "hashtags_nuevos": [
+    "#Top10",
+    "#Nintendo64",
+    "#Retrogaming",
+    "#Videojuegos",
+    "#Retrotarros"
+   ],
+   "etiquetas_nuevas": null
+  },
+  {
+   "id": "5DAIeqWy2FY",
+   "nombre": "PS1 Joyas ocultas",
+   "hashtags_nuevos": [
+    "#Top10",
+    "#PS1",
+    "#Retrogaming",
+    "#Videojuegos",
+    "#Retrotarros"
+   ],
+   "etiquetas_nuevas": null
+  },
+  {
+   "id": "8IrmXyGd9-8",
+   "nombre": "SNES Joyas ocultas",
+   "hashtags_nuevos": [
+    "#Top10",
+    "#SNES",
+    "#Retrogaming",
+    "#Videojuegos",
+    "#Retrotarros"
+   ],
+   "etiquetas_nuevas": null
+  }
+ ]
+}

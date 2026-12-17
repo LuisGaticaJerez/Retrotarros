@@ -16,6 +16,16 @@ COMPLETO = {"title": "T", "description": "D", "categoryId": "20", "tags": ["x"],
             "defaultAudioLanguage": "es-419", "channelId": "no se escribe", "publishedAt": "no se escribe"}
 
 
+def test_numeros_sin_gato():
+    d = "Del #10 al #1: juegos.\nTu #1? Canal&#39;s http://x.cl/#2\n\n#Top10 #SNES"
+    assert A.numeros_sin_gato(d) == "Del número 10 al número 1: juegos.\nTu número 1? Canal&#39;s http://x.cl/#2\n\n#Top10 #SNES"
+
+
+def test_nueva_descripcion_con_numeros_reemplaza_el_bloque():
+    d = "Del #10 al #1.\n\n#nintendo #fyp"
+    assert A.nueva_descripcion(d, ["#Top10", "#SNES"], numeros=True) == "Del número 10 al número 1.\n\n#Top10 #SNES"
+
+
 def test_cuerpo_snippet_conserva_todos_los_campos_escribibles():
     cuerpo = A.cuerpo_snippet("a", COMPLETO)
     assert cuerpo == {"id": "a", "snippet": {"title": "T", "description": "D", "categoryId": "20", "tags": ["x"],
