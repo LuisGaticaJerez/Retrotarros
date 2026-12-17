@@ -213,6 +213,14 @@ def test_resolver_ids_solo_publicos_largos_y_busqueda_unica():
     assert E.resolver_ids(rels, videos) == {"a": "a", "buscar:captain commando": "c"}
 
 
+def test_ids_fuera_de_subidas_solo_ids_directos_que_faltan():
+    rels = [{"video": "a", "resena": {"id": "pk", "texto": "x"}, "ranking": {"id": "buscar:captain", "texto": "y"}},
+            {"video": "pk", "resena": {"id": "a", "texto": "z"}}]
+    videos = [{"id": "a", "titulo": "A", "privacidad": "public", "duracion": "PT10M"}]
+    assert E.ids_fuera_de_subidas(rels, videos) == ["pk"]
+    assert E.ids_fuera_de_subidas(rels, videos + [{"id": "pk"}]) == []
+
+
 def test_relacionados_json_valido():
     datos = json.loads((Path(__file__).resolve().parent.parent / "data" / "youtube" / "relacionados.json").read_text(encoding="utf-8"))
     vistos = set()

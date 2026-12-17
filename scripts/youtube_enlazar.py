@@ -139,6 +139,28 @@ def resolver_ids(relaciones: list[dict], videos: list[dict]) -> dict[str, str]:
     return out
 
 
+def ids_fuera_de_subidas(relaciones: list[dict], videos: list[dict]) -> list[str]:
+    """Ids directos (no "buscar:") que las relaciones nombran y que no vienen en la lista de subidas del canal.
+    La lista de subidas de YouTube a veces omite un video publico (paso con Pokemon Rojo/Azul): esos se piden aparte."""
+    vistos = {v["id"] for v in videos}
+    refs = set()
+    for r in relaciones:
+        refs.add(r["video"])
+        refs.update(r[c]["id"] for c in ("resena", "ranking") if c in r)
+    return sorted(x for x in refs if not x.startswith("buscar:") and x not in vistos)
+
+
+def leer_videos(yt, ids: list[str]) -> list[dict]:
+    """Mismo formato que youtube_estado.leer_todo, para ids sueltos."""
+    out = []
+    for i in range(0, len(ids), 50):
+        r = yt.videos().list(part="snippet,status,contentDetails", id=",".join(ids[i:i + 50])).execute()
+        for it in r.get("items", []):
+            out.append({"id": it["id"], "titulo": it["snippet"]["title"], "privacidad": it["status"]["privacyStatus"],
+                        "duracion": it["contentDetails"]["duration"]})
+    return out
+
+
 def lista_por_titulo(titulo: str, listas: list[dict]) -> str | None:
     """Linea de la lista para un video que todavia no tiene la suya, por el formato que dice su titulo."""
     t = _plano(titulo)
@@ -273,6 +295,9 @@ def main_relacionados(a) -> None:
     _usar_credencial_del_repo_principal()
     yt = A.servicio()
     videos = youtube_estado.leer_todo(yt)
+    sueltos = ids_fuera_de_subidas(relaciones, videos)
+    if sueltos:
+        videos += leer_videos(yt, sueltos)
     titulos = {v["id"]: v["titulo"] for v in videos}
     ids = resolver_ids(relaciones, videos)
     solo = {x for x in a.solo.split(",") if x}
