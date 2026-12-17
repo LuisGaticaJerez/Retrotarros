@@ -181,7 +181,15 @@ def cuerpo_actualizacion(video_id: str, sn: dict, descripcion: str) -> dict:
 
 def _usar_credencial_del_repo_principal() -> None:
     """En un worktree la credencial vive en el .cache del repo principal (fuera de git)."""
-    for base in (REPO, *REPO.parents):
+    import subprocess
+    bases = [REPO, *REPO.parents]
+    try:   # un worktree fuera de la carpeta del repo: el repo principal es el padre de su .git comun
+        comun = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], cwd=REPO,
+                               capture_output=True, text=True, check=True).stdout.strip()
+        bases.insert(1, Path(comun).parent)
+    except (OSError, subprocess.CalledProcessError):
+        pass
+    for base in bases:
         if (base / ".cache" / "youtube" / "client_secret.json").exists():
             A.CACHE = base / ".cache" / "youtube"
             return
