@@ -31,7 +31,25 @@ BASURA = {"#fyp", "#fypシ", "#love", "#happy", "#inspiration", "#viral", "#inst
           "#shortvideo", "#short", "#foryou", "#trending", "#collection"}
 
 
+def _cache_del_repo_principal() -> Path:
+    """En un worktree (aunque viva fuera de la carpeta del repo) la credencial esta en el .cache del repo principal."""
+    if (CACHE / "client_secret.json").exists():
+        return CACHE
+    import subprocess
+    try:
+        comun = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], cwd=REPO,
+                               capture_output=True, text=True, check=True).stdout.strip()
+        otra = Path(comun).parent / ".cache" / "youtube"
+        if (otra / "client_secret.json").exists():
+            return otra
+    except (OSError, subprocess.CalledProcessError):
+        pass
+    return CACHE
+
+
 def servicio():
+    global CACHE
+    CACHE = _cache_del_repo_principal()
     from google.auth.exceptions import RefreshError
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
