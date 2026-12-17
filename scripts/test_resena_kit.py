@@ -129,7 +129,9 @@ def _hay(mensajes: list[str], fragmento: str) -> bool:
 
 def test_esqueleto_incluye_bloque_sigue_con():
     kit = _esq()
-    sigue = "Sigue con: [REDACTAR: video sugerido al publicar]"
+    sigue = "Sigue con: [REDACTAR: reseña relacionada"
+    ranking = "Y el ranking: [REDACTAR: ranking de la misma consola]"
+    assert ranking in kit and kit.index(sigue) < kit.index(ranking)
     lista = "Todas las reseñas: https://www.youtube.com/playlist?list=PLOBtQJdDMEDA"
     assert sigue in kit and lista in kit
     assert kit.index(CTA) < kit.index(sigue) < kit.index(lista) < kit.index("#RetroReseñas")

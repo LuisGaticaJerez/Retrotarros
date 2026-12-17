@@ -4,6 +4,7 @@ Sin pytest: se corre con `python scripts/test_youtube_enlazar.py`. Toda funcion
 `test_*` se ejecuta; sale con codigo 1 si alguna falla.
 """
 from __future__ import annotations
+import json
 import sys
 from pathlib import Path
 
@@ -165,6 +166,65 @@ def test_main_en_prueba_no_guarda_respaldo():
 
 def test_main_con_aplicar_guarda_respaldo_antes_de_confirmar():
     assert len(_correr_main(["--solo", "a", "--aplicar"], respuesta="NO")) == 1
+
+
+# ---------------------------------------------------------------- relacionados (2026-12-17)
+
+REL = {"video": "a", "resena": {"id": "b", "texto": "Juego B, de la misma compania"},
+       "ranking": {"id": "buscar:top snes", "texto": "los 10 mejores de SNES"}}
+LISTA_L = "Todas las reseñas: https://www.youtube.com/playlist?list=PL1"
+
+
+def test_lineas_relacion_omite_lo_no_resuelto():
+    assert E.lineas_relacion(REL, {"b": "b"}) == ["Sigue con: Juego B, de la misma compania https://youtu.be/b"]
+    assert E.lineas_relacion(REL, {"b": "b", "buscar:top snes": "x"})[1] == "Y el ranking: los 10 mejores de SNES https://youtu.be/x"
+
+
+def test_poner_relacionados_reemplaza_el_sigue_con_viejo_en_su_lugar():
+    desc = f"Texto.\n\nSigue con: Viejo https://youtu.be/v\n{LISTA_L}\n\n{HASHTAGS}"
+    nuevas = ["Sigue con: Nuevo https://youtu.be/n", "Y el ranking: R https://youtu.be/r"]
+    assert E.poner_relacionados(desc, nuevas) == f"Texto.\n\n{nuevas[0]}\n{nuevas[1]}\n{LISTA_L}\n\n{HASHTAGS}"
+
+
+def test_poner_relacionados_reemplaza_redactar_y_es_idempotente():
+    desc = f"Texto.\n\nSigue con: [REDACTAR: video sugerido al publicar]\n{LISTA_L}\n\n{HASHTAGS}"
+    nuevas = ["Sigue con: Nuevo https://youtu.be/n", "Y el ranking: R https://youtu.be/r"]
+    una = E.poner_relacionados(desc, nuevas)
+    assert "REDACTAR" not in una and E.poner_relacionados(una, nuevas) == una
+
+
+def test_poner_relacionados_sin_bloque_previo_agrega_lista_antes_de_hashtags():
+    nuevas = ["Sigue con: Nuevo https://youtu.be/n"]
+    assert E.poner_relacionados(f"Texto.\n\n{HASHTAGS}", nuevas, LISTA_L) == f"Texto.\n\n{nuevas[0]}\n{LISTA_L}\n\n{HASHTAGS}"
+
+
+def test_poner_relacionados_con_lista_sin_sigue_con_va_antes_de_la_lista():
+    nuevas = ["Sigue con: Nuevo https://youtu.be/n"]
+    desc = f"Texto.\n\n{LISTA_L}\n\n{HASHTAGS}"
+    assert E.poner_relacionados(desc, nuevas, LISTA_L) == f"Texto.\n\n{nuevas[0]}\n{LISTA_L}\n\n{HASHTAGS}"
+
+
+def test_resolver_ids_solo_publicos_largos_y_busqueda_unica():
+    videos = [{"id": "a", "titulo": "A", "privacidad": "public", "duracion": "PT20M"},
+              {"id": "b", "titulo": "B", "privacidad": "private", "duracion": "PT20M"},
+              {"id": "c", "titulo": "Captain Commando (1991) | RetroReseñas", "privacidad": "public", "duracion": "PT1H2M"},
+              {"id": "s", "titulo": "Captain Commando short", "privacidad": "public", "duracion": "PT59S"}]
+    rels = [{"video": "a", "resena": {"id": "b", "texto": ""}, "ranking": {"id": "buscar:captain commando", "texto": ""}}]
+    assert E.resolver_ids(rels, videos) == {"a": "a", "buscar:captain commando": "c"}
+
+
+def test_relacionados_json_valido():
+    datos = json.loads((Path(__file__).resolve().parent.parent / "data" / "youtube" / "relacionados.json").read_text(encoding="utf-8"))
+    vistos = set()
+    for r in datos["relaciones"]:
+        assert r["video"] not in vistos, r["video"]
+        vistos.add(r["video"])
+        assert "resena" in r or "ranking" in r, r
+        for c in ("resena", "ranking"):
+            if c in r:
+                assert r[c]["id"] != r["video"] and r[c]["texto"].strip(), r
+        for malo in ("tenés", "querés", "sabés", "vos "):
+            assert malo not in json.dumps(r, ensure_ascii=False), r
 
 
 def main() -> int:
