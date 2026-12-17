@@ -22,7 +22,8 @@ Contamos cómo el héroe que salía en las cajas de los juegos de Capcom para NE
 
 🔔 Suscríbete a RETROTARROS para más reseñas retro: nostalgia + juegos + música.
 
-Sigue con: [REDACTAR: video sugerido al publicar]
+Sigue con: Final Fight, el beat 'em up de Capcom donde partió Metro City https://youtu.be/7PEfEDbYnwg
+Y el ranking: las joyas ocultas de Super Nintendo https://youtu.be/8IrmXyGd9-8
 Todas las reseñas: https://www.youtube.com/playlist?list=PLOBtQJdDMEDA
 
 #RetroReseñas #CaptainCommando #Arcade #Retrogaming #Retrotarros

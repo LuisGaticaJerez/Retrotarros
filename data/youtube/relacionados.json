@@ -1,0 +1,885 @@
+{
+ "descripcion": "Que ver despues de cada video largo: una linea con una reseña relacionada (misma compania, saga o genero) y otra con un ranking de la misma consola o de la misma compania. 'buscar:<texto>' se resuelve por titulo entre los videos publicados. Lo aplica scripts/youtube_enlazar.py --relacionados.",
+ "relaciones": [
+  {
+   "video": "2iI4oIrLgyE",
+   "nombre": "Double Dragon",
+   "resena": {
+    "id": "cTTrSz_NeVw",
+    "texto": "Battletoads, el beat 'em up de Rare"
+   },
+   "ranking": {
+    "id": "xBeiSMqo11o",
+    "texto": "los cartuchos más caros de NES"
+   }
+  },
+  {
+   "video": "nWf2887pcXs",
+   "nombre": "The Lost Vikings",
+   "resena": {
+    "id": "6aRBfJZjjgA",
+    "texto": "Diablo, el clásico de Blizzard"
+   },
+   "ranking": {
+    "id": "8IrmXyGd9-8",
+    "texto": "las joyas ocultas de Super Nintendo"
+   }
+  },
+  {
+   "video": "baYfqgJpCiw",
+   "nombre": "Gears of War",
+   "resena": {
+    "id": "jSBcr_VcPWw",
+    "texto": "God of War, el clásico brutal de PS2"
+   }
+  },
+  {
+   "video": "pu17MHHYORs",
+   "nombre": "Commandos",
+   "resena": {
+    "id": "OxgvNe4iYM0",
+    "texto": "Metal Gear Solid, el juego que inventó el sigilo"
+   }
+  },
+  {
+   "video": "-hWfqWZx59Y",
+   "nombre": "Metal Slug",
+   "resena": {
+    "id": "l7dqPkwIgR0",
+    "texto": "King of Fighters '94, el primer 3 contra 3 de SNK"
+   },
+   "ranking": {
+    "id": "5DAIeqWy2FY",
+    "texto": "las joyas ocultas de PS1"
+   }
+  },
+  {
+   "video": "6aRBfJZjjgA",
+   "nombre": "Diablo",
+   "resena": {
+    "id": "nWf2887pcXs",
+    "texto": "The Lost Vikings, el juego con que partió Blizzard"
+   },
+   "ranking": {
+    "id": "2MHSObcJmys",
+    "texto": "los 10 mejores de PS1 según la crítica"
+   }
+  },
+  {
+   "video": "7PEfEDbYnwg",
+   "nombre": "Final Fight",
+   "resena": {
+    "id": "buscar:captain commando",
+    "texto": "Captain Commando, el otro beat 'em up de Capcom en Metro City"
+   },
+   "ranking": {
+    "id": "NQmB5YMS3AY",
+    "texto": "los cartuchos más caros de Super Nintendo"
+   }
+  },
+  {
+   "video": "wuiB05cwgFs",
+   "nombre": "The Witcher",
+   "resena": {
+    "id": "6aRBfJZjjgA",
+    "texto": "Diablo, el clásico de Blizzard"
+   }
+  },
+  {
+   "video": "ALbM7FTGanU",
+   "nombre": "Contra",
+   "resena": {
+    "id": "-hWfqWZx59Y",
+    "texto": "Metal Slug, el run and gun de SNK para jugar de a dos"
+   },
+   "ranking": {
+    "id": "U5V_jVXtSCw",
+    "texto": "los 10 mejores de NES según la crítica"
+   }
+  },
+  {
+   "video": "QVHtIZNaPtg",
+   "nombre": "NFS Underground 2",
+   "resena": {
+    "id": "geqtJjvYw7I",
+    "texto": "Top Gear, las carreras que crecieron con Latinoamérica"
+   },
+   "ranking": {
+    "id": "ZZwq09BZunQ",
+    "texto": "los 10 mejores de PS2 según la crítica"
+   }
+  },
+  {
+   "video": "Ak9sksl598E",
+   "nombre": "Zelda Ocarina of Time",
+   "resena": {
+    "id": "uHm77p3QdlQ",
+    "texto": "The Legend of Zelda, el cartucho dorado"
+   },
+   "ranking": {
+    "id": "RA6kBfhyI14",
+    "texto": "los 10 mejores de Nintendo 64 según la crítica"
+   }
+  },
+  {
+   "video": "Fs7i_Ps8ZiU",
+   "nombre": "Yoshi's Island",
+   "resena": {
+    "id": "nfWhA1bcO3Y",
+    "texto": "Super Mario World, el juego donde nació Yoshi"
+   },
+   "ranking": {
+    "id": "zkJeECVE3x0",
+    "texto": "los 10 mejores de Super Nintendo según la crítica"
+   }
+  },
+  {
+   "video": "jSBcr_VcPWw",
+   "nombre": "God of War",
+   "resena": {
+    "id": "baYfqgJpCiw",
+    "texto": "Gears of War, el shooter que definió la Xbox 360"
+   },
+   "ranking": {
+    "id": "ZZwq09BZunQ",
+    "texto": "los 10 mejores de PS2 según la crítica"
+   }
+  },
+  {
+   "video": "itup-OCeeTU",
+   "nombre": "ISS",
+   "resena": {
+    "id": "geqtJjvYw7I",
+    "texto": "Top Gear, las carreras que crecieron con Latinoamérica"
+   },
+   "ranking": {
+    "id": "NQmB5YMS3AY",
+    "texto": "los cartuchos más caros de Super Nintendo"
+   }
+  },
+  {
+   "video": "k9wVrYKxsvs",
+   "nombre": "Montezuma's Revenge",
+   "resena": {
+    "id": "IM8_4uyqXfc",
+    "texto": "Pitfall: The Mayan Adventure, la aventura maya de Activision"
+   },
+   "ranking": {
+    "id": "ZaN5vLmoaNc",
+    "texto": "los juegos más caros de Atari 2600"
+   }
+  },
+  {
+   "video": "GY2YAeZmN3M",
+   "nombre": "Power Rangers",
+   "resena": {
+    "id": "2iI4oIrLgyE",
+    "texto": "Double Dragon, los hermanos que inventaron el beat 'em up en pareja"
+   },
+   "ranking": {
+    "id": "8IrmXyGd9-8",
+    "texto": "las joyas ocultas de Super Nintendo"
+   }
+  },
+  {
+   "video": "UfFzmQnb-J4",
+   "nombre": "Melee",
+   "resena": {
+    "id": "7uPuw2yUJg0",
+    "texto": "Kirby's Adventure, el Kirby que salvó a HAL"
+   },
+   "ranking": {
+    "id": "zzo5Hr6KGG0",
+    "texto": "los mejores de GameCube"
+   }
+  },
+  {
+   "video": "M1LaFij21Nw",
+   "nombre": "Metal Warriors",
+   "resena": {
+    "id": "RkRTO4KBRBg",
+    "texto": "Zombies Ate My Neighbors, el shooter de LucasArts"
+   },
+   "ranking": {
+    "id": "NQmB5YMS3AY",
+    "texto": "los cartuchos más caros de Super Nintendo"
+   }
+  },
+  {
+   "video": "P9Fr4TbBL_k",
+   "nombre": "Worms Armageddon",
+   "resena": {
+    "id": "pu17MHHYORs",
+    "texto": "Commandos, el rey del sigilo táctico"
+   },
+   "ranking": {
+    "id": "hE5mj-KcIKo",
+    "texto": "los cartuchos más caros de Nintendo 64"
+   }
+  },
+  {
+   "video": "ValpUS4I0iI",
+   "nombre": "Samurai Shodown",
+   "resena": {
+    "id": "l7dqPkwIgR0",
+    "texto": "King of Fighters '94, el primer 3 contra 3 de SNK"
+   },
+   "ranking": {
+    "id": "8Gbcl_FLAc4",
+    "texto": "los 10 mejores de Mega Drive"
+   }
+  },
+  {
+   "video": "hoUQHUQjTqE",
+   "nombre": "Doom",
+   "resena": {
+    "id": "6aRBfJZjjgA",
+    "texto": "Diablo, el clásico de Blizzard"
+   },
+   "ranking": {
+    "id": "NQmB5YMS3AY",
+    "texto": "los cartuchos más caros de Super Nintendo"
+   }
+  },
+  {
+   "video": "l7dqPkwIgR0",
+   "nombre": "King of Fighters '94",
+   "resena": {
+    "id": "ValpUS4I0iI",
+    "texto": "Samurai Shodown, la pelea con espadas de SNK"
+   }
+  },
+  {
+   "video": "cTTrSz_NeVw",
+   "nombre": "Battletoads",
+   "resena": {
+    "id": "vcxs-epemtg",
+    "texto": "Donkey Kong Country, el clásico de Rare"
+   },
+   "ranking": {
+    "id": "xBeiSMqo11o",
+    "texto": "los cartuchos más caros de NES"
+   }
+  },
+  {
+   "video": "nfWhA1bcO3Y",
+   "nombre": "Super Mario World",
+   "resena": {
+    "id": "Fs7i_Ps8ZiU",
+    "texto": "Yoshi's Island, el juego dibujado con crayón"
+   },
+   "ranking": {
+    "id": "zkJeECVE3x0",
+    "texto": "los 10 mejores de Super Nintendo según la crítica"
+   }
+  },
+  {
+   "video": "FV5PEI6LaHs",
+   "nombre": "Street Fighter 2",
+   "resena": {
+    "id": "7PEfEDbYnwg",
+    "texto": "Final Fight, la secuela directa de Street Fighter"
+   },
+   "ranking": {
+    "id": "zkJeECVE3x0",
+    "texto": "los 10 mejores de Super Nintendo según la crítica"
+   }
+  },
+  {
+   "video": "kXYLtNJhGsQ",
+   "nombre": "Golden Axe",
+   "resena": {
+    "id": "pHtdPA_CEIU",
+    "texto": "Jewel Master, los anillos elementales de Sega"
+   },
+   "ranking": {
+    "id": "8Gbcl_FLAc4",
+    "texto": "los 10 mejores de Mega Drive"
+   }
+  },
+  {
+   "video": "OxgvNe4iYM0",
+   "nombre": "Metal Gear Solid",
+   "resena": {
+    "id": "ALbM7FTGanU",
+    "texto": "Contra, el clásico de Konami de las 30 vidas"
+   },
+   "ranking": {
+    "id": "2MHSObcJmys",
+    "texto": "los 10 mejores de PS1 según la crítica"
+   }
+  },
+  {
+   "video": "BwORaLTNdv8",
+   "nombre": "Chrono Trigger",
+   "resena": {
+    "id": "Ak9sksl598E",
+    "texto": "Zelda: Ocarina of Time, la obra maestra de N64"
+   },
+   "ranking": {
+    "id": "zkJeECVE3x0",
+    "texto": "los 10 mejores de Super Nintendo según la crítica"
+   }
+  },
+  {
+   "video": "uHm77p3QdlQ",
+   "nombre": "The Legend of Zelda",
+   "resena": {
+    "id": "Ak9sksl598E",
+    "texto": "Zelda: Ocarina of Time, la obra maestra de N64"
+   },
+   "ranking": {
+    "id": "U5V_jVXtSCw",
+    "texto": "los 10 mejores de NES según la crítica"
+   }
+  },
+  {
+   "video": "_XCCPtZAgzo",
+   "nombre": "Cadillacs and Dinosaurs",
+   "resena": {
+    "id": "buscar:captain commando",
+    "texto": "Captain Commando, el otro beat 'em up de Capcom en Metro City"
+   }
+  },
+  {
+   "video": "pHtdPA_CEIU",
+   "nombre": "Jewel Master",
+   "resena": {
+    "id": "kXYLtNJhGsQ",
+    "texto": "Golden Axe, el clásico de Sega inspirado en Conan"
+   },
+   "ranking": {
+    "id": "8Gbcl_FLAc4",
+    "texto": "los 10 mejores de Mega Drive"
+   }
+  },
+  {
+   "video": "geqtJjvYw7I",
+   "nombre": "Top Gear",
+   "resena": {
+    "id": "itup-OCeeTU",
+    "texto": "International Superstar Soccer, el fútbol de Konami que creció con Latinoamérica"
+   },
+   "ranking": {
+    "id": "zkJeECVE3x0",
+    "texto": "los 10 mejores de Super Nintendo según la crítica"
+   }
+  },
+  {
+   "video": "Ub33C3AjKKU",
+   "nombre": "Pokémon Rojo/Azul",
+   "resena": {
+    "id": "BwORaLTNdv8",
+    "texto": "Chrono Trigger, el RPG de tres leyendas"
+   },
+   "ranking": {
+    "id": "APJ991DXV7Y",
+    "texto": "los 10 mejores de Game Boy"
+   }
+  },
+  {
+   "video": "RkRTO4KBRBg",
+   "nombre": "Zombies Ate My Neighbors",
+   "resena": {
+    "id": "M1LaFij21Nw",
+    "texto": "Metal Warriors, el juego de mechs de LucasArts"
+   },
+   "ranking": {
+    "id": "NQmB5YMS3AY",
+    "texto": "los cartuchos más caros de Super Nintendo"
+   }
+  },
+  {
+   "video": "Caipcc89-s0",
+   "nombre": "Mega Man 2",
+   "resena": {
+    "id": "FV5PEI6LaHs",
+    "texto": "Street Fighter 2, el juego al que Capcom no le tenía fe"
+   },
+   "ranking": {
+    "id": "U5V_jVXtSCw",
+    "texto": "los 10 mejores de NES según la crítica"
+   }
+  },
+  {
+   "video": "vcxs-epemtg",
+   "nombre": "Donkey Kong Country",
+   "resena": {
+    "id": "93dORrQx41M",
+    "texto": "Killer Instinct, la pelea de Rare"
+   },
+   "ranking": {
+    "id": "zkJeECVE3x0",
+    "texto": "los 10 mejores de Super Nintendo según la crítica"
+   }
+  },
+  {
+   "video": "7uPuw2yUJg0",
+   "nombre": "Kirby's Adventure",
+   "resena": {
+    "id": "UfFzmQnb-J4",
+    "texto": "Smash Bros. Melee, el Smash más jugado en torneos"
+   },
+   "ranking": {
+    "id": "U5V_jVXtSCw",
+    "texto": "los 10 mejores de NES según la crítica"
+   }
+  },
+  {
+   "video": "93dORrQx41M",
+   "nombre": "Killer Instinct",
+   "resena": {
+    "id": "tTkYY0ufMVs",
+    "texto": "Mortal Kombat, el juego que llegó al Congreso de USA"
+   },
+   "ranking": {
+    "id": "8IrmXyGd9-8",
+    "texto": "las joyas ocultas de Super Nintendo"
+   }
+  },
+  {
+   "video": "IM8_4uyqXfc",
+   "nombre": "Pitfall Mayan Adventure",
+   "resena": {
+    "id": "k9wVrYKxsvs",
+    "texto": "Montezuma's Revenge, el Atari que hoy entrena inteligencias artificiales"
+   },
+   "ranking": {
+    "id": "8IrmXyGd9-8",
+    "texto": "las joyas ocultas de Super Nintendo"
+   }
+  },
+  {
+   "video": "tTkYY0ufMVs",
+   "nombre": "Mortal Kombat",
+   "resena": {
+    "id": "FV5PEI6LaHs",
+    "texto": "Street Fighter 2, el juego al que Capcom no le tenía fe"
+   },
+   "ranking": {
+    "id": "8Gbcl_FLAc4",
+    "texto": "los 10 mejores de Mega Drive"
+   }
+  },
+  {
+   "video": "fAuqU-YuOAE",
+   "nombre": "Super Mario Bros. 3",
+   "resena": {
+    "id": "nfWhA1bcO3Y",
+    "texto": "Super Mario World, el juego donde nació Yoshi"
+   },
+   "ranking": {
+    "id": "U5V_jVXtSCw",
+    "texto": "los 10 mejores de NES según la crítica"
+   }
+  },
+  {
+   "video": "buscar:captain commando",
+   "nombre": "Captain Commando",
+   "resena": {
+    "id": "7PEfEDbYnwg",
+    "texto": "Final Fight, la secuela directa de Street Fighter"
+   },
+   "ranking": {
+    "id": "8IrmXyGd9-8",
+    "texto": "las joyas ocultas de Super Nintendo"
+   }
+  },
+  {
+   "video": "2MHSObcJmys",
+   "nombre": "PS1 Top Mundial",
+   "resena": {
+    "id": "OxgvNe4iYM0",
+    "texto": "Metal Gear Solid, el juego que inventó el sigilo"
+   },
+   "ranking": {
+    "id": "ZZwq09BZunQ",
+    "texto": "los 10 mejores de PS2 según la crítica"
+   }
+  },
+  {
+   "video": "ZZwq09BZunQ",
+   "nombre": "PS2 Top Mundial",
+   "resena": {
+    "id": "jSBcr_VcPWw",
+    "texto": "God of War, el clásico brutal de PS2"
+   },
+   "ranking": {
+    "id": "2MHSObcJmys",
+    "texto": "los 10 mejores de PS1 según la crítica"
+   }
+  },
+  {
+   "video": "5DAIeqWy2FY",
+   "nombre": "PS1 Joyas ocultas",
+   "resena": {
+    "id": "-hWfqWZx59Y",
+    "texto": "Metal Slug, el run and gun de SNK para jugar de a dos"
+   },
+   "ranking": {
+    "id": "2MHSObcJmys",
+    "texto": "los 10 mejores de PS1 según la crítica"
+   }
+  },
+  {
+   "video": "RKvfSx1UK6o",
+   "nombre": "PS1 Top Peores",
+   "resena": {
+    "id": "6aRBfJZjjgA",
+    "texto": "Diablo, el clásico de Blizzard"
+   },
+   "ranking": {
+    "id": "5DAIeqWy2FY",
+    "texto": "las joyas ocultas de PS1"
+   }
+  },
+  {
+   "video": "tntAoYODFKs",
+   "nombre": "PS1 Top Precios",
+   "resena": {
+    "id": "OxgvNe4iYM0",
+    "texto": "Metal Gear Solid, el juego que inventó el sigilo"
+   },
+   "ranking": {
+    "id": "2MHSObcJmys",
+    "texto": "los 10 mejores de PS1 según la crítica"
+   }
+  },
+  {
+   "video": "cY86g2u0rV0",
+   "nombre": "PS Vita Top Mundial",
+   "resena": {
+    "id": "jSBcr_VcPWw",
+    "texto": "God of War, el clásico brutal de PS2"
+   },
+   "ranking": {
+    "id": "ZZwq09BZunQ",
+    "texto": "los 10 mejores de PS2 según la crítica"
+   }
+  },
+  {
+   "video": "8cqSP2ijg_o",
+   "nombre": "Colección PS Vita",
+   "resena": {
+    "id": "OxgvNe4iYM0",
+    "texto": "Metal Gear Solid, el juego que inventó el sigilo"
+   },
+   "ranking": {
+    "id": "cY86g2u0rV0",
+    "texto": "el Top 10 mundial de PS Vita"
+   }
+  },
+  {
+   "video": "U5V_jVXtSCw",
+   "nombre": "NES Top Mundial",
+   "resena": {
+    "id": "fAuqU-YuOAE",
+    "texto": "Super Mario Bros. 3"
+   },
+   "ranking": {
+    "id": "xBeiSMqo11o",
+    "texto": "los cartuchos más caros de NES"
+   }
+  },
+  {
+   "video": "xBeiSMqo11o",
+   "nombre": "NES Top Precios",
+   "resena": {
+    "id": "cTTrSz_NeVw",
+    "texto": "Battletoads, el beat 'em up de Rare"
+   },
+   "ranking": {
+    "id": "U5V_jVXtSCw",
+    "texto": "los 10 mejores de NES según la crítica"
+   }
+  },
+  {
+   "video": "cHMfNcYXR00",
+   "nombre": "Colección NES",
+   "resena": {
+    "id": "7uPuw2yUJg0",
+    "texto": "Kirby's Adventure, el Kirby que salvó a HAL"
+   },
+   "ranking": {
+    "id": "U5V_jVXtSCw",
+    "texto": "los 10 mejores de NES según la crítica"
+   }
+  },
+  {
+   "video": "zkJeECVE3x0",
+   "nombre": "SNES Top Mundial",
+   "resena": {
+    "id": "BwORaLTNdv8",
+    "texto": "Chrono Trigger, el RPG de tres leyendas"
+   },
+   "ranking": {
+    "id": "8IrmXyGd9-8",
+    "texto": "las joyas ocultas de Super Nintendo"
+   }
+  },
+  {
+   "video": "NQmB5YMS3AY",
+   "nombre": "SNES Top Precios",
+   "resena": {
+    "id": "M1LaFij21Nw",
+    "texto": "Metal Warriors, el juego de mechs de LucasArts"
+   },
+   "ranking": {
+    "id": "zkJeECVE3x0",
+    "texto": "los 10 mejores de Super Nintendo según la crítica"
+   }
+  },
+  {
+   "video": "8IrmXyGd9-8",
+   "nombre": "SNES Joyas ocultas",
+   "resena": {
+    "id": "nWf2887pcXs",
+    "texto": "The Lost Vikings, el juego con que partió Blizzard"
+   },
+   "ranking": {
+    "id": "zkJeECVE3x0",
+    "texto": "los 10 mejores de Super Nintendo según la crítica"
+   }
+  },
+  {
+   "video": "jVDZDOBn9u8",
+   "nombre": "SNES Top Peores",
+   "resena": {
+    "id": "RkRTO4KBRBg",
+    "texto": "Zombies Ate My Neighbors, el shooter de LucasArts"
+   },
+   "ranking": {
+    "id": "8IrmXyGd9-8",
+    "texto": "las joyas ocultas de Super Nintendo"
+   }
+  },
+  {
+   "video": "SbKrBSMapCU",
+   "nombre": "Colección SNES",
+   "resena": {
+    "id": "nfWhA1bcO3Y",
+    "texto": "Super Mario World, el juego donde nació Yoshi"
+   },
+   "ranking": {
+    "id": "zkJeECVE3x0",
+    "texto": "los 10 mejores de Super Nintendo según la crítica"
+   }
+  },
+  {
+   "video": "RA6kBfhyI14",
+   "nombre": "N64 Top Mundial",
+   "resena": {
+    "id": "Ak9sksl598E",
+    "texto": "Zelda: Ocarina of Time, la obra maestra de N64"
+   },
+   "ranking": {
+    "id": "hE5mj-KcIKo",
+    "texto": "los cartuchos más caros de Nintendo 64"
+   }
+  },
+  {
+   "video": "hE5mj-KcIKo",
+   "nombre": "N64 Top Precios",
+   "resena": {
+    "id": "P9Fr4TbBL_k",
+    "texto": "Worms Armageddon, el juego que Team17 parchó por 21 años"
+   },
+   "ranking": {
+    "id": "RA6kBfhyI14",
+    "texto": "los 10 mejores de Nintendo 64 según la crítica"
+   }
+  },
+  {
+   "video": "SXdGEd-uKdg",
+   "nombre": "N64 Top Peores",
+   "resena": {
+    "id": "Ak9sksl598E",
+    "texto": "Zelda: Ocarina of Time, la obra maestra de N64"
+   },
+   "ranking": {
+    "id": "RA6kBfhyI14",
+    "texto": "los 10 mejores de Nintendo 64 según la crítica"
+   }
+  },
+  {
+   "video": "guG5ZOfjwqM",
+   "nombre": "Colección N64",
+   "resena": {
+    "id": "Ak9sksl598E",
+    "texto": "Zelda: Ocarina of Time, la obra maestra de N64"
+   },
+   "ranking": {
+    "id": "RA6kBfhyI14",
+    "texto": "los 10 mejores de Nintendo 64 según la crítica"
+   }
+  },
+  {
+   "video": "zzo5Hr6KGG0",
+   "nombre": "GameCube Top Mundial",
+   "resena": {
+    "id": "UfFzmQnb-J4",
+    "texto": "Smash Bros. Melee, el Smash más jugado en torneos"
+   },
+   "ranking": {
+    "id": "RA6kBfhyI14",
+    "texto": "los 10 mejores de Nintendo 64 según la crítica"
+   }
+  },
+  {
+   "video": "APJ991DXV7Y",
+   "nombre": "Game Boy Top Mundial",
+   "resena": {
+    "id": "Ub33C3AjKKU",
+    "texto": "Pokémon Rojo/Azul, el que inventó atraparlos a todos"
+   },
+   "ranking": {
+    "id": "Pd1kHoB4cx0",
+    "texto": "los juegos más caros de Game Boy"
+   }
+  },
+  {
+   "video": "Pd1kHoB4cx0",
+   "nombre": "Game Boy Top Precios",
+   "resena": {
+    "id": "Ub33C3AjKKU",
+    "texto": "Pokémon Rojo/Azul, el que inventó atraparlos a todos"
+   },
+   "ranking": {
+    "id": "APJ991DXV7Y",
+    "texto": "los 10 mejores de Game Boy"
+   }
+  },
+  {
+   "video": "pYPiZ9KP87o",
+   "nombre": "Master System Top Mundial",
+   "resena": {
+    "id": "kXYLtNJhGsQ",
+    "texto": "Golden Axe, el clásico de Sega inspirado en Conan"
+   },
+   "ranking": {
+    "id": "rjr8vbMG1uI",
+    "texto": "los cartuchos más caros de Master System"
+   }
+  },
+  {
+   "video": "rjr8vbMG1uI",
+   "nombre": "Master System Top Precios",
+   "resena": {
+    "id": "kXYLtNJhGsQ",
+    "texto": "Golden Axe, el clásico de Sega inspirado en Conan"
+   },
+   "ranking": {
+    "id": "pYPiZ9KP87o",
+    "texto": "los 10 mejores de Master System"
+   }
+  },
+  {
+   "video": "8Gbcl_FLAc4",
+   "nombre": "Mega Drive Top Mundial",
+   "resena": {
+    "id": "kXYLtNJhGsQ",
+    "texto": "Golden Axe, el clásico de Sega inspirado en Conan"
+   },
+   "ranking": {
+    "id": "Cpzu3qUQZnQ",
+    "texto": "los 10 mejores de Dreamcast"
+   }
+  },
+  {
+   "video": "Cpzu3qUQZnQ",
+   "nombre": "Dreamcast Top Mundial",
+   "resena": {
+    "id": "pHtdPA_CEIU",
+    "texto": "Jewel Master, los anillos elementales de Sega"
+   },
+   "ranking": {
+    "id": "8Gbcl_FLAc4",
+    "texto": "los 10 mejores de Mega Drive"
+   }
+  },
+  {
+   "video": "ZaN5vLmoaNc",
+   "nombre": "Atari 2600 Top Precios",
+   "resena": {
+    "id": "k9wVrYKxsvs",
+    "texto": "Montezuma's Revenge, el Atari que hoy entrena inteligencias artificiales"
+   },
+   "ranking": {
+    "id": "xBeiSMqo11o",
+    "texto": "los cartuchos más caros de NES"
+   }
+  },
+  {
+   "video": "eSOfWW6l_8A",
+   "nombre": "Saga Zelda",
+   "resena": {
+    "id": "Ak9sksl598E",
+    "texto": "Zelda: Ocarina of Time, la obra maestra de N64"
+   },
+   "ranking": {
+    "id": "U5V_jVXtSCw",
+    "texto": "los 10 mejores de NES según la crítica"
+   }
+  },
+  {
+   "video": "9m09Y9DzswU",
+   "nombre": "Abriendo el tarro: Rodrigo",
+   "resena": {
+    "id": "-iwTSB8VF34",
+    "texto": "Abriendo el tarro con los tesoros numismáticos de Arturo"
+   }
+  },
+  {
+   "video": "-iwTSB8VF34",
+   "nombre": "Abriendo el tarro: Arturo",
+   "resena": {
+    "id": "9m09Y9DzswU",
+    "texto": "Abriendo el tarro con Rodrigo, el mercader de aventuras"
+   }
+  },
+  {
+   "video": "TAv-Wkh-KKI",
+   "nombre": "Especial papás",
+   "resena": {
+    "id": "fAuqU-YuOAE",
+    "texto": "Super Mario Bros. 3"
+   },
+   "ranking": {
+    "id": "U5V_jVXtSCw",
+    "texto": "los 10 mejores de NES según la crítica"
+   }
+  },
+  {
+   "video": "v_FNf6Rq_nQ",
+   "nombre": "Especial Mes del Mar",
+   "resena": {
+    "id": "TAv-Wkh-KKI",
+    "texto": "el especial de los papás de los juegos retro"
+   }
+  },
+  {
+   "video": "oISeNYjxuFo",
+   "nombre": "G-OLD Ranking N64",
+   "resena": {
+    "id": "Ak9sksl598E",
+    "texto": "Zelda: Ocarina of Time, la obra maestra de N64"
+   },
+   "ranking": {
+    "id": "RA6kBfhyI14",
+    "texto": "los 10 mejores de Nintendo 64 según la crítica"
+   }
+  },
+  {
+   "video": "Oa7TrC_aNM4",
+   "nombre": "G-OLD Colección N64",
+   "resena": {
+    "id": "guG5ZOfjwqM",
+    "texto": "la colección completa de Nintendo 64"
+   },
+   "ranking": {
+    "id": "RA6kBfhyI14",
+    "texto": "los 10 mejores de Nintendo 64 según la crítica"
+   }
+  }
+ ]
+}

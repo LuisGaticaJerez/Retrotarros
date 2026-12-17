@@ -31,7 +31,25 @@ BASURA = {"#fyp", "#fypシ", "#love", "#happy", "#inspiration", "#viral", "#inst
           "#shortvideo", "#short", "#foryou", "#trending", "#collection"}
 
 
+def _cache_del_repo_principal() -> Path:
+    """En un worktree (aunque viva fuera de la carpeta del repo) la credencial esta en el .cache del repo principal."""
+    if (CACHE / "client_secret.json").exists():
+        return CACHE
+    import subprocess
+    try:
+        comun = subprocess.run(["git", "rev-parse", "--path-format=absolute", "--git-common-dir"], cwd=REPO,
+                               capture_output=True, text=True, check=True).stdout.strip()
+        otra = Path(comun).parent / ".cache" / "youtube"
+        if (otra / "client_secret.json").exists():
+            return otra
+    except (OSError, subprocess.CalledProcessError):
+        pass
+    return CACHE
+
+
 def servicio():
+    global CACHE
+    CACHE = _cache_del_repo_principal()
     from google.auth.exceptions import RefreshError
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
@@ -81,8 +99,16 @@ def cuerpo_snippet(video_id: str, sn: dict, **cambios) -> dict:
     return {"id": video_id, "snippet": snippet}
 
 
-def nueva_descripcion(desc: str, hashtags: list[str], limpiar_cuerpo: bool = False) -> str:
+def numeros_sin_gato(desc: str) -> str:
+    """"Del #10 al #1" -> "Del número 10 al número 1": un #numero en el texto le roba a los hashtags reales el lugar sobre el
+    titulo (YouTube muestra los primeros 3 de la descripcion). Respeta la linea final de hashtags."""
+    return re.sub(r"(?<![\w&/])#(\d+)\b", r"número \1", desc)
+
+
+def nueva_descripcion(desc: str, hashtags: list[str], limpiar_cuerpo: bool = False, numeros: bool = False) -> str:
     """Quita la basura de otras redes, reemplaza el bloque final de hashtags y deja el resto del texto intacto."""
+    if numeros:
+        desc = numeros_sin_gato(desc)
     if limpiar_cuerpo:   # quita CUALQUIER hashtag suelto dentro del texto (no solo la basura conocida) y restos como "゚viral"
         desc = re.sub(r"[ 	]*#(?!\d)\S*|゚\w*", "", desc)
     for b in BASURA:
@@ -106,6 +132,7 @@ def main() -> None:
     ap.add_argument("--respaldo", action="store_true")
     ap.add_argument("--aplicar", action="store_true")
     ap.add_argument("--limpiar-cuerpo", action="store_true", help="quita tambien los hashtags sueltos dentro del texto de la descripcion")
+    ap.add_argument("--numeros", action="store_true", help='cambia "#10" del texto por "número 10" (no compite con los hashtags)')
     ap.add_argument("--olvidar", action="store_true", help="borra el token guardado (termina la autorizacion en este PC) y sale")
     a = ap.parse_args()
     if a.olvidar:
@@ -128,8 +155,8 @@ def main() -> None:
     cambios = []
     for vid, sn in snips.items():
         p = props[vid]
-        desc = nueva_descripcion(sn.get("description", ""), p["hashtags_nuevos"], a.limpiar_cuerpo)
-        tags = p["etiquetas_nuevas"]
+        desc = nueva_descripcion(sn.get("description", ""), p["hashtags_nuevos"], a.limpiar_cuerpo, a.numeros)
+        tags = p["etiquetas_nuevas"] if p.get("etiquetas_nuevas") is not None else sn.get("tags", [])   # None: deja las reales
         titulo = nuevo_titulo(sn["title"]) if a.titulos else sn["title"]
         if desc == sn.get("description") and tags == sn.get("tags") and titulo == sn["title"]:
             continue
