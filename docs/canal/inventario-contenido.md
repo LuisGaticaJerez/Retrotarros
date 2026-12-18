@@ -133,7 +133,7 @@ superadas, playlist muerta, no cuentan como activo). **Colecciones** (4 de 4 pub
 
 Tras la publicación, esos HTML y kits se retiran del estudio como el resto de lo ya publicado (regla de 2026-10-09). Qué se retira, qué se exceptúa (rankings y reforges), pendientes y registro: `docs/canal/retiro-publicados.md`.
 
-**Pendiente de retiro (2026-12-18), a la espera del dale de Luis:** reseñas The Lost Vikings (pedida), Double Dragon y Captain Commando, y rankings PS1 Top Precios y PS2 Top Mundial (publicados fuera del rango de reforge). Detalle en `docs/canal/retiro-publicados.md`.
+**Retiro del estudio 2026-12-18:** se retiraron las reseñas The Lost Vikings (pedida), Double Dragon y Captain Commando, y los rankings PS1 Top Precios y PS2 Top Mundial (HTML, capturas, teleprompter, imágenes, kit, discusión, pauta y carpetas y `.docx` del Drive). Las tramas y trucos de `data/resenas/` se conservan.
 
 **Retiro del estudio 2026-12-04:** se retiraron las reseñas Commandos y Gears of War (HTML, capturas, imágenes, kit y carpetas del Drive). Las tramas de `data/resenas/trama.json` se conservan.
 
