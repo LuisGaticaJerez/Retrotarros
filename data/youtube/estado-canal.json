@@ -1,7 +1,17 @@
 {
-  "fecha": "2026-12-16",
-  "generado": "2026-12-16T15:37:44+00:00",
+  "fecha": "2026-12-18",
+  "generado": "2026-12-18T14:42:54+00:00",
   "videos": [
+    {
+      "id": "zeIaGcljJ3U",
+      "titulo": "Captain Commando (1991): ¿sigue siendo tan divertido jugarlo de a cuatro? | Retroreseñas",
+      "estado": "publicado",
+      "privacidad": "public",
+      "publicacion_programada": null,
+      "subido": "2026-12-17T23:30:03Z",
+      "vistas": 30,
+      "duracion": "PT32M53S"
+    },
     {
       "id": "2iI4oIrLgyE",
       "titulo": "Double Dragon (1987): Los hermanos que inventaron el beat 'em up en pareja | RetroReseña",
@@ -9,7 +19,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-16T00:07:42Z",
-      "vistas": 82,
+      "vistas": 186,
       "duracion": "PT30M41S"
     },
     {
@@ -19,7 +29,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-13T23:30:32Z",
-      "vistas": 258,
+      "vistas": 333,
       "duracion": "PT43M10S"
     },
     {
@@ -29,7 +39,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-10T23:30:35Z",
-      "vistas": 199,
+      "vistas": 201,
       "duracion": "PT33M10S"
     },
     {
@@ -39,7 +49,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-06T23:30:14Z",
-      "vistas": 576,
+      "vistas": 580,
       "duracion": "PT45M44S"
     },
     {
@@ -49,7 +59,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-03T23:30:30Z",
-      "vistas": 356,
+      "vistas": 418,
       "duracion": "PT26M9S"
     },
     {
@@ -59,7 +69,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-01T23:30:18Z",
-      "vistas": 862,
+      "vistas": 904,
       "duracion": "PT22M47S"
     },
     {
@@ -69,7 +79,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-30T02:18:47Z",
-      "vistas": 1231,
+      "vistas": 1294,
       "duracion": "PT41M18S"
     },
     {
@@ -79,7 +89,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-26T23:30:30Z",
-      "vistas": 160,
+      "vistas": 163,
       "duracion": "PT24M26S"
     },
     {
@@ -89,7 +99,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-24T23:30:03Z",
-      "vistas": 812,
+      "vistas": 869,
       "duracion": "PT31M32S"
     },
     {
@@ -99,7 +109,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-22T23:30:13Z",
-      "vistas": 429,
+      "vistas": 433,
       "duracion": "PT43M37S"
     },
     {
@@ -109,7 +119,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-19T23:30:37Z",
-      "vistas": 173,
+      "vistas": 175,
       "duracion": "PT23M21S"
     },
     {
@@ -129,7 +139,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-15T23:30:03Z",
-      "vistas": 506,
+      "vistas": 575,
       "duracion": "PT35M2S"
     },
     {
@@ -139,7 +149,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-12T23:30:22Z",
-      "vistas": 127,
+      "vistas": 129,
       "duracion": "PT17M40S"
     },
     {
@@ -149,7 +159,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-11T02:31:31Z",
-      "vistas": 892,
+      "vistas": 893,
       "duracion": "PT23M21S"
     },
     {
@@ -179,7 +189,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-03T23:30:18Z",
-      "vistas": 76,
+      "vistas": 77,
       "duracion": "PT18M36S"
     },
     {
@@ -189,7 +199,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-29T23:30:36Z",
-      "vistas": 205,
+      "vistas": 206,
       "duracion": "PT29M36S"
     },
     {
@@ -199,7 +209,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-27T23:30:23Z",
-      "vistas": 294,
+      "vistas": 295,
       "duracion": "PT22M14S"
     },
     {
@@ -343,6 +353,16 @@
       "duracion": "PT11M39S"
     },
     {
+      "id": "nfWhA1bcO3Y",
+      "titulo": "Yoshi estuvo 5 años esperando este juego para nacer | RetroReseñas: Super Mario World",
+      "estado": "publicado",
+      "privacidad": "public",
+      "publicacion_programada": null,
+      "subido": "2026-09-24T23:30:23Z",
+      "vistas": 442,
+      "duracion": "PT11M39S"
+    },
+    {
       "id": "FV5PEI6LaHs",
       "titulo": "Street Fighter 2: El juego que Capcom no le tenia Fe | RetroReseñas",
       "estado": "publicado",
@@ -429,7 +449,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-09-08T23:30:19Z",
-      "vistas": 502,
+      "vistas": 503,
       "duracion": "PT17M27S"
     },
     {
@@ -479,7 +499,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-08-31T00:30:14Z",
-      "vistas": 325,
+      "vistas": 328,
       "duracion": "PT39M19S"
     },
     {
@@ -509,18 +529,8 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-08-28T00:30:26Z",
-      "vistas": 889,
+      "vistas": 884,
       "duracion": "PT14M47S"
-    },
-    {
-      "id": "Ub33C3AjKKU",
-      "titulo": "Pokémon Rojo/Azul: ¿envejeció bien el juego que inventó \"atraparlos a todos\"? | RetroReseñas",
-      "estado": "publicado",
-      "privacidad": "public",
-      "publicacion_programada": null,
-      "subido": "2026-08-26T00:30:15Z",
-      "vistas": 486,
-      "duracion": "PT15M21S"
     },
     {
       "id": "RkRTO4KBRBg",
@@ -579,7 +589,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-08-08T02:00:22Z",
-      "vistas": 781,
+      "vistas": 782,
       "duracion": "PT14M17S"
     },
     {
@@ -589,7 +599,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-08-06T02:00:34Z",
-      "vistas": 135,
+      "vistas": 136,
       "duracion": "PT11M39S"
     },
     {
@@ -739,7 +749,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-07-08T00:30:09Z",
-      "vistas": 9016,
+      "vistas": 9018,
       "duracion": "PT1M8S"
     },
     {
@@ -909,7 +919,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-06-08T02:00:08Z",
-      "vistas": 258,
+      "vistas": 259,
       "duracion": "PT35M2S"
     },
     {
@@ -1009,7 +1019,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-05-25T02:00:06Z",
-      "vistas": 2127,
+      "vistas": 2128,
       "duracion": "PT34M50S"
     },
     {
@@ -1019,7 +1029,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-05-22T02:00:21Z",
-      "vistas": 85,
+      "vistas": 88,
       "duracion": "PT28M16S"
     },
     {
@@ -1049,7 +1059,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-05-16T02:00:06Z",
-      "vistas": 361,
+      "vistas": 363,
       "duracion": "PT25M28S"
     },
     {
