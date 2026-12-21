@@ -1538,5 +1538,49 @@
    "https://warcraft.wiki.gg/wiki/Warcraft_III_cheat_codes",
    "https://liquipedia.net/warcraft/Definitions"
   ]
+ },
+ "resena-the-last-of-us-pedido": {
+  "trucos": [
+   [
+    "LADRILLOS Y BOTELLAS",
+    "Lanzalos lejos para distraer o directo para aturdir y rematar"
+   ],
+   [
+    "MODO ESCUCHA",
+    "Agachate y escucha: los enemigos aparecen detras de las paredes"
+   ],
+   [
+    "GUARDA LAS NAVAJAS",
+    "Para los chasqueadores y para las puertas con premio"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Ladrillos y botellas (guia de Kotaku 2013 y guia de Gamepressure): tirarlos lejos hace que infectados y humanos vayan a ver el ruido; tirados directo a un enemigo lo aturden unos segundos y ahi se remata cuerpo a cuerpo. Kotaku los recomienda contra chasqueadores o humanos que no te han visto, y guardar el tubo para cuando te rodean. Una botella o ladrillo en la mano tambien sirve como arma de un golpe.",
+    "Modo escucha (Wikipedia y guia de Gamepressure): al agacharse y mantener el boton, Joel 'escucha' y los enemigos se ven a traves de las paredes. Los chasqueadores son ciegos y se guian por el sonido: caminar agachado y lento es la forma de pasar al lado. El modo escucha se puede mejorar con suplementos para que alcance mas lejos (Kotaku recomienda primero vida y despues distancia de escucha).",
+    "Navajas (Kotaku): matar a un chasqueador en silencio solo se puede con navaja (o con la mejora de 'maestro de navajas' que la deja reutilizable). Hay puertas cerradas que se abren con una navaja y casi siempre esconden suplementos, piezas o municion: vale la pena. Consejo de la misma guia: no gastar cuchillas en mejorar armas cuerpo a cuerpo, guardarlas para navajas.",
+    "Extras para improvisar (Kotaku): las cajas fuertes siempre tienen la combinacion escrita en una nota cerca; mejorar primero las fundas en la mesa de trabajo para cambiar de arma rapido; dejar dormidos a los infectados que no molestan; la municion es escasa, asi que el sigilo no es opcional en dificil.",
+    "Ojo: nada de bugs ni trampas; todo esto son tecnicas que el propio juego permite."
+   ],
+   "cue": "Mostrar a Joel tirando una botella para mover a un chasqueador y pasando agachado."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Y aqui la comunidad aprendio rapido que este juego no se gana disparando.",
+   "El primero: ladrillos y botellas. Si los tiras lejos, los enemigos van a ver que fue ese ruido y te abren el camino. Si se los tiras directo, quedan aturdidos unos segundos y ahi los rematas.",
+   "Contra los chasqueadores, que son ciegos y se guian por el sonido, esto es oro.",
+   "[PAUSA: mostrar a Joel distrayendo a un chasqueador con una botella]",
+   "El segundo: el modo escucha. Te agachas, mantienes el boton, y Joel escucha a traves de las paredes. Ves donde esta cada enemigo antes de entrar a la pieza.",
+   "Y si mejoras la distancia de escucha con suplementos, se vuelve tu mejor herramienta.",
+   "El tercero: guarda las navajas. Un chasqueador solo se mata en silencio con una navaja. Y hay puertas cerradas que se abren con una navaja y casi siempre esconden piezas, suplementos o municion.",
+   "Un consejo que se repetia en todas las guias de la epoca: no gastes las cuchillas en mejorar el bate o el tubo. Guardalas para navajas.",
+   "Y un bonus: las cajas fuertes siempre tienen la combinacion escrita en una nota cerca. Lean todo lo que encuentren."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://kotaku.com/tips-for-playing-the-last-of-us-513462640",
+   "https://www.gamepressure.com/thelastofus/tips/zecab8",
+   "https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)"
+  ]
  }
 }
