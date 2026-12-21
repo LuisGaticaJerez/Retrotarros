@@ -97,7 +97,7 @@
 
 ### 1.0 Resumen
 
-> **Verificado con la API de YouTube el 2026-12-18** (108 videos publicados, 0 programados). Desde el 2026-12-04 se publicaron: Top 10 PS1 Más Caros (dom 6 dic), The Lost Vikings (jue 10 dic), Top 10 PS2 Top Mundial (dom 13 dic), Double Dragon (mar 15 dic, hora de Chile) y Captain Commando (jue 17 dic). Conteos recalculados contra `studio/` y la API; ya incluyen los packs de PS2, Wii, Wii U y Xbox 360 y las 4 reseñas nuevas (GoldenEye 007, GTA San Andreas, Devil May Cry, Shadow of the Colossus).
+> **Verificado con la API de YouTube el 2026-12-21** (108 videos publicados, 0 programados; sin cambios desde el 2026-12-18). Desde el 2026-12-04 se publicaron: Top 10 PS1 Más Caros (dom 6 dic), The Lost Vikings (jue 10 dic), Top 10 PS2 Top Mundial (dom 13 dic), Double Dragon (mar 15 dic, hora de Chile) y Captain Commando (jue 17 dic). Conteos recalculados contra `studio/` y la API; ya incluyen los packs de PS2, Wii, Wii U y Xbox 360 y las 4 reseñas nuevas (GoldenEye 007, GTA San Andreas, Devil May Cry, Shadow of the Colossus).
 
 > **Actualizado el 2026-12-21 (reseña pedida por @antopopcake en la reseña de Double Dragon):** armada, sin grabar, la reseña `resena-the-last-of-us-pedido` (PS3, 2013, con Left Behind en la slide LA EXPANSION). En la colección está The Last of Us Remastered de PS4, no el de PS3. Es la reseña más nueva del canal por año.
 
@@ -123,15 +123,15 @@ superadas, playlist muerta, no cuentan como activo). **Colecciones** (4 de 4 pub
 
 ---
 
-### 1.1 Programados (leídos de YouTube con la API, 2026-12-18)
+### 1.1 Programados (leídos de YouTube con la API, 2026-12-21)
 
 **Calendario de publicación: martes, jueves y domingo a las 20:30 (hora de Chile).** Se actualiza solo los lunes, miércoles y viernes (el día siguiente) con `scripts/youtube_estado.py` (datos en `data/youtube/estado-canal.json`). **Un video programado ya está grabado: no tocar su HTML ni sus textos.**
 
 | Publicación (hora de Chile) | Título | Contenido del repo |
 |---|---|---|
-| (ninguno) | Nada programado a 2026-12-18 | |
+| (ninguno) | Nada programado a 2026-12-21 | |
 
-**Grabado y todavía sin fecha de publicación:** nada conocido a 2026-12-18 aparte de los programados (confirmar con Luis si hay algo grabado que no esté en YouTube). La reseña de Mighty Morphin Power Rangers se publicó el 2026-10-20. Todo lo demás del backlog (resto de reseñas y rankings) sigue sin grabar y se puede actualizar.
+**Grabado y todavía sin fecha de publicación:** nada conocido a 2026-12-21 aparte de los programados (confirmar con Luis si hay algo grabado que no esté en YouTube). La reseña de Mighty Morphin Power Rangers se publicó el 2026-10-20. Todo lo demás del backlog (resto de reseñas y rankings) sigue sin grabar y se puede actualizar.
 
 Tras la publicación, esos HTML y kits se retiran del estudio como el resto de lo ya publicado (regla de 2026-10-09). Qué se retira, qué se exceptúa (rankings y reforges), pendientes y registro: `docs/canal/retiro-publicados.md`.
 
