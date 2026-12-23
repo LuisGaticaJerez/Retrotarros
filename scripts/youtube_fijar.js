@@ -1,7 +1,7 @@
 // Fija en YouTube los comentarios que publico youtube_comentarios.py (la API no permite fijar).
 // Se pega en la consola, o con la extension de Chrome, en una pestaña abierta en un youtube.com/watch con la cuenta Retrotarros.
 // Uso: __run({"<id del video>": "<primeras 40 letras del comentario>"}); el avance queda en __log. La pestaña tiene que quedar visible.
-// Solo hace clic en el comentario del canal que calza con el texto; si ya hay otro comentario fijado, no lo toca y lo avisa.
+// Solo hace clic en el comentario del canal (handle exacto, no uno parecido) que calza con el texto; si ya hay otro comentario fijado, no lo toca y lo avisa.
 window.__w = ms => new Promise(r => setTimeout(r, ms));
 window.__q = (s, r = document) => [...r.querySelectorAll(s)];
 window.__until = async (f, n = 30) => { for (let i = 0; i < n; i++) { const x = f(); if (x) return x; await __w(400); } };
@@ -17,7 +17,7 @@ window.__pin1 = async (id, txt) => {
   }
   document.querySelector('video')?.pause();
   document.querySelector('ytd-comments')?.scrollIntoView();
-  const mio = t => (t.querySelector('#header-author')?.innerText || '').includes('@Retrotarros') && __n(t.querySelector('#content-text')?.innerText || '').startsWith(__n(txt).slice(0, 40));
+  const mio = t => /(^|\s)@Retrotarros(\s|$)/.test(t.querySelector('#header-author')?.innerText || '') && __n(t.querySelector('#content-text')?.innerText || '').startsWith(__n(txt).slice(0, 40));
   let t;
   for (let i = 0; i < 20 && !(t = q(T).find(mio)); i++) { if (i > 8) window.scrollBy(0, 2500); await w(1200); }
   if (!location.search.includes(id)) return 'X CAMBIO DE VIDEO';
