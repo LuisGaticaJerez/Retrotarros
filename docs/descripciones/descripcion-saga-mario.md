@@ -7,7 +7,7 @@ Kit de publicación. Español chileno neutro, con tildes + hashtags masivos. Sig
 ## Títulos sugeridos (elegir uno)
 
 1. **La SAGA SUPER MARIO completa y cuáles tengo en físico** — 57 chars. (Recomendado)
-2. **40 años de Mario: la saga entera + mi colección (15/16)** — 58 chars.
+2. **40 años de Mario: la saga entera + la colección (15/16)** — 58 chars.
 3. **Toda la saga SUPER MARIO de 1985 a hoy | Retrotarros** — 54 chars.
 
 ---

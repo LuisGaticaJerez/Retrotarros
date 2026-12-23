@@ -7,7 +7,7 @@ Kit de publicación. Español chileno neutro, con tildes + hashtags masivos. Sig
 ## Títulos sugeridos (elegir uno)
 
 1. **La SAGA DONKEY KONG completa y cuáles tengo en físico** — 57 chars. (Recomendado)
-2. **44 años de Donkey Kong: la saga entera + mi colección** — 56 chars.
+2. **44 años de Donkey Kong: la saga entera + la colección** — 56 chars.
 3. **Del arcade de 1981 a Switch 2: toda la saga Donkey Kong** — 58 chars.
 
 ---
@@ -31,7 +31,7 @@ Cuéntanos en los comentarios cuál es TU Donkey Kong favorito.
 14:00 2010 Donkey Kong Country Returns
 17:00 2014 Donkey Kong Country: Tropical Freeze
 20:00 2025 Donkey Kong Bananza
-22:30 En la vitrina: Rare, Jungle Beat y Mario vs. Donkey Kong
+22:30 En la vitrina: Rare y Mario vs. Donkey Kong
 24:00 Balance: 7 de 8 en físico
 
 Suscríbete para la próxima saga.

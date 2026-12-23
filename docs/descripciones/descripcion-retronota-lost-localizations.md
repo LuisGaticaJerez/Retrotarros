@@ -15,13 +15,13 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes.
 ## Descripción (copiar/pegar)
 
 ```
-Jugaste con Marth y Roy en Super Smash Bros. Melee en 2001. Pero el juego del que vienen esos dos personajes no llegó a occidente hasta dos años después -y a Sudamérica, ni siquiera en ese momento- porque Fire Emblem llevaba TRECE años y seis juegos exclusivos de Japón 🇯🇵
+Jugaste con Marth y Roy en Super Smash Bros. Melee en 2001. Pero el juego del que vienen esos dos personajes no llegó a occidente hasta dos años después -y a Sudamérica, ni siquiera en ese momento- porque Fire Emblem llevaba once años y CINCO juegos exclusivos de Japón 🇯🇵
 
 En esta RetroNota -nuestro nuevo formato de reportaje- investigamos por qué juegos gigantes en su momento (Seiken Densetsu 3, Live A Live, Bahamut Lagoon, la saga Fire Emblem completa) se quedaron encerrados en Japón por años, hasta décadas. La razón no era casualidad: traducir un RPG japonés de los 90 costaba una fortuna, y Sudamérica ni siquiera tenía operación oficial fuerte de Nintendo hasta mediados de esa década. Para cuando el juego SÍ se traducía, para nosotros ya era doblemente tarde.
 
 Te contamos cómo fans anónimos (romhackers) hicieron el trabajo de preservación que las propias compañías japonesas no quisieron hacer -y cómo, décadas después, algunas de esas empresas terminaron remakeando oficialmente lo que sus propios fans ya habían salvado.
 
-¿Cuál de estos jugaste primero vía traducción de fans? Contáno en los comentarios.
+¿Cuál de estos jugaste primero vía traducción de fans? Cuéntanos en los comentarios.
 
 Retrotarros — Nostalgia + Juegos + Música.
 
@@ -46,7 +46,7 @@ fire emblem historia, marth roy smash bros melee, seiken densetsu 3, trials of m
 ## Comentario fijado
 
 ```
-¿Cuál de estos jugaste primero vía traducción de fans? Contáno en los comentarios.
+¿Cuál de estos jugaste primero vía traducción de fans? Cuéntanos en los comentarios.
 ```
 
 ## Notas de producción

@@ -41,14 +41,14 @@ Si Luis quiere cambiar uno, el banco esta listo.
 
 - Luis = jefe de Recursos Humanos del gremio del frio, lee cada **foja de servicio** con seriedad de oficina (antiguedad, especialidad, incidente laboral).
 - El humor esta en aplicar lenguaje corporativo a personajes absurdos ("RRHH le aprobo el traje termico", "reclama el aguinaldo en tornillos").
-- Koko = el factor humano: reacciona genuino al absurdo.
+- Coco = el factor humano: reacciona genuino al absurdo.
 - NO explicar el chiste. Leerlo serio y seguir.
 
 ---
 
-## Cierre con Koko (pilar Musica)
+## Cierre con Coco (pilar Musica)
 
-El especial cierra con Koko tocando una **melodia de nivel de nieve** en bateria. Candidatas: Ice Cap Zone (Sonic 3), Cool Cool Mountain / Snow theme (Mario 64), Freezeezy Peak (Banjo), Snowman's Land. Conecta el especial con la identidad musical del canal.
+El especial cierra con Coco tocando una **melodia de nivel de nieve** en bateria. Candidatas: Ice Cap Zone (Sonic 3), Cool Cool Mountain / Snow theme (Mario 64), Freezeezy Peak (Banjo), Snowman's Land. Conecta el especial con la identidad musical del canal.
 
 ---
 
@@ -57,7 +57,7 @@ El especial cierra con Koko tocando una **melodia de nivel de nieve** en bateria
 1. Reusa el formato de fichas de glorias navales (slide-hybrid), generado con `scripts/top_deck.py` (badge_text = puesto, en vez de numero).
 2. Foja sin tildes (HTML); textos TTS de TarroBot CON tildes.
 3. Especial corto (12-16 min), ritmo agil de humor seco.
-4. Cierre musical de Koko como sello de especial.
+4. Cierre musical de Coco como sello de especial.
 
 ---
 

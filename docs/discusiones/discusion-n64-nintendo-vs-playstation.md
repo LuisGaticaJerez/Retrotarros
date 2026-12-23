@@ -1,5 +1,7 @@
 # Reunión previa con Koko — Episodio Nintendo 64 vs PlayStation
 
+> **Datos corregidos el 2026-12-23: manda el HTML (`studio/curaduria-n64/n64-nintendo-vs-playstation.html`).** Este documento es anterior a la verificación con fuentes y conserva cifras, citas y fechas que resultaron falsas o que no se pudieron confirmar. No leer al aire desde aquí.
+
 > Documento conversacional para revisar antes de grabar. **Tiempo estimado: 30-40 min.**
 >
 > Doc operativo: [`docs/pautas/pauta-n64-nintendo-vs-playstation.md`](docs/pautas/pauta-n64-nintendo-vs-playstation.md).

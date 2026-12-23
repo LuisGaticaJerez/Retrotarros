@@ -1,5 +1,7 @@
 # RETROTARROS — Pauta de episodio largo
 
+> **Datos corregidos el 2026-12-23: manda el HTML (`studio/curaduria-n64/n64-nintendo-vs-playstation.html`).** Este documento es anterior a la verificación con fuentes y conserva cifras, citas y fechas que resultaron falsas o que no se pudieron confirmar. No leer al aire desde aquí.
+
 *Nostalgia + Juegos + Música*
 
 **Nintendo 64 vs. PlayStation — Cómo Nintendo perdió la generación 5**
@@ -47,7 +49,7 @@ Formato documental-conversacional con HTML del estudio:
 |------|-------------|-------------|
 | CPU | MIPS R4300i 93.75 MHz | MIPS R3000A 33.87 MHz |
 | RAM | 4 MB (+4 con Expansion Pak) | 2 MB + 1 MB VRAM |
-| Almacenamiento por juego | **Cartucho 8-64 MB** | **CD 650 MB** |
+| Almacenamiento por juego | **Cartucho 4-64 MB** | **CD 650 MB** |
 | Polígonos por segundo (teórico) | 100,000 | 360,000 (con texturas planas) |
 | Audio | 16-bit @ 48 kHz | 24-channel ADPCM |
 | Lanzamiento JP | 23 jun 1996 | 3 dic 1994 |
@@ -137,7 +139,7 @@ La PS1 bajó a US$129 en 1998. El N64 se mantuvo en US$149-199 hasta el final. L
 | 1998 | Resident Evil 2 vende 5M en PS1. Pokémon Stadium debuta en N64 — vende 1M. |
 | 1999 | PS1 baja a US$99. N64 baja a US$129. |
 | 2000 | PS2 lanza. Final Fantasy IX cierra la era PS1. |
-| 2001 | Conker's Bad Fur Day — último gran N64. GameCube anunciado. |
+| 2001 | Conker's Bad Fur Day, uno de los últimos grandes del N64. En septiembre sale la GameCube en Japón. |
 | 2002 | GameCube + Xbox + PS2 todos en mercado. N64 oficialmente muerto. |
 
 **Vendido total:** PS1 = 102M, N64 = 33M. **Sony 3.1×.**
@@ -204,7 +206,7 @@ Plano lateral: una N64 al lado de una PS1 sobre la mesa. Luis a cámara: *"El de
 
 ## Frase fija de cierre (memorizar)
 
-> *"El Nintendo 64 perdió la generación cinco. No por mala calidad — tenía a Ocarina of Time, Mario 64 y GoldenEye, que siguen siendo top de TODOS los rankings hoy. Perdió porque Sony tomó decisiones mejores: CD, precio bajo, third-party libre, narrativa cinematográfica. Y treinta años después, la lección sigue siendo la misma: el hardware más potente NO gana. Gana el que combina mejor catálogo, mejor precio y mejor relación con los desarrolladores. Por eso, cuando ves a Nintendo hoy haciendo Switch 2 con specs modestos y un catálogo cuidado, sabés que aprendieron la lección del N64."*
+> *"El Nintendo 64 perdió la generación cinco. No por mala calidad — tenía a Ocarina of Time, Mario 64 y GoldenEye, que siguen apareciendo en los rankings de hoy. Perdió porque Sony tomó otras decisiones: CD, precio bajo, third-party libre, narrativa cinematográfica. Y treinta años después, la lección sigue siendo la misma: el hardware más potente NO gana. Gana el que combina mejor catálogo, mejor precio y mejor relación con los desarrolladores. Por eso, cuando ves a Nintendo hoy haciendo Switch 2 con specs modestos y un catálogo cuidado, sabés que aprendieron la lección del N64."*
 
 ---
 

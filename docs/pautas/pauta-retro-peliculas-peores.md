@@ -73,7 +73,7 @@ Las posiciones de GamesRadar marcadas con `~` se calcularon por el orden de las 
 - **Ghostbusters:** aparece en 6 listas por palabra, pero 3 son el juego de 2016 (fuera del corte) y el resto mezcla la película de 1984 y Ghostbusters II (otra película), así que por película cuentan 2 y 2. No entra.
 - **Superman 64:** sale en 7 listas por palabra, pero se basa en la serie animada. Queda fuera por criterio. Se puede mencionar como "mención de honor".
 
-## Por confirmar antes de la grabación
+## Sin confirmar: no decir al aire (fuera de las notas desde 2026-12-23)
 
 - Posiciones exactas en la lista de GamesRadar (se infieren del orden de las páginas; confirmar abriéndola en el navegador).
 - Fecha exacta NA de E.T. (diciembre de 1982), de Total Recall NES (1990), de Catwoman (23 de julio de 2004 según Wikipedia) y de Bad Boys: Miami Takedown (2004). En pantalla solo va el año.

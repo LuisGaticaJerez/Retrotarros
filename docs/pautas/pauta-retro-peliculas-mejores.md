@@ -46,7 +46,7 @@ El diseño listaba, de #1 a #10: GoldenEye, Riddick, RotK, Warriors, King Kong, 
 - **Die Hard Trilogy:** fecha NA de PS1 18 de septiembre de 1996 en Wikipedia; Metacritic la lista con 31 de diciembre de 1996 (fecha de marcador). En pantalla solo el año (1996, coinciden). Por confirmar la fecha exacta.
 - **Versiones por consola:** en juegos multiplataforma de 2003 a 2005 la versión que sale en pantalla es la de mayor nota agregada, con las demás en la etiqueta de consola.
 
-## Por confirmar antes de la grabación
+## Sin confirmar: no decir al aire (fuera de las notas desde 2026-12-23)
 
 - Fecha exacta NA de Die Hard Trilogy (PS1), de Aladdin (19 de octubre de 1993 según Wikipedia; contrastar con Sega Retro), de King Kong (21 o 22 nov), de El Retorno del Rey (4 o 6 nov) y de Spider-Man 2 (28 o 29 jun): en pantalla solo va el año.
 - Que Super Star Wars no tuvo versión arcade propia, y que Aladdin, GoldenEye, Riddick, The Warriors, King Kong, Spider-Man 2, RotK y The Lion King tampoco (todas nacieron en consola o PC; a confirmar con una fuente por juego).

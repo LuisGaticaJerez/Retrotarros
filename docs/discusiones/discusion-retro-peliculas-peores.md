@@ -38,7 +38,7 @@ No hay un Metacritic de los peores, así que contamos en cuántas de 12 listas d
 
 ## Qué tenemos que confirmar en cámara
 
-Cada slide trae una línea "POR CONFIRMAR" al final de sus notas. Lo importante: las posiciones exactas en la lista de GamesRadar (las inferimos por el orden de las páginas), las semanas de plazo de E.T. (cinco según Wikipedia, seis según otra lista), que Acclaim retiró sus avisos de la revista EGM, que Will Smith y Martin Lawrence no autorizaron sus caras en Bad Boys, las cifras de ventas que vienen de una sola fuente (Tomorrow Never Dies, E.T.) y qué película adapta Charlie's Angels (la de 2000 o la de 2003).
+Verificación 2026-12-23: lo que no se pudo confirmar salió de las notas y de la pantalla. Los datos que quedan se pueden decir al aire.
 
 ## Los que quedaron fuera
 

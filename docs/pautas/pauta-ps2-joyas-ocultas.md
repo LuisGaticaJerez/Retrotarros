@@ -210,7 +210,7 @@ Cuarto ranking del pack de PS2 pedido por Luis el 2026-12-04 (con `ps2-top-peore
 
 ### #1 — Virtua Fighter 4 (2002, SEGA AM2 / SEGA)
 
-**En pantalla:** El juego de pelea de arcade de Sega llego a la PS2 casi identico a la maquina. 94 en Metacritic, la nota mas alta de esta lista, y Game Informer le puso 9,75 de 10.
+**En pantalla:** El juego de pelea de Sega paso del arcade a la PS2. 94 en Metacritic, la nota mas alta de esta lista, y Game Informer le puso 9,75 de 10.
 
 **Meta:** PLAYSTATION 2 · 2002 · SEGA AM2 / SEGA · METACRITIC 94
 

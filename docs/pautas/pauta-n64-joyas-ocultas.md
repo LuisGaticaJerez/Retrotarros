@@ -1,28 +1,30 @@
 # RETROTARROS — Pauta de episodio largo
 
+> **Datos corregidos el 2026-12-23: manda el HTML (`studio/curaduria-n64/n64-joyas-ocultas.html`).** Este documento es anterior a la verificación con fuentes y conserva cifras, citas y fechas que resultaron falsas o que no se pudieron confirmar. No leer al aire desde aquí.
+
 *Nostalgia + Juegos + Música*
 
 **Joyas ocultas del N64 — Los juegos buenos que nadie recuerda**
 
-*Generación 5 · Nintendo 64 · Curaduría · 10 joyas de la colección de Koko*
+*Generación 5 · Nintendo 64 · Curaduría · 10 joyas de la colección de Coco*
 
-Documento de trabajo · Luis Balbrigame & Koko
+Documento de trabajo · Luis Balbrigame & Coco
 
 ---
 
 ## Propósito de esta pauta
 
-Este episodio es la **curaduría del arco N64**. Después de mostrar lo que el mundo amó (top mundial) y lo que paga el mercado (top precios), este episodio extrae **10 juegos olvidados pero objetivamente buenos** que están en la colección de Koko.
+Este episodio es la **curaduría del arco N64**. Después de mostrar lo que el mundo amó (top mundial) y lo que paga el mercado (top precios), este episodio extrae **10 juegos olvidados pero objetivamente buenos** que están en la colección de Coco.
 
 El ángulo: *"Estos diez juegos estaban en la lista de los mejores cuando salieron — Metacritic 85+, prensa lo recomendaba — y hoy nadie los menciona. Eclipsados por el éxito de sus contemporáneos."*
 
-> **Estado:** episodio en pre-producción. **Pendiente revisar con Koko** antes de grabar.
+> **Estado:** episodio en pre-producción. **Pendiente revisar con Coco** antes de grabar.
 
 ---
 
 ## Concepto del episodio
 
-Formato curatorial: Luis presenta cada joya con HTML del estudio. Koko aporta su experiencia personal con cada juego (los tiene en la colección — los jugó en su momento).
+Formato curatorial: Luis presenta cada joya con HTML del estudio. Coco aporta su experiencia personal con cada juego (los tiene en la colección — los jugó en su momento).
 
 - 10 slides de juegos, uno por uno.
 - Por cada uno: por qué califica como joya, qué juego más popular lo eclipsó, dato curioso de desarrollo.
@@ -37,7 +39,7 @@ Formato curatorial: Luis presenta cada joya con HTML del estudio. Koko aporta su
 
 ---
 
-## Las 10 joyas ocultas (todas en colección de Koko)
+## Las 10 joyas ocultas (todas en colección de Coco)
 
 | # | Juego | Año · Studio | Metacritic | Eclipsado por | Por qué es joya |
 |---|-------|--------------|-----------|---------------|-----------------|
@@ -74,7 +76,7 @@ Luis a cámara: *"En el episodio anterior te mostré los 58 cartuchos de mi cole
 
 ### Bloque 2 · Definición (0:45 – 1:30)
 
-- ¿Qué es una "joya oculta" en este episodio? Tres criterios: (1) Metacritic 84+ al salir, (2) hoy fuera de los rankings, (3) está en la colección de Koko.
+- ¿Qué es una "joya oculta" en este episodio? Tres criterios: (1) Metacritic 84+ al salir, (2) hoy fuera de los rankings, (3) está en la colección de Coco.
 - Aclarar que NO son juegos malos. Son juegos buenos eclipsados por algo más grande.
 - Anunciar el patrón principal: muchos fueron eclipsados por OTRO juego del MISMO estudio o del MISMO género.
 
@@ -86,7 +88,7 @@ Luis a cámara: *"En el episodio anterior te mostré los 58 cartuchos de mi cole
 - Luis presenta nombre + año + studio + Metacritic.
 - Luis lee el dato curioso de por qué es joya.
 - Luis menciona qué juego lo eclipsó (el "asesino" narrativo).
-- Koko reacciona desde su experiencia: ¿lo jugó? ¿lo recuerda? ¿lo recomendaría hoy?
+- Coco reacciona desde su experiencia: ¿lo jugó? ¿lo recuerda? ¿lo recomendaría hoy?
 - Avanzar.
 
 **Slides más importantes:**
@@ -98,7 +100,7 @@ Luis a cámara: *"En el episodio anterior te mostré los 58 cartuchos de mi cole
 
 **Frase fija de cierre (memorizar):**
 
-> *"Estos diez juegos están en mi colección y los volvería a jugar mañana. Ninguno aparece en los rankings de mejores N64. Y eso es lo injusto del coleccionismo: la historia premia al primero, al más vendido, al más recordado — no al mejor ejecutado. Si tení uno de estos en tu casa, no lo vendas. Y si no, ya sabés cuáles buscar."*
+> *"Estos diez juegos están en la colección y los volveríamos a jugar mañana. Se nombran poco cuando se habla del N64. Y eso es lo injusto: la historia premia al primero, al más vendido, al más recordado — no al mejor ejecutado. Si tení uno de estos en tu casa, no lo vendas. Y si no, ya sabés cuáles buscar."*
 
 - Outro: comentar tu joya oculta favorita del N64. Próximo episodio del arco.
 
@@ -138,14 +140,14 @@ Luis a cámara: *"En el episodio anterior te mostré los 58 cartuchos de mi cole
 
 **Equipo:**
 - Mismo setup que los rankings: dos cámaras, lavaliers, monitor con HTML.
-- B-roll de cartuchos físicos cuando Koko los toma de la repisa.
+- B-roll de cartuchos físicos cuando Coco los toma de la repisa.
 - Iluminación cálida — el episodio es íntimo, no game show.
 
 **Imágenes en HTML:**
-Las 10 box arts están en `studio/img/n64-joyas-ocultas/` (descargadas de Wikipedia mayo 2026). Si conseguís fotos del cartucho físico de Koko, las podemos sustituir.
+Las 10 box arts están en `studio/img/n64-joyas-ocultas/` (descargadas de Wikipedia mayo 2026). Si conseguís fotos del cartucho físico de Coco, las podemos sustituir.
 
 **Miniatura recomendada:**
-- Plano cenital con los 10 cartuchos físicos de Koko en grilla.
+- Plano cenital con los 10 cartuchos físicos de Coco en grilla.
 - Título grande: "10 JOYAS OCULTAS DEL N64" o "LOS JUEGOS QUE EL MUNDO OLVIDÓ".
 - Etiqueta arriba: "GEN 5 · CURADURÍA".
 
@@ -156,11 +158,11 @@ Las 10 box arts están en `studio/img/n64-joyas-ocultas/` (descargadas de Wikipe
 - [ ] Luis abre `studio/curaduria-n64/n64-joyas-ocultas.html` en Chrome pantalla completa.
 - [ ] Memorizar las 10 anclas (un dato por juego, máximo).
 - [ ] Memorizar la frase fija de cierre.
-- [ ] Koko prepara anécdota personal por cada joya: ¿la jugó? ¿la recuerda con cariño? ¿le rompe la cabeza ahora?
+- [ ] Coco prepara anécdota personal por cada joya: ¿la jugó? ¿la recuerda con cariño? ¿le rompe la cabeza ahora?
 - [ ] Los 10 cartuchos físicos sobre la mesa.
 - [ ] Cronómetro visible. ~90 seg promedio por juego.
-- [ ] **Decisión a confirmar con Koko**: ¿algún juego de la lista no le convence? ¿quiere agregar otro de los 58 que no esté?
-- [ ] **Decisión a confirmar con Koko**: ¿el orden actual (más al menos importante) funciona o lo cambia?
+- [ ] **Decisión a confirmar con Coco**: ¿algún juego de la lista no le convence? ¿quiere agregar otro de los 58 que no esté?
+- [ ] **Decisión a confirmar con Coco**: ¿el orden actual (más al menos importante) funciona o lo cambia?
 
 ---
 

@@ -18,7 +18,7 @@ En pleno centro de Santiago, a pasos de La Moneda, hay un local que lleva casi N
 
 En esta RetroNota investigamos la escena arcade chilena completa: el subterráneo legendario de Entretenimientos Diana en Paseo Ahumada (con House of the Dead, Tekken, Mortal Kombat) que cerró en 2006 por delincuencia antes de renacer en Merced 839, la firma hermana Juegos Diana de calle San Diego (la de la rueda de Chicago), y Segacción, el programa de TV de Megavisión donde jugabas Sega Genesis por teléfono desde tu casa en 1995. Te contamos sobre "Chile Game", el documental de 2013 que rescató esta historia, y por qué Dream Match -la sala más nueva del centro- no corrió la misma suerte que Diana y cerró en 2022.
 
-Todo lo documentado de esta época es de Santiago. Pero la escena fue nacional: ¿cómo se llamaba el arcade de tu ciudad? Contáno en los comentarios.
+Todo lo documentado de esta época es de Santiago. Pero la escena fue nacional: ¿cómo se llamaba el arcade de tu ciudad? Cuéntanos en los comentarios.
 
 Retrotarros — Nostalgia + Juegos + Música.
 
