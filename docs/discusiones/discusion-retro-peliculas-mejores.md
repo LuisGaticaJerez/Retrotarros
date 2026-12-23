@@ -35,7 +35,7 @@ Por la nota de la crítica de la versión que sale en pantalla (Metacritic o Gam
 
 ## Qué tenemos que confirmar en cámara
 
-Cada slide trae una línea "POR CONFIRMAR" al final de sus notas. Lo importante: fechas exactas de estreno de las películas, la fecha NA de Die Hard Trilogy, cifras de ventas que vienen de una sola fuente, y la cita de Polygon sobre King Kong.
+Verificación 2026-12-23: lo que no se pudo confirmar salió de las notas y de la pantalla. Los datos que quedan se pueden decir al aire.
 
 ## Si hay segundo top
 

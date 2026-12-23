@@ -19,7 +19,7 @@ La Mega Drive tuvo juegos buenísimos con tiradas cortas, y hoy cuestan una fort
 
 Del piso al techo: Splatterhouse 3, The Punisher, Sparkster, Skeleton Krew, Trouble Shooter, Elemental Master, Zero the Kamikaze Squirrel, MUSHA, la edición de coleccionista de Spider-Man: Maximum Carnage que vendía QVC y el trono: Crusader of Centy, el "Zelda" de Genesis.
 
-Después, dos rarezas que nunca se vendieron en tiendas: Outback Joey, un juego que venía con una máquina de ejercicio, y el cartucho del torneo de Blockbuster. Y el santo grial: el Tetris de Mega Drive que Sega canceló y destruyó en 1989, del que sobreviven unas 12 copias.
+Después, dos rarezas que nunca se vendieron en tiendas: Outback Joey, un juego que venía con una máquina de ejercicio, y el cartucho del torneo de Blockbuster. Y el santo grial: el Tetris de Mega Drive que Sega canceló y destruyó en 1989, del que, según Guinness, quedan menos de diez copias.
 
 Valores aproximados, fluctúan y nunca son consejo de inversión.
 

@@ -1,6 +1,8 @@
-# Reunión previa con Koko — Episodio N64 No-Latam
+# Reunión previa con Coco — Episodio N64 No-Latam
 
-> Documento conversacional para revisar con Koko antes de grabar. **Tiempo estimado de reunión: 20–30 min.**
+> **Datos corregidos el 2026-12-23: manda el HTML (`studio/curaduria-n64/n64-no-latam.html`).** Este documento es anterior a la verificación con fuentes y conserva cifras, citas y fechas que resultaron falsas o que no se pudieron confirmar. No leer al aire desde aquí.
+
+> Documento conversacional para revisar con Coco antes de grabar. **Tiempo estimado de reunión: 20–30 min.**
 >
 > Doc operativo: [`docs/pautas/pauta-n64-no-latam.md`](docs/pautas/pauta-n64-no-latam.md).
 > Monitor de estudio: [`studio/curaduria-n64/n64-no-latam.html`](../../studio/curaduria-n64/n64-no-latam.html).
@@ -32,7 +34,7 @@
 - [ ] Memorizar al pie de la letra la frase de cierre del episodio.
 - [ ] Imágenes reales de box art en `studio/img/n64-no-latam/` si las conseguimos.
 
-### Koko (antes de prender cámaras)
+### Coco (antes de prender cámaras)
 - [ ] Revisar los **10 juegos** del HTML. Identificar:
   - ¿Cuáles conocías ya? ¿De cuáles te enteraste recién?
   - ¿Jugaste alguno emulado en tu época?
@@ -44,7 +46,7 @@
 ## 3. Preguntas para resolver juntos antes de grabar
 
 ### 3.1 — Tono emocional
-Este es el episodio con **más carga emocional** del arco. La trampa es caer en melodrama o llanto. La opción correcta es **contención** — como si Luis y Koko estuvieran conversando en su casa, no contando una tragedia.
+Este es el episodio con **más carga emocional** del arco. La trampa es caer en melodrama o llanto. La opción correcta es **contención** — como si Luis y Coco estuvieran conversando en su casa, no contando una tragedia.
 
 - [ ] Acordamos: tono nostálgico-contenido. No subimos voz para "vender" la emoción.
 - [ ] Si en algún juego se nos escapa una risa amarga ("pucha, qué injusto"), la dejamos. La emoción real funciona mejor que la actuada.
@@ -54,11 +56,11 @@ Mother 3 es el clímax. La gente que lo conoce va a esperar este slide desde el 
 
 **Plan sugerido:**
 1. (0–30 seg) Luis lee el dato seco: anunciado 1996, cancelado abril 2000, reescrito GBA 2006.
-2. (30–60 seg) Koko reacciona. Si lo conocía: anécdota emocional. Si no: pregunta a Luis qué carajos pasó.
+2. (30–60 seg) Coco reacciona. Si lo conocía: anécdota emocional. Si no: pregunta a Luis qué carajos pasó.
 3. (60–90 seg) Luis cuenta el detalle: equipo desmoralizado, fan-translation 2008.
 4. (90–120 seg) Cierre de slide: este es el símbolo del episodio entero.
 
-### 3.3 — Anécdotas personales de Koko
+### 3.3 — Anécdotas personales de Coco
 - [ ] ¿Tienes algún recuerdo específico de esperar un juego N64 que nunca llegó?
 - [ ] ¿Jugaste con emulador en algún Pentium III / Athlon de la época?
 - [ ] ¿Algún cartucho importado en tu colección? (poco probable, pero pregunto)
@@ -85,7 +87,7 @@ Algunos juegos del top (F1 Racing Championship del ranking, Bomberman 64 Second 
 14:00–16:30  Cierre       3 tarjetas + frase fija + outro
 ```
 
-**Slide más sensible:** Mother 3 (#1). Es el clímax — si Luis lo dice de memoria sin energía o Koko no reacciona genuino, perdimos el cierre del video.
+**Slide más sensible:** Mother 3 (#1). Es el clímax — si Luis lo dice de memoria sin energía o Coco no reacciona genuino, perdimos el cierre del video.
 
 ---
 
@@ -94,7 +96,7 @@ Algunos juegos del top (F1 Racing Championship del ranking, Bomberman 64 Second 
 | Riesgo | Cómo lo evitamos |
 |--------|------------------|
 | Episodio se siente melodramático | Tono contenido. Acordamos en la reunión: no subir voz, no dramatizar. |
-| Koko no conocía ningún juego de los 10 y no aporta | Hablar desde la curiosidad — "¿en serio existió esto?" es reacción válida. |
+| Coco no conocía ningún juego de los 10 y no aporta | Hablar desde la curiosidad — "¿en serio existió esto?" es reacción válida. |
 | Nos demoramos demasiado en los primeros 3-4 juegos y se nos va el tiempo | Cronómetro visible. Si en #7 ya pasamos los 8 min, acelerar. |
 | Mother 3 cae plano por nervios o memoria | Practicar el slide en la reunión previa al menos una vez. |
 | Tono se siente "anti-USA" o "anti-Japón" | El problema es el sistema postal de mercado, no los países. Frasear desde la observación, no la queja. |
@@ -118,7 +120,7 @@ Memorizar al pie de la letra:
 
 **Frase de cierre del episodio (memorizar palabra por palabra):**
 
-> *"Esa es la trampa de la generación 5 para Latam: no era solo que faltaban algunos juegos. Era que la mitad de la creatividad de Nintendo, de Treasure, de Konami, vivía en un sistema postal japonés que nunca cruzó el Pacífico. Mother 3 no es solo un juego cancelado — es el símbolo de una era donde un país decidía qué jugábamos los demás. Y hoy, gracias a Internet, podemos contarlo. Pero esos cartuchos siguen sin estar en nuestras vitrinas."*
+> *"Esa es la trampa de la generación 5 para Latam: no era solo que faltaban algunos juegos. Era que varias ideas de Nintendo, de Treasure y de Konami se quedaban del otro lado del Pacífico. Mother 3 no es solo un juego cancelado — es el símbolo de una era donde un país decidía qué jugábamos los demás. Y hoy, gracias a Internet, podemos contarlo. Pero esos cartuchos siguen sin estar en nuestras vitrinas."*
 
 ---
 
@@ -147,7 +149,7 @@ Memorizar al pie de la letra:
 
 *Llenar acá lo que vayamos confirmando:*
 
-- [ ] ¿Koko tiene cartuchos importados físicos para mostrar? Lista: ________________________
+- [ ] ¿Coco tiene cartuchos importados físicos para mostrar? Lista: ________________________
 - [ ] ¿Algún juego N64 que esperaste con anuncio y nunca llegó (anécdota personal)? ________________________
 - [ ] ¿Conseguimos fotos reales de algún box art para subir a `studio/img/n64-no-latam/`? ________________________
 - [ ] Frase fija del canal (si no quedó cerrada antes): ________________________

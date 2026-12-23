@@ -1,12 +1,14 @@
 # RETROTARROS — Pauta de episodio largo
 
+> **Datos corregidos el 2026-12-23: manda el HTML (`studio/curaduria-n64/n64-no-latam.html`).** Este documento es anterior a la verificación con fuentes y conserva cifras, citas y fechas que resultaron falsas o que no se pudieron confirmar. No leer al aire desde aquí.
+
 *Nostalgia + Juegos + Música*
 
 **Los juegos N64 que nunca llegaron a Latam**
 
 *Generación 5 · Nintendo 64 · Exclusivos JP / NA limitado / cancelados*
 
-Documento de trabajo · Luis Balbrigame & Koko
+Documento de trabajo · Luis Balbrigame & Coco
 
 ---
 
@@ -14,9 +16,9 @@ Documento de trabajo · Luis Balbrigame & Koko
 
 Esta pauta arma un episodio largo (16–20 min) con un ángulo emocional regional fuerte: los juegos del N64 que la audiencia chilena nunca tuvo en su vitrina. No por mala calidad — por geografía. JP exclusives, USA con tiraje limitadísimo, juegos cancelados que tenían tráiler oficial. El video cierra con Mother 3 (cancelado en abril 2000), que es el "qué hubiera sido" más grande del N64.
 
-Tercer episodio del arco N64 (`docs/arcos/n64.md`). Es el episodio con mayor carga emocional regional del arco. Apunta directamente a la audiencia de 30–42 años en Chile/Latam que vivió la era del cartucho importado, del primo en USA, del emulador en Pentium III.
+Tercer episodio del arco N64 (`docs/arcos/n64.md`). Es el episodio con mayor carga emocional regional del arco. Apunta directamente a la audiencia de 30–42 años en Chile/Latam que vivió la era del cartucho importado, del primo en USA, del emulador en el PC.
 
-> **Nota:** este episodio NO cierra con Koko en batería. El cierre con batería va en la serie paralela "OST en batería por generación".
+> **Nota:** este episodio NO cierra con Coco en batería. El cierre con batería va en la serie paralela "OST en batería por generación".
 
 ---
 
@@ -26,7 +28,7 @@ Formato de presentación visual narrativa, con el HTML del estudio como soporte:
 
 - Luis presenta los 10 juegos en orden **del más accesible al más doloroso** (del #10 Densha de Go! al #1 Mother 3 cancelado).
 - Cada slide tiene la imagen / placeholder del juego + nombre + etiqueta de región + por qué nos dolió.
-- Koko reacciona desde la experiencia chilena: ¿lo jugó emulado? ¿lo conocía? ¿escuchó hablar de él en su época?
+- Coco reacciona desde la experiencia chilena: ¿lo jugó emulado? ¿lo conocía? ¿escuchó hablar de él en su época?
 - Cierre con tres tarjetas mostrando qué hicimos en Latam mientras tanto: importar, familia en USA, emulación.
 - Frase de cierre fija que es lo que la gente va a clipear.
 
@@ -87,7 +89,7 @@ Plano cerrado de una pantalla CRT mostrando un cartucho N64 con error "Region no
 - Luis revela el slide con la imagen / placeholder del juego.
 - Luis lee la información: año, estudio, región.
 - Luis lee el "por qué nos dolió" del slide.
-- Koko reacciona: ¿conocía el juego? ¿lo jugó emulado? ¿se enteró en su época?
+- Coco reacciona: ¿conocía el juego? ¿lo jugó emulado? ¿se enteró en su época?
 - Avanzar al siguiente.
 
 **Hits del bloque (los que NO podemos perder):**
@@ -101,10 +103,10 @@ Plano cerrado de una pantalla CRT mostrando un cartucho N64 con error "Region no
 ### Bloque 4 · Cierre — qué hicimos en Latam (14:00 – 16:30)
 
 - Tres tarjetas en pantalla: **Importar** (US$80-500), **Familia en USA** ($0, encargo), **Emulación** (1999+, Project64 en Pentium III).
-- Luis hace memoria de su propia experiencia con cada una. Koko también.
+- Luis hace memoria de su propia experiencia con cada una. Coco también.
 - Frase fija de cierre (memorizar al pie de la letra — es lo que la gente clipea):
 
-> *"Esa es la trampa de la generación 5 para Latam: no era solo que faltaban algunos juegos. Era que la mitad de la creatividad de Nintendo, de Treasure, de Konami, vivía en un sistema postal japonés que nunca cruzó el Pacífico. Mother 3 no es solo un juego cancelado — es el símbolo de una era donde un país decidía qué jugábamos los demás. Y hoy, gracias a Internet, podemos contarlo. Pero esos cartuchos siguen sin estar en nuestras vitrinas."*
+> *"Esa es la trampa de la generación 5 para Latam: no era solo que faltaban algunos juegos. Era que varias ideas de Nintendo, de Treasure y de Konami se quedaban del otro lado del Pacífico. Mother 3 no es solo un juego cancelado — es el símbolo de una era donde un país decidía qué jugábamos los demás. Y hoy, gracias a Internet, podemos contarlo. Pero esos cartuchos siguen sin estar en nuestras vitrinas."*
 
 - Outro: invitar a comentar QUÉ juego de N64 esperaron y nunca llegó. Mencionar próximo episodio del canal.
 
@@ -141,7 +143,7 @@ Plano cerrado de una pantalla CRT mostrando un cartucho N64 con error "Region no
 7. "El Bomberman que pasó de US$488 a US$990 en un mes" — Bomberman 64 Second Attack (callback al episodio de ranking).
 8. "Treasure hizo un shooter caótico en N64 que nunca llegó a USA" — Bangai-O.
 
-### Lane Koko — reservados para episodio musical
+### Lane Coco — reservados para episodio musical
 
 Los shorts de batería del catálogo N64 siguen reservados para el episodio especial "OST en batería · Gen 5".
 
@@ -151,7 +153,7 @@ Los shorts de batería del catálogo N64 siguen reservados para el episodio espe
 
 **Equipo mínimo para grabar**
 
-- Dos cámaras: una fija plano amplio + una móvil para reacciones de Koko (especialmente importantes en este episodio — la nostalgia se transmite en la cara).
+- Dos cámaras: una fija plano amplio + una móvil para reacciones de Coco (especialmente importantes en este episodio — la nostalgia se transmite en la cara).
 - Iluminación con dominante cálida (amarillo arcade) — más nostálgica que synthwave puro.
 - Audio: lavalier para ambos.
 - Monitor secundario: `studio/curaduria-n64/n64-no-latam.html` en Chrome pantalla completa.
@@ -169,7 +171,7 @@ mother3.jpg
 
 **Props físicos a tener listos**
 
-- Si Koko tiene algún cartucho importado de los 10 (improbable, pero) → traerlo a cámara.
+- Si Coco tiene algún cartucho importado de los 10 (improbable, pero) → traerlo a cámara.
 - Si Luis tiene captura de pantalla de algún emulador de la época (Project64, Nemu64) → mostrar en el cierre como B-roll.
 
 **Miniatura recomendada**
@@ -193,7 +195,7 @@ mother3.jpg
 - [ ] Subir fotos reales de box art a `studio/img/n64-no-latam/` si conseguimos.
 - [ ] Memorizar las 5 anclas de cámara (Densha de Go, Bomberman, F-Zero X EK, Sin & Punishment, Mother 3).
 - [ ] Memorizar al pie de la letra la frase de cierre fija del episodio.
-- [ ] Koko prepara anécdota personal: ¿qué juego N64 esperaste y nunca llegó? ¿Jugaste emulado en su época?
+- [ ] Coco prepara anécdota personal: ¿qué juego N64 esperaste y nunca llegó? ¿Jugaste emulado en su época?
 - [ ] Cronómetro visible. Ritmo: ~75 seg promedio, Mother 3 puede tomar 90–120 seg.
 - [ ] Tono nostálgico, no llorón. El episodio funciona por contención, no por melodrama.
 - [ ] Outro: dejar sembrado el próximo episodio del arco.

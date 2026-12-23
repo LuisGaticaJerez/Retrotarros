@@ -85,7 +85,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Entra por tres listas: WatchMojo (mencion honrosa: 'la serie de Alvin'), Game Rant/N4G y 8-Bit Pickle (#1 de su lista).
 - No esta en el especial de los peores juegos de pelicula del canal, asi que no es repetido.
 - Metacritic: la lista de Wii dice 30; Wikipedia cita 31 (3 criticas). En pantalla va 30.
-- Brash Entertainment cerro en 2008 (por confirmar el mes antes de decirlo).
+- Brash Entertainment cerro en 2008.
 - Fuentes: Metacritic, Wikipedia (Alvin and the Chipmunks, videojuego).
 
 *Cue:* RETO 30 SEG: cantar con voz de ardilla el coro de la cancion. CHISTE: 'Alvin pide silencio... y la critica se lo dio'. Pasar a Chicken Shoot.
@@ -246,7 +246,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Cuatro juegos de Data Design Interactive en el top de peores: Billy the Wizard, Ninjabread Man, Anubis II y este. Ningun otro estudio aparece tanto. Asi que si alguna vez ves su logo en una caja de Wii, ya sabes.
 - Orden: sin Metacritic (una sola critica registrada, la de IGN). Para ordenarlo se usa la nota de IGN: 0,8 de 10 equivale a 8 de 100, debajo de todos. Decir al aire que es el unico #1 posible con ese criterio.
 - Listas: WatchMojo (#3), Comicbook (#5, 'el peor criticado') y 8-Bit Pickle (#8).
-- Fecha: Metacritic dice 29 de enero de 2008 en Norteamerica; otras fuentes hablan de 2007. Por confirmar el dia exacto.
+- Fecha: Metacritic dice 29 de enero de 2008 en Norteamerica; otras fuentes hablan de 2007.
 - Tono: el chiste va al juego (las carreras y la reseña), nunca a las mujeres ni al publico al que apuntaba.
 - Fuentes: Metacritic (ficha: una critica, IGN), IGN (resena de Lucas M. Thomas, via Codex Gamicus), Comicbook, WatchMojo #3, 8-Bit Pickle #8.
 

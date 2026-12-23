@@ -17,11 +17,11 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ## Descripción (copiar/pegar)
 
 ```
-El Nintendo 64 era técnicamente más potente. Tenía los mejores juegos según la crítica: Mario 64, Zelda Ocarina, GoldenEye. Y vendió un tercio de lo que vendió la PlayStation 📉 Esta es la historia de cómo se pierde una guerra siendo el mejor.
+El Nintendo 64 era técnicamente más potente. Tenía juegos con notas altísimas: Mario 64, Zelda Ocarina, GoldenEye. Y vendió un tercio de lo que vendió la PlayStation 📉 Esta es la historia de cómo se pierde una guerra siendo el mejor.
 
 La decisión técnica clave (cartucho vs CD), el éxodo de Square que se llevó Final Fantasy VII a la competencia, el catálogo comparado, las ventas finales. Análisis frío, no fanboy: reconocemos que la PS1 ganó.
 
-Este es el episodio que explica el contexto de TODO el arco N64: por qué la colección latina tiene tanto N64, por qué los juegos se cotizan caro hoy, por qué Rare terminó en Xbox.
+Este es el episodio que explica el contexto de TODO el arco N64: el cartucho, las compañías que se fueron y los juegos que se quedaron.
 
 Cuéntanos en los comentarios de qué lado estabas en esa guerra.
 
@@ -59,13 +59,13 @@ n64 vs playstation, nintendo 64, ps1, final fantasy vii square, guerra de consol
 ## Comentario fijado (copiar/pegar)
 
 ```
-¿De qué lado estabas tú en esa guerra? Contanos en los comentarios.
+¿De qué lado estabas tú en esa guerra? Cuéntanos en los comentarios.
 ```
 
 ## Post para redes (TikTok / IG / X)
 
 ```
-El N64 era más potente. Tenía mejores juegos según la crítica. Y vendió un tercio que la PlayStation. ¿Cómo se pierde una guerra siendo el mejor? Cartucho vs CD, el éxodo Square, y más.
+El N64 era más potente. Tenía juegos con notas altísimas. Y vendió un tercio que la PlayStation. ¿Cómo se pierde una guerra siendo el mejor? Cartucho vs CD, el éxodo Square, y más.
 
 Video completo en el canal.
 

@@ -17,11 +17,11 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes.
 ```
 Si tuviste una consola de chico en Chile en los 90, hay buenas chances de que nunca haya sido una Nintendo real. Se llamaba Family, prometía 999999999 juegos en un solo cartucho, y ahí jugaste por primera vez Contra, Mario, tanquesitos, 1942, Kung Fu y Popeye 🕹️
 
-En esta RetroNota investigamos el fenómeno del Family Game: el nombre específico que le dimos en el sur de Sudamérica a los clones piratas de la NES, por qué Nintendo nunca tuvo operación oficial fuerte en la región, y el dato que te va a volar la cabeza: ese cartucho de "999999999 juegos" en realidad tenía entre 3 y 100 juegos DISTINTOS de verdad. El resto era el mismo juego repetido con distinto nivel o distinta cantidad de vidas.
+En esta RetroNota investigamos el fenómeno del Family Game: el nombre específico que le dimos en el sur de Sudamérica a los clones piratas de la NES, por qué Nintendo nunca tuvo operación oficial fuerte en la región, y el dato que te va a volar la cabeza: ese cartucho de "999999999 juegos" en realidad traía muchas veces una docena de juegos DISTINTOS. El resto era el mismo juego repetido con distinto nivel o distinta cantidad de vidas.
 
-Además te contamos por qué el mismo fenómeno pasó del otro lado del mundo (la Dendy Junior en la ex URSS) y por qué, técnicamente, hoy en día seguir vendiendo estas consolas es legal.
+Además te contamos por qué el mismo fenómeno pasó del otro lado del mundo (la Dendy en Rusia) y por qué, técnicamente, hoy en día seguir vendiendo estas consolas es legal.
 
-¿Tuviste el Family real o tuviste una Nintendo de verdad? ¿Cuál era tu juego favorito del cartucho? Contáno en los comentarios.
+¿Tuviste el Family real o tuviste una Nintendo de verdad? ¿Cuál era tu juego favorito del cartucho? Cuéntanos en los comentarios.
 
 Retrotarros — Nostalgia + Juegos + Música.
 

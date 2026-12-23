@@ -6,7 +6,7 @@ Documento de trabajo: el "detras de escena". NO es la pauta.
 
 ## Por que Resident Evil (con honestidad)
 
-Es la saga que invento el survival horror, con autoridad cultural enorme. PERO la cobertura numerada es la mas floja de las que hemos hecho: solo 2 de 8. La jugada es honesta: esos 2 son RE3 Nemesis y RE4 (de los mas queridos e influyentes), y compensamos con una rama Revelations que SI tenemos completa. Es la saga "wishlist" del lote Tier 2, y lo asumimos como relato.
+Es la saga que le puso nombre al survival horror, con autoridad cultural enorme. PERO la cobertura numerada es la mas floja de las que hemos hecho: solo 2 de 8. La jugada es honesta: esos 2 son RE3 Nemesis y RE4 (de los mas queridos e influyentes), y compensamos con una rama Revelations que SI tenemos completa. Es la saga "wishlist" del lote Tier 2, y lo asumimos como relato.
 
 ---
 

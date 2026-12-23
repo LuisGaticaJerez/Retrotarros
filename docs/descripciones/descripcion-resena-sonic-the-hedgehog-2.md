@@ -14,7 +14,7 @@ Doc para copiar/pegar al subir la reseña. Español chileno neutro, con tildes.
 ## Descripción (copiar/pegar)
 
 ```
-Repasamos Sonic the Hedgehog 2, la secuela que tenía que probar que Sonic no era solo un golpe de suerte de Sega — lanzada en "Sonic 2sday", uno de los primeros lanzamientos globales simultáneos de la historia de los videojuegos 💨🦔
+Repasamos Sonic the Hedgehog 2, la secuela que tenía que probar que Sonic no era solo un golpe de suerte de Sega — lanzada en "Sonic 2sday", el día que salió a la vez en Norteamérica y Europa, algo muy poco común en 1992 💨🦔
 
 Te contamos qué se siente jugarlo hoy: el Spin Dash que arregló el problema más grande del Sonic original, el diseño de niveles centrado en velocidad, y si sigue siendo divertido sin depender de la nostalgia.
 

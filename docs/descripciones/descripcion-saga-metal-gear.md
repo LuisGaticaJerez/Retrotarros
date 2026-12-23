@@ -6,20 +6,20 @@ Kit de publicación. Español chileno neutro, con tildes + hashtags masivos. Sig
 
 ## Títulos sugeridos (elegir uno)
 
-1. **La SAGA METAL GEAR y el sigilo que inventó Kojima** — 53 chars. (Recomendado)
+1. **La SAGA METAL GEAR y el arte de esconderse** — 43 chars. (Recomendado)
 2. **Toda la saga METAL GEAR de 1987 a hoy | Retrotarros** — 53 chars.
-3. **4 de 8 Metal Gear en físico: recorremos la saga** — 49 chars.
+3. **3 de 8 Metal Gear en físico: recorremos la saga** — 49 chars.
 
 ---
 
 ## Descripción (copiar/pegar)
 
 ```
-1987: en vez de dispararle a todo, te tocaba esconderte. Así Hideo Kojima inventó el sigilo como género 🥷 Recorremos la saga Metal Gear completa, de 1987 a 2015, la más cinematográfica del gaming.
+1987: en vez de dispararle a todo, te tocaba esconderte. Así partió la serie que hizo famoso al sigilo 🥷 Recorremos la saga Metal Gear completa, de 1987 a 2015, la más cinematográfica del gaming.
 
-Tenemos 4 de los 8 principales: la columna vertebral de Solid Snake — Metal Gear Solid original, más MGS2, MGS3 y Peace Walker vía la HD Collection.
+Tenemos 3 de los 8 principales: el Metal Gear Solid original, más MGS2 y MGS3 en la HD Collection de PS Vita.
 
-Datos legendarios: Kojima inventó el sigilo por las limitaciones del MSX2, Psycho Mantis leía tu memory card, y las cinemáticas de MGS4 llegan a durar más de una hora.
+Datos legendarios: esconderse era la salida a las limitaciones del MSX2, y Psycho Mantis leía tu memory card.
 
 Cuéntanos en los comentarios cuál es TU Metal Gear favorito.
 
@@ -34,7 +34,7 @@ Cuéntanos en los comentarios cuál es TU Metal Gear favorito.
 14:30 2010 Metal Gear Solid: Peace Walker
 17:00 2015 Metal Gear Solid V: The Phantom Pain
 19:30 En la vitrina: la HD Collection y Hideo Kojima
-21:30 Balance: 4 de 8 en físico
+21:30 Balance: 3 de 8 en físico
 
 Suscríbete para la próxima saga.
 Retrotarros — Nostalgia + Juegos + Música.
@@ -71,7 +71,7 @@ metal gear, saga metal gear, metal gear solid, hideo kojima, metal gear solid 3 
 ## Post para redes (TikTok / IG / X)
 
 ```
-1987: Hideo Kojima inventó el sigilo como género. Recorremos la saga Metal Gear completa, de 1987 a 2015.
+1987: en vez de disparar, te tocaba esconderte. Recorremos la saga Metal Gear completa, de 1987 a 2015.
 
 Video completo en el canal.
 

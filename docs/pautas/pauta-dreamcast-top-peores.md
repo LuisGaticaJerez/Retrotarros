@@ -61,10 +61,10 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 ### #9 — South Park Rally (2000, Acclaim)
 
-**En pantalla:** Un juego de karts con los personajes del programa, hecho en 7 meses. Next Generation dijo que era un intento descarado de pegarle el nombre de South Park a un mal juego de carreras. En Nintendo 64 vendio mas de un millon.
+**En pantalla:** Un juego de karts con los personajes del programa, hecho en 7 meses. Next Generation dijo que le metieron con calzador la licencia de South Park a un juego de karts del monton.
 
 - Wikipedia: desarrollado por Tantalus Interactive y publicado por Acclaim (Norteamerica, 7 de julio de 2000; Europa, 28 de julio de 2000). Juego de karts con hasta 27 personajes (segun la consola), tres modos (campeonato de 14 carreras, arcade y multijugador para 2 a 4) y objetivos de carrera que invitan a interactuar mas que a esquivar; voces originales de los creadores de la serie.
-- Notas: GameRankings 45%; IGN 4,2/10; GameSpot 2,5/10; GameSpy 5/10; Next Generation 2/5 ('un intento descarado de pegarle el nombre de South Park a un mal juego de carreras'). Criticas: poca innovacion frente a Mario Kart 64, graficos sosos y sonido repetitivo, y un desarrollo apurado de 7 meses. Una resena lo vio como 'un alquiler divertido para una fiesta; si no, mejor evitarlo'.
+- Notas: GameRankings 45%; IGN 4,2/10; GameSpot 2,5/10; GameSpy 5/10; Next Generation 2/5 (de la version N64 dijo que le metieron con calzador la licencia a un juego de karts del monton). Criticas: poca innovacion frente a Mario Kart 64, graficos sosos y sonido repetitivo, y un desarrollo apurado de 7 meses. Una resena lo vio como 'un alquiler divertido para una fiesta; si no, mejor evitarlo'.
 - La lista: TheGamer (entre sus 15 peores de Dreamcast: 'algunos de los peores controles imaginables'). Hilo ACCLAIM: cinco de los diez salieron de este sello.
 
 *Cue:* RETO 30 SEG: ganar una carrera con Cartman. CHISTE: 'el kart al que le pusieron el nombre mas famoso... y se olvidaron de ponerle motor'. Plantar el hilo: 'Acclaim... el sello va a volver varias veces'.
@@ -104,7 +104,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 **En pantalla:** Un shooter tactico que en la Dreamcast llego con otro nombre. Segun una lista, tu soldado se hunde en el suelo, los enemigos disparan a traves de las paredes y el escenario solo aparece cuando estas a 15 metros. Metacritic: 50.
 
 - Wikipedia ('Spec Ops II: Green Berets'): en Dreamcast se retitulo 'Omega Squad'; la desarrollo Runecraft y la publico Ripcord Games (Norteamerica, 25 de octubre de 2000; Europa, 10 de agosto de 2001). Shooter tactico con modos para uno y varios jugadores.
-- Notas: Metacritic 50/100; GameRankings 49%; AllGame 2/5; GameSpot 5,3/10. Una critica lo llamo 'un segundo intento que, asombrosamente, resulta mucho peor que el primero'.
+- Notas: Metacritic 50/100; GameRankings 49%; AllGame 2/5; GameSpot 5,3/10. Y de la version de PC, Next Generation dijo que era un segundo intento que, asombrosamente, resultaba mucho peor que el primero.
 - Las listas: TheGamer (entre sus 15 peores de Dreamcast: 'no tenia historia, solo una coleccion de misiones') y Dreamcast Junkyard (10 peores: el avatar se hunde en el suelo, los enemigos disparan a traves de las paredes y los escenarios solo se ven a unos 15 metros).
 
 *Cue:* RETO 30 SEG: mirar a un enemigo disparando a traves de una pared. CHISTE: 'el unico soldado que desaparece por el piso: operacion hundimiento'.

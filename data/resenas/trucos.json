@@ -71,7 +71,7 @@
     "La sombra: en los niveles hacia el fondo la profundidad engaña. Las guias (StrategyWiki, nivel The High Road) recomiendan mirar la sombra de Crash para saber donde vas a caer. Clave en The High Road y Road to Nowhere, con tablas que faltan o estan podridas.",
     "Las cuerdas: en los puentes colgantes de Road to Nowhere y The High Road puedes subirte a las cuerdas de los costados y caminar por ellas, esquivando las tablas rotas. Las cajas estan en las islas del camino, asi que igual sacas el 100 por ciento. Funciona en el original de 1996 y en la N. Sane Trilogy.",
     "Ser honestos: varias guias lo llaman un truco no previsto por los desarrolladores. No rompe el juego ni lo salta, solo cambia por donde caminas. Si sale la pregunta, decirlo asi.",
-    "El bonus: al entrar al portal de una ronda de bonus (fichas de Tawna, Brio o Cortex) el nivel queda con un punto de control ahi. Y morir dentro del bonus no te quita vidas.",
+    "El bonus: al entrar al portal de una ronda de bonus (fichas de Tawna, Brio o Cortex) el nivel queda con un punto de control ahi. Y morir dentro del bonus no te quita vidas, pero pierdes esa oportunidad de guardar.",
     "Mas tecnicas: en The Great Gate a los nativos con escudo naranja conviene saltarles encima en vez de girar. En The High Road las tortugas sirven de trampolin para los saltos largos.",
     "Vidas extra: en The Lost City, saltando sobre las cajas de metal del comienzo, sale una vida (dato de SuperCheats)."
    ],
@@ -163,7 +163,7 @@
    "lineas": [
     "Wrong Side of the Tracks (la mision del tren, la de 'All you had to do was follow the damn train, CJ'): la solucion simple es seguir el tren a distancia, no pegado. Si vas al lado, Big Smoke no alcanza a dispararle a los Vagos de arriba. Lo viralizo un usuario de Reddit en 2021 (GamesRadar, 1 de noviembre de 2021).",
     "Misiones secundarias con premio: Paramedico nivel 12 sube la vida maxima de 100 a 150. Bombero nivel 12 deja a CJ inmune al fuego a pie. Vigilante nivel 12 sube el blindaje maximo a 150. Robos: juntar 10 mil dolares en total da estamina infinita. Taxi: 50 pasajeros y todos los taxis traen nitro y salto.",
-    "Gimnasios: vencer al entrenador de Los Santos da boxeo; el de San Fierro, kung fu; el de Las Venturas, muay thai.",
+    "Gimnasios: vencer al entrenador de Los Santos da boxeo; el de San Fierro, kung fu; el de Las Venturas, kickboxing.",
     "HESOYAM en PC: vida, blindaje y 250 mil dolares. En PS2: R1, R2, L1, X, izquierda, abajo, derecha, arriba, izquierda, abajo, derecha, arriba. Es un codigo de los desarrolladores, no un bug.",
     "Otros codigos que todos recuerdan: el jetpack (ROCKETMAN en PC) y las armas. Ojo: en algunas versiones nuevas los codigos desactivan logros.",
     "Ojo: en el guion se habla de los codigos con cariño, como parte de la epoca, sin recomendar abusar de ellos."
@@ -172,7 +172,7 @@
   },
   "guion": [
    "Y ahora, la seccion de trucos y tecnicas. Y San Andreas tiene de los mas famosos de la historia.",
-   "Primero, la mision del tren. Todos la conocemos: Big Smoke arriba del tren, los Vagos disparando, y la frase que se volvio meme: All you had to do was follow the damn train, CJ.",
+   "Primero, la mision del tren. Todos la conocemos: los Vagos arriba del tren, tu en la moto con Big Smoke atras disparando, y la frase que se volvio meme: All you had to do was follow the damn train, CJ.",
    "Por años la gente sufrio esa mision. Y en 2021 se hizo viral la solucion mas simple: no ir pegado al tren. Si vas al lado, Smoke no alcanza a apuntarle a los enemigos de arriba. Si lo sigues de lejos, Smoke los baja solo.",
    "[PAUSA: mostrar la mision del tren en la TarroVision]",
    "Segundo, los trabajos que te hacen mas fuerte. Las misiones secundarias no eran solo para ganar plata.",
@@ -993,7 +993,7 @@
    "Y el tercero no es codigo, es tecnica: el baile cuesta. Si mantienes el boton especial harto rato, Michael hace que todos los enemigos de la pantalla bailen con el, y al final caen todos.",
    "Pero ese baile gasta energia, hasta la mitad de la barra. Asi que el truco es guardarlo para cuando la pieza esta llena de enemigos.",
    "Si sueltas antes, Michael tira el sombrero, que elimina al enemigo que toca. Para los de a uno, sombrero. Para la multitud, baile.",
-   "Es probablemente el unico juego donde la mejor estrategia es ponerse a bailar.",
+   "No hay muchos juegos donde la mejor estrategia es ponerse a bailar.",
    "[PAUSA: preguntarle a Coco si jugo con el codigo de las vidas]"
   ],
   "minutos": 2.5,
@@ -1068,7 +1068,7 @@
    "lineas": [
     "Cadena: puedes seguir aspirando enemigos antes de soltar para que la cadena sea mayor; al soltar, sale una bola que rebota en las paredes y se lleva a los que toca (VidaExtra; Wikipedia).",
     "Los enemigos que caen por una bola sueltan premios escondidos: gemas, dinero o mejoras (Wikipedia). Mas grande la cadena, mas premios.",
-    "El riesgo: Wikipedia dice que si guardas al enemigo demasiado rato se escapa y te mata; VidaExtra dice que la bolsa explota. Por confirmar cual de las dos al aire; lo seguro es: no guardarlo mucho.",
+    "El riesgo: Wikipedia dice que si guardas al enemigo demasiado rato se escapa y te mata; VidaExtra dice que la bolsa explota. Lo seguro es: no guardarlo mucho.",
     "El rayo de la aspiradora tambien aturde enemigos sin aspirarlos (Wikipedia): sirve para frenar a uno mientras juntas otros.",
     "Si tardas mucho en un nivel aparece una bestia tipo vampiro invencible que te persigue (Wikipedia).",
     "Movimiento: bajar saltando a traves de las plataformas hace el juego mucho mas agil (VidaExtra). Las letras TUMBLEPOP dan el bonus con vida extra, hasta tres veces por partida (VidaExtra)."
@@ -1245,7 +1245,7 @@
    "titulo": "TRUCOS · APUNTES",
    "lineas": [
     "Abrir la consola: Control + Shift + C, se escribe el truco arriba a la izquierda y Enter (PC Gamer, Sims 1 cheats).",
-    "rosebud da 1.000 simoleones (PC Gamer; The Sims Wiki). Tambien funciona klapaucius segun The Sims Wiki (en la pagina de Livin' Large); por confirmar si esta en el juego base antes de decirlo.",
+    "rosebud da 1.000 simoleones (PC Gamer; The Sims Wiki).",
     "Repetir: el punto y coma separa codigos y el signo de exclamacion repite el ultimo. rosebud;!;!;!;! da 5.000; con nueve ;! suma 10.000 (PC Gamer; The Sims Wiki).",
     "move_objects on: deja tomar objetos que normalmente no se tocan, como charcos o basura, y mover objetos mientras un Sim los usa (PC Gamer). The Sims Wiki recomienda usarlo en modo Construir porque ahi existe deshacer.",
     "Otros (PC Gamer): set_hour cambia la hora, sim_speed cambia la velocidad del juego y autonomy 1 hace que los Sims esperen tus ordenes.",
@@ -1290,7 +1290,7 @@
    "lineas": [
     "Descanso: si te desconectas en una posada o ciudad capital, acumulas descanso cuatro veces mas rapido que afuera; mientras dura, matar enemigos da 200% de experiencia. Tope: 1,5 niveles. La experiencia de misiones no gasta el descanso (Warcraft Tavern, guia de Classic; Warcraft Wiki, Rested).",
     "La barra de experiencia se pone azul cuando estas descansado y una marca muestra cuanto queda (Warcraft Wiki).",
-    "Piedra de hogar: todo personaje la recibe; hablas con un posadero y eliges 'haz de esta posada tu hogar'. Te teletransporta ahi en 10 segundos y se interrumpe si te pegan. Cooldown de 30 minutos (Warcraft Wiki, Hearthstone; Travel guide). El enfriamiento original era mas largo; por confirmar la cifra exacta antes de decirla.",
+    "Piedra de hogar: todo personaje la recibe; hablas con un posadero y eliges 'haz de esta posada tu hogar'. Te teletransporta ahi en 10 segundos y se interrumpe si te pegan. Cooldown de 30 minutos (Warcraft Wiki, Hearthstone; Travel guide).",
     "Rutas de vuelo: hay que llegar a pie a cada punto y hablar con el maestro de vuelo para aprender la ruta; grifos para la Alianza y wyverns para la Horda. Barcos y zepelines son gratis, y el tranvia une Ventormenta con Forjaz en unos 2 minutos (Warcraft Wiki, Travel guide).",
     "Para quien lo pidio: la combinacion clasica era volar a la ciudad, desconectarse en la posada y volver al otro dia con la barra azul."
    ],
@@ -1527,8 +1527,8 @@
    "Y un dato de oro: despues del nivel cinco, tu heroe ya no gana experiencia de los creeps. Desde ahi hay que ir a buscar al rival.",
    "[PAUSA: mostrar a un heroe limpiando un campamento en la TarroVision]",
    "La segunda: salva al heroe. Un heroe muerto deja de ganar experiencia y su aura deja de ayudar al ejercito. Asi que apenas lo atacan, se retira. Pones otra unidad en el medio para que los enemigos cambien de objetivo, tomas una pocion, y si la cosa se pone fea, pergamino de portal y de vuelta a la base.",
-   "Y la tercera, la mas divertida: los codigos. Aqui Blizzard se paso. Casi todos son citas de peliculas.",
-   "Whosyourdaddy te hace invencible. Iseedeadpeople, de El sexto sentido, muestra todo el mapa. Greedisgood, de Wall Street, te da oro. Thereisnospoon, de Matrix, mana infinito. Y para ganar la mision de una, allyourbasearebelongtous, el meme mas viejo de internet.",
+   "Y la tercera, la mas divertida: los codigos. Aqui Blizzard se paso. Muchos son citas de peliculas.",
+   "Whosyourdaddy te hace invencible. Iseedeadpeople, de El sexto sentido, muestra todo el mapa. Greedisgood, de Wall Street, te da oro. Thereisnospoon, de Matrix, mana infinito. Y para ganar la mision de una, allyourbasearebelongtous, uno de los memes clasicos de internet, que salio del juego Zero Wing.",
    "Eso si, solo funcionan jugando solo. En linea, nada de codigos."
   ],
   "minutos": 2.5,

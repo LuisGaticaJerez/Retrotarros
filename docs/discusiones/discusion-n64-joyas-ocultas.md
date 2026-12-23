@@ -1,6 +1,8 @@
-# Reunión previa con Koko — Episodio Joyas ocultas del N64
+# Reunión previa con Coco — Episodio Joyas ocultas del N64
 
-> Documento conversacional para revisar con Koko antes de grabar. **Tiempo estimado de reunión: 30-40 min.**
+> **Datos corregidos el 2026-12-23: manda el HTML (`studio/curaduria-n64/n64-joyas-ocultas.html`).** Este documento es anterior a la verificación con fuentes y conserva cifras, citas y fechas que resultaron falsas o que no se pudieron confirmar. No leer al aire desde aquí.
+
+> Documento conversacional para revisar con Coco antes de grabar. **Tiempo estimado de reunión: 30-40 min.**
 >
 > Doc operativo: [`docs/pautas/pauta-n64-joyas-ocultas.md`](docs/pautas/pauta-n64-joyas-ocultas.md).
 > Monitor de estudio: [`studio/curaduria-n64/n64-joyas-ocultas.html`](../../studio/curaduria-n64/n64-joyas-ocultas.html).
@@ -10,18 +12,18 @@
 ## 1. Acuerdo rápido
 
 **Qué SÍ es:**
-- Curaduría de 10 juegos N64 que están en la colección de Koko y son joyas olvidadas.
-- Criterio claro: Metacritic 84+ al salir + hoy fuera de rankings + propiedad confirmada de Koko.
+- Curaduría de 10 juegos N64 que están en la colección de Coco y son joyas olvidadas.
+- Criterio claro: Metacritic 84+ al salir + hoy fuera de rankings + propiedad confirmada de Coco.
 - Tono nostálgico-pedagógico (no triste, no compensatorio).
 - Duración objetivo: **18-22 min**.
 
 **Qué NO es:**
 - No es "guilty pleasures". Son juegos objetivamente buenos eclipsados.
-- No incluye juegos que Koko NO tiene (lo descartamos en la definición de scope).
+- No incluye juegos que Coco NO tiene (lo descartamos en la definición de scope).
 - No es ranking — los 10 están parejos, ninguno es mejor que el otro.
 - No es batería en el cierre.
 
-**Contexto importante:** este episodio es el primero del arco N64 que **todavía no se grabó**. Esta reunión sirve para cerrar lista final y revisar el orden con Koko antes de prender cámaras.
+**Contexto importante:** este episodio es el primero del arco N64 que **todavía no se grabó**. Esta reunión sirve para cerrar lista final y revisar el orden con Coco antes de prender cámaras.
 
 ---
 
@@ -29,7 +31,7 @@
 
 Repaso rápido (detalle completo en la pauta):
 
-| # | Juego | ¿Lo jugó Koko? | ¿La recuerda con cariño? |
+| # | Juego | ¿Lo jugó Coco? | ¿La recuerda con cariño? |
 |---|-------|---------------|--------------------------|
 | 1 | Blast Corps | [ ] | [ ] |
 | 2 | Jet Force Gemini | [ ] | [ ] |
@@ -42,7 +44,7 @@ Repaso rápido (detalle completo en la pauta):
 | 9 | Excitebike 64 | [ ] | [ ] |
 | 10 | Mario Tennis | [ ] | [ ] |
 
-**Para la reunión:** Koko llena las casillas de los 10. Si hay alguno que NO recuerda haber jugado, hablamos qué hacer (puede igual entrar al episodio si tiene buena historia de "lo tengo pero nunca lo probé bien").
+**Para la reunión:** Coco llena las casillas de los 10. Si hay alguno que NO recuerda haber jugado, hablamos qué hacer (puede igual entrar al episodio si tiene buena historia de "lo tengo pero nunca lo probé bien").
 
 ---
 
@@ -94,7 +96,7 @@ Lo más valioso del episodio: **tu memoria de cada juego.**
 |--------|------------------|
 | El episodio se siente como inventario aburrido | Cada juego tiene SU "asesino narrativo" — el otro juego que lo eclipsó. Eso es el gancho. |
 | Tono se pone llorón | Pedagógico, no compensatorio. Acordar en reunión previa. |
-| Koko no recuerda algunos | OK en cámara — la honestidad pega bien. "Lo tengo pero nunca lo probé en serio" es contenido. |
+| Coco no recuerda algunos | OK en cámara — la honestidad pega bien. "Lo tengo pero nunca lo probé en serio" es contenido. |
 | Episodio se va a 25+ min | Cronómetro visible. ~90 seg promedio. Solo Blast Corps (#1) puede tomar 2 min. |
 | El cierre cae plano | Re-grabar Luis solo si la frase fija no quedó natural. |
 
@@ -107,9 +109,9 @@ Lo más valioso del episodio: **tu memoria de cada juego.**
 
 ---
 
-## 7. Decisiones pendientes con Luis y Koko
+## 7. Decisiones pendientes con Luis y Coco
 
-- [ ] Lista final de 10 confirmada (con posibles ajustes según anécdotas de Koko).
+- [ ] Lista final de 10 confirmada (con posibles ajustes según anécdotas de Coco).
 - [ ] Orden definitivo (alfabético / del menos al más eclipsado / por Metacritic).
 - [ ] Día de grabación.
 - [ ] ¿Foto de los 10 cartuchos juntos como B-roll inicial?

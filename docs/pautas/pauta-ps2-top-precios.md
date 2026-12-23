@@ -55,7 +55,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 ### #10 — .Hack// Quarantine (2004, BANDAI)
 
-**En pantalla:** El cuarto y ultimo capitulo de la saga .hack, con un DVD del anime en la caja. Quien llegaba hasta aqui ya habia comprado los otros tres: es la parte que menos se imprimio.
+**En pantalla:** El cuarto y ultimo capitulo de la saga .hack, con un DVD del anime en la caja. Quien llegaba hasta aqui ya habia comprado los otros tres: es la parte que menos gente compro.
 
 **Meta:** PLAYSTATION 2 · 2004 · BANDAI · DEV. CYBERCONNECT2 · PARTE 4 DE 4 · METACRITIC 70
 
@@ -76,7 +76,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 **Meta:** PLAYSTATION 2 · 2003 · VIVENDI UNIVERSAL · DEV. UNIQUE DEVELOPMENT STUDIOS · GUION DE J. STEWART BURNS · METACRITIC 59
 
 - Fuentes: PriceCharting, ficha del juego, CIB NTSC USA, leida el 2026-12-04; Wikipedia (Futurama, videojuego); LoveToKnow (venta graduada)
-- Precio: USD 430 CIB (PriceCharting, 2026-12-04). Ventas completas en noviembre de 2026 entre 385 y 475 dolares. Una copia sellada y graduada WATA 9,8 se vendio en Heritage por 10.200 dolares (dato de LoveToKnow; por confirmar en Heritage).
+- Precio: USD 430 CIB (PriceCharting, 2026-12-04). Ventas completas en noviembre de 2026 entre 385 y 475 dolares. Una copia sellada y graduada WATA 9,8 se vendio en Heritage por 10.200 dolares (dato de LoveToKnow).
 - Lo hizo el estudio sueco Unique Development Studios. En Norteamerica lo publico Vivendi Universal y en Europa SCi. Salio en Europa el 1 de agosto de 2003 y en Norteamerica el 12 o 13 de agosto (Wikipedia da las dos fechas). Hubo version de Xbox; la de GameCube se cancelo.
 - Lo que trae: guion original de J. Stewart Burns, Matt Groening como productor ejecutivo, David X. Cohen dirigiendo las voces y el elenco completo de la serie (Billy West, Katey Sagal, John DiMaggio). La musica es de Christopher Tyng, el compositor de la serie.
 - Lo que se juega: plataformas 3D con cel-shading, alternando a Fry (disparos), Bender (plataformas) y Leela (combate cuerpo a cuerpo), y un ratito a Zoidberg. La historia: Mom compra Planet Express para convertir la Tierra en una nave de guerra. La critica amo el humor y las escenas, y critico la camara y el control (Metacritic 59 en PS2).
@@ -87,12 +87,12 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 ### #8 — Xenosaga Episode Iii (Portada Lenticular) (2006, NAMCO BANDAI)
 
-**En pantalla:** El cierre de la trilogia Xenosaga, con una portada lenticular que cambia segun como la mires. Fue una edicion especial que se vendio en preventa en Norteamerica, y Europa nunca recibio el juego. La caja normal vale 266.
+**En pantalla:** El cierre de la trilogia Xenosaga, con una portada lenticular que cambia segun como la mires. Europa nunca recibio el juego. La caja normal vale 266.
 
 **Meta:** PLAYSTATION 2 · 2006 · NAMCO BANDAI · DEV. MONOLITH SOFT · DOS DISCOS · NUNCA SALIO EN EUROPA
 
 - Fuentes: PriceCharting, ficha del juego, CIB NTSC USA, leida el 2026-12-04; Wikipedia (Xenosaga Episode III)
-- Precio: USD 475 CIB por la version de portada lenticular (PriceCharting, 2026-12-04; ventas completas recientes entre 355 y 490). La caja normal vale USD 266 CIB. Los avisos de venta la describen como edicion de preventa, exclusiva de Best Buy o edicion limitada: por confirmar como se vendio exactamente. Si fue solo de preventa en una tienda, podria pasar a rarezas.
+- Precio: USD 475 CIB por la version de portada lenticular (PriceCharting, 2026-12-04; ventas completas recientes entre 355 y 490). La caja normal vale USD 266 CIB.
 - Lo hizo Monolith Soft y lo publico Namco Bandai. Salio el 6 de julio de 2006 en Japon y el 29 de agosto de 2006 en Norteamerica, en dos discos. Nunca salio en Europa, lo que sube el precio por la demanda de coleccionistas de todo el mundo.
 - La historia de la saga: Xenosaga se planeo como seis episodios y termino en tres. El equipo reescribio buena parte del tercero para cerrar la historia. El subtitulo, Also sprach Zarathustra, viene del libro de Nietzsche. La musica es de Yuki Kajiura.
 - Lo que se juega: un RPG de combate por turnos con Shion Uzuki y la androide KOS-MOS buscando el origen de los Gnosis, con batallas a pie y en robots gigantes (los E.S.). Debuto #2 en Japon, detras de New Super Mario Bros., con unas 124 mil copias la primera semana.
@@ -103,28 +103,28 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 ### #7 — Blood Will Tell (2004, SEGA)
 
-**En pantalla:** El manga Dororo de Osamu Tezuka hecho juego: un samurai que recupera las 48 partes de su cuerpo robadas por demonios. Sega lo saco en Norteamerica en 2004 con una tirada corta, y la segunda vida del anime en 2019 le subio el precio.
+**En pantalla:** El manga Dororo de Osamu Tezuka hecho juego: un samurai que recupera las 48 partes de su cuerpo robadas por demonios. Sega lo saco en Norteamerica en 2004 y el anime nuevo de 2019 le trajo publico nuevo.
 
 **Meta:** PLAYSTATION 2 · 2004 · SEGA · DEV. SEGA · BASADO EN DORORO DE OSAMU TEZUKA · METACRITIC 67
 
 - Fuentes: PriceCharting, ficha del juego, CIB NTSC USA, leida el 2026-12-04; Metacritic (ficha PS2); comunicado de Sega del 2004-09-21 (Sega Retro, no se pudo abrir)
 - Precio: USD 499 CIB (PriceCharting, 2026-12-04; ventas completas recientes entre 450 y 600). Metacritic 67 con 37 criticas.
-- Lo publico Sega en Norteamerica el 21 de septiembre de 2004 (fecha de Metacritic y del comunicado de Sega); en Japon salio ese mismo año como Dororo (por confirmar el estudio, que no aparece en las fuentes que pudimos abrir). El titulo completo es Blood Will Tell: Tezuka Osamu's Dororo.
-- La premisa: Hyakkimaru nace sin extremidades, sin organos y sin la capacidad de llorar, porque su padre ofrecio su cuerpo a 48 demonios. Cada demonio que derrotas le devuelve una parte (un ojo, un brazo, la voz), y el juego cambia: recuperar los oidos, por ejemplo, devuelve el sonido. Lo acompaña Dororo, una ladrona que se puede manejar en cooperativo con un segundo jugador.
+- Lo publico Sega en Norteamerica el 21 de septiembre de 2004 (fecha de Metacritic y del comunicado de Sega); en Japon habia salido el 9 de septiembre como Dororo. Lo hizo Red Entertainment con Sega. El titulo completo es Blood Will Tell: Tezuka Osamu's Dororo.
+- La premisa: Hyakkimaru nace sin extremidades, sin organos y sin la capacidad de llorar, porque su padre ofrecio su cuerpo a 48 demonios. Cada demonio que derrotas le devuelve una parte (un ojo, un brazo, la voz), y con eso ganas habilidades. Lo acompaña Dororo, una ladrona que se puede manejar en cooperativo con un segundo jugador.
 - Lo que se juega: hack and slash en tercera persona con espadas en los brazos, un cañon escondido y combos; Dororo agarra objetos y ataca con su propio estilo.
-- Por que vale: tirada corta en Norteamerica para un juego de nicho basado en un manga de 1967, y despues el anime Dororo de 2019 (MAPPA y Tezuka Productions) le trajo publico nuevo (por confirmar la fecha exacta antes de decirla).
+- Por que vale, segun nosotros: juego de nicho basado en un manga de 1967, y despues el anime Dororo de 2019 (MAPPA y Tezuka Productions) le trajo publico nuevo.
 - Osamu Tezuka es el creador de Astro Boy y Kimba: buen gancho para explicar quien es en una frase.
 
 *Cue:* PREGUNTA A COCO: ¿conocias Dororo por el anime? CIERRE: 'un samurai que tiene que pelear para recuperar el cuerpo... y el coleccionista, para recuperar la plata'.
 
 ### #6 — Bully: Collector'S Edition (2006, ROCKSTAR GAMES)
 
-**En pantalla:** La edicion de coleccionista de Bully venia en una caja con forma de casillero escolar, con una pelota de quemadas, un comic y un mapa de Bullworth. Completa, con todo adentro, cuesta cerca de diez veces el juego normal.
+**En pantalla:** La edicion de coleccionista de Bully venia en una caja con forma de casillero escolar, con una pelota de quemadas, un comic y un candado. Completa, con todo adentro, cuesta cerca de diez veces el juego normal.
 
 **Meta:** PLAYSTATION 2 · 2006 · ROCKSTAR GAMES · DEV. ROCKSTAR VANCOUVER · CAJA TIPO CASILLERO · METACRITIC 87
 
 - Fuentes: PriceCharting, ficha del juego, CIB NTSC USA, leida el 2026-12-04; Wikipedia (Bully)
-- Precio: USD 522 CIB (PriceCharting, 2026-12-04; el listado decia 675; ventas completas recientes entre 400 y 984 dolares, con mucha dispersion segun lo que traiga). Los avisos de venta nombran casillero, pelota de quemadas, comic y mapa; la ficha no trae descripcion: por confirmar el contenido exacto antes de detallarlo en camara.
+- Precio: USD 522 CIB (PriceCharting, 2026-12-04; el listado decia 675; ventas completas recientes entre 400 y 984 dolares, con mucha dispersion segun lo que traiga). Trae la caja casillero con candado de verdad, la pelota con el nombre Bully, un comic desplegable y un sticker.
 - Bully lo hizo Rockstar Vancouver y lo publico Rockstar Games. Salio el 17 de octubre de 2006 en Norteamerica para PS2. Metacritic 87. Take-Two reporto 1,5 millones de copias de la version de PS2 a marzo de 2008.
 - La historia: Jimmy Hopkins, de 15 años, expulsado de varios colegios, llega por un año escolar a Bullworth Academy y va subiendo entre los grupos del colegio: matones, nerds, pijos, greasers y deportistas. Lo comparan con Holden Caulfield, de El guardian entre el centeno.
 - Lo que se juega: mundo abierto al estilo Rockstar, pero en un colegio: clases que son minijuegos (quimica, ingles, gimnasia), horario con toque de queda, bicicletas, hondas y bombas fetidas.
@@ -143,15 +143,15 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Precio: USD 584 CIB (PriceCharting, 2026-12-04; ventas completas recientes entre 509 y 786 dolares). Metacritic 65 en PS2 (63 en PC y 66 en Xbox).
 - Lo hizo el estudio frances Hydravision Entertainment. Salio en Europa el 1 de octubre de 2004 y en Norteamerica, para PS2, el 6 de abril de 2005, publicado por DreamCatcher Interactive.
 - La premisa: cinco estudiantes de Leafmore High investigan cosas raras en el colegio; uno desaparece y el resto queda encerrado de noche con monstruos que no soportan la luz. Detras esta el director, con un plan para volver inmortales a las personas usando esporas de una planta.
-- Lo que se juega: survival horror con un segundo jugador que puede entrar en cualquier momento en cooperativo, algo rarisimo en el genero en 2004. Cada estudiante tiene una habilidad, y se pueden combinar objetos (pegarle una linterna con cinta adhesiva a la escopeta es la firma del juego).
+- Lo que se juega: survival horror con modo cooperativo para dos jugadores. Cada estudiante tiene una habilidad, y se pueden combinar objetos (pegarle una linterna con cinta adhesiva a la escopeta es la firma del juego).
 - La musica: tiene canciones de Sum 41, y por eso la remasterizacion HD de Steam (2014) salio sin ellas: los derechos se vencieron.
-- Por que vale: editora chica, tirada corta en Norteamerica y el boom de coleccionar terror de PS2 (en este top hay cinco juegos de terror). Tuvo secuela, Obscure II (2006); despues Hydravision cerro.
+- Por que vale, segun nosotros: editora chica y el boom de coleccionar terror de PS2 (en este top hay cinco juegos de terror). Tuvo secuela, Obscure II (2006); despues Hydravision cerro.
 
 *Cue:* PREGUNTA A COCO: ¿quien jugaba terror en cooperativo en esa epoca? CIERRE: 'la linterna pegada a la escopeta: el mejor invento escolar de la PS2'.
 
 ### #4 — Silent Hill: Shattered Memories (2010, KONAMI)
 
-**En pantalla:** La reinvencion del primer Silent Hill, sin armas y con un psicologo que te analiza mientras juegas. Salio en PS2 en enero de 2010, cuando casi nadie compraba juegos de la consola: tirada chica y hoy es el Silent Hill mas caro.
+**En pantalla:** La reinvencion del primer Silent Hill, sin armas y con un psicologo que te analiza mientras juegas. Salio en PS2 en enero de 2010, cuando la PS3 ya llevaba tres años en tiendas, y hoy es el Silent Hill mas caro de la consola.
 
 **Meta:** PLAYSTATION 2 · 2010 · KONAMI · DEV. CLIMAX STUDIOS · UN ADIOS DE LA PS2 · METACRITIC 77
 
@@ -161,13 +161,13 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - La idea: Harry Mason busca a su hija Cheryl en Silent Hill tras un choque, pero todo esta reescrito. Entre capitulos, Harry esta en sesiones con un psicologo, el Dr. Kaufmann, y lo que respondes y como juegas arma un perfil psicologico que cambia lugares, personajes y monstruos. El guionista, Sam Barlow, dijo que cada interaccion suma puntos al perfil.
 - Lo que se juega: no hay combate. Harry no tiene armas: exploras, resuelves puzles con el celular y, cuando el mundo se congela, solo puedes arrancar de los monstruos.
 - Dato musical para Coco: fue la ultima banda sonora de Akira Yamaoka para Silent Hill antes de dejar Konami, y la primera de la saga con musica dinamica.
-- Por que vale: vendio unas 440 mil copias entre todas las versiones, y la de PS2 llego cuando la consola ya estaba de salida, con pocas copias en tiendas. En el banco quedo Silent Hill 3 (USD 348 CIB): un solo Silent Hill por regla de franquicia.
+- Por que vale: vendio unas 440 mil copias entre todas las versiones, y la de PS2 llego cuando la consola ya estaba de salida. En el banco quedo Silent Hill 3 (USD 348 CIB): un solo Silent Hill por regla de franquicia.
 
 *Cue:* PREGUNTA A COCO: Yamaoka, ¿se anima con un tema de Silent Hill en bateria? CIERRE: 'el juego te psicoanaliza... y el precio psicoanaliza al coleccionista'.
 
 ### #3 — Haunting Ground (2005, CAPCOM)
 
-**En pantalla:** Fiona despierta encerrada en un castillo y su unica defensa es Hewie, un pastor aleman al que tienes que ganarte. Capcom lo imprimio poco, y hoy es el juego de Capcom mas caro de la PS2.
+**En pantalla:** Fiona despierta encerrada en un castillo y su unica defensa es Hewie, un pastor blanco al que tienes que ganarte. Hoy es uno de los juegos de Capcom mas caros de la PS2.
 
 **Meta:** PLAYSTATION 2 · 2005 · CAPCOM · DEV. CAPCOM · SUCESOR ESPIRITUAL DE CLOCK TOWER · METACRITIC 67
 
@@ -177,13 +177,13 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - La premisa: tras un accidente de auto, Fiona Belli, de 18 años, despierta en el calabozo de un castillo. Descubre que lleva en el cuerpo el Azoth, un elemento alquimico que quiere Riccardo, el dueño del castillo.
 - Lo que se juega: Fiona no pelea bien: corre, se esconde y le da ordenes a Hewie para que busque objetos, revise lugares y ataque. Hewie parte desconfiado y hay que ganarse su confianza (con premios y cariño) para avanzar. Si Fiona entra en panico, la imagen se distorsiona y el control se vuelve torpe.
 - Clock Tower: comparte muchas mecanicas con Clock Tower 3 (2002) y se le dice sucesor espiritual de la saga, aunque Capcom nunca lo dijo oficialmente. Segun Wikipedia, el perro se agrego porque Capcom temia que una protagonista sola no vendiera bien.
-- Curiosidad: el actor japones Naoto Takenaka dirigio las escenas y puso la captura de movimiento de Riccardo. Fiona aparecio despues como traje en Street Fighter V.
+- Curiosidad: el actor japones Naoto Takenaka dirigio las escenas y puso la captura de movimiento de Riccardo. el traje de Fiona aparecio despues para Cammy en Street Fighter V.
 
 *Cue:* PREGUNTA A COCO: ¿perro o gato de compañero? CIERRE: 'Hewie es el mejor guardia del castillo... y de la plata del coleccionista'.
 
 ### #2 — Rule Of Rose (2006, ATLUS)
 
-**En pantalla:** Terror psicologico en un orfanato ingles de 1930, con un perro como compañero. En Europa una polemica sin fundamento hizo que se cancelara en el Reino Unido, y en Norteamerica Atlus lo imprimio poco. Pasa los mil dolares.
+**En pantalla:** Terror psicologico en un orfanato ingles de 1930, con un perro como compañero. En Europa una polemica sin fundamento hizo que se cancelara en el Reino Unido, y se publicaron pocas copias. Pasa los mil dolares.
 
 **Meta:** PLAYSTATION 2 · 2006 · ATLUS · DEV. PUNCHLINE · TERROR PSICOLOGICO · METACRITIC 59
 
@@ -215,7 +215,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 ### NO-RETAIL · BETA NFR — Ratchet: Deadlocked (Beta Publica) (2005, SONY)
 
-**En pantalla:** Un disco de prueba del online de Ratchet: Deadlocked, marcado 'Not For Resale', que se entrego a jugadores antes del lanzamiento. No se vendio nunca: lo que circula son discos sueltos.
+**En pantalla:** Un disco de prueba del online de Ratchet: Deadlocked, marcado 'Not For Resale', marcado como beta publica. No se vendio nunca: lo que circula son discos sueltos.
 
 **Meta:** PLAYSTATION 2 · 2005 · SONY · DISCO NFR · PUBLIC BETA V1 · SOLO DISCO
 
@@ -224,7 +224,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Ratchet: Deadlocked lo hizo Insomniac Games y lo publico Sony el 25 de octubre de 2005. En Europa se llamo Ratchet: Gladiator. Metacritic 81 y mas de 2,1 millones de copias vendidas a junio de 2007.
 - La premisa: Ratchet, Clank y Al son secuestrados para pelear en DreadZone, un reality de gladiadores, con un collar explosivo que se activa si Ratchet se vuelve 'aburrido'. Fue el primero de la saga con historia cooperativa.
 - El online era la gran apuesta: hasta 10 jugadores en linea, con modos como Conquista, Capturar la bandera y Rey de la colina. Los servidores de PS2 cerraron el 28 de junio de 2012.
-- Por que es rareza: es un disco de beta publica marcado como no para la venta (NFR). Wikipedia no menciona la beta; el dato sale de la ficha de PriceCharting y de los avisos de venta (por confirmar a quienes se entrego).
+- Por que es rareza: es un disco de beta publica marcado como no para la venta (NFR). Wikipedia no menciona la beta; el dato sale de la ficha de PriceCharting y de los avisos de venta.
 
 *Cue:* CIERRE: 'un disco que nunca se vendio... y ahora se vende'.
 
@@ -253,7 +253,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - 50 Cent: Bulletproof lo hizo el estudio britanico Genuine Games y lo publico Vivendi Universal el 17 de noviembre de 2005 en Norteamerica. Metacritic 47 en PS2. La version de PS2 vendio 600 mil copias y 27 millones de dolares en Estados Unidos a julio de 2006.
 - La premisa: 50 Cent busca venganza contra los sicarios que lo intentaron matar, con Eminem como un detective corrupto y Dr. Dre como traficante de armas. Se penso como mundo abierto al estilo San Andreas y termino lineal por los plazos.
 - Contexto: la preventa traia un DVD de la gira europea de 50 Cent de 2003, y la banda sonora gano Mejor Cancion Original en los Spike TV Video Game Awards 2005. En Australia se prohibio la version original.
-- Por que es rareza: pieza promocional fuera de las tiendas (tiradas y destino por confirmar: probablemente prensa y tiendas). El chaleco es la caja.
+- Por que es rareza: pieza promocional fuera de las tiendas. El chaleco es la caja.
 
 *Cue:* CIERRE: 'el unico chaleco antibalas que no te protege de pagar mil dolares'.
 
@@ -265,10 +265,10 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 - Fuentes: LoveToKnow (ventas de Heritage); PriceCharting (GTA III suelto y completo); Wikipedia (Grand Theft Auto III); caja de Call of Duty de Libretro (NTSC USA)
 - Decision de Luis (2026-12-04): si tienen el mismo precio, van los dos. Por eso el grial es compartido.
-- Precio: USD 22.800 cada uno, ventas de Heritage Auctions a comienzos de 2023. GTA III sellado WATA 10.0 A++ y Call of Duty: Finest Hour sellado WATA 9,8. Fuente: LoveToKnow (cita a Heritage). Por confirmar en las paginas de los lotes de Heritage, que no se pudieron abrir sin cuenta. Cada uno vale mas de diez veces el Kuon (#1 del retail).
+- Precio: USD 22.800 cada uno, ventas de Heritage Auctions a comienzos de 2023. GTA III sellado WATA 10.0 A++ y Call of Duty: Finest Hour sellado WATA 9,8. Fuente: LoveToKnow, con fotos de Heritage. Cada uno vale mas de diez veces el Kuon (#1 del retail).
 - ACLARAR EN CAMARA (regla del canal): no son los juegos comunes. GTA III suelto vale 8 dolares y completo 15 (PriceCharting). Lo que se paga es una copia que nunca se abrio, con la caja calificada por WATA, en pleno boom de juegos graduados que partio en 2020-2021. Si tienes uno en la casa, no eres millonario.
 - GTA III: salio el 23 de octubre de 2001 en Norteamerica, tres semanas atrasado por los atentados del 11 de septiembre. Rockstar cambio el color de los autos de policia, la ruta de un avion, saco una mision y algunos dialogos, y cambio la portada (la original se uso en Europa). Metacritic 97, empatado con Tony Hawk's Pro Skater 3 como el mas alto de la PS2. Vendio 11,6 millones de copias en PS2. Es el #1 de nuestro Top Mundial de PS2.
-- Call of Duty: Finest Hour: el primer Call of Duty hecho para consolas, de Spark Unlimited y Activision, en noviembre de 2004 (por confirmar la fecha exacta). Segunda Guerra Mundial con tres campañas: sovietica, britanica y estadounidense. Lo curioso: es un juego que se vendio mucho y se consigue barato suelto; el precio es solo por la copia sellada y su nota.
+- Call of Duty: Finest Hour: el primer Call of Duty hecho para consolas, de Spark Unlimited y Activision, el 16 de noviembre de 2004. Segunda Guerra Mundial con tres campañas: sovietica, britanica y estadounidense. Lo curioso: es un juego que se vendio mucho y se consigue barato suelto; el precio es solo por la copia sellada y su nota.
 - Otras ventas graduadas de PS2 en la misma nota: God of War WATA 9,8 en 16.800, Futurama (#9) WATA 9,8 en 10.200 y Final Fantasy X WATA 9,8 en 9.600 dolares.
 - GTA: Vice City y San Andreas estan en la coleccion de Retrotarros (sueltos): se pueden mostrar en mano para el contraste.
 

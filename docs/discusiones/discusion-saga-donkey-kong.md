@@ -37,7 +37,7 @@ Cruzamos el CSV. Marcamos owned:
 ## Datos jugosos para el episodio
 
 - DK (1981): el heroe Jumpman = futuro Mario. Fundacional.
-- DKC (1994): graficos pre-renderizados que parecian de otra generacion; la gente creia que la SNES era mas potente.
+- DKC (1994): graficos pre-renderizados que se veian de otra generacion; la gente creia que la SNES era mas potente.
 - DKC2: la musica de David Wise (tema acuatico) es de las mejores bandas sonoras de 16 bits.
 - DKC3: salio en 1996 con la N64 ya afuera; el mas subestimado.
 - DK64: necesitaba el Expansion Pak, venia incluido en la caja.

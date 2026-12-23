@@ -17,9 +17,9 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ## Descripción (copiar/pegar)
 
 ```
-Diez juegos de Nintendo 64 que la audiencia chilena nunca tuvo en su vitrina 🕹️ No por mala calidad, por geografía. Exclusivos japoneses, juegos USA con tiraje limitadísimo, títulos cancelados que ya tenían tráiler oficial. El video cierra con Mother 3, cancelado en abril del 2000, el "qué hubiera sido" más grande del N64.
+Diez juegos de Nintendo 64 que la audiencia chilena nunca tuvo en su vitrina 🕹️ No por mala calidad, por geografía. Exclusivos japoneses, juegos que por acá casi no se vieron y uno cancelado que ya tenía demo. El video cierra con Mother 3, cancelado en agosto del 2000, el "qué hubiera sido" más grande del N64.
 
-Para los que vivieron la era del cartucho importado, del primo en USA, del emulador en Pentium III. Del más accesible al más doloroso, terminando en lo que nunca pudimos jugar.
+Para los que vivieron la era del cartucho importado, del primo en USA, del emulador en el PC. Del más accesible al más doloroso, terminando en lo que nunca pudimos jugar.
 
 Cuéntanos en los comentarios qué juego N64 esperaste y tuviste que jugar emulado años después.
 
@@ -27,9 +27,9 @@ Cuéntanos en los comentarios qué juego N64 esperaste y tuviste que jugar emula
 00:30 Setup · no por malos, por geografía
 02:00 #10 Densha de Go! · el más accesible
 04:00 Recorrido exclusivos JP
-08:00 Los USA con tiraje limitadísimo
-11:00 Los cancelados con tráiler oficial
-14:00 #1 Mother 3 · cancelado abril 2000
+08:00 Los que salieron en Estados Unidos y acá casi no se vieron
+11:00 Los que estuvieron a punto de salir de Japón
+14:00 #1 Mother 3 · cancelado en agosto de 2000
 16:00 Qué hicimos en Latam mientras tanto (importar / familia / emular)
 18:00 Cierre + frase clipeable
 
@@ -63,7 +63,7 @@ n64, mother 3 cancelado, juegos que no llegaron a latinoamerica, exclusivos japo
 ## Post para redes (TikTok / IG / X)
 
 ```
-Diez juegos N64 que nunca llegaron a Latam. No por malos, por geografía. Exclusivos japoneses, cancelados, tirajes mínimos. Y Mother 3, el que nunca fue.
+Diez juegos N64 que por acá casi no se vieron. No por malos, por geografía. Exclusivos japoneses y uno cancelado. Y Mother 3, el que nunca fue.
 
 Video completo en el canal. ¿Cuál esperaste tú?
 

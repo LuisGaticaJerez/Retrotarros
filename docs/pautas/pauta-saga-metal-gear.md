@@ -14,7 +14,7 @@ Documento de trabajo · Luis Balbrigame & Koko
 
 Episodio del **formato SAGA** (mismo molde que Zelda, Mario, Sonic). Recorrido cronologico de los **Metal Gear principales** (8 entradas, 1987-2015, obra de Hideo Kojima), con el mecanismo de **linea de tiempo + zoom + gameplay** por juego, marcando cuales tenemos en FISICO.
 
-Cobertura: **4 de 8**, la columna vertebral de Solid Snake — MGS1 (PS1) + MGS2, MGS3 y Peace Walker vía la HD Collection. La saga que invento el sigilo.
+Cobertura: **3 de 8**, la columna vertebral de Solid Snake — MGS1 (PS1) + MGS2 y MGS3 vía la HD Collection de PS Vita (que no trae Peace Walker). La saga que hizo famoso al sigilo.
 
 > Mismo formato y generador (`scripts/saga_deck.py`) que Zelda. Cruce con el CSV de la coleccion. El truco de la HD Collection, igual que SF 30th.
 
@@ -38,10 +38,10 @@ HTML (`studio/sagas/saga-metal-gear.html`): portada → linea de tiempo completa
 | 2001 | Metal Gear Solid 2: Sons of Liberty | PS2 | ✓ (Xbox Substance + HD Collection) |
 | 2004 | Metal Gear Solid 3: Snake Eater | PS2 | ✓ (HD Collection) |
 | 2008 | Metal Gear Solid 4: Guns of the Patriots | PS3 | — |
-| 2010 | Metal Gear Solid: Peace Walker | PSP | ✓ (HD Collection) |
+| 2010 | Metal Gear Solid: Peace Walker | PSP | — |
 | 2015 | Metal Gear Solid V: The Phantom Pain | Multi | — |
 
-**En la coleccion:** 4 de 8. Box art real de cada uno (Wikipedia).
+**En la coleccion:** 3 de 8. Box art real de cada uno (Wikipedia).
 
 > Criterio: la **linea canonica principal** de Kojima. El spinoff Metal Gear Ac!d (PSP) va al bonus (lo tenemos).
 
@@ -52,7 +52,7 @@ HTML (`studio/sagas/saga-metal-gear.html`): portada → linea de tiempo completa
 - **Cold open:** Luis con Metal Gear Solid (PS1): "1987. En vez de disparar a todo, te tocaba esconderte. Asi Hideo Kojima invento el sigilo. Hoy recorremos a Metal Gear, la saga mas cinematografica del gaming."
 - **Linea de tiempo completa** (slide 02).
 - **Recorrido (8 juegos x 2 slides):** zoom-ficha + gameplay con dato. En los 4 owned, mostrar el fisico.
-- **Bonus EN LA VITRINA:** la HD Collection (MGS2/3/Peace Walker) + Metal Gear Ac!d + el dato de Kojima como primer director estrella del medio.
+- **Bonus EN LA VITRINA:** la HD Collection (MGS2/3) + Metal Gear Ac!d + el dato de Kojima como primer director estrella del medio.
 - **Balance + cierre:** "cual es tu Metal Gear?".
 
 ---
@@ -61,8 +61,8 @@ HTML (`studio/sagas/saga-metal-gear.html`): portada → linea de tiempo completa
 
 - Orden cronologico estricto.
 - En los owned (4): mostrar el fisico + anecdota.
-- Explicar el rol de la HD Collection (PS Vita) que desbloquea MGS2/3/Peace Walker, igual que SF 30th.
-- Datos legendarios obligatorios: Kojima inventó el sigilo por límites del MSX2; Psycho Mantis leía la memory card; cinematicas de MGS4 de más de una hora.
+- Explicar el rol de la HD Collection (PS Vita) que desbloquea MGS2/3, igual que SF 30th.
+- Datos legendarios obligatorios: el MSX2 no permitía muchos enemigos ni balas, y de ahí salió el juego de esconderse; Psycho Mantis leía la memory card.
 
 ---
 

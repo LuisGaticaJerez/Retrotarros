@@ -19,7 +19,7 @@ Llegó el invierno, así que abrimos las fichas del gremio más frío del retro:
 
 De Sub-Zero como jefe de congelación hasta el Yeti de SkiFree en seguridad del cerro, pasando por Mr. Freeze en refrigeración industrial y Articuno en transporte aéreo turno noche. RRHH del invierno, con seriedad burocrática fingida y humor cariñoso.
 
-Cierra con Koko tocando una melodía de nivel de nieve.
+Cierra con Coco tocando una melodía de nivel de nieve.
 
 Cuéntanos en los comentarios a quién le falta un puesto en el gremio.
 
@@ -36,7 +36,7 @@ Cuéntanos en los comentarios a quién le falta un puesto en el gremio.
 10:20 Lord Fredrik — gerencia
 11:30 El Yeti de SkiFree — seguridad del cerro
 13:00 Balance del gremio
-14:00 Cierre con Koko
+14:00 Cierre con Coco
 
 Suscríbete para el próximo especial.
 Retrotarros — Nostalgia + Juegos + Música.

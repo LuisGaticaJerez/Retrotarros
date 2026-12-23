@@ -54,10 +54,10 @@ Cuarto ranking del pack de PS2 pedido por Luis el 2026-12-04 (con `ps2-top-peore
 - Fuentes: Metacritic (lista PS2), Wikipedia (Beyond Good & Evil)
 - Fuente: Metacritic 86 para PS2 (lista legacy de Metacritic de PS2, leida el 2026-12-04). Salio el 11 de noviembre de 2003 en Norteamerica para PS2 (tambien en GameCube, Xbox y PC). Lo hizo Ubisoft Montpellier, con direccion de Michel Ancel, el creador de Rayman.
 - Por que es joya oculta (criterio nuevo de Luis, 2026-12-04): fue un fracaso comercial en su lanzamiento; las tiendas lo rebajaron hasta en un 80 %. Con los años junto un culto que lo pone entre los mejores juegos de la historia (Wikipedia).
-- La historia: en Hillys, un planeta minero, los alienigenas DomZ atacan y el ejercito de los Alpha Sections dice proteger a la gente. Jade, fotoperiodista y experta en artes marciales, se une a la resistencia IRIS y descubre que la dictadura esta metida en la invasion. La acompaña Pey'j, su tio, un cerdo mecanico.
+- La historia: en Hillys, un planeta minero, los alienigenas DomZ atacan y el ejercito de los Alpha Sections dice proteger a la gente. Jade, fotoperiodista y experta en artes marciales, se une a la resistencia IRIS y descubre que la dictadura esta metida en la invasion. La acompaña Pey'j, su tio, mecanico y mitad jabali.
 - Como se juega: aventura en tercera persona con sigilo y puzzles. Jade pelea con un baston y discos, y usa la camara para juntar pruebas fotograficas de la conspiracion (y para fotografiar animales a cambio de plata). Le das ordenes a los compañeros controlados por la consola, y mas adelante viajas en aerodeslizador y en nave espacial.
 - Curiosidades: el diseño de Jade se habria inspirado en la esposa de Ancel. La musica es de Christophe Heral. En 2024 salio la edicion del 20 aniversario.
-- La secuela: Beyond Good and Evil 2 se anuncio en 2008 como precuela y su desarrollo es de los mas largos de la industria (seguia en preproduccion en 2022, segun Wikipedia; por confirmar el estado actual).
+- La secuela: Beyond Good and Evil 2 se anuncio en 2008 como precuela y su desarrollo es de los mas largos de la industria (segun Wikipedia, en 2022 seguia en preproduccion).
 - Lo que critico la prensa en su momento (solo para la conversacion): el combate y algunos problemas tecnicos.
 
 *Cue:* Cue Coco: ¿lo conocias? Es el ejemplo de manual del juego que nadie compro y todos recomiendan. Transicion a Psychonauts.
@@ -87,7 +87,7 @@ Cuarto ranking del pack de PS2 pedido por Luis el 2026-12-04 (con `ps2-top-peore
 **Meta:** PLAYSTATION 2 · 2003 · LEVEL-5 / SONY · METACRITIC 87
 
 - Fuentes: Metacritic (ficha PS2), Wikipedia (Dark Cloud 2)
-- Fuente: Metacritic 87 (ficha legacy de Metacritic de PS2, 41 reseñas). En Japon se llama Dark Chronicle y salio en 2002; en ingles llego en 2003 (fecha NA exacta por confirmar). Lo hizo Level-5, el estudio de Akihiro Hino (despues Professor Layton, Ni no Kuni e Inazuma Eleven), y lo publico Sony.
+- Fuente: Metacritic 87 (ficha legacy de Metacritic de PS2, 41 reseñas). En Japon se llama Dark Chronicle y salio en 2002; en ingles llego en 2003 (febrero de 2003 en Norteamerica). Lo hizo Level-5, el estudio de Akihiro Hino (despues Professor Layton, Ni no Kuni e Inazuma Eleven), y lo publico Sony.
 - Por que es joya oculta: vendio 235.917 copias en Japon a fines de 2002; no hay cifra de Norteamerica en Wikipedia. Nunca tuvo tercera parte: Hino explico que la licencia la comparten con Sony, asi que Level-5 no puede hacerla sola.
 - La historia: Max, un niño del presente, y Monica, una princesa de cien años en el futuro, usan piedras que viajan en el tiempo para cambiar el pasado y frenar al Emperador Griffon, que quiere destruir el mundo.
 - Como se juega: pelea en tiempo real en calabozos que se generan al azar. La firma: el que sube de nivel es el arma, no el personaje; las armas se fusionan con objetos (SynthSpheres) y van evolucionando. El Georama: con las Geostones reconstruyes pueblos, como un juego de construir ciudades, y lo que haces en el presente cambia el futuro.
@@ -177,7 +177,7 @@ Cuarto ranking del pack de PS2 pedido por Luis el 2026-12-04 (con `ps2-top-peore
 **Meta:** PLAYSTATION 2 · 2001 · NAMCO · METACRITIC 91
 
 - Fuentes: Metacritic (pagina PS2), Wikipedia (Klonoa 2: Lunatea's Veil)
-- Fuente: Metacritic 91 (pagina legacy de Metacritic de PS2; la lista marca el 25 de julio de 2001, por confirmar si es la fecha de Norteamerica). Lo hizo Namco y lo publico Namco Hometek en Norteamerica. Es la secuela de Klonoa: Door to Phantomile, de PS1.
+- Fuente: Metacritic 91 (pagina legacy de Metacritic de PS2; la lista marca el 25 de julio de 2001). Lo hizo Namco y lo publico Namco Hometek en Norteamerica. Es la secuela de Klonoa: Door to Phantomile, de PS1.
 - La historia: Klonoa es un Viajero de los Sueños que cae en Lunatea, un mundo de cuatro reinos. Ayuda a Lolo, una sacerdotisa en entrenamiento, y a Popka a salvarlo, y en el camino aparece un quinto reino escondido, Hyuponia, el Reino de la Tristeza. La rival es Leorina.
 - Como se juega: el camino es en 2D (avanzas a la izquierda o la derecha), pero el mundo esta dibujado en 3D y la camara gira con el recorrido. Klonoa dispara una Wind Bullet que atrapa enemigos; con un enemigo en las manos puedes lanzarlo o usarlo para un doble salto. Los puzzles salen de eso: que enemigo agarrar y donde tirarlo.
 - Variedad: niveles de plataformas, niveles en tabla deslizandose a toda velocidad y jefes que se vencen lanzandoles enemigos u objetos.
@@ -210,14 +210,14 @@ Cuarto ranking del pack de PS2 pedido por Luis el 2026-12-04 (con `ps2-top-peore
 
 ### #1 — Virtua Fighter 4 (2002, SEGA AM2 / SEGA)
 
-**En pantalla:** El juego de pelea de arcade de Sega llego a la PS2 casi identico a la maquina. 94 en Metacritic, la nota mas alta de esta lista, y Game Informer le puso 9,75 de 10.
+**En pantalla:** El juego de pelea de Sega paso del arcade a la PS2. 94 en Metacritic, la nota mas alta de esta lista, y Game Informer le puso 9,75 de 10.
 
 **Meta:** PLAYSTATION 2 · 2002 · SEGA AM2 / SEGA · METACRITIC 94
 
 - Fuentes: Metacritic (pagina PS2), Wikipedia (Virtua Fighter 4)
 - Fuente: Metacritic 94 para PS2 (pagina legacy de Metacritic, leida el 2026-12-04). Ojo: Wikipedia da 94 en el texto pero 93 en su tabla (y 94 para Evolution); si alguien lo discute, la fuente es la pagina de Metacritic. Game Informer 9,75 de 10.
 - Origen: salio primero en arcade, el 8 de agosto de 2001, en la placa NAOMI 2 de Sega. Lo hizo Sega AM2, con Yu Suzuki como productor (el creador de la saga y de Shenmue) y Daichi Katagiri como codirector. La version de PS2 salio el 31 de enero de 2002 en Japon y el 17 de marzo de 2002 en Norteamerica.
-- Contexto: en 2001 Sega dejo de fabricar consolas despues del Dreamcast y empezo a publicar en las de la competencia (por confirmar la fecha exacta antes de decirla). Que Virtua Fighter, la saga insignia de Sega, saliera en una PlayStation fue una noticia en si.
+- Contexto: en 2001 Sega dejo de fabricar consolas despues del Dreamcast y empezo a publicar en las de la competencia. Que Virtua Fighter, la saga insignia de Sega, saliera en una PlayStation fue una noticia en si.
 - Como se juega: pelea en 3D con tres botones (golpe, patada y guardia) y un sistema muy tecnico: cada personaje tiene un estilo de arte marcial real y los combates premian la lectura del rival mas que los combos largos. Personajes nuevos: Vanessa Lewis, una kickboxer con dos estilos que se cambian, y Lei-Fei, un monje shaolin que pasa de una postura a otra.
 - Ventas: 500 mil copias el primer fin de semana en Japon, el juego de Sega que mas rapido vendio en esa generacion. 541.973 en Japon a fines de 2002 y mas de 1,5 millones en el mundo a junio de 2002.
 - Evolution (2003): una version mejorada con dos personajes nuevos, Goh Hinogami y Brad Burns, ajustes al resto y el modo Quest, un torneo por los arcades. Es otra edicion del mismo juego: no tiene entrada aparte.

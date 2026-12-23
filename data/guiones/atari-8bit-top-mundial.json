@@ -14,7 +14,7 @@
    "guion": [
     "Primero, el contexto, porque el titulo dice dos maquinas y el ranking es uno solo.",
     "El 800XL salio en 1983 y el 65XE en 1985. Pero los dos son parte de la misma familia: la linea Atari de 8 bits, que partio a fines de 1979 con el Atari 400 y el Atari 800.",
-    "Un cartucho o un disco que corre en uno, corre igual en el otro. Hacer dos rankings separados nos habria dado la misma lista dos veces.",
+    "Casi todo lo que corre en uno, corre en el otro. Hacer dos rankings separados nos habria dado la misma lista dos veces.",
     "Y algo que hay que entender de esta familia: eran computadores, no consolas. Tenian teclado, disquetera, casetera. Por eso en este top hay juegos que en una consola de la epoca simplemente no existian: wargames de turnos, estrategia economica para cuatro jugadores, simuladores con mapa galactico.",
     "Y un aviso: aqui no esta todo lo famoso. Hay juegos que salieron en todos lados y se recuerdan mas en otras maquinas. Aqui va lo que brillo de verdad en la familia Atari.",
     "Partimos."
@@ -27,7 +27,7 @@
     "Lo hicieron Peter Liepa y Chris Gray. Tu eres Rockford, un minero que cava tuneles por una cueva juntando diamantes. Cuando juntas los suficientes se abre la salida, y tienes que llegar antes de que se acabe el tiempo.",
     "Lo genial es la fisica. Las rocas y los diamantes caen cuando les sacas la tierra de abajo, y ruedan si estan apilados. Una roca que cae encima tuyo te mata. Pero una roca que cae encima de un enemigo lo puede convertir en diamantes.",
     "Y los enemigos son raros: mariposas, luciernagas, y una ameba que crece sola y va tapando la cueva. Si la encierras, se transforma en diamantes. Si crece demasiado, se convierte en rocas. Cada nivel es casi un puzle.",
-    "Segun Wikipedia, vendio mas de medio millon de copias, y llego hasta los arcades, con una version de Exidy.",
+    "Segun Wikipedia, para 1994 llevaba mas de medio millon de copias vendidas, y llego hasta los arcades, con una version de Exidy.",
     "El juego original trae dieciseis cuevas, mas cuatro niveles de bonificacion entre medio, y cada cueva tiene varios niveles de dificultad. O sea, harta rejugabilidad para un juego de 1984.",
     "Y el detalle que nos importa: tuvo tantas secuelas y versiones que la franquicia sigue viva cuarenta años despues. Pocos juegos de 1984 pueden decir eso."
    ]
@@ -37,7 +37,7 @@
    "guion": [
     "Numero nueve: Eastern Front 1941, de Chris Crawford, 1981.",
     "Es un wargame: recreas la invasion alemana a la Union Sovietica en la Segunda Guerra Mundial. Tu manejas las unidades alemanas y el computador maneja a los sovieticos.",
-    "Como se juega: por turnos semanales. Le das ordenes a cada unidad con el joystick, terminas el turno, y todo se mueve a la vez. Y el clima cambia: llega el barro, llega la nieve, y tus unidades se frenan. La partida completa son cuarenta y un turnos.",
+    "Como se juega: por turnos semanales. Le das ordenes a cada unidad con el joystick, terminas el turno, y ahi se ejecutan todos los movimientos y los combates. Y el clima cambia: llega el barro, llega la nieve, y tus unidades se frenan. La partida completa son cuarenta y un turnos.",
     "Y tecnicamente lucia la maquina: el mapa de Rusia es enorme y se desplaza suave por la pantalla, algo que pocos computadores de la epoca hacian asi.",
     "Lo interesante es como se vendio. Salio en agosto de 1981 por el Atari Program Exchange, el catalogo por correo de Atari, donde los programadores mandaban sus juegos y cobraban derechos.",
     "Segun Wikipedia, vendio mas de sesenta mil copias, algo enorme para un wargame, y a Crawford le dejo unos cuarenta mil dolares en derechos. Despues Atari lo saco en cartucho.",
@@ -66,7 +66,7 @@
     "Si, la empresa de George Lucas. Este fue uno de los dos primeros juegos de su division de videojuegos, junto con Ballblazer, que viene altiro. Despues esa division se llamaria LucasArts.",
     "Lo diseño David Fox. Pilotas una nave en primera persona sobre un planeta lleno de montañas, buscando pilotos derribados. Aterrizas cerca, el piloto corre hacia tu nave, le abres la escotilla y lo subes. Todo mientras los enemigos te disparan desde las cumbres.",
     "Las montañas estan hechas con fractales, una tecnica matematica que genera terreno solo. En 1985, en un computador de 8 bits, eso era impresionante.",
-    "Y la leyenda: a veces el que corre hacia tu nave no es un piloto. Es un Jaggi, el alienigena enemigo, disfrazado. Se pega al vidrio de la cabina y te da el susto de tu vida. Segun Wikipedia, el equipo dejo eso fuera del manual a proposito, para que fuera sorpresa.",
+    "Y la leyenda: a veces el que corre hacia tu nave no es un piloto. Es un Jaggi, el alienigena enemigo, disfrazado. Se pega al vidrio de la cabina y te da el susto de tu vida. Segun Wikipedia, la idea fue del propio George Lucas, y se dejo fuera del manual y de la publicidad para que fuera sorpresa.",
     "El nombre de trabajo del proyecto era Behind Jaggi Lines. Y Epyx fue la que lo distribuyo.",
     "Y la sensacion es distinta a todo lo de la epoca: vuelas bajo, entre cerros, de noche, sin saber que hay detras de la proxima montaña.",
     "Computer Gaming World despues lo puso entre los mejores juegos de todos los tiempos."
@@ -81,7 +81,7 @@
     "Lo diseño David Levine, y tambien lo distribuyo Epyx.",
     "Y la musica tiene historia: la cancion del juego, Song of the Grid, la genera el propio juego en vivo con una tecnica que invento Peter Langston, que va armando la melodia con pedazos sobre una base fija. Nunca suena exactamente igual.",
     "Y aunque se ve simple, es de reflejos: la pelota rebota, el rival te la puede quitar de un golpe, y hay que calcular el disparo con el arco moviendose.",
-    "La revista Zzap le puso noventa y ocho por ciento. Y en 1990 tuvo una secuela, Masterblazer."
+    "La revista Zzap le puso noventa y ocho por ciento a la version de Commodore 64. Y en 1990 tuvo una secuela, Masterblazer."
    ]
   },
   "08": {
@@ -157,7 +157,7 @@
     "Hay plataformeros que marcaron el camino, como Miner 2049er y Pitfall II. Hay simuladores que una consola de la epoca no podia hacer, como Star Raiders y Rescue on Fractalus. Y hay estrategia pura, como Eastern Front y M.U.L.E.",
     "Y fijate en las fechas: casi todo es de 1980 a 1985. Es la epoca de oro de la linea, antes de que la competencia de otros computadores y las consolas nuevas se llevaran a los estudios a otras maquinas.",
     "Esa mezcla existe porque esto era un computador. Disquetera, teclado, memoria. Los estudios chicos podian experimentar.",
-    "Y varios de estos estudios despues se hicieron gigantes: LucasFilm Games se volvio LucasArts, y Electronic Arts partio aqui."
+    "Y varios de estos estudios despues se hicieron gigantes: LucasFilm Games se volvio LucasArts, y M.U.L.E. y Archon estuvieron entre los primeros cinco juegos que publico Electronic Arts."
    ]
   },
   "14": {

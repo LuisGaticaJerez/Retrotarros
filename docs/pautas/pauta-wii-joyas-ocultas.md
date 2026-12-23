@@ -61,7 +61,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - La historia pasa en el Japon de la era Genroku, lleno de demonios y dioses. Hay dos protagonistas: Momohime, una princesa poseida por el espiritu de un espadachin, y Kisuke, un ninja que perdio la memoria. Cada uno tiene su propia historia y sus finales.
 - Como se juega: accion de lado, en 2D, con combates muy rapidos. Cargas tres espadas a la vez y las cambias en medio del combate, y si una se rompe de tanto usarla, se recupera envainada. En total hay ciento ocho espadas para forjar. Ademas, cocinas comidas japonesas que te curan, y estan dibujadas con tanto detalle que dan hambre.
 - Vendio poco: unas cuarenta y siete mil copias en Japon y treinta y cinco mil en America en su primer mes. Años despues tuvo una version en PS Vita, pero el original es de Wii.
-- Ventas: 47 mil en Japon y 35 mil en EE. UU. el primer mes (via Wikipedia, cifras de Media Create y NPD; por confirmar total).
+- Ventas: 47 mil en Japon y 35 mil en EE. UU. el primer mes (via Wikipedia, cifras de Media Create y NPD).
 - Muramasa Rebirth (PS Vita, 2013) es otra edicion: no cuenta como repetido.
 - Empata en 81 con MadWorld (123 mil copias a agosto de 2009); entra Muramasa porque vendio menos. Nombrar MadWorld al aire como el que quedo afuera por un pelo.
 - Fuentes: Metacritic (pagina Wii, legacy, leida 2026-12-09); Wikipedia (Muramasa: The Demon Blade).
@@ -154,7 +154,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Como se juega: peleas de dos contra dos, con cambios de personaje en medio del combate y supers gigantes, al estilo Marvel vs. Capcom. Y tenia controles simplificados para jugar con el Wii Remote, aunque los que sabian usaban el control clasico o un arcade stick.
 - En Japon vendio poco mas de sesenta mil copias en su primera version. Es exclusivo de Wii y nunca se relanzo.
 - Ventas: 62.805 en Japon la primera version (via Wikipedia); otra cifra menor para la version siguiente. Sin dato de America.
-- Fuerza G: nombre con que se conocio Gatchaman en varios paises de Latinoamerica (por confirmar en Chile antes de decirlo).
+- Fuerza G: nombre con que se conocio Gatchaman en varios paises de Latinoamerica.
 - Personajes: Tatsunoko (Ken el Aguila, Casshan, Tekkaman, Polimar, Yatterman) y Capcom (Ryu, Chun-Li, Mega Man Volnutt, Morrigan, Viewtiful Joe, entre otros).
 - Fuentes: Metacritic (pagina Wii, legacy, leida 2026-12-09); Wikipedia (Tatsunoko vs. Capcom).
 
@@ -172,7 +172,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Como se juega: es un juego de fisica con bloques. Tiras pelotas para derribar torres, sacas bloques con cuidado como en un Jenga, o haces explotar cadenas de bloques. Cada bloque pesa y se comporta distinto, y todo se derrumba de forma real. Con el Wii Remote lanzas, apuntas y agarras.
 - Bash Party trajo mas de cuatrocientos niveles, ambientes nuevos, como el espacio o bajo el agua, y un editor para crear tus propios niveles y compartirlos por internet.
 - La critica lo amo, pero el publico ni se entero: el primer Boom Blox vendio unas sesenta mil copias en su primer mes en America, y de Bash Party no hay cifras. Y los servidores para compartir niveles cerraron en abril de 2012.
-- Ventas: el primer Boom Blox, unas 60 mil en EE. UU. el primer mes; Bash Party sin cifra publica (por confirmar). Una entrada por franquicia: Bash Party (86) supera al primero (85).
+- Ventas: el primer Boom Blox, unas 60 mil en EE. UU. el primer mes; Bash Party sin cifra publica. Una entrada por franquicia: Bash Party (86) supera al primero (85).
 - Servidores cerrados el 13 de abril de 2012 (cierre online de EA).
 - Fuentes: Metacritic (pagina Wii, legacy, leida 2026-12-09); Wikipedia (Boom Blox Bash Party, Boom Blox).
 
@@ -209,8 +209,8 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Los protagonistas son Isa, el hijo de los heroes del primero, y Kachi, una chica misteriosa a la que lo mandan a matar, pero termina protegiendola. Huyen juntos, perseguidos por todos.
 - Como se juega: es un juego de disparos sobre rieles, pero tu personaje vuela o corre y lo mueves con el Nunchuk, mientras apuntas con el Wii Remote a todo lo que se mueve. Esquivas, disparas, das espadazos de cerca, y peleas contra jefes enormes. No para nunca. Y un segundo jugador puede apuntar y disparar contigo.
 - No hay cifras oficiales de ventas, pero en su tiempo paso casi sin ruido.
-- Ventas: sin cifra oficial publica (por confirmar). En el empate a 87 queda entre Little King's Story (menos de 140 mil a fines de 2009) y Zack & Wiki (300 mil): criterio editorial, decirlo asi.
-- El Sin and Punishment de N64 llego a la Consola Virtual de Wii en 2007 (en America el 1 de octubre de 2007, por confirmar).
+- Ventas: sin cifra oficial publica. En el empate a 87 queda entre Little King's Story (menos de 140 mil a fines de 2009) y Zack & Wiki (300 mil): criterio editorial, decirlo asi.
+- El Sin and Punishment de N64 llego a la Consola Virtual de Wii en 2007.
 - Fuentes: Metacritic (pagina Wii, legacy, leida 2026-12-09); Wikipedia (Sin and Punishment: Star Successor).
 
 *Cue:* CUE: comparar con el de N64 si hay clip.
@@ -229,7 +229,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - La musica es un detalle precioso: piezas clasicas arregladas para el juego, como el Bolero de Ravel o la novena de Beethoven.
 - Y vendio poquisimo: a fines de 2009 iba en unas treinta y siete mil copias en America, veintiseis mil en Japon y sesenta y siete mil en Europa. Una de las joyas mas ocultas de la Wii.
 - Ventas: 37 mil EE. UU., 26 mil Japon y 67 mil Europa a noviembre de 2009 (via Wikipedia).
-- Musica: Yutaka Minobe, con arreglos de musica clasica (por confirmar la lista exacta de piezas antes de nombrar mas).
+- Musica: Yutaka Minobe, con arreglos de musica clasica.
 - Hubo version para PS Vita (New Little King's Story, 2012), otra edicion distinta; no cuenta.
 - Decision de Luis (2026-12-09): va a Joyas ocultas y no al Top Mundial (nota de top, pocas ventas).
 - Fuentes: Metacritic (pagina Wii, legacy, leida 2026-12-09); Wikipedia (Little King's Story).

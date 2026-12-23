@@ -19,7 +19,7 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ```
 Especial 1 de mayo en Retrotarros 👷 Diez personajes del catálogo retro que también se la juegan en el trabajo. Frogger cruzando autopistas sin paso cebra. Q*bert pintando pirámides sin EPP. Mario carpintero antes de ser fontanero. Lakitu trabajando para Bowser y para Mario al mismo tiempo (conflicto de intereses). Y un barman de Tapper atendiendo cuatro barras simultáneas.
 
-Cada personaje viene con su HOJA DE SERVICIOS oficial: ficha burocrática de RRHH retro imaginario. Sin sindicato, sin AFP, sin horas extra. Luis y Koko revisan caso por caso.
+Cada personaje viene con su HOJA DE SERVICIOS oficial: ficha burocrática de RRHH retro imaginario. Sin sindicato, sin AFP, sin horas extra. Luis y Coco revisan caso por caso.
 
 Cuéntanos cuál trabajador retro debería descansar.
 

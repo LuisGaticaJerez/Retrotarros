@@ -1,5 +1,7 @@
 # RETROTARROS — Pauta de episodio largo
 
+> **Datos corregidos el 2026-12-23: manda el HTML (`studio/curaduria-n64/n64-hardware-raro.html`).** Este documento es anterior a la verificación con fuentes y conserva cifras, citas y fechas que resultaron falsas o que no se pudieron confirmar. No leer al aire desde aquí.
+
 *Nostalgia + Juegos + Música*
 
 **Las consolas y periféricos más raros de Nintendo 64**

@@ -15,7 +15,7 @@
    "guion": [
     "La ficha. Bubble Bobble nacio en el arcade, en 1986, hecho por Taito. Salio primero en Japon, a mediados de 1986, y en octubre de ese año ya estaba en el resto del mundo. En Estados Unidos lo distribuyo Romstar, y en Europa, Electrocoin.",
     "Lo diseño Fukio Mitsuji, al que le decian MTJ, y la musica es de Tadashi Kimijima.",
-    "Despues llego a las consolas: al Famicom Disk System en Japon, en 1987, con funcion para guardar la partida. Al Master System, que en Japon se llamo Final Bubble Bobble y traia doscientos niveles. A la NES, en 1988 en Norteamerica. Y al Game Boy, en 1991, con una historia distinta.",
+    "Despues llego a las consolas: al Famicom Disk System en Japon, en 1987, con funcion para guardar la partida. Al Master System, que en Japon se llamo Final Bubble Bobble y traia doscientos niveles. A la NES, en 1988 en Norteamerica. Y al Game Boy, que llego a Norteamerica en 1991, con una historia distinta.",
     "Y en las portatiles de Nintendo siguio vivo: en Game Boy Color salio como Classic Bubble Bobble, y en Nintendo DS, en 2005, Bubble Bobble Revolution traia el original completo, ademas de un modo nuevo.",
     "Y en Wii, en 2009, llego Bubble Bobble Plus, con graficos nuevos, que en Xbox 360 se llamo Bubble Bobble Neo.",
     "Y en los computadores salio en todos: Amstrad, ZX Spectrum, Commodore 64, PC, Apple II, Amiga, MSX2 y Atari ST. La version de Spectrum, en edicion economica, llego al primer lugar de las listas britanicas en julio de 1991.",
@@ -27,7 +27,7 @@
    "minutos": 3,
    "guion": [
     "Para entenderlo hay que conocer a Fukio Mitsuji. Era diseñador de Taito, y admiraba los arcades de Namco, sobre todo Xevious. Queria hacer un juego que le devolviera a Taito su presencia en los salones.",
-    "Venia de hacer un juego de carreras, Super Dead Heat, y uno de disparos, Halley's Comet, los dos de 1985. Y para el siguiente quiso algo distinto: personajes tiernos y un tono comico.",
+    "Venia de hacer un juego de carreras, Super Dead Heat, y uno de disparos, Halley's Comet. Y para el siguiente quiso algo distinto: personajes tiernos y un tono comico.",
     "Y penso en un publico que en esos años casi nadie consideraba: las parejas que iban juntas al arcade.",
     "Para encontrar la idea, segun se cuenta, penso en las cosas que a las mujeres les gustaba dibujar, hizo una lista de mas de cien ideas, y fue descartando hasta quedarse con las burbujas.",
     "Le encantaba la imagen de la pantalla llena de burbujas, y la sensacion de reventarlas todas de una vez.",
@@ -53,7 +53,7 @@
     "Si llegas al piso cien jugando solo, el juego te dice que el viaje no ha terminado, y te da una pista: ven aca con tu amigo.",
     "Y si lo terminas de a dos, aparece el final feliz. Y ahi hay una sorpresa que no les vamos a contar entera: digamos que Bub y Bob no siempre fueron dragones.",
     "Y hay mas: despues del final aparece un codigo que, si lo descifras, abre el modo super, mas rapido y mas dificil. Y ese modo tiene su propio final, con otro giro en la historia de la familia. Ese lo dejamos para los que lo jueguen.",
-    "Los personajes para conocer: Bub y Bob, el Baron Von Blubba, que tambien aparece como un fantasma esqueletico si te demoras mucho en un piso, y Super Drunk, el jefe del piso cien.",
+    "Los personajes para conocer: Bub y Bob, el Baron Von Blubba y Super Drunk, el jefe del piso cien.",
     "Y en Game Boy la historia es otra: Bob esta enfermo, y Bub tiene que ir a buscar el Agua de la Luna para salvarlo."
    ]
   },
@@ -61,10 +61,9 @@
    "minutos": 2.5,
    "guion": [
     "La comparativa: el arcade original, de 1986, contra la version de NES, la que mas gente recuerda.",
-    "El arcade tiene el color y el detalle de la maquina. La NES tiene menos resolucion y un aspecto mas plano. Pero conserva lo mas importante: el cooperativo. Y eso no era comun: muchas conversiones de arcade a NES dejaban fuera el modo de dos jugadores.",
-    "Y la conversion de NES tiene sus propios detalles, que mejor ver en vivo: la pantalla de titulo cambia, y el ritmo de las burbujas se siente un poco distinto. Lo importante es que el espiritu del arcade esta ahi.",
-    "Los criticos la consideran una conversion fiel. Hardcore Gaming 101 la destaca, y Nintendo Life la pone entre las mejores versiones del juego.",
-    "Y en Japon, antes de la NES, salio en el Famicom Disk System, que conservaba la pantalla de titulo del arcade y permitia guardar la partida.",
+    "El arcade tiene el color y el detalle de la maquina. La NES tiene menos resolucion y un aspecto mas plano. Pero conserva lo mas importante: el cooperativo. Sin eso, no seria Bubble Bobble.",
+    "Y la conversion de NES tiene sus propios detalles, que mejor ver en vivo: miremos las dos pantallas y ustedes nos dicen que diferencias encuentran.",
+    "Y en Japon, antes de la NES, salio en el Famicom Disk System, con funcion para guardar la partida.",
     "[PAUSA: mostrar el mismo piso en las dos versiones y comparar]",
     "Y el Master System tiene su version especial: en Japon se llamo Final Bubble Bobble, con doscientos niveles. En Brasil se llamo Dragon Maze. Y en Europa cambiaron algunas comidas: por ejemplo, el sushi se cambio por hamburguesa o pastel.",
     "Y hay un dato curioso: Taito anuncio en 1996 que habia perdido el codigo original. Asi que las versiones posteriores se hicieron reconstruyendolo a partir de la placa del arcade.",
@@ -83,7 +82,7 @@
     "Y las burbujas sirven de plataforma: puedes saltar sobre ellas e ir subiendo para llegar a lugares altos. Cada burbuja flota un rato y despues revienta sola.",
     "Hay burbujas especiales. La de fuego deja caer llamas sobre la plataforma mas cercana. La de agua baja como un torrente por las plataformas y arrastra a los enemigos. Y la de rayo cruza la pantalla en horizontal, segun el lado por donde la revientes.",
     "Y estan las letras: hay burbujas con letras, y si juntas las seis, E X T E N D, ganas una vida y pasas directo al siguiente nivel.",
-    "Y el tiempo presiona: si un enemigo se queda mucho rato en la burbuja, se escapa enojado, se pone rojo y se mueve mas rapido. Y si te demoras demasiado en el piso, aparece un fantasma invencible que te persigue. Y cuando queda un solo enemigo, se enoja altiro.",
+    "Y el tiempo presiona: si un enemigo se queda mucho rato en la burbuja, se escapa enojado, se pone rojo y se mueve mas rapido. Y si te demoras demasiado en el piso, aparece un enemigo invencible que te persigue. Y cuando queda un solo enemigo, se enoja altiro.",
     "Y hay secretos. Si llegas a los niveles veinte, treinta o cuarenta sin perder una vida, aparece una puerta a una sala secreta, con un mensaje cifrado que da una pista. Y si llegas al cincuenta sin que nadie pierda una vida, aparece un atajo al nivel setenta.",
     "Y todo esta pensado para dos: metes otra moneda y entra Bob. Se ayudan, pero tambien se pelean por la ultima fruta.",
     "[PAUSA: improvisa con tus peleas por la fruta o tus partidas de a dos]"

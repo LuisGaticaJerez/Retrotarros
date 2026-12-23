@@ -7,7 +7,7 @@ Kit de publicación. Español chileno neutro, con tildes + hashtags masivos. Sig
 ## Títulos sugeridos (elegir uno)
 
 1. **La SAGA STREET FIGHTER completa y cuáles tengo en físico** — 59 chars. (Recomendado)
-2. **36 años de Street Fighter: el rey de la pelea + mi colección** — 62 chars.
+2. **36 años de Street Fighter: el rey de la pelea + la colección** — 62 chars.
 3. **Toda la saga STREET FIGHTER de 1987 a hoy | Retrotarros** — 57 chars.
 
 ---
@@ -15,9 +15,9 @@ Kit de publicación. Español chileno neutro, con tildes + hashtags masivos. Sig
 ## Descripción (copiar/pegar)
 
 ```
-1991: Capcom inventa el género de pelea moderno y desata una fiebre mundial 👊 Recorremos Street Fighter de 1987 a hoy, y casi todo lo tenemos: 6 de los 7 principales.
+1991: Street Fighter II pone de moda los juegos de pelea y desata una fiebre mundial 👊 Recorremos Street Fighter de 1987 a hoy, y casi todo lo tenemos: 6 de los 7 principales.
 
-Dato clave: los combos, hoy la base de todo juego de pelea, nacieron como un BUG en Street Fighter II que Capcom decidió dejar. Y la 30th Anniversary Collection es la llave que nos da el Street Fighter original (1987) y Street Fighter III (1997) en físico.
+Dato clave: los combos de Street Fighter II no estaban planeados, y Capcom decidió dejarlos. Y la 30th Anniversary Collection es la llave que nos da el Street Fighter original (1987) y Street Fighter III (1997) en físico.
 
 Cuéntanos en los comentarios cuál es TU Street Fighter favorito.
 
@@ -68,7 +68,7 @@ street fighter, saga street fighter, street fighter ii, street fighter iii, stre
 ## Post para redes (TikTok / IG / X)
 
 ```
-1991: Capcom inventa el género de pelea moderno y desata una fiebre mundial. Recorremos Street Fighter completo, casi todo en físico.
+1991: Street Fighter II pone de moda los juegos de pelea y desata una fiebre mundial. Recorremos Street Fighter completo, casi todo en físico.
 
 Video completo en el canal.
 

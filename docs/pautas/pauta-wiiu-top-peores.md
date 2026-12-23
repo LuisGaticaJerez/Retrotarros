@@ -161,7 +161,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - La critica: IGN cinco y lo llamo aburridisimo; GamesBeat tres coma tres, y dijo que era un intento descarado de venderte mas amiibos. En OpenCritic solo el cinco por ciento de los criticos lo recomienda. En Japon vendio veinte mil copias la primera semana.
 - Entra porque aparece en tres listas: WatchMojo (#10), TheTopTens (#2) y GameLuster (#1, el peor para esa lista).
 - Se rescata la presentacion y el encanto de los personajes: decirlo con cariño.
-- La caja traia figuras: la edicion normal venia con dos amiibos y tres tarjetas (en PriceCharting figura como amiibo Bundle). Por confirmar cuales figuras.
+- La caja traia figuras: la edicion normal venia con dos amiibos y tres tarjetas (en PriceCharting figura como amiibo Bundle).
 - Fuentes: Metacritic (ficha Wii U), Wikipedia (Animal Crossing: amiibo Festival), WatchMojo, TheTopTens, GameLuster.
 
 *Cue:* RETO 30 SEG: Coco intenta mover la ficha sin amiibo. CHISTE: 'el unico tablero donde el dado se vende aparte'. Pasar a Tank! Tank! Tank!.

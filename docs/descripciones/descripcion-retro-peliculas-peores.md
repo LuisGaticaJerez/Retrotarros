@@ -84,5 +84,5 @@ peores juegos de peliculas, juegos basados en peliculas, juegos de peliculas mal
 - **Playlist:** "Rankings" por ser un Top 10 (decisión mía; el especial vive en `studio/specials/` y existe también una lista "Specials"). Confirmar con Luis al publicar.
 - **Capítulos:** estructura de ~33 a 35 minutos (3 minutos por juego, regla de notas ocultas). Primero en 00:00, mínimo 3 capítulos de 10 s o más.
 - **Miniatura sugerida:** cajas de E.T., Charlie's Angels y Back to the Future, texto "TOP 10 · LOS PEORES JUEGOS DE PELÍCULA" y TarroBot.
-- **Por confirmar antes de decir en cámara** (están marcados en las notas ocultas de cada slide): posiciones exactas en la lista de GamesRadar, semanas de plazo de E.T. (5 o 6), que Acclaim retiró sus avisos de EGM, que los actores de Bad Boys no autorizaron sus rostros, y las cifras de ventas de una sola fuente.
+- **Datos:** lo que no se pudo confirmar salió de las notas (2026-12-23).
 - **Solapes con otros rankings:** E.T. fue el #1 del Top Peores de Atari 2600 (publicado) y Friday the 13th es el #1 del Top Peores del NES. Decisión de Luis si se dejan o se reemplazan (ver la discusión).
