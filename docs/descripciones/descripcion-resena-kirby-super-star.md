@@ -14,11 +14,11 @@ Doc para copiar/pegar al subir la reseña. Español chileno neutro, con tildes.
 ## Descripción (copiar/pegar)
 
 ```
-Repasamos Kirby Super Star, el Kirby de SNES con 8 juegos en un cartucho — y el que sin querer sentó las bases del sistema de combate de Super Smash Bros 🌟🥊
+Repasamos Kirby Super Star, el Kirby de SNES con varios juegos en un cartucho y movimientos de juego de peleas, del mismo director que después hizo Super Smash Bros 🌟🥊
 
-Te contamos qué se siente jugarlo hoy: el "helper system" cooperativo, el formato de sub-juegos cortos, y por qué Masahiro Sakurai (el mismo creador de Kirby) empezó a desarrollar Smash Bros justo después de terminar este juego.
+Te contamos qué se siente jugarlo hoy: el "helper system" cooperativo, el formato de sub-juegos cortos, y por qué el desarrollo tomó tres años.
 
-¿Cuál de los 8 sub-juegos es tu favorito? Cuéntanos en los comentarios 👇
+¿Cuál de los sub-juegos es tu favorito? Cuéntanos en los comentarios 👇
 
 🔔 Suscríbete a RETROTARROS para más reseñas retro — nostalgia + juegos + música.
 
@@ -38,7 +38,7 @@ kirby super star snes, kirby super star super nintendo, kirby super star 1996, k
 ## Comentario fijado (copiar/pegar)
 
 ```
-¿Sabías que el helper system de este juego es el antecesor directo del combate de Smash Bros? ¿Cuál sub-juego es tu favorito?
+¿Sabías que el director de este juego es el mismo que después hizo Smash Bros? ¿Cuál sub-juego es tu favorito?
 ```
 
 ---

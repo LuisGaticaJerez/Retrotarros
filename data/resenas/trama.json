@@ -37,7 +37,7 @@
         "lineas": [
           "EN CAMARA: la frase de arranque 'Rise from your grave' es parte de la trama: Zeus levanta al heroe de su tumba. Decirla con voz grave.",
           "El heroe es un soldado romano en un escenario griego: mezcla de mitologias que el juego no explica. Dato para el comentario, no para corregir.",
-          "Las esferas de espiritu son el hilo del juego: cada una lo hace mas fuerte y, a la tercera, se transforma en bestia (hombre lobo, dragon, oso, tigre).",
+          "Las esferas de espiritu son el hilo del juego: cada una lo hace mas fuerte y, a la tercera, se transforma en bestia (hombre lobo, dragon, oso, tigre y hombre lobo dorado).",
           "POR CONFIRMAR antes de grabar: nombre exacto de cada bestia por nivel en la version de Genesis (cambia respecto del arcade).",
           "TRANSICION: de la historia a la comparativa 'arcade contra Genesis'."
         ]
@@ -187,7 +187,7 @@
   },
   "resena-earthbound": {
     "trama": {
-      "premisa": "Un meteorito cae sobre un pueblo y un niño con poderes psiquicos debe frenar a un mal cosmico que viene del futuro.",
+      "premisa": "Un meteorito cae sobre un pueblo y un niño con poderes psiquicos debe frenar a un mal cosmico.",
       "actos": [
         [
           "EL MUNDO",
@@ -195,7 +195,7 @@
         ],
         [
           "EL CONFLICTO",
-          "Un mensajero del futuro, Buzz Buzz, avisa de que Giygas arrasara el mundo si nadie lo detiene."
+          "Un mensajero del futuro, Buzz Buzz, avisa que en diez años Giygas habra arrasado el mundo."
         ],
         [
           "LA META",
@@ -225,11 +225,11 @@
       "trama": {
         "titulo": "LA TRAMA",
         "lineas": [
-          "EN CAMARA: la trama empieza con un meteorito en el patio de Ness; el humor y lo cotidiano (pizza, la mama, el telefono) son el centro.",
+          "EN CAMARA: la trama empieza con un meteorito que cae en un cerro cerca de la casa de Ness; el humor y lo cotidiano (pizza, la mama, el telefono) son el centro.",
           "Pokey Minch, el vecino, es la figura que reaparece a lo largo del juego; Giygas es el enemigo final, presentado de manera muy atipica para un RPG.",
           "El juego se llama Mother 2 en Japon; es la segunda entrega de la saga Mother de Shigesato Itoi.",
           "SPOILER: el final tiene una escena famosa y desconcertante; no contar en pantalla.",
-          "POR CONFIRMAR: nombre exacto de los 'santuarios' y de cada melodia; la cifra de 8 es la que se repite, verificar."
+          "Los ocho santuarios: Giant Step, Lilliput Steps, Milky Well, Rainy Circle, Magnet Hill, Pink Cloud, Lumine Hall y Fire Spring."
         ]
       }
     }
@@ -244,11 +244,11 @@
         ],
         [
           "EL CONFLICTO",
-          "Psy-Crow persigue el traje por orden de la Reina Slug-for-a-Butt, que quiere casarse con la princesa."
+          "Psy-Crow persigue a Jim para quitarle el traje y llevarselo a la Reina Slug-for-a-Butt."
         ],
         [
           "LA META",
-          "Rescatar a la Princesa What's-Her-Name antes de la boda real."
+          "Escapar de los villanos y llegar hasta la Princesa What's-Her-Name."
         ]
       ],
       "personajes": [
@@ -320,7 +320,7 @@
         "lineas": [
           "EN CAMARA: el torneo es la excusa para pelear, pero la historia es de venganza familiar: Terry y Andy quieren al asesino de su padre.",
           "Joe Higashi es el tercer jugador seleccionable, amigo de los Bogard (maestro de muay thai).",
-          "Fatal Fury es la respuesta de SNK a Street Fighter II: mismos ingredientes, otra ciudad, otro tono.",
+          "OJO: no decir que es una respuesta a Street Fighter II. Se desarrollaron al mismo tiempo; Nishiyama explico que no hubo tiempo para responderle, salieron con unos meses de diferencia.",
           "POR CONFIRMAR: detalles de como murio Jeff (hay versiones distintas en manuales y secuelas)."
         ]
       }
@@ -602,7 +602,7 @@
           "EN CAMARA: no hay una historia unica; es una recopilacion de mini juegos con su propia trama cada uno.",
           "Dyna Blade, Revenge of Meta Knight y Milky Way Wishes son las que mas se recuerdan; las otras entregas son mas cortas o competitivas.",
           "Marx es el villano de Milky Way Wishes; ojo con su 'giro' final, no contarlo en pantalla.",
-          "POR CONFIRMAR: nombre exacto de las ocho secciones en la version de SNES y el orden en que se desbloquean."
+          "Los juegos: Spring Breeze, Dyna Blade, Gourmet Race, The Great Cave Offensive, Revenge of Meta Knight, Milky Way Wishes y The Arena, mas los minijuegos Samurai Kirby y Megaton Punch."
         ]
       }
     }
@@ -740,7 +740,7 @@
           "EN CAMARA: Robotnik se llama Eggman en Japon; en occidente el nombre original fue Robotnik. No confundir.",
           "Las Esmeraldas del Caos son el objetivo de ambos bandos; en el juego se consiguen en etapas especiales.",
           "El juego aposto por la velocidad como idea central: la historia es un hilo muy ligero y la gracia es correr.",
-          "POR CONFIRMAR: nombre de la isla (South Island) y si aparece en la version de Mega Drive o solo en el manual."
+          "La isla se llama South Island."
         ]
       }
     }
@@ -786,9 +786,9 @@
         "titulo": "LA TRAMA",
         "lineas": [
           "EN CAMARA: los pilotos son animales antropomorfos; la gracia es que hablan por radio mientras peleas, y eso crea la sensacion de estar en un equipo.",
-          "Andross es un antiguo cientifico enviado a Venom; las rutas por Corneria, Meteo y Venom son parte de la identidad del juego.",
+          "Andross es un antiguo cientifico enviado a Venom; las tres rutas parten en Corneria y terminan en Venom (Meteo es de Star Fox 64, no confundir).",
           "Fox McCloud es el hijo de James McCloud, ex piloto del equipo Star Fox; el motivo de su venganza se cuenta en el manual y en secuelas.",
-          "POR CONFIRMAR: cuanto de este trasfondo aparece en el cartucho y cuanto en el manual (verificar antes de grabar)."
+          "El trasfondo del padre se cuenta sobre todo en las secuelas: decirlo como historia de la saga."
         ]
       }
     }
@@ -1033,7 +1033,7 @@
           "Robotnik se llama Eggman en Japon; por eso la estacion se llama Death Egg. Buen chiste de nombre.",
           "El recorrido de la historia sube de la tierra al cielo: Emerald Hill, Chemical Plant, Aquatic Ruin, Casino Night, Hill Top, Mystic Cave, Oil Ocean, Metropolis, Sky Chase, Wing Fortress y la Death Egg. Mostrar como la idea escala.",
           "Contra el primer Sonic: aqui la historia gana ritmo porque Robotnik ya no esta en una isla, esta en el espacio. No spoilear los jefes finales en camara.",
-          "POR CONFIRMAR: como se relata que Tails se une a Sonic (el juego no lo explica en pantalla; viene del manual) y que Tails nacio de un concurso interno de diseno, dato que solo vimos en un resumen.",
+          "POR CONFIRMAR: como se relata que Tails se une a Sonic (el juego no lo explica en pantalla; viene del manual) . Que Tails nacio de un concurso interno de Sega ya esta verificado.",
           "TRANSICION: de 'de que va la historia' a 'por que se siente mas rapido y mas grande que el primero'."
         ]
       }
