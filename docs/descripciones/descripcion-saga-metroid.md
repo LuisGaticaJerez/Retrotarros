@@ -6,7 +6,7 @@ Kit de publicación. Español chileno neutro, con tildes + hashtags masivos. Sig
 
 ## Títulos sugeridos (elegir uno)
 
-1. **La SAGA METROID y el género que inventó (mi colección)** — 58 chars. (Recomendado)
+1. **La SAGA METROID y el origen del metroidvania** — 48 chars. (Recomendado)
 2. **Toda la saga METROID de 1986 a hoy | Retrotarros** — 50 chars.
 3. **Samus Aran era MUJER: la saga Metroid completa** — 49 chars.
 
@@ -15,7 +15,7 @@ Kit de publicación. Español chileno neutro, con tildes + hashtags masivos. Sig
 ## Descripción (copiar/pegar)
 
 ```
-1986: terminas el juego rápido y descubres que el cazarrecompensas era mujer. Así nació la saga que inventó un género entero 🎮 Recorremos Metroid completo, de la NES a Switch.
+1986: terminas el juego rápido y descubres que el cazarrecompensas era mujer. Así nació la saga que le dio la mitad del nombre al metroidvania 🎮 Recorremos Metroid completo, de la NES a Switch.
 
 Tenemos 3 de los 11 principales en físico — el Metroid original, Prime vía Remastered y Other M. Es la saga de culto donde más wishlist nos queda, y eso lo decimos sin vergüenza: la caza sigue.
 
@@ -72,7 +72,7 @@ metroid, saga metroid, samus aran, super metroid, metroid prime, metroid dread, 
 ## Post para redes (TikTok / IG / X)
 
 ```
-1986: terminas Metroid rápido y descubres que el cazarrecompensas era mujer. Así nació la saga que inventó un género entero. Recorremos Metroid completo.
+1986: terminas Metroid rápido y descubres que el cazarrecompensas era mujer. Así nació la saga que le dio la mitad del nombre al metroidvania. Recorremos Metroid completo.
 
 Video completo en el canal.
 

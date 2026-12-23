@@ -1,5 +1,7 @@
 # Reunión previa con Koko — Episodio Kirkhope y la era dorada de Rare
 
+> **Datos corregidos el 2026-12-23: manda el HTML (`studio/curaduria-n64/n64-kirkhope-rare.html`).** Este documento es anterior a la verificación con fuentes y conserva cifras, citas y fechas que resultaron falsas o que no se pudieron confirmar. No leer al aire desde aquí.
+
 > Documento conversacional para revisar antes de grabar. **Tiempo estimado: 30 min.**
 >
 > Doc operativo: [`docs/pautas/pauta-n64-kirkhope-rare.md`](docs/pautas/pauta-n64-kirkhope-rare.md).

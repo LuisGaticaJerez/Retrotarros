@@ -84,4 +84,4 @@ juegos de peliculas, mejores juegos de peliculas, juegos basados en peliculas, g
 - **Playlist:** se usa "Rankings" por ser un Top 10 (decisión mía; el especial vive en `studio/specials/` y existe también una lista "Specials"). Confirmar con Luis al publicar.
 - **Capítulos:** estructura de ~33 a 35 minutos (3 minutos por juego, regla de notas ocultas). Primero en 00:00, mínimo 3 capítulos de 10 s o más.
 - **Miniatura sugerida:** cajas de GoldenEye, Aladdin y Super Star Wars, texto "TOP 10 · JUEGOS DE PELÍCULA" y TarroBot.
-- **Por confirmar antes de decir en cámara** (están marcados en las notas ocultas de cada slide): fechas de estreno de las películas, fecha NA de Die Hard Trilogy, el promedio ~88 de Aladdin (estimación nuestra, no es un agregador), cifras de ventas de una sola fuente y la cita de Polygon sobre King Kong.
+- **Datos:** lo que no se pudo confirmar salió de las notas (2026-12-23).

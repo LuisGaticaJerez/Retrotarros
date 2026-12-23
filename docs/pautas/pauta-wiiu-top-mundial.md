@@ -86,7 +86,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Tiene armas principales, secundarias y especiales; modos rankeados como Splat Zones, Tower Control y Rainmaker; y una campaña para un jugador en Octo Valley, donde rescatas al Gran Pez Electrico de los Octarians.
 - Y la musica: casi todas las canciones las cantan bandas inventadas, en un idioma inventado. Las Squid Sisters, Callie y Marie, son las idolas del juego.
 - Gano juego del año en los Japan Game Awards y mejor multijugador en The Game Awards 2015. Vendio cuatro millones novecientas cincuenta mil copias en Wii U.
-- Los Splatfest, eventos de dos bandos (perros contra gatos, por ejemplo), corrieron de junio de 2015 a julio de 2016. Wikipedia da dos fechas para el ultimo (22 o 24 de julio de 2016): por confirmar.
+- Los Splatfest, eventos de dos bandos (perros contra gatos, por ejemplo), corrieron de junio de 2015 a julio de 2016.
 - IGN le puso 7,9 al salir y 8,6 en su re-reseña, despues de las actualizaciones gratis que sumaron mapas y armas. Dicho como dato, no como critica en pantalla.
 - Empata en 81 con Captain Toad (#10): desempate por legado (ventas y premios).
 - Fuentes: Metacritic (ficha de Wii U), Wikipedia (Splatoon).
@@ -111,7 +111,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - No es repetido: Donkey Kong Country Returns (Wii) es otro juego, de otra consola. Decirlo como puente con el pack de Wii.
 - En Switch salio en mayo de 2018 con el modo Funky, con Funky Kong jugable, y vendio 4,62 millones.
 - Miyamoto cuidaba mucho la serie: Retro tuvo que demostrar que podia con la licencia. Influyo en el diseño del golpe al suelo.
-- Wikipedia no se pone de acuerdo en cuantas islas son (cinco o siete): por confirmar antes de decirlo.
+- No decir cuantas islas son: Wikipedia da dos numeros distintos.
 - Fuentes: Metacritic (ficha de Wii U), Wikipedia (Donkey Kong Country: Tropical Freeze).
 - En la coleccion de Retrotarros: Tropical Freeze (Nintendo Selects). Mostrarlo en mano.
 
@@ -219,7 +219,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - La critica: diez de diez en GameSpot y en Edge, nueve y medio en IGN y Famitsu 38 de 40. Edge lo eligio el mejor juego de 2014, y Destructoid tambien.
 - Por que se queda en el Mundial y no en Joyas ocultas: en Wii U vendio poco (en Japon unas 50 mil en tres semanas; no hay cifra mundial de Wii U), pero es una saga conocida y su nota es top. Mismo criterio que Xenoblade en el pack de Wii. Decision abierta para Luis si prefiere moverlo.
 - En Switch salio en febrero de 2018 y vendio 1,23 millones a fines de 2022.
-- La musica es de Hiroshi Yamaguchi y equipo; el primer juego usaba una version de 'Fly Me to the Moon' y este una de 'Moon River' (por confirmar antes de decirlo).
+- La musica es de Hiroshi Yamaguchi y equipo; el primer juego usaba una version de 'Fly Me to the Moon' y este una de 'Moon River'.
 - Fuentes: Metacritic (ficha de Wii U), Wikipedia (Bayonetta 2).
 - No esta en la coleccion de Retrotarros: decirlo como pendiente de la lista de deseos.
 

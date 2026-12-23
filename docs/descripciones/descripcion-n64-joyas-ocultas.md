@@ -8,8 +8,8 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 
 ## Títulos sugeridos (elegir uno)
 
-1. **10 joyas ocultas del N64 que nadie recuerda (y debería)** — 58 chars. (Recomendado)
-2. **Juegos N64 con Metacritic 90 que el mundo olvidó** — 50 chars.
+1. **10 joyas ocultas del N64 de las que se habla poco** — 58 chars. (Recomendado)
+2. **Juegos de N64 con nota alta y poca fama** — 50 chars.
 3. **Las joyas escondidas del N64: buenos pero eclipsados** — 54 chars.
 
 ---
@@ -17,23 +17,23 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ## Descripción (copiar/pegar)
 
 ```
-Diez juegos de Nintendo 64 que sacaron 84 o más en Metacritic cuando salieron, que la prensa recomendó, que ganaron premios. Y que hoy nadie menciona en ninguna lista de mejores N64 🎮 Esto es lo que pasa cuando un juego bueno nace al lado de un juego perfecto.
+Diez juegos de Nintendo 64 que fueron bien recibidos cuando salieron y que hoy se nombran poco 🎮 Esto es lo que pasa cuando un juego bueno nace al lado de un juego perfecto.
 
-Blast Corps con Metacritic 90, eclipsado por Banjo del mismo Rare cuatro meses después. Wave Race 64 y su física del agua que no se igualó hasta GameCube. Rayman 2, F-Zero X, Mario Tennis con 91 puntos. No son guilty pleasures: son joyas objetivas que el público olvidó.
+Blast Corps con Metacritic 90, tapado por GoldenEye y Banjo, del mismo estudio. Wave Race 64 y su física del agua. Rayman 2, F-Zero X, Mario Tennis con 91 puntos.
 
 Cuéntanos en los comentarios cuál de estas jugaste y debería volver a la conversación.
 
-00:00 Cold open · diez juegos buenos que nadie recuerda
-00:30 Setup · criterio de joya oculta (Metacritic 84+, olvidado)
+00:00 Cold open · diez juegos buenos y poco nombrados
+00:30 Setup · el criterio de la lista
 02:00 #10 Mario Tennis · 91 · el estigma Mario sports
-04:00 #9 Excitebike 64 · 84 · llegó tarde
-05:30 #8 Mario Party 3 · 79 · el estigma party game
+04:00 #9 Excitebike 64 · 88 · llegó tarde
+05:30 #8 Mario Party 3 · 74 · la elección de cariño
 07:00 #7 Rayman 2 · 90 · Ubisoft hizo magia
-09:00 #6 1080° Snowboarding · 84 · Tony Hawk lo enterró
+09:00 #6 1080° Snowboarding · 88 · y llegó Tony Hawk
 11:00 #5 Wave Race 64 · 92 · la física del agua
 13:00 #4 Pilotwings 64 · 80 · olvidado por launch title
-14:30 #3 F-Zero X · 84 · eclipsado por Mario Kart
-16:00 #2 Jet Force Gemini · 80 · shooter pre-Halo
+14:30 #3 F-Zero X · 85 · eclipsado por Mario Kart
+16:00 #2 Jet Force Gemini · 80 · el shooter de Rare que casi nadie nombra
 18:00 #1 Blast Corps · 90 · eclipsado por Banjo del mismo Rare
 20:00 Cierre + cliffhanger
 
@@ -67,7 +67,7 @@ n64 joyas ocultas, blast corps, wave race 64, rayman 2 the great escape, f-zero 
 ## Post para redes (TikTok / IG / X)
 
 ```
-Diez joyas ocultas del N64. Blast Corps con 90 en Metacritic, tapado por Banjo. Wave Race con la mejor física de agua de su época. Buenos juegos que el mundo olvidó.
+Diez joyas ocultas del N64. Blast Corps con 90 en Metacritic, tapado por Banjo. Wave Race y sus olas. Buenos juegos de los que hoy se habla poco.
 
 Video completo en el canal. ¿Cuál jugaste tú?
 

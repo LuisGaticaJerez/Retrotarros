@@ -40,7 +40,7 @@ HTML (`studio/sagas/saga-mortal-kombat.html`): portada → linea de tiempo compl
 | 2004 | Mortal Kombat: Deception | PS2 / Xbox / GC | ✓ |
 | 2006 | Mortal Kombat: Armageddon | PS2 / Xbox / Wii | ✓ |
 | 2011 | Mortal Kombat (MK9) | PS3 / X360 / Vita | ✓ |
-| 2015 | Mortal Kombat X | PS4 / X360 / PC | ✓ |
+| 2015 | Mortal Kombat X | PS4 / XBOX ONE / PC | ✓ |
 | 2019 | Mortal Kombat 11 | PS4 / Switch / PC | ✓ |
 | 2023 | Mortal Kombat 1 | PS5 / Switch / PC | — |
 

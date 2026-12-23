@@ -55,7 +55,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 ### #10 — Ju-On: The Grudge (2009, XSEED GAMES)
 
-**En pantalla:** El simulador de casa embrujada de la pelicula japonesa: solo una linterna, pilas que se acaban y sustos en cada pasillo. Lo trajo XSEED en tiradas cortas y hoy completo ronda los 116 dolares.
+**En pantalla:** El simulador de casa embrujada de la pelicula japonesa: solo una linterna, pilas que se acaban y sustos en cada pasillo. Lo trajo XSEED, y hoy completo ronda los 116 dolares.
 
 **Meta:** WII · 2009 · XSEED GAMES · DEV. FEELPLUS · CIB · NTSC USA
 
@@ -63,7 +63,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Numero diez: Ju-On, The Grudge. Completo, con caja y manual, unos ciento dieciseis dolares.
 - Ju-On es la saga de peliculas de terror japonesas que en Estados Unidos se conocio como The Grudge, la de la casa maldita y la mujer que baja por la escalera. El juego lo hizo feelplus, un estudio japones, y lo superviso el mismo director de las peliculas, Takashi Shimizu.
 - Como se juega: no hay armas ni peleas. Caminas por lugares abandonados con una linterna, que manejas apuntando el Wii Remote, y las pilas se van gastando. Si se te acaban, se acabo. El juego se presentaba como un simulador de casa embrujada, pensado para jugarlo con amigos mirando y gritando.
-- En America lo publico XSEED Games, el 13 de octubre de 2009, justo para Halloween. XSEED era una editora chica que traia juegos japoneses de nicho, y sus tiradas eran cortas. Eso explica buena parte del precio.
+- En America lo publico XSEED Games, el 13 de octubre de 2009, justo para Halloween. XSEED era una editora chica que traia juegos japoneses de nicho. Creemos que eso explica buena parte del precio.
 - La critica no fue amable, pero aqui no medimos notas: medimos lo que cuesta hoy conseguirlo completo. Y un juego de terror japones, de editora chica, en caja de Wii, es justo lo que buscan los coleccionistas.
 - Fijate en XSEED, porque vuelve a aparecer en este top.
 - Precio: USD 116,40 CIB (PriceCharting, 2026-12-03). Valor aproximado, no consejo de inversion.
@@ -83,7 +83,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Numero nueve: Metroid Prime Trilogy. Completo, unos ciento veinte dolares.
 - Este disco junta los tres Metroid Prime, de Retro Studios: el primero y el segundo, que salieron en GameCube, y el tercero, Corruption, que ya era de Wii. Lo bueno es que los dos de GameCube se adaptaron para jugarse apuntando con el Wii Remote, igual que el tercero.
 - En America salio el 24 de agosto de 2009, y solo en una edicion de coleccionista: una caja metalica con un librito de arte. No hubo version en caja normal de plastico.
-- Y la tirada se corto pronto: a comienzos de 2010 ya se decia que estaba descontinuado, y en las tiendas desaparecio. Durante años fue uno de los juegos de Wii mas buscados, hasta que en 2023 salio Metroid Prime Remastered en Switch y el precio se calmo un poco.
+- Y duro poco en tiendas: en enero de 2010 Nintendo of America lo descontinuo. Durante años fue uno de los juegos de Wii mas buscados, hasta que en 2023 salio Metroid Prime Remastered en Switch.
 - Ojo con una cosa: el Metroid Prime 3 suelto esta en el Top Mundial de Wii. Esto es otro caso: es la recopilacion, con otra caja y otro precio, asi que no cuenta como repetido.
 - Si tienes la caja metalica en buen estado, guardala bien: es de esas cosas que se rayan con nada.
 - Precio: USD 119,64 CIB (PriceCharting, 2026-12-03).
@@ -105,7 +105,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Es la secuela directa de Path of Radiance, el de GameCube: tres años despues, en el continente de Tellius, con Ike de vuelta y una chica nueva, Micaiah, como protagonista de la primera parte.
 - Como se juega: estrategia por turnos en un tablero. Mueves a tus unidades, atacas, y el triangulo de armas manda: la espada le gana al hacha, el hacha a la lanza y la lanza a la espada. Y si una unidad muere, muere para siempre. Esa es la firma de Fire Emblem.
 - La historia esta dividida en cuatro partes, y vas jugando con distintos bandos, a veces unos contra otros. Tiene fama de ser de los mas dificiles de la saga.
-- Por que vale: vendio poco en su epoca, y cuando la saga exploto con Awakening, todos los fans nuevos salieron a buscar los viejos. Y este nunca se relanzo.
+- Por que vale, segun nosotros: vendio poco en su epoca, y cuando la saga exploto con Awakening, todos los fans nuevos salieron a buscar los viejos. Y este nunca se relanzo.
 - Precio: USD 120 CIB (PriceCharting, 2026-12-03). Empata con Pandora's Tower y Coraline; desempate por el precio suelto (Pandora's 117, Coraline 105,56, Radiant Dawn 97,31): queda #8.
 - Path of Radiance (GameCube) es otro juego, no cuenta como repetido.
 - Fuentes: PriceCharting; Wikipedia (Fire Emblem: Radiant Dawn).
@@ -123,10 +123,10 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Este es el gran ejemplo de que precio no es calidad. Coraline es el juego de la pelicula de 2009, la de stop motion del estudio Laika, basada en el libro de Neil Gaiman: la niña que encuentra una puerta secreta a una casa igual a la suya, con una Otra Madre con botones en vez de ojos.
 - El juego lo hizo Papaya Studio y lo publico D3 Publisher, el 27 de enero de 2009, unos dias antes del estreno de la pelicula. Salio en Wii, PS2 y DS.
 - Como se juega: recorres la casa y el jardin como Coraline, y la mayor parte son minijuegos, de esos de agitar el Wii Remote. La critica lo encontro corto y simple.
-- Entonces por que vale tanto: porque la pelicula crecio con los años. Hoy es de culto, tuvo reestreno en cines y tiene una legion de fans que coleccionan todo lo de Coraline. Y el juego, que en su momento nadie compro, ahora se busca.
+- Entonces por que vale tanto: porque la pelicula crecio con los años. Hoy es de culto, tuvo reestreno en cines y tiene una legion de fans que coleccionan todo lo de Coraline. Y el juego, que casi nadie recordaba, ahora se busca.
 - Ojo: el de Wii es el caro. El de PS2 y el de DS valen bastante menos.
 - Precio: USD 120 CIB (PriceCharting, 2026-12-03); desempate por precio suelto (105,56).
-- La pelicula se estreno en Estados Unidos el 6 de febrero de 2009. Reestreno en cines por su aniversario en 2024 (por confirmar fecha exacta antes de decirla).
+- La pelicula se estreno en Estados Unidos el 6 de febrero de 2009. Reestreno en cines por su aniversario en 2024: en agosto de 2023 y en agosto de 2024.
 - Fuentes: PriceCharting; Wikipedia (Coraline, videojuego y pelicula).
 
 *Cue:* CHISTE: 'la Otra Madre te cose botones en los ojos... y el vendedor te cobra un ojo de la cara'.
@@ -140,7 +140,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Fuentes: PriceCharting (ficha del juego, CIB NTSC, leida 2026-12-03); Wikipedia
 - Numero seis: Pandora's Tower. Completo, unos ciento veinte dolares.
 - Para entender este precio hay que contar una historia de fans. En 2011, Nintendo tenia tres RPG japoneses de Wii que no pensaba traer a America: Xenoblade Chronicles, The Last Story y Pandora's Tower. Los fans armaron una campaña por internet, Operation Rainfall, con cartas y mensajes. Y funciono: los tres llegaron.
-- Pandora's Tower fue el ultimo, y lo trajo XSEED el 16 de abril de 2013, cuando la Wii U ya estaba en las tiendas. Llego tarde y en poca cantidad.
+- Pandora's Tower fue el ultimo, y lo trajo XSEED el 16 de abril de 2013, cuando la Wii U ya estaba en las tiendas. Llego tarde.
 - La historia: Elena, una muchacha, sufre una maldicion que la va transformando en monstruo. Aeron, el protagonista, tiene que subir a trece torres, derrotar al amo de cada una y traerle su carne a Elena para que ella se la coma y la maldicion se detenga.
 - Como se juega: accion en tercera persona con una cadena magica, la Oraclos, que apuntas con el Wii Remote para agarrar enemigos, palancas y colgarte. Y hay reloj: si te demoras mucho en una torre, Elena se transforma.
 - Lo hizo Ganbarion, el estudio de los juegos de One Piece.
@@ -189,7 +189,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 ### #3 — Rhythm Heaven Fever (2012, NINTENDO)
 
-**En pantalla:** El juego de ritmo de Nintendo que se juega con solo dos botones. Metacritic 83, encanto puro... y una tirada que no alcanzo. Completo ronda los 160 dolares.
+**En pantalla:** El juego de ritmo de Nintendo que se juega con solo dos botones. Metacritic 83, encanto puro. Completo ronda los 160 dolares.
 
 **Meta:** WII · 2012 · NINTENDO · DEV. NINTENDO SPD Y TNX · CIB · NTSC USA
 
@@ -198,10 +198,10 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Este es de los buenos de verdad: ochenta y tres en Metacritic. Lo hizo Nintendo junto a Tsunku, un productor musical japones muy famoso, que compuso buena parte de la musica. En Japon salio en 2011 y en America el 13 de febrero de 2012.
 - Como se juega: es lo mas simple del mundo. Solo usas dos botones, el A y el B, y nada de agitar el control. Cada nivel es un minijuego distinto con su propia cancion: un mono que aplaude, unos luchadores que responden entrevistas, un badminton entre un gato y un perro en avion. Tienes que apretar justo al ritmo, y el juego te avisa con sonidos, no solo con la imagen.
 - La gracia es que si cierras los ojos, igual puedes jugar. Es un juego para el oido.
-- Por que vale: salio en 2012, cuando la Wii ya iba de salida y la Wii U estaba por llegar. Se imprimio poco, y los fans de la saga, que es muy querida, lo buscan hasta hoy.
+- Por que vale, segun nosotros: salio en 2012, cuando la Wii ya iba de salida y la Wii U estaba por llegar. Y los fans de la saga, que es muy querida, lo buscan hasta hoy.
 - Este es para Coco: si alguien en Retrotarros tiene ritmo, es el.
 - Precio: USD 160 CIB (PriceCharting, 2026-12-03).
-- Saga: Rhythm Tengoku (GBA, solo Japon), Rhythm Heaven (DS), Fever (Wii) y Megamix (3DS). Mas nostalgia: Rhythm Heaven Groove (Switch) anunciado para 2026 (por confirmar si ya salio).
+- Saga: Rhythm Tengoku (GBA, solo Japon), Rhythm Heaven (DS), Fever (Wii) y Megamix (3DS). Mas nostalgia: Rhythm Heaven Groove (Switch) salio el 2 de julio de 2026.
 - Fuentes: PriceCharting; Metacritic; Wikipedia (Rhythm Heaven Fever).
 
 *Cue:* RETO 30 SEG: Coco juega un nivel con los ojos cerrados (o lo marca en la bateria).
@@ -216,7 +216,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Numero dos: Veggy World. Completo, unos ciento setenta y siete dolares.
 - Seguro nunca lo escuchaste nombrar, y esa es justamente la razon del precio. Veggy World es un juego chico, para niños, que en America saco Maximum Games el 18 de mayo de 2010.
 - Como se juega: eres una fruta o una verdura, que puedes personalizar, y peleas contra un ejercito de plantas malvadas que invade tu mundo. Son veintiun niveles, bajo el agua, en la nieve y en el desierto. Con la plata que juntas compras y mejoras armas, como un torpedo de champiñon, y tienes un ataque especial, el Golpe de Trueno, que limpia todo a tu alrededor.
-- No tuvo publicidad ni casi criticas, y se imprimio en poca cantidad. Y en el mundo de los coleccionistas eso es lo que manda: quien quiere completar toda la coleccion de Wii, con todas las cajas, tarde o temprano tiene que pasar por Veggy World. Y como hay tan pocos completos, el precio subio.
+- Casi no tuvo criticas, y hoy aparecen muy pocas copias completas. Y en el mundo de los coleccionistas eso es lo que manda: quien quiere completar toda la coleccion de Wii, con todas las cajas, tarde o temprano tiene que pasar por Veggy World. Y como hay tan pocos completos, el precio subio.
 - Es el caso perfecto de juego caro por escaso, no por bueno ni por famoso.
 - Precio: USD 177 CIB (PriceCharting, 2026-12-03).
 - Por confirmar: desarrollador (MobyGames no lo nombra; la version de Wii dice copyright 2008, probablemente salio antes en Europa).
@@ -235,7 +235,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Si creciste viendo tele en Latinoamerica, esto te suena. Atrevete a Soñar fue una telenovela juvenil de Televisa, de 2009, con Danna Paola como Patito. Era la version mexicana de Patito Feo, la telenovela argentina.
 - Y tuvo su juego de Wii. Lo hizo Sabarasa, un estudio argentino, y se vendio solo en Mexico, con licencia de Televisa. Se anuncio para fines de 2010, se atraso varias veces y llego a las tiendas en 2011.
 - Como se juega: es un juego de musica y karaoke. La caja traia un microfono para cantar las canciones de la telenovela, y tambien hay bailes y minijuegos con el Wii Remote.
-- Por que es el mas caro: salio en un solo pais, para un publico muy especifico, y cuando la telenovela ya habia terminado. Se imprimio poco, y la caja completa, con el microfono, es muy dificil de encontrar. Ademas, como no hay muchos juegos de Wii hechos solo para Latinoamerica, los coleccionistas de todo el mundo lo buscan.
+- Por que es el mas caro: salio en un solo pais, para un publico muy especifico, y cuando la telenovela ya habia terminado. Y la caja completa, con el microfono, es muy dificil de encontrar. Ademas, como no hay muchos juegos de Wii hechos solo para Latinoamerica, los coleccionistas de todo el mundo lo buscan.
 - Y aqui va una aclaracion: en el canal siempre usamos precios de la edicion de Estados Unidos. Este es la excepcion, porque nunca salio en Estados Unidos. Es NTSC, como la de alla, pero mexicano.
 - Precio: USD 255 CIB (PriceCharting, 2026-12-03). PriceCharting lo lista en Wii NTSC con fecha 2 de junio de 2011.
 - DECISION PARA LUIS: es la unica excepcion a la regla NTSC USA (es edicion mexicana). Si prefiere solo NTSC USA, sale, todos suben un puesto y entra el siguiente de la lista de PriceCharting (por revisar cual).
@@ -292,7 +292,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Y el santo grial de la Wii: Club Penguin, Game Day, en su edicion limitada del quinto aniversario. Unos setecientos cuarenta y ocho dolares completa.
 - Si estuviste en internet a fines de los dos mil, te acuerdas de Club Penguin: el juego en linea de Disney donde eras un pinguino, decorabas tu iglu y conversabas con amigos. Salio en 2005 y llego a tener millones de jugadores, sobre todo niños.
 - En 2010 tuvo su juego de Wii: Club Penguin, Game Day, hecho por Artoon y publicado por Disney, el 21 de septiembre de 2010 en Estados Unidos. Era un juego de fiesta por equipos, con carreras de sacos, guerras de bolas de nieve y otros juegos del mundo de Club Penguin.
-- La version normal vale poco. Pero existe una edicion especial, con el logo de Wii en negro, hecha para el equipo de Club Penguin por el quinto aniversario del juego, en octubre de 2010. No se vendio en tiendas.
+- La version normal vale poco. Pero existe una edicion especial, con el logo de Wii en negro, que segun PriceCharting se hizo para el equipo de Club Penguin por el quinto aniversario del juego, en octubre de 2010. No se vendio en tiendas.
 - Las ventas recientes de copias completas van de cuatrocientos cuarenta a setecientos ocho dolares, y las nuevas, selladas, hasta setecientos cincuenta. Es lo mas caro de este episodio: mas que Atrevete a Soñar y que cualquier disco de kiosco.
 - Asi que si alguien de tu familia trabajo en Club Penguin, revisa los cajones.
 - Precio: USD 748 CIB de referencia (PriceCharting, 2026-12-03). Ventas completas: USD 708,59 y 555,80 (9 dic 2025), 440,75 (31 ene 2026). Nuevo: 637 a 750.

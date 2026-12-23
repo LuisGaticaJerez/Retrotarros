@@ -7,7 +7,7 @@ Kit de publicación. Español chileno neutro, con tildes + hashtags masivos. Sig
 ## Títulos sugeridos (elegir uno)
 
 1. **La SAGA MORTAL KOMBAT completa y cuáles tengo en físico** — 58 chars. (Recomendado)
-2. **31 años de Mortal Kombat: sangre, Fatalities y mi colección** — 61 chars.
+2. **31 años de Mortal Kombat: sangre, Fatalities y la colección** — 61 chars.
 3. **Toda la saga MORTAL KOMBAT de 1992 a hoy | Retrotarros** — 56 chars.
 
 ---
@@ -19,7 +19,7 @@ Kit de publicación. Español chileno neutro, con tildes + hashtags masivos. Sig
 
 10 de los 11 principales en físico, con la era PS2 completa (Deadly Alliance, Deception, Armageddon) como el corazón de la colección. Solo nos falta el reboot de 2023.
 
-Dato clave: el ESRB, el sistema de clasificación de videojuegos en Estados Unidos, nació directamente por la polémica de Mortal Kombat.
+Dato clave: el ESRB, el sistema de clasificación de videojuegos en Estados Unidos, nació después de la polémica por juegos como Mortal Kombat y Night Trap.
 
 Cuéntanos en los comentarios cuál es TU Mortal Kombat favorito.
 

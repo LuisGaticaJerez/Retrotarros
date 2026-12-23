@@ -8,28 +8,28 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 
 ## Títulos sugeridos (elegir uno)
 
-1. **El hardware N64 más raro que nunca viste (uno vale 8.000)** — 58 chars. (Recomendado)
-2. **Las consolas y periféricos N64 que jamás llegaron a Chile** — 59 chars.
-3. **Pikachu naranja, 64DD y un setup de 25.000 dólares** — 51 chars.
+1. **El hardware N64 más raro que nunca viste (y cuánto vale)** — 55 chars. (Recomendado)
+2. **Las consolas y periféricos N64 que casi no vimos en Chile** — 59 chars.
+3. **Pikachu naranja, 64DD y un N64 con internet** — 43 chars.
 
 ---
 
 ## Descripción (copiar/pegar)
 
 ```
-Esta vez no son los juegos, es el HARDWARE 🕹️ Las consolas y periféricos de Nintendo 64 que ningún chileno vio en su vida. De la edición Pikachu naranja japonesa que vale 8.000 dólares, al 64DD que Nintendo descartó en silencio, al teclado de internet que dejó de servir cuando Randnet cerró en 2001.
+Esta vez no son los juegos, es el HARDWARE 🕹️ Las consolas y periféricos de Nintendo 64 que casi no se vieron en Chile. De la edición Pikachu naranja que salió solo en Japón, al 64DD que tuvo unos 15.000 suscriptores, al teclado de internet que dejó de servir cuando Randnet cerró en 2001.
 
-Dieciocho ítems repartidos en tres bloques: consolas raras, periféricos japoneses y accesorios estándar. Del menos caro al más caro, suspenso ascendente. Cerramos con el dato bomba: cuánto cuesta armar el setup N64 completo de coleccionista — más de 25.000 dólares.
+Dieciocho ítems repartidos en tres bloques: consolas raras, periféricos japoneses y accesorios estándar. Cerramos con la pieza más cara de la lista: el 64DD, que completo anda por los 3.600 dólares según PriceCharting (diciembre de 2026).
 
 Cuéntanos en los comentarios cuál de estos no conocías.
 
 00:00 Cold open · esto no son los juegos, es el hardware
-00:30 Setup · 18 ítems, 3 bloques, del menos al más caro
+00:30 Setup · 18 ítems en 3 bloques
 01:30 Bloque 1 · Consolas raras (Pikachu, JUSCO, Comboy, Gold)
 06:00 Bloque 2 · Periféricos japoneses (64DD, VRU, Bio Sensor)
-11:00 El Randnet Modem: número de Tokyo grabado en ROM
+11:00 El Randnet Modem: un cartucho con módem
 13:00 Bloque 3 · Accesorios estándar (Rumble Pak, Expansion Pak)
-16:00 Dato bomba: setup completo +25.000 dólares
+16:00 Lo más caro de la lista
 18:00 Cierre + cliffhanger
 
 Suscríbete para el próximo episodio del arco.
@@ -62,7 +62,7 @@ n64 hardware, nintendo 64 pikachu, 64dd, randnet modem, rumble pak, expansion pa
 ## Post para redes (TikTok / IG / X)
 
 ```
-El hardware N64 que jamás viste. Pikachu naranja a 8.000 dólares. El 64DD secreto. Un módem con número de Tokyo grabado que ya no existe. Setup completo: +25.000 dólares.
+El hardware N64 que jamás viste. El Pikachu naranja japonés, el 64DD, un Tetris que usa tus latidos y un cartucho con módem.
 
 Video completo en el canal.
 
@@ -78,7 +78,7 @@ Video completo en el canal.
 ## Notas de producción
 
 - **Capítulos:** timestamps estimados sobre estructura de 15-18 min. Ajustar al corte real (primero en 00:00, mínimo 3 capítulos de 10s+).
-- **Miniatura sugerida:** consola Pikachu naranja en spotlight + texto "$8.000 · HARDWARE RARO" + TarroBot.
+- **Miniatura sugerida:** consola Pikachu naranja en spotlight + texto "HARDWARE RARO" + TarroBot.
 - Fuente de datos: `docs/pautas/pauta-n64-hardware-raro.md` + export previo `studio/exports/n64-hardware-raro-publicacion.txt`.
 
 ---

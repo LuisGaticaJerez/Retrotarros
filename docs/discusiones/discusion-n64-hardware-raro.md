@@ -1,5 +1,7 @@
 # Reunión previa con Koko — Episodio N64 Hardware Raro
 
+> **Datos corregidos el 2026-12-23: manda el HTML (`studio/curaduria-n64/n64-hardware-raro.html`).** Este documento es anterior a la verificación con fuentes y conserva cifras, citas y fechas que resultaron falsas o que no se pudieron confirmar. No leer al aire desde aquí.
+
 > Documento conversacional para revisar con Koko antes de grabar. **Tiempo estimado de reunión: 20–30 min.**
 >
 > Doc operativo: [`docs/pautas/pauta-n64-hardware-raro.md`](docs/pautas/pauta-n64-hardware-raro.md).

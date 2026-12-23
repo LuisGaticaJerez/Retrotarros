@@ -34,12 +34,12 @@ Precios CIB (cartucho + caja + manual, NTSC USA) leidos directo del listado de P
 
 ## Rarezas / No-Retail (de menos a mas caro)
 
-- **Outback Joey** (~USD 5.054 CIB, suelto USD 3.503): promocional que venia con el HeartBeat Catalyst (accesorio de ejercicio donde tu pulso controlaba el juego), tirada de ~1.000 unidades.
+- **Outback Joey** (~USD 5.054 CIB, suelto USD 3.503): promocional que venia con el HeartBeat Catalyst (accesorio de ejercicio donde tu pulso controlaba el juego). Salio en noviembre de 1993; Lost Media Wiki habla de unas 1.000 unidades del aparato.
 - **Blockbuster World Video Game Championship II** (~USD 5.232 SUELTO, no existen ventas CIB porque nunca tuvo empaque retail): cartucho del torneo de la cadena Blockbuster (fabricado por Acclaim, ~67 unidades), con desafios cronometrados de NBA Jam y Judge Dredd. Se ordeno destruir tras el torneo.
 
 ## Santo Grial
 
-- **Tetris (Mega Drive, Japon 1989)** (~USD 16.000-30.000, valor documentado): Sega lo iba a lanzar, pero la guerra legal Nintendo vs Tengen por los derechos de Tetris lo mato. Sega cancelo y DESTRUYO las copias; quedan ~12. **Ojo en camara:** la anecdota de "una copia firmada por Pajitnov se ofrecio en 1 millon" es el precio de SALIDA de una subasta de 2011 que nunca se concreto, no una venta real. La venta documentada mas confiable de una firmada fue en 2008, ~USD 13.000. El rango 16.000-30.000 si esta respaldado y es, por lejos, el item mas caro del episodio (mas del doble que la rareza mas cara).
+- **Tetris (Mega Drive, Japon 1989)** (~USD 16.000-30.000, valor documentado): Sega lo iba a lanzar, pero la guerra legal Nintendo vs Tengen por los derechos de Tetris lo mato. Sega cancelo y DESTRUYO las copias; quedan menos de diez, segun Guinness. **Ojo en camara:** la anecdota de "una copia firmada por Pajitnov se ofrecio en 1 millon" es el precio de SALIDA de una subasta de 2011 que nunca se concreto, no una venta real. La venta documentada mas confiable de una firmada fue en 2008, ~USD 13.000. El rango 16.000-30.000 si esta respaldado y es, por lejos, el item mas caro del episodio (mas del doble que la rareza mas cara).
 
 ## Puntos polemicos (para comentarios)
 

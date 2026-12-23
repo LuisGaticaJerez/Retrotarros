@@ -16,7 +16,7 @@ Doc para copiar/pegar al subir la reseña. Español chileno neutro, con tildes.
 ```
 Repasamos Disney's Aladdin, la licencia que en 1993 terminó siendo DOS juegos completamente distintos -mismo personaje, mismo año, cero relación entre sí 🧞
 
-Virgin Games hizo la versión Genesis con animadores de Disney trabajando directo en los sprites (rotoscoping real sobre la película). Un mes después, Capcom lanzó su propia versión para SNES con estilo más cercano a Mega Man. Ni comparten código, ni assets, ni mecánicas.
+Virgin Games hizo la versión Genesis con cuadros dibujados a mano por animadores de Disney. Un mes después, Capcom lanzó su propia versión para SNES con estilo más cercano a Mega Man. Ni comparten código, ni assets, ni mecánicas.
 
 Te contamos cómo se sostiene cada una hoy, y por qué -en un momento donde "juego de película" solía ser sinónimo de mediocre- las dos terminaron siendo sólidas.
 

@@ -16,7 +16,7 @@ Doc para copiar/pegar al subir la reseña. Español chileno neutro, con tildes.
 ```
 Parte 2 de la miniserie que nos pidió @ginko2218: Warcraft II: Tides of Darkness (1995), con su expansión Beyond the Dark Portal (1996). El juego que convirtió a Blizzard en un gigante 🐉
 
-Se hizo en unos diez meses y vendió medio millón de copias en tres. Trajo el petróleo y los barcos, los grifos y los dragones, la magia, los gráficos en alta resolución y hasta ocho jugadores en red. Te contamos la historia de la Segunda Guerra, cómo se juega, el famoso muro de granjas y los códigos que te dejaban con el rango «Cheater!», y lo comparamos con su versión de PlayStation, Warcraft II: The Dark Saga. Al final, la expansión: la Alianza cruza a Draenor y aparecen los primeros héroes.
+Se hizo en unos diez meses y vendió medio millón de copias en tres. Trajo el petróleo y los barcos, los grifos y los dragones, la magia, los gráficos en alta resolución y hasta ocho jugadores en red. Te contamos la historia de la Segunda Guerra, cómo se juega, el famoso muro de granjas y los códigos que te dejaban con el rango «Cheater!», y lo comparamos con su versión de PlayStation, Warcraft II: The Dark Saga. Al final, la expansión: la Alianza cruza a Draenor con diez héroes con nombre propio.
 
 ¿Dónde lo jugabas: en la casa, en el computador de la oficina o en el cibercafé? Cuéntanos en los comentarios 👇
 

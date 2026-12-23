@@ -16,7 +16,7 @@
     "Y en Europa se llamo Starwing. ¿Por que? Porque Star Fox se parecia mucho al nombre de una empresa alemana, StarVox.",
     "No tuvo version arcade ni salio en otra consola de la epoca. Nacio y vivio en la Super Nintendo.",
     "Lo hicieron Nintendo EAD y Argonaut Software, un estudio britanico. Lo dirigio Katsuya Eguchi, Shigeru Miyamoto fue productor y diseñador, Takaya Imamura diseño los personajes, y Hajime Hirasawa compuso la musica. Y los programadores fueron Dylan Cuthbert, Giles Goddard y Krister Wombell.",
-    "Fue de los primeros cartuchos con el chip Super FX: un coprocesador adicional dentro del cartucho, que no es parte de la consola.",
+    "Fue el primer juego con el chip Super FX: un coprocesador adicional dentro del cartucho, que no es parte de la consola.",
     "Y la secuela, Star Fox 2, se termino en 1995, pero Nintendo la guardo. Recien salio oficialmente en 2017, en la Super Nintendo Classic Mini.",
     "¿Y por que la guardaron? Miyamoto lo explico: Star Fox 2 necesitaba el Super FX 2, con el doble de memoria, y eso subia el precio del cartucho. Y en 1996 ya venia la Nintendo 64. Asi que el precio y el momento no calzaban, y prefirieron empezar un Star Fox nuevo para la Nintendo 64.",
     "Y Miyamoto aclaro que no fue porque el juego estuviera mal: no es que lo hayan probado y le pusieran mala nota. Y uno de los del equipo, Watanabe, conto que quedo en shock con la cancelacion."
@@ -30,7 +30,7 @@
     "Argonaut primero hizo un prototipo en la NES, al que llamaron NESGlider, inspirado en su juego Starglider. Despues lo pasaron a la Super Nintendo.",
     "Y Jez San, el jefe de Argonaut, le dijo a Nintendo que para hacer 3D de verdad la consola necesitaba hardware propio. Asi que contrato diseñadores de chips, y despues de unos dos años de trabajo nacio el Super FX.",
     "[PAUSA: improvisa con lo que era ver 3D en una consola en 1993]",
-    "Y la gracia del cartucho: como la Super Nintendo usaba cartuchos, se le podia meter un chip al juego, y asi mejorar la consola sin cambiarla. El equipo bromeaba que la Super Nintendo era solo una caja para sostener el chip.",
+    "Y la gracia del cartucho: como la Super Nintendo usaba cartuchos, se le podia meter un chip al juego, y asi mejorar la consola sin cambiarla. Y se podia hacer juego por juego.",
     "Y Miyamoto diseñaba pensando en ese limite: revisaba antes cuantos vertices cabian en pantalla, hacia muchos edificios cuadrados o triangulares, y los enemigos planos y con pocos poligonos.",
     "Y se aposto fuerte: Nintendo gasto unos quince millones de dolares en publicidad, y hasta hizo una competencia, el Super Star Fox Weekend, en unas dos mil tiendas de Estados Unidos, en 1993. El ganador se llevo quince mil dolares.",
     "Y el cartucho de esa competencia despues se vendio por la revista Nintendo Power. Hoy es una pieza muy buscada."
@@ -42,7 +42,7 @@
     "La trama, sin spoilers.",
     "El sistema Lylat esta en guerra. Andross, un cientifico exiliado al planeta Venom por experimentar con armas prohibidas, ataca Corneria, el planeta natal de Fox.",
     "Y para defenderlo llaman al equipo Star Fox: Fox McCloud, el lider, y sus compañeros Falco, Peppy y Slippy, todos pilotos de naves Arwing.",
-    "Fox es hijo de James McCloud, un ex piloto del equipo, que desaparecio investigando a Andross. Ese trasfondo se cuenta sobre todo en el manual y en las secuelas.",
+    "Fox es hijo de James McCloud, un ex piloto del equipo, que desaparecio en Venom. Ese trasfondo se cuenta sobre todo en las secuelas.",
     "[PAUSA: mostrar al equipo despegando en la TarroVision]",
     "Y los personajes son animales, por una idea de Miyamoto. Imamura primero penso en humanos, pero Miyamoto propuso animales. Fox es un zorro por el santuario Fushimi Inari, cerca de la sede de Nintendo en Kioto, que esta lleno de estatuas de zorros. Y los arcos que atraviesas volando se inspiraron en los miles de portones rojos de ese santuario.",
     "Y hay un dato buenisimo: Imamura conto que las caras del equipo se inspiraron en gente de Nintendo. Fox se parece a Miyamoto. Falco se basa en Watanabe, que tenia la nariz como un pico. Peppy es el director, Eguchi, por su boca de liebre. Y Slippy se basa en el planificador Yoichi Yamada.",
@@ -123,7 +123,7 @@
   "10": {
    "minutos": 1,
    "guion": [
-    "Cuentanos en los comentarios: ¿te acuerdas del do a barrel roll? ¿Y cual ruta elegias?",
+    "Cuentanos en los comentarios: ¿cual ruta elegias? ¿Y encontraste alguna vez el nivel de los aviones de papel?",
     "Si te gusto la reseña, suscribete y activa la campana para no perderte la proxima. Nos vemos."
    ]
   }

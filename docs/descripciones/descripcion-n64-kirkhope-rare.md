@@ -9,7 +9,7 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ## Títulos sugeridos (elegir uno)
 
 1. **Grant Kirkhope y la era dorada de Rare (1996-2001)** — 53 chars. (Recomendado)
-2. **El estudio británico que fue más importante que Nintendo** — 59 chars.
+2. **Rare en el N64: 9 juegos en 5 años y el músico del DK Rap** — 60 chars.
 3. **Banjo, GoldenEye y el sonido del N64: la historia de Rare** — 60 chars.
 
 ---
@@ -17,9 +17,9 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ## Descripción (copiar/pegar)
 
 ```
-Hubo cinco años en los que un estudio chico en Twycross, Inglaterra, fue más importante que cualquier desarrollador interno de Nintendo 🎮 Y casi todo lo que recuerdas del N64 que no era Nintendo, lo hizo este lugar: Rare. Esta es su historia entre 1996 y 2002, contada a través de Grant Kirkhope, el compositor que más definió el sonido whimsical de la consola.
+Hubo cinco años en los que un estudio chico en Twycross, Inglaterra, le dio al N64 varios de sus juegos más queridos 🎮 Ese lugar es Rare. Esta es su historia entre 1996 y 2002, contada a través de Grant Kirkhope, el compositor de Banjo-Kazooie.
 
-Banjo-Kazooie, GoldenEye, Donkey Kong 64, Perfect Dark, Conker. Nueve juegos en cinco años. El DK Rap. La fábrica británica que produjo más memorias que cualquier third-party del N64, y la voz musical que los unió.
+Banjo-Kazooie, GoldenEye, Donkey Kong 64, Perfect Dark, Conker. Nueve juegos en cinco años. El DK Rap. El estudio británico y uno de los músicos que le dio su sonido.
 
 Cuéntanos en los comentarios cuál banda sonora de Rare se te quedó grabada para siempre.
 
@@ -64,7 +64,7 @@ grant kirkhope, rare studio, banjo kazooie musica, goldeneye 007, donkey kong 64
 ## Post para redes (TikTok / IG / X)
 
 ```
-Cinco años en los que un estudio chico de Inglaterra fue más importante que Nintendo. Banjo, GoldenEye, DK64, Conker. La historia de Rare contada por su compositor Grant Kirkhope. Y sí, hablamos del DK Rap.
+Cinco años, nueve juegos y un estudio en el campo inglés. Banjo, GoldenEye, DK64, Conker. La historia de Rare a través de su compositor Grant Kirkhope. Y sí, hablamos del DK Rap.
 
 Video completo en el canal.
 

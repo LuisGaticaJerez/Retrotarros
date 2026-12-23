@@ -7,7 +7,7 @@ Kit de publicación. Español chileno neutro, con tildes + hashtags masivos. Sig
 ## Títulos sugeridos (elegir uno)
 
 1. **La SAGA KIRBY completa y cuáles tengo en físico** — 50 chars. (Recomendado)
-2. **30 años de Kirby: la bolita rosada + mi colección** — 51 chars.
+2. **30 años de Kirby: la bolita rosada + la colección** — 51 chars.
 3. **Toda la saga KIRBY de 1992 a hoy | Retrotarros** — 47 chars.
 
 ---
@@ -17,7 +17,7 @@ Kit de publicación. Español chileno neutro, con tildes + hashtags masivos. Sig
 ```
 Hacemos el viaje completo por la saga Kirby, de Game Boy a Switch, 1992-2022. Recorremos la línea de tiempo entera, contamos por qué cada juego importa, mostramos gameplay, y marcamos cuáles tenemos en FÍSICO: 5 de los 11 principales, incluido el clásico Kirby's Adventure de NES.
 
-Dato curioso: Kirby es originalmente BLANCO. La portada gringa lo pintó rosado y así se quedó para siempre. Y su creador, Masahiro Sakurai, lo hizo a los 19 años — después fundó Super Smash Bros.
+Dato curioso: Kirby siempre fue ROSADO para Sakurai, pero la portada de Estados Unidos del primer juego lo mostró blanco, porque la Game Boy no tenía color. Y su creador, Masahiro Sakurai, lo hizo a los 19 años — después creó Super Smash Bros.
 
 Cuéntanos en los comentarios cuál es TU Kirby favorito.
 

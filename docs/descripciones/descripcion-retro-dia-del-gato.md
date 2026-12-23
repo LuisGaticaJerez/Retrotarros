@@ -19,7 +19,7 @@ Agosto es el mes del gato -el 8 de agosto es el Día Internacional del Gato- y e
 
 Desde Bubsy, el bobcat que todos quieren olvidar pero nadie olvida, hasta Toro Inoue, el gato que pasó de un juego de chat menor a mascota no oficial de PlayStation en Japón. En el medio: Hello Kitty (que oficialmente NO es un gato, dice Sanrio), Cait Sith operado a control remoto en Final Fantasy VII, Garfield, Meowth y varios más.
 
-Cada uno con su FICHA CLÍNICA VETERINARIA oficial: diagnóstico, temperamento y antecedentes. Luis y Koko revisan caso por caso, de menos a más recordado.
+Cada uno con su FICHA CLÍNICA VETERINARIA oficial: diagnóstico, temperamento y antecedentes. Luis y Coco revisan caso por caso, de menos a más recordado.
 
 ¿Cuál es tu gato retro favorito? Cuéntanos en los comentarios.
 

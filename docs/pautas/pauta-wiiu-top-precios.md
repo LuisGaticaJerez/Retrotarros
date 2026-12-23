@@ -64,7 +64,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Para los que crecimos en los noventa, ver a Mario y a Sonic juntos era impensado. Eran los rivales de la guerra de consolas, Nintendo contra Sega. Y desde 2007 se juntan cada cuatro años para los Juegos Olimpicos.
 - Este es el de Rio de Janeiro. Lo hizo el Sonic Team, de Sega, y en America lo publico Nintendo, el 24 de junio de 2016, unas semanas antes de que partieran los Juegos de verdad.
 - Como se juega: son pruebas olimpicas, cada una un minijuego. Las novedades eran el rugby seven, la arqueria y el BMX, y tenia cuarenta y dos personajes jugables, ademas de tu Mii. A diferencia de los de Wii, casi no usa controles de movimiento: se juega mas con botones.
-- Por que vale: salio en 2016, cuando la Wii U ya iba de salida y todos esperaban la consola que venia, que despues seria la Switch. Se imprimio poco, y hoy completo es de los mas caros de la saga.
+- Por que vale, segun nosotros: salio en 2016, cuando la Wii U ya iba de salida y todos esperaban la consola que venia, que despues seria la Switch. Y hoy completo es de los mas caros de la saga.
 - Ojo con un detalle: el Mario y Sonic de los Juegos de Invierno de Sochi aparece en el Top Peores de Wii U. Es otro juego, de la misma saga, y aca lo medimos por lo que cuesta, no por la nota.
 - Precio: USD 48,48 CIB (PriceCharting, copia leida en diciembre de 2026). Valor aproximado, no consejo de inversion.
 - Metacritic 65 (Wii U). Quinto juego de la saga; el ultimo es Tokyo 2020 (Switch, 2019).
@@ -85,7 +85,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - La Wii tuvo su Wii Party, y la Wii U tuvo esta secuela. La hizo NDcube, el estudio que despues se quedo con Mario Party, y salio el 25 de octubre de 2013 en America.
 - Como se juega: tiene mas de ochenta minijuegos nuevos y cuatro modos. Uno es un tablero en la tele, con un presentador; otro usa el GamePad como si fuera una pieza de juego de mesa, con los dos jugadores sentados uno frente al otro; y otro mezcla el GamePad con los controles de Wii.
 - Y aca va el detalle de coleccionista: en America la caja venia con un control de Wii, el Wii Remote Plus, y un soporte para dejar el GamePad parado en la mesa. Ese pack con control lo dejamos fuera, porque en este ranking no entran packs con accesorios. El precio que damos es el del juego con su caja y su soporte.
-- Por que vale: la gente compraba el pack por el control, y despues se perdia la caja o el soporte. Encontrarlo completo, con todo adentro, cuesta.
+- Por que vale, segun nosotros: la gente compraba el pack por el control, y despues se perdia la caja o el soporte. Encontrarlo completo, con todo adentro, cuesta.
 - Vendio un millon quinientas ochenta mil copias en el mundo: no es raro, pero completo si escasea.
 - Precio: USD 60 CIB (PriceCharting, copia del 2026-12-09). Ventas CIB recientes: 50 a 99 dolares (5 al 9 de diciembre de 2026); las mas caras dicen 'con el soporte original'.
 - Por confirmar: si el precio CIB de PriceCharting incluye siempre el soporte del GamePad. El pack con Wii Remote Plus tiene ficha aparte y queda fuera por regla (packs con accesorios).
@@ -106,7 +106,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Este juego lo financiaron los fans. La campaña de Kickstarter cerro el 4 de octubre de 2013 pidiendo cuatrocientos mil dolares, y junto mas de ochocientos mil. Salio en diciembre de 2016, en varias consolas, incluida la Wii U.
 - Como se juega: es plataformas de accion en dos dimensiones, con niveles que puedes volver a jugar. Shantae ataca con el pelo, como un latigo, y va aprendiendo bailes para transformarse: el mono y el elefante vuelven, y se suman un murcielago para cruzar abismos, un cangrejo para andar bajo el agua y un raton para meterse en laberintos chicos.
 - La edicion fisica para Wii U se llama Risky Beats, por la villana de la saga, Risky Boots, y traia un CD con treinta temas de la banda sonora. La publico XSEED en America.
-- Por que vale: la Wii U fisica ya estaba de salida, y la tirada fue corta. Ochenta en Metacritic, ademas: es de los buenos.
+- Por que vale, segun nosotros: la Wii U fisica ya estaba de salida. Ochenta en Metacritic, ademas: es de los buenos.
 - Precio: USD 61 CIB (PriceCharting, copia de noviembre de 2026). Ventas recientes entre 29 y 55 dolares: el promedio de la ficha esta algo inflado; decir 'ronda los 60'.
 - Por confirmar: editora de la edicion fisica (Wikipedia nombra a Marvelous USA en el texto y a XSEED en una nota; la caja trae el logo de XSEED) y fecha de salida de la edicion fisica.
 - Metacritic 80 (Wii U). El compositor de la saga es Jake Kaufman (tambien conocido como Virt); buen dato para Coco.
@@ -126,7 +126,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Lo hicieron Nintendo EAD y Bandai Namco, y se vendio de una forma rara. Primero salio solo en la tienda digital, de a poco: tenis y bolos en noviembre de 2013, golf en diciembre, y beisbol y boxeo en junio de 2014. Cada deporte se compraba por separado.
 - Y recien el 25 de julio de 2014 salio el disco con los cinco deportes juntos. Para ese momento, el que lo queria ya lo tenia en digital.
 - Como se juega: con el Wii Remote Plus, el control con sensor de movimiento mas preciso. En el golf, el GamePad se pone en el suelo y muestra la pelota, como si estuvieras parado frente a ella. Y en linea podias jugar contra gente de otras regiones, en clubes.
-- Por que vale: el disco llego tarde y se imprimio poco. Hoy la caja completa ronda los setenta dolares.
+- Por que vale, segun nosotros: el disco llego tarde, cuando muchos ya lo tenian en digital. Hoy la caja completa ronda los setenta dolares.
 - Precio: USD 69 CIB (PriceCharting, copia de noviembre de 2026).
 - Metacritic 68. El pase de oro digital costaba 10 dolares por deporte; el pase de un dia, 2 dolares.
 - Imagen de la caja chica (168 px de ancho): buscar una mejor antes de grabar si es posible.
@@ -142,16 +142,16 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 
 - Fuentes: PriceCharting (ficha del juego, CIB NTSC, copias leidas nov-dic 2026); Wikipedia
 - Numero seis: Xenoblade Chronicles X, en su edicion especial. Completa, unos setenta dolares.
-- Este juego ya lo vimos en el Top Mundial de Wii U: ochenta y cuatro en Metacritic, un planeta enorme llamado Mira y unos robots gigantes, los Skells, que puedes manejar. Lo hizo Monolith Soft, con Tetsuya Takahashi de director.
+- Este juego ya lo vimos en el Top Mundial de Wii U: ochenta y cuatro en Metacritic, un planeta enorme llamado Mira y unos robots gigantes, los Skells, que puedes manejar. Lo hizo Monolith Soft, con Tetsuya Takahashi de director ejecutivo.
 - Aca no hablamos del juego normal, sino de la edicion especial que salio en America el 4 de diciembre de 2015, el mismo dia que la normal. Venia en una caja grande, con el juego y extras para coleccionistas.
-- Por que vale mas que el normal: se hizo en menor cantidad, y la caja grande se dañaba facil. Encontrarla completa, con todo adentro, es lo dificil.
-- Y un dato para los que esperan: en 2025 salio la Definitive Edition en Switch, con contenido nuevo. Eso bajo un poco el precio del juego normal de Wii U, pero la edicion especial sigue siendo de coleccionista.
+- Por que vale mas que el normal: es una edicion especial, y la caja grande se dañaba facil. Encontrarla completa, con todo adentro, es lo dificil.
+- Y un dato para los que esperan: en 2025 salio la Definitive Edition en Switch, con contenido nuevo.
 - Asi que la regla de siempre: un juego puede estar en el Top Mundial y en el Top Precios de la misma consola, porque uno mide calidad y el otro lo que cuesta. Y aca ademas es otra caja.
 - Precio: USD 70 CIB (PriceCharting, copia de noviembre de 2026).
 - Por confirmar: contenido exacto de la edicion especial en America (se habla de un libro de arte y la banda sonora en USB; verificar antes de decirlo).
 - Regla del canal (Luis, 2026-12-07): un juego puede estar en el Mundial (#7) y en Precios de la misma consola. Decirlo al aire.
 - En la coleccion de Retrotarros: Xenoblade Chronicles X normal (caja). La edicion especial nos falta.
-- Definitive Edition (Switch): 20 de marzo de 2025 (por confirmar fecha).
+- Definitive Edition (Switch): 20 de marzo de 2025.
 - Fuentes: PriceCharting; Wikipedia (Xenoblade Chronicles X).
 
 *Cue:* CUE: mostrar la caja normal de la coleccion junto a la foto de la especial.
@@ -167,7 +167,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Te acuerdas de Turbo, la pelicula de DreamWorks de 2013? Un caracol de jardin que soñaba con correr en las quinientas millas de Indianapolis, y que despues de un accidente queda con una velocidad increible.
 - El juego lo publico D3 Publisher, el 16 de julio de 2013, para casi todas las consolas: Wii U, Wii, 3DS, DS, PlayStation 3 y Xbox 360. Las versiones de alta definicion, incluida la de Wii U, las hizo Vicious Cycle, con su sello Monkey Bar Games.
 - Como se juega: no es de carreras, es de piruetas. Se parece a los juegos de skate de Tony Hawk: los caracoles saltan rampas, hacen trucos y van mejorando sus habilidades para ganar.
-- La critica no lo quiso, y aca no medimos eso: medimos lo que cuesta. Y en Wii U, una consola que vendio poco, los juegos de pelicula se imprimieron en cantidades chicas. Hoy, el de Wii U vale mucho mas que los de las otras consolas.
+- La critica no lo quiso, y aca no medimos eso: medimos lo que cuesta. Y en Wii U, una consola que vendio poco, los juegos de pelicula vendian menos todavia. Hoy, el de Wii U vale mucho mas que los de las otras consolas.
 - Otro caso de juego caro por escaso, no por bueno.
 - Precio: USD 80 CIB (PriceCharting, copia de diciembre de 2026). Empata con Game & Wario; desempate por precio suelto: queda #5 (revisar el suelto al grabar).
 - Metacritic 38 (version PS3). En Wii U casi no hubo criticas.
@@ -187,7 +187,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Game and Wario lo hicieron Nintendo SPD e Intelligent Systems, el mismo equipo de WarioWare, y salio el 23 de junio de 2013 en America.
 - Y la historia es buenisima: en enero de 2011 partio como una coleccion de minijuegos que iba a venir instalada en la Wii U, de regalo, para mostrar lo que hacia el GamePad. Pero el proyecto crecio tanto que a mitad de 2011 lo separaron y lo convirtieron en un juego de WarioWare.
 - Como se juega: son dieciseis juegos, todos con el GamePad. El mas querido es Gamer: eres 9-Volt, un niño que juega a escondidas en la noche, y tienes que mirar la tele y el GamePad a la vez para que su mama no lo pille. Y hay juegos para hasta cinco personas, como Fruit, donde uno tiene el GamePad y los demas tienen que adivinar quien es el ladron.
-- Por que vale: la critica lo encontro disparejo, vendio poco, y hoy completo es de los juegos de Nintendo mas caros de la Wii U.
+- Por que vale, segun nosotros: la critica lo encontro disparejo, vendio poco, y hoy completo es de los juegos de Nintendo mas caros de la Wii U.
 - Precio: USD 80 CIB (PriceCharting, copia de diciembre de 2026). Empata con Turbo; desempate por precio suelto.
 - Metacritic 61. Japon: 22.491 copias la primera semana.
 - Directores: Goro Abe (Nintendo SPD) y Naoko Mori (Intelligent Systems).
@@ -207,7 +207,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Se financio en Kickstarter, salio primero en PC en febrero de 2015, despues en PlayStation y Xbox, y a la Wii U llego el 7 de junio de 2016, en Europa y America.
 - La historia es una parodia de la fantasia, con cuatro protagonistas: Wilbur, un gnomo que quiere ser mago; Nate, un aventurero muy creido; Ivo, una princesa elfa embarazada; y Critter, una criatura peluda de otro planeta.
 - Como se juega: recorres escenarios, juntas objetos, los combinas y conversas con todos para resolver puzzles. En la Wii U, el GamePad sirve para tocar la pantalla y apuntar.
-- Por que vale: llego a la Wii U un año antes de la Switch, cuando ya casi nadie compraba juegos fisicos para la consola. La tirada fue chica, y los coleccionistas de la Wii U que quieren todas las cajas tienen que pasar por aca.
+- Por que vale, segun nosotros: llego a la Wii U un año antes de la Switch, cuando ya casi nadie compraba juegos fisicos para la consola. Y los coleccionistas de la Wii U que quieren todas las cajas tienen que pasar por aca.
 - Precio: USD 145 CIB (PriceCharting, copia de noviembre de 2026).
 - Metacritic cerca de 80 (PC). Salio despues en Switch (5 de febrero de 2019).
 - Fuentes: PriceCharting; Wikipedia (The Book of Unwritten Tales 2).
@@ -246,10 +246,10 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Wind Waker salio en GameCube en 2003, con ese estilo de dibujo animado, el cel shading, que al principio sorprendio a muchos y despues se volvio de los Zelda mas queridos. Link navega por un mar enorme en un barco que habla, el Mascaron Rojo.
 - En 2013 Nintendo lo rehizo en alta definicion para la Wii U, con Eiji Aonuma de productor y Daiki Iwamoto de director. Y le arreglo cosas: una vela mas rapida para navegar, una busqueda de la Trifuerza mas corta, y el GamePad como mapa e inventario.
 - La edicion limitada venia en una caja grande con una figura de Ganondorf, el villano, y se vendio solo en GameStop, en Estados Unidos, en octubre de 2013.
-- Por que es la mas cara: la figura y la caja grande se separaban o se dañaban facil, y la tirada fue limitada. Encontrarla completa, con la figura y el juego, es lo dificil.
+- Por que es la mas cara: la figura y la caja grande se separaban o se dañaban facil. Encontrarla completa, con la figura y el juego, es lo dificil.
 - Ojo con una regla: Twilight Princess HD tambien es caro en Wii U, pero dejamos una sola entrada por franquicia, y gana esta.
 - Precio: USD 250 CIB (PriceCharting, copia de noviembre de 2026). Valor aproximado.
-- Wikipedia: la figura de Ganondorf venia con una edicion especial vendida en exclusiva en GameStop. Fecha exacta en America por confirmar (el pack de consola salio el 20 de septiembre de 2013; el disco suelto, en octubre).
+- Wikipedia: la figura de Ganondorf venia con una edicion especial vendida en exclusiva en GameStop. (El pack de consola salio el 20 de septiembre de 2013; el disco suelto, en octubre).
 - Metacritic 90 (HD). Ventas 2,37 millones (Wikipedia, cifra a septiembre de 2023).
 - Fuera por franquicia: Twilight Princess HD (en la coleccion de Retrotarros, con caja y manual). Tambien tenemos Wind Waker HD normal; la edicion limitada nos falta.
 - Fuentes: PriceCharting; Wikipedia (The Legend of Zelda: The Wind Waker HD).
@@ -308,12 +308,12 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Y el santo grial de la Wii U: Mario Kart 8, en su edicion limitada. Unos novecientos sesenta y ocho dolares completa.
 - Mario Kart 8 es el juego mas vendido de la Wii U: ocho millones cuatrocientas sesenta mil copias. Esta en el numero cuatro del Top Mundial, con sus pistas antigravedad que se dan vuelta por las paredes.
 - Salio el 30 de mayo de 2014. Y en Europa hubo una edicion limitada con un caparazon azul de coleccion sobre una base, el famoso caparazon con alas que persigue al que va primero.
-- En America esa edicion casi no existio: se vendio solo en una tienda, la Nintendo World Store de Nueva York, en el Rockefeller Center. Se calcula que hubo unos pocos miles de cajas.
+- En America esa edicion casi no existio: se vendio solo en una tienda, la Nintendo World Store de Nueva York, en el Rockefeller Center. No se sabe cuantas cajas hubo.
 - Las ventas recientes de copias completas van de seiscientos diez a mil quinientos dolares, y la ultima registrada, en enero de 2025, fue por ochocientos diez. Es lo mas caro de este episodio, lejos: casi cuatro veces el Wind Waker de la edicion limitada.
 - Y lo mas chistoso: el caparazon azul es lo que mas odia cualquiera que haya jugado Mario Kart. Y aca es lo que vale la plata.
 - Precio: USD 967,79 CIB de referencia (PriceCharting). Ventas CIB: 1.526 (2 nov 2024), 610 (16 dic 2024), 810 (31 ene 2025). Nuevo: 1.000 (2026). Sellado y graduado: 2.627 (2024).
 - No es una copia sellada y graduada: el precio es de la caja completa. Decirlo para que no se confunda con el boom de copias graduadas.
-- Venta exclusiva en la Nintendo World Store de Nueva York: PriceCharting y la prensa de 2014 (Cubed3, Nintendo Everything). 'Unos pocos miles' es estimacion de PriceCharting: decir 'se calcula'.
+- Venta exclusiva en la Nintendo World Store de Nueva York: PriceCharting y la prensa de 2014 (Cubed3, Nintendo Everything).
 - Mario Kart 8 normal (#4 del Mundial) es otro producto: regla de Mundial y Precios de la misma consola.
 - Imagen de la caja chica (214 px): buscar una mejor antes de grabar si es posible.
 - En la coleccion de Retrotarros: la Wii U del pack de Mario Kart 8 (consola). El juego en edicion limitada nos falta.

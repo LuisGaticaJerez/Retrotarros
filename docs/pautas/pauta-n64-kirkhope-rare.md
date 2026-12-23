@@ -1,5 +1,7 @@
 # RETROTARROS — Pauta de episodio largo
 
+> **Datos corregidos el 2026-12-23: manda el HTML (`studio/curaduria-n64/n64-kirkhope-rare.html`).** Este documento es anterior a la verificación con fuentes y conserva cifras, citas y fechas que resultaron falsas o que no se pudieron confirmar. No leer al aire desde aquí.
+
 *Nostalgia + Juegos + Música*
 
 **Grant Kirkhope y la era dorada de Rare**
@@ -65,7 +67,7 @@ Formato narrativo-biográfico con HTML del estudio como soporte visual:
 | **1988-1995** | Sesionista en bandas británicas (Lemon Bishop's Demon Stars, varios álbumes) |
 | **1995** | Entra a Rare como compositor junior |
 | **1997** | GoldenEye 007 — co-compositor con Graeme Norgate y Robin Beanland |
-| **1998** | **Banjo-Kazooie** — su primer score solista. Inventa instrumentación dinámica por zona. |
+| **1998** | **Banjo-Kazooie** — la primera vez que hace toda la música y los efectos de un juego. Los instrumentos cambian según la zona. |
 | **1999** | **Donkey Kong 64** — compone, escribe y RAPEA el DK Rap |
 | **2000** | Perfect Dark — contribuciones orquestales con Graeme Norgate |
 | **2000** | Banjo-Tooie — su obra maestra (según él mismo) |
@@ -107,7 +109,7 @@ Formato narrativo-biográfico con HTML del estudio como soporte visual:
 
 - **2001:** Rare publica Conker (el último N64) y Star Fox Adventures pasa a GameCube. Microsoft anuncia interés en comprar Nintendo o Rare.
 - **2002 (septiembre):** Microsoft compra Rare por **US$375 millones**. Nintendo vende su 49% de la compañía. Es el "divorcio" más grande de la historia de los videojuegos.
-- **2002-2008:** Rare bajo Microsoft hace Grabbed by the Ghoulies, Kameo, Viva Piñata, Perfect Dark Zero. Ninguno alcanza el éxito de la era N64.
+- **2002-2008:** Rare bajo Microsoft hace Sigue en Rare, ya con Microsoft: Grabbed by the Ghoulies y Viva Piñata.
 - **2008:** Kirkhope sale. El resto de los compositores también (Beanland se quedó hasta hoy, pero el equipo se diluyó).
 
 **Por qué importa:** la era dorada de Rare se terminó porque Nintendo decidió **no comprar** la otra mitad de la compañía. Si lo hubiera hecho, Banjo, DK y Conker seguirían siendo exclusivos Nintendo. Hoy son Xbox.
