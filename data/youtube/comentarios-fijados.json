@@ -1,0 +1,501 @@
+{
+  "nota": "Comentario del canal para fijar en cada video publicado. \"cambio\": por que difiere del kit original.",
+  "comentarios": [
+    {
+      "video": "RA6kBfhyI14",
+      "slug": "n64-top-mundial",
+      "titulo": "¿Cual es el MEJOR juego de N64? Top 10 mundial DEFINITIVO",
+      "texto": "¿Cuál debería ser tu #1? Lo leemos todo por acá."
+    },
+    {
+      "video": "hE5mj-KcIKo",
+      "slug": "n64-top-precios",
+      "titulo": "Top de Precios N64: los 10 cartuchos mas caros (y por que valen una fortuna)",
+      "texto": "¿Tienes alguno de estos cartuchos guardado? ¿Cuál es el que más te gustaría encontrar botado en una caja?",
+      "cambio": "AL DIA: el precio de USD 9.199 era de esa fecha"
+    },
+    {
+      "video": "SbKrBSMapCU",
+      "slug": "snes-coleccion",
+      "titulo": "El recorrido COMPLETO por la colección de Super Nintendo 🎮 | Retrotarros",
+      "texto": "¿Cuál fue tu categoría favorita? ¿Y qué generación quieres que cubramos después?",
+      "cambio": "AL DIA: el texto actual es del reforge; va el de este video"
+    },
+    {
+      "video": "zkJeECVE3x0",
+      "slug": "snes-top-mundial",
+      "titulo": "Top 10 SNES mundial: los mejores juegos de la 16 bits",
+      "texto": "¿Cuál debería ser tu #1 y por qué? Lo leemos todo por acá."
+    },
+    {
+      "video": "NQmB5YMS3AY",
+      "slug": "snes-top-precios",
+      "titulo": "Top 10 SNES por precio: lo que el mercado paga en 2026",
+      "texto": "¿Tienes alguno de estos? ¿Cuál es el cartucho de Super Nintendo que más te gustaría encontrar botado en una caja?",
+      "cambio": "AL DIA: el texto actual es del reforge y el anterior traia un precio de esa fecha"
+    },
+    {
+      "video": "v_FNf6Rq_nQ",
+      "slug": "retro-glorias-navales",
+      "titulo": "EP Special Mes del Mar: los marineros mas heroicos del retro",
+      "texto": "¿Qué marinero retro debería estar en el top? Déjalo en los comentarios.",
+      "cambio": "REDACCION"
+    },
+    {
+      "video": "guG5ZOfjwqM",
+      "slug": "n64-coleccion",
+      "titulo": "La COLECCION COMPLETA de Nintendo 64 (58 juegos)",
+      "texto": "¿Cuál fue TU primer juego de Nintendo 64? ¿Y qué cartucho te falta para completar la colección? Lo leemos todo por acá.",
+      "cambio": "AL DIA: el texto actual es del reforge; va el de este video"
+    },
+    {
+      "video": "eSOfWW6l_8A",
+      "slug": "saga-zelda",
+      "titulo": "Toda la saga ZELDA de 1986 a hoy | Retrotarros",
+      "texto": "¿Cuál fue TU primer Zelda? ¿Y cuál es tu favorito de toda la saga? Lo leemos todo por acá. Y dinos qué saga quieres que recorramos después."
+    },
+    {
+      "video": "cHMfNcYXR00",
+      "slug": "nes-coleccion",
+      "titulo": "👾 La coleccion NES COMPLETA | 34 juegos + la Zapper",
+      "texto": "¿Cuál fue tu categoría favorita? ¿Te acuerdas de apuntarle a la tele de tubo con la Zapper?",
+      "cambio": "AL DIA: el texto actual es del reforge; va el de este video"
+    },
+    {
+      "video": "TAv-Wkh-KKI",
+      "slug": "retro-padres-gamer",
+      "titulo": "🎮👨 Especial los papás de los juegos retro",
+      "texto": "¿A qué papá gamer le pondrías nota? Etiqueta a tu viejo gamer en los comentarios."
+    },
+    {
+      "video": "U5V_jVXtSCw",
+      "slug": "nes-top-mundial",
+      "titulo": "🎮👑NES Top Mundial | Los 10 mejores juegos de la consola que salvo a la industria",
+      "texto": "¿Pondrías a Zelda en el número uno? ¿Y jugaste alguno de estos en su época o los conociste por emulación?"
+    },
+    {
+      "video": "xBeiSMqo11o",
+      "slug": "nes-top-precios",
+      "titulo": "💰👑 NES TOP PRECIOS | Los cartuchos que hoy valen una FORTUNA",
+      "texto": "¿Sabías que existe un cartucho de NES que se vendió en 2 millones de dólares? ¿Tienes alguno de estos botado en una caja?"
+    },
+    {
+      "video": "8cqSP2ijg_o",
+      "slug": "psvita-coleccion",
+      "titulo": "Coleccion PS Vita Retrotarros",
+      "texto": "¿Cuál de las 9 categorías te sorprendió más? ¿Tienes alguno de estos juegos LEGO de Vita?"
+    },
+    {
+      "video": "pYPiZ9KP87o",
+      "slug": "master-system-top-mundial",
+      "titulo": "🎮👑Sega Top Mundial | Los 10 mejores juegos de la Master System",
+      "texto": "¿Phantasy Star merece el trono o Wonder Boy III debería ser el #1? ¿Jugaste la Master System de chico?"
+    },
+    {
+      "video": "rjr8vbMG1uI",
+      "slug": "master-system-top-precios",
+      "titulo": "💰👑 Sega TOP PRECIOS | Los cartuchos mas caros de la Master System",
+      "texto": "¿Sabías la historia de Buster Douglas noqueando a Mike Tyson? ¿Tienes alguno de estos botado en una caja?"
+    },
+    {
+      "video": "8Gbcl_FLAc4",
+      "slug": "mega-drive-top-mundial",
+      "titulo": "🎮Sega Mega Drive Top Mundial | 👑Los 10 mejores juegos",
+      "texto": "¿Sonic 2 merece el trono o Streets of Rage 2 debería ser el #1? ¿Qué joya te faltó en la lista?"
+    },
+    {
+      "video": "cY86g2u0rV0",
+      "slug": "psvita-top-mundial",
+      "titulo": "PS Vita: el Top 10 mundial según la crítica (2026)",
+      "texto": "¿Cuántos de estos 10 tienes tú? ¿Y cuál te dolería más si no estuviera en la lista?"
+    },
+    {
+      "video": "ae8ZUFLveyI",
+      "slug": "atari-2600-top-mundial",
+      "titulo": "Atari 2600: el Top 10 mundial según la crítica 🕹️",
+      "texto": "¿Cuál pondrías tú en el número uno? ¿Y jugaste alguno de estos en su época o los conociste por emulación?"
+    },
+    {
+      "video": "ZaN5vLmoaNc",
+      "slug": "atari-2600-top-precios",
+      "titulo": "Cuánto valen hoy los juegos de Atari 2600 (Top 10)🕹️",
+      "texto": "¿Cuál de estos te gustaría tener en tu colección? ¿Y sabías que existe un juego de Atari 2600 con una sola copia conocida en el mundo entero?"
+    },
+    {
+      "video": "APJ991DXV7Y",
+      "slug": "gameboy-top-mundial",
+      "titulo": "Top 10 Game Boy: los mejores juegos de la consola que nunca se apagó",
+      "texto": "¿De acuerdo con Pokémon en el trono? ¿Qué juego te faltó? Cuéntanos en los comentarios."
+    },
+    {
+      "video": "9m09Y9DzswU",
+      "slug": "abriendo-el-tarro-rodrigo",
+      "titulo": "ABRIENDO EL TARRO: Rodrigo, el mercader de aventuras",
+      "texto": "Rodrigo lleva desde 2016 trayendo tesoros gamer desde Japón a Concepción.\nLo encuentras en Games Addiction: Galería Caracol, Freire 522, local 187 (cuarto nivel), Concepción · WhatsApp +56 9 9709 3357.\n¿Cuál es la tienda gamer que marcó tu ciudad? Cuéntanos 👇",
+      "cambio": "REDACCION"
+    },
+    {
+      "video": "Pd1kHoB4cx0",
+      "slug": "gameboy-top-precios",
+      "titulo": "Top 10 juegos Game Boy Más Caros: no te los imaginas!!!",
+      "texto": "¿Sabían de Amazing Tater antes de este video? ¿Tienen alguno de estos guardado? Cuéntanos en los comentarios."
+    },
+    {
+      "video": "zzo5Hr6KGG0",
+      "slug": "gamecube-top-mundial",
+      "titulo": "Ranking de los mejores títulos de Gamecube",
+      "texto": "¿Cuál es tu GameCube favorito de esta lista? ¿Qué juego le faltaría al top según tu criterio? Cuéntanos en los comentarios."
+    },
+    {
+      "video": "SXdGEd-uKdg",
+      "slug": "n64-top-peores",
+      "titulo": "Los 10 peores juegos de N64 (el #1 tiene récord Guinness)",
+      "texto": "¿Cuál es el peor cartucho de N64 que te tocó jugar? Y dinos qué consola quieres que siga en el Top Peores: Game Boy, Dreamcast, Saturn..."
+    },
+    {
+      "video": "2MHSObcJmys",
+      "slug": "ps1-top-mundial",
+      "titulo": "Los 10 mejores juegos de PS1 según la crítica",
+      "texto": "¿De acuerdo con Final Fantasy VII en el trono, o Gran Turismo merece el puesto más? Comenta tu top 3 de PS1 👇"
+    },
+    {
+      "video": "jVDZDOBn9u8",
+      "slug": "snes-top-peores",
+      "titulo": "Los 10 PEORES juegos de SNES de la historia",
+      "texto": "¿Cuál es el peor cartucho de SNES que te tocó jugar? Y dinos qué consola quieres que siga en el Top Peores: Mega Drive, Game Boy, Dreamcast...",
+      "cambio": "AL DIA: ofrecia PS1 y N64, que ya salieron"
+    },
+    {
+      "video": "RKvfSx1UK6o",
+      "slug": "ps1-top-peores",
+      "titulo": "10 PEORES juegos de PS1 de la historia",
+      "texto": "¿Cuál es el peor CD de PlayStation que te tocó jugar? Y dinos qué consola quieres que siga en el Top Peores: Mega Drive, Game Boy, Dreamcast...",
+      "cambio": "AL DIA: ofrecia N64, que ya salio"
+    },
+    {
+      "video": "8IrmXyGd9-8",
+      "slug": "snes-joyas-ocultas",
+      "titulo": "Joyas Ocultas | 10 juegos de SNES muy buenos que casi nadie recuerda",
+      "texto": "¿Cuál es tu joya olvidada del SNES? ¿Cuál de estos diez ya conocías? Cuéntanos en los comentarios."
+    },
+    {
+      "video": "Cpzu3qUQZnQ",
+      "slug": "dreamcast-top-mundial",
+      "titulo": "Los 10 MEJORES juegos de Sega Dreamcast de la historia",
+      "texto": "¿Soulcalibur merece el trono o Shenmue debería ser el #1? ¿Qué joya te faltó en la lista?"
+    },
+    {
+      "video": "5DAIeqWy2FY",
+      "slug": "ps1-joyas-ocultas",
+      "titulo": "Joyas ocultas | 10 juegos de PS1 muy buenos que casi nadie recuerda",
+      "texto": "¿Cuál es tu joya olvidada de la PlayStation? ¿Cuál de estos diez ya conocías? Cuéntanos en los comentarios."
+    },
+    {
+      "video": "tntAoYODFKs",
+      "slug": "ps1-top-precios",
+      "titulo": "Top 10 PS1 Más Caros: los mas caros del 2026",
+      "texto": "¿Sabían de The Misadventures of Tron Bonne antes de este video? ¿Tienen algún disco de esta lista guardado? Cuéntanos en los comentarios."
+    },
+    {
+      "video": "ZZwq09BZunQ",
+      "slug": "ps2-top-mundial",
+      "titulo": "Los 10 mejores juegos de PS2 según la crítica (Top 10 mundial)",
+      "texto": "¿Cuál es tu juego de PS2 favorito de esta lista? ¿Cuál le faltó al top? Cuéntanos en los comentarios."
+    },
+    {
+      "video": "fAuqU-YuOAE",
+      "slug": "resena-super-mario-bros-3",
+      "titulo": "Super Mario Bros. 3: envejecio bien 35 años despues? | RetroReseñas",
+      "texto": "¿Cuál era tu power-up favorito de Super Mario Bros. 3: hoja mapache, traje rana o Tanooki?"
+    },
+    {
+      "video": "tTkYY0ufMVs",
+      "slug": "resena-mortal-kombat",
+      "titulo": "Mortal Kombat: el juego que llego al Congreso de USA | RetroReseñas",
+      "texto": "¿Jugaste la versión SNES (censurada) o la Genesis con el código secreto ABACABB para la sangre?"
+    },
+    {
+      "video": "IM8_4uyqXfc",
+      "slug": "resena-pitfall-the-mayan-adventure",
+      "titulo": "Pitfall: The Mayan Adventure (SNES): envejecio bien? | RetroReseña",
+      "texto": "¿Jugaste la versión SNES o la Genesis de Pitfall: The Mayan Adventure? ¿Cuál se veía mejor para ti?"
+    },
+    {
+      "video": "93dORrQx41M",
+      "slug": "resena-killer-instinct",
+      "titulo": "Killer Instinct: ¿envejeció bien luego de 3 décadas? | RetroReseñas",
+      "texto": "¿Jugaste el Killer Instinct original en SNES o conociste primero la secuela Gold en N64?"
+    },
+    {
+      "video": "7uPuw2yUJg0",
+      "slug": "resena-kirbys-adventure",
+      "titulo": "El Kirby que nació porque HAL Laboratory casi quiebra | RetroReseñas Kirby's Adventure",
+      "texto": "¿Cuál poder copiado de Kirby es tu favorito de toda la franquicia?"
+    },
+    {
+      "video": "vcxs-epemtg",
+      "slug": "resena-donkey-kong-country",
+      "titulo": "Donkey Kong Country y sus gráficos del futuro | RetroReseñas",
+      "texto": "¿Qué nivel de Donkey Kong Country te costó más: los de carro minero o los de agua?"
+    },
+    {
+      "video": "Caipcc89-s0",
+      "slug": "resena-mega-man-2",
+      "titulo": "Mega Man 2, el juego que se hizo en tiempo libre | RetroReseñas",
+      "texto": "¿Cuál de los 8 Robot Masters de Mega Man 2 es tu favorito?"
+    },
+    {
+      "video": "jI2DI6ow8mU",
+      "slug": "resena-super-metroid",
+      "titulo": "Super Metroid: ¿envejeció bien el original metroidvania? | RetroReseñas",
+      "texto": "¿Cuál metroidvania moderno crees que le debe más a Super Metroid? Y de paso: ¿descubriste el wall jump solo o te lo enseñaron?"
+    },
+    {
+      "video": "RkRTO4KBRBg",
+      "slug": "resena-zombies-ate-my-neighbors",
+      "titulo": "Zombies Ate My Neighbors: ¿envejeció bien el shooter de LucasArts? | Retroreseñas",
+      "texto": "¿Jugaron Zombies Ate My Neighbors de a dos en su época, o lo descubrieron después? ¿SNES o Genesis?"
+    },
+    {
+      "video": "geqtJjvYw7I",
+      "slug": "resena-top-gear-pedido",
+      "titulo": "Top Gear: el juego de carreras que crecio con toda Latinoamerica | RetroReseñas",
+      "texto": "Dato random: Top Gear NO usa Mode 7 para la pista, eso es solo en la pantalla de título. La sensación de velocidad viene de sprites escalados cuadro a cuadro. ¿Sabías este dato?",
+      "cambio": "TILDES"
+    },
+    {
+      "video": "Ub33C3AjKKU",
+      "slug": "resena-pokemon-red-blue-pedido",
+      "titulo": "Pokémon Rojo/Azul: ¿envejeció bien el juego que inventó \"atraparlos a todos\"? | RetroReseñas",
+      "texto": "¿Cuál fue tu Pokémon inicial: Bulbasaur, Charmander o Squirtle? Y de paso: ¿sabías que la versión que jugamos en occidente es una mezcla que nunca existió tal cual en Japón?"
+    },
+    {
+      "video": "pHtdPA_CEIU",
+      "slug": "resena-jewel-master-pedido",
+      "titulo": "Jewel Master y los anillos elementales de Sega 💍 | RetroReseñas",
+      "texto": "Este pedido tiene una historia curiosa: Jewel Master iba a ser un juego completamente distinto y para otra plataforma (el X68000, como \"Blade of the Great Elements\") antes de terminar siendo exclusivo de Sega Genesis. ¿Sabías este dato?",
+      "cambio": "TILDES"
+    },
+    {
+      "video": "_XCCPtZAgzo",
+      "slug": "resena-cadillacs-and-dinosaurs-pedido",
+      "titulo": "Cadillacs and Dinosaurs: el beat-em-up que nunca salio de la maquinita | RetroReseñas",
+      "texto": "Dato curioso: este beat 'em up nunca tuvo port a consola casera. Todo lo que jugamos en la casa fue por emulador. ¿Tú lo conociste en la maquinita o en el computador?",
+      "cambio": "TILDES"
+    },
+    {
+      "video": "uHm77p3QdlQ",
+      "slug": "resena-legend-of-zelda-pedido",
+      "titulo": "The Legend of Zelda: el cartucho dorado que invento la exploración | RetroReseñas",
+      "texto": "Dato curioso: en la versión japonesa original (Famicom Disk System), el enemigo Pols Voice era débil al micrófono de la consola. Como el NES no tenía micrófono, en esa versión se le vence con flechas. ¿Sabías este dato?",
+      "cambio": "TILDES"
+    },
+    {
+      "video": "BwORaLTNdv8",
+      "slug": "resena-chrono-trigger",
+      "titulo": "Chrono Trigger: el RPG de un viaje de 4 días entre 3 leyendas | RetroReseñas",
+      "texto": "¿Conocías Chrono Trigger antes de esta reseña, o es primera vez que escuchas del \"Dream Team\"?"
+    },
+    {
+      "video": "OxgvNe4iYM0",
+      "slug": "resena-metal-gear-solid-pedido",
+      "titulo": "Metal Gear Solid: el juego que invento el sigilo como mecanica | RetroReseñas",
+      "texto": "Dato curioso: en el juego original te piden contactar a Meryl por códec y la frecuencia está impresa en la contratapa de la caja del disco. Uno de los grandes \"rompe cuarta pared\" de los videojuegos, junto con Psycho Mantis leyendo tu memory card. ¿La encontraste solo o te la tuvo que soplar alguien?",
+      "cambio": "DATO: lo de la contratapa es la frecuencia de Meryl, no la clave de Psycho Mantis"
+    },
+    {
+      "video": "kXYLtNJhGsQ",
+      "slug": "resena-golden-axe",
+      "titulo": "El juego que Sega inspiró en las películas de Conan | RetroReseñas Golden Axe",
+      "texto": "¿Cuál de los 3 personajes de Golden Axe usabas siempre: Ax Battler, Tyris Flare o Gilius?"
+    },
+    {
+      "video": "FV5PEI6LaHs",
+      "slug": "resena-street-fighter-ii",
+      "titulo": "Street Fighter 2: El juego que Capcom no le tenia Fe | RetroReseñas",
+      "texto": "¿Cuál era tu personaje favorito de los 8 originales de Street Fighter II?"
+    },
+    {
+      "video": "nfWhA1bcO3Y",
+      "slug": "resena-super-mario-world",
+      "titulo": "Yoshi estuvo 5 años esperando este juego para nacer | RetroReseñas: Super Mario World",
+      "texto": "¿Tu primer Mario fue este de SNES o el de NES? ¿Y tu power-up favorito con Yoshi?"
+    },
+    {
+      "video": "cTTrSz_NeVw",
+      "slug": "resena-battletoads",
+      "titulo": "Battletoads, el Beat em up en forma de venganza satírica | RetroReseñas",
+      "texto": "¿Llegaste a pasar el Turbo Tunnel (el nivel de la moto) sin morir mil veces? Sigue siendo uno de los niveles más difíciles de la historia, treinta años después."
+    },
+    {
+      "video": "l7dqPkwIgR0",
+      "slug": "resena-king-of-fighters-94",
+      "titulo": "King of Fighters '94: el primer crossover 3 contra 3 de la historia | RetroReseñas",
+      "texto": "Dato random: el prototipo de este juego era un beat 'em up tipo Double Dragon, no un juego de pelea. ¿De qué saga SNK era tu personaje favorito antes del crossover?"
+    },
+    {
+      "video": "hoUQHUQjTqE",
+      "slug": "resena-doom-pedido",
+      "titulo": "Doom: el juego que id Software regaló... y Nintendo tuvo que censurar | RetroReseñas",
+      "texto": "Dato curioso: el port de Doom para Super Nintendo no usa el motor original del juego. Randy Linden programó uno propio desde cero, el \"Reality Engine\", porque Doom no cabía tal cual en el hardware del SNES. ¿Dónde jugaste Doom por primera vez: PC, Super Nintendo u otra consola?",
+      "cambio": "DATO: el que se llamó \"Zombies\" en Europa fue Zombies Ate My Neighbors, no Doom"
+    },
+    {
+      "video": "ValpUS4I0iI",
+      "slug": "resena-samurai-shodown-pedido",
+      "titulo": "Samurai Shodown: el fighting game que cambió los puños por espadas | RetroReseñas",
+      "texto": "Dato curioso: el port de Samurai Shodown para Super Nintendo trajo los efectos de sonido y las voces del Neo Geo a un cartucho de 16 bits. ¿Lo jugaste en arcade o en alguna consola casera?",
+      "cambio": "REDACCION: sin la critica dura al port"
+    },
+    {
+      "video": "P9Fr4TbBL_k",
+      "slug": "resena-worms-armageddon-pedido",
+      "titulo": "Worms Armageddon: el juego de 1999 que Team17 parchó por 21 años | RetroReseñas",
+      "texto": "Dato curioso: Worms Armageddon seguía recibiendo actualizaciones oficiales en 2020, 21 años después de su lanzamiento, gracias a dos fans (Deadcode y CyberShadow) a los que Team17 dejó seguir con el proyecto. ¿Conoces otro juego de 1999 con ese nivel de soporte?",
+      "cambio": "DATO: hubo otra version despues del 16 de julio de 2020"
+    },
+    {
+      "video": "M1LaFij21Nw",
+      "slug": "resena-metal-warriors-pedido",
+      "titulo": "Metal Warriors: el juego de mechs que casi fue de Nintendo | RetroReseñas",
+      "texto": "Dato curioso: mucha gente cree que Metal Warriors es la secuela de Cybernator, y no lo es: son de estudios distintos (LucasArts y NCS) que solo comparten género e influencias. ¿Tú también creciste pensando que eran la misma saga?",
+      "cambio": "REDACCION"
+    },
+    {
+      "video": "UfFzmQnb-J4",
+      "slug": "resena-super-smash-bros-melee-pedido",
+      "titulo": "Por qué Melee sigue siendo el Smash más jugado en torneos | RetroReseña",
+      "texto": "Dato curioso: el wavedash, una de las técnicas más importantes del Melee competitivo, sale de la física del juego: el equipo lo vio durante el desarrollo y decidió dejarlo. La comunidad hizo el resto. ¿A ti te salía, o jugabas con ítems y todos contra todos?",
+      "cambio": "DATO: el L-cancel no fue un error, y el wavedash lo conocía el equipo"
+    },
+    {
+      "video": "GY2YAeZmN3M",
+      "slug": "resena-mighty-morphin-power-rangers-pedido",
+      "titulo": "Cuatro juegos con el mismo nombre: Mighty Morphin Power Rangers (1994) | RetroReseñas",
+      "texto": "Dato curioso: en las versiones de Sega Genesis y Game Gear puedes jugar con el Ranger Verde después de derrotarlo, pero en la de Super Nintendo no aparece. ¿Cuál de las versiones jugaste tú?"
+    },
+    {
+      "video": "k9wVrYKxsvs",
+      "slug": "resena-montezumas-revenge-pedido",
+      "titulo": "Montezuma's Revenge: el Atari que hoy entrena inteligencias artificiales | RetroReseñas",
+      "texto": "Dato curioso: para conseguir la primera recompensa del juego hay que hacer una secuencia de movimientos tan larga y precisa que varios algoritmos de inteligencia artificial, incluso después de 200 millones de cuadros de entrenamiento, terminaban con puntaje CERO. ¿Sabías que un cartucho de Atari de 1984 se usa para poner a prueba a la IA?",
+      "cambio": "DATO: son 200 millones de cuadros, no de intentos"
+    },
+    {
+      "video": "itup-OCeeTU",
+      "slug": "resena-international-superstar-soccer",
+      "titulo": "International Superstar Soccer: el juego que inventó el futbol \"serio\" en 16 bits | RetroReseñas",
+      "texto": "¿Cuál selección usaban siempre para jugar ISS? El modo Copa Internacional de este juego (grupos + eliminación directa) lo sigue usando la saga treinta años después."
+    },
+    {
+      "video": "jSBcr_VcPWw",
+      "slug": "resena-god-of-war",
+      "titulo": "God of War (2005): ¿sigue siendo tan brutal como lo recordamos? | RetroReseñas",
+      "texto": "Dato random: David Jaffe lo resumió como \"Onimusha, pero con mitología griega\" y el equipo tardó más de tres años en hacerlo. ¿Cuál fue tu primer God of War y en qué consola lo jugaste?"
+    },
+    {
+      "video": "Fs7i_Ps8ZiU",
+      "slug": "resena-yoshis-island",
+      "titulo": "Yoshi's Island: el juego que se veía a propósito como dibujo de crayón | RetroReseña",
+      "texto": "Dato random: Yoshi's Island pasa ANTES de que Mario fuera el héroe que conocemos: es una precuela de toda la saga. ¿Lo sabías?",
+      "cambio": "REDACCION"
+    },
+    {
+      "video": "Ak9sksl598E",
+      "slug": "resena-ocarina-of-time-pedido",
+      "titulo": "The Legend of Zelda: Ocarina of Time (1998): ¿envejeció bien la obra maestra de N64? | RetroReseñas",
+      "texto": "Dato random: según Guinness, Ocarina of Time es el único videojuego con un Metascore de 99. ¿Cuál fue la mazmorra o el momento que más te marcó? Y si ya jugaste el remake de Switch 2, ¿con cuál te quedas?",
+      "cambio": "AL DIA: el remake ya salio (5 de noviembre)"
+    },
+    {
+      "video": "QVHtIZNaPtg",
+      "slug": "resena-need-for-speed-underground-2",
+      "titulo": "Need for Speed Underground 2: ¿sigue siendo el rey del tuning? | RetroReseña",
+      "texto": "Dato random: Need for Speed: Underground 2 vendió cerca de 11 millones de copias y rompió récords de ventas en Reino Unido. ¿En qué consola lo jugaste y cuál fue tu primer auto tuneado?"
+    },
+    {
+      "video": "ALbM7FTGanU",
+      "slug": "resena-contra",
+      "titulo": "Contra (1987): ¿por qué el código de 30 vidas solo existe en uno? | RetroReseñas",
+      "texto": "Dato random: el código Konami (30 vidas) no nació en Contra, nació dos años antes en Gradius NES. Contra solo lo hizo famoso. ¿Lo sabían?"
+    },
+    {
+      "video": "wuiB05cwgFs",
+      "slug": "resena-the-witcher-pedido",
+      "titulo": "The Witcher (2007): ¿envejeció bien el primer juego del brujo Geralt? | RetroReseña",
+      "texto": "Dato random: The Witcher fue el primer juego de CD Projekt, una empresa polaca que antes se dedicaba a traducir y distribuir videojuegos, y lo hicieron con una versión modificada del motor de Neverwinter Nights. ¿Cuál fue la decisión que más te costó?"
+    },
+    {
+      "video": "7PEfEDbYnwg",
+      "slug": "resena-final-fight",
+      "titulo": "Final Fight: la secuela directa de Street Fighter (y eso casi nadie lo sabe) | RetroReseñas",
+      "texto": "Dato random: la versión SNES de Final Fight le sacó un personaje jugable completo (Guy), una zona del mapa y el modo cooperativo frente al arcade original. ¿Cuál versión jugaste?"
+    },
+    {
+      "video": "6aRBfJZjjgA",
+      "slug": "resena-diablo",
+      "titulo": "Diablo (1996): ¿sigue dando miedo bajar un nivel más? | RetroReseñas",
+      "texto": "Dato random: Diablo iba a ser un juego por turnos y David Brevik lo convirtió a tiempo real en un solo fin de semana para sorprender a Blizzard. ¿Qué clase elegías: Warrior, Rogue o Sorcerer?"
+    },
+    {
+      "video": "-hWfqWZx59Y",
+      "slug": "resena-metal-slug",
+      "titulo": "Metal Slug (1996): ¿sigue siendo tan divertido jugar de a dos? | Retroreseñas",
+      "texto": "Dato random: casi no hay texto para contar la historia, todo se entiende con las animaciones, y el equipo que lo hizo venía de Irem. ¿En qué fichín o en qué máquina lo jugaron por primera vez?"
+    },
+    {
+      "video": "pu17MHHYORs",
+      "slug": "resena-commandos-behind-enemy-lines",
+      "titulo": "Commandos: Behind Enemy Lines (1998): ¿sigue siendo el rey del sigilo táctico? | RetroReseñas",
+      "texto": "Dato random: el equipo de Commandos apuntaba a vender unas 15.000 copias y a fines de 1998 ya iban por más de 700.000. ¿Cuál era tu comando favorito: el espía, el francotirador o el zapador?"
+    },
+    {
+      "video": "baYfqgJpCiw",
+      "slug": "resena-gears-of-war",
+      "titulo": "Gears of War, el shooter multijugador que terminó definiendo la Xbox 360 | Retroreseñas",
+      "texto": "Dato random: Gears of War empezó hacia el 2000 como un shooter multijugador al estilo Battlefield, y Epic lo guardó hasta que lo rehízo como la campaña que conocemos. ¿Con quién lo jugaste en cooperativo?"
+    },
+    {
+      "video": "nWf2887pcXs",
+      "slug": "resena-the-lost-vikings-pedido",
+      "titulo": "The Lost Vikings (1993): ¿sigue siendo ingenioso jugar con tres vikingos a la vez? | Retroreseñas",
+      "texto": "Dato random: la idea original de The Lost Vikings eran cientos de vikingos de apenas 8 píxeles de alto, al estilo Lemmings, pero en una tele de esa época no se veían, así que terminaron siendo solo tres. ¿En qué consola lo jugaste y con qué vikingo te quedas?"
+    },
+    {
+      "video": "2iI4oIrLgyE",
+      "slug": "resena-double-dragon",
+      "titulo": "Double Dragon (1987): Los hermanos que inventaron el beat 'em up en pareja | RetroReseña",
+      "texto": "Dato random: en el arcade, si dos jugadores terminaban el juego juntos, los hermanos tenían que pelear entre sí para ver quién se quedaba con Marian. ¿Alguna vez le ganaron a su hermano o a su amigo en esa pelea final?"
+    },
+    {
+      "video": "zeIaGcljJ3U",
+      "slug": "resena-captain-commando",
+      "titulo": "Captain Commando (1991): ¿sigue siendo tan divertido jugarlo de a cuatro? | Retroreseñas",
+      "texto": "Dato random: el nombre es CAPCOM partido en dos, CAPtain COMmando, y el personaje existía antes que el juego: salía en las cajas de los juegos de Capcom para NES a fines de los 80. ¿A quién elegías tú: Captain, Mack, Ginzu o Baby Head?"
+    },
+    {
+      "video": "BOAQBNm5K-0",
+      "slug": "tarroshort-datos-finales-raros",
+      "titulo": "Tarrobot y los 5 finales mas raros del retro",
+      "texto": "¿Cuál final te dejó más loco: A Winner Is You, o la trampa de Ghosts 'n Goblins?"
+    },
+    {
+      "video": "cKRlPd0idSY",
+      "slug": "tarroshort-mejor-zelda-retro",
+      "titulo": "Tarrobot y el Mejor Zelda Retro",
+      "texto": "¿A Link to the Past, Ocarina of Time o Majora's Mask? ¿Cuál defiendes hasta la muerte?"
+    },
+    {
+      "video": "y5vMCdsAVuk",
+      "slug": "tarroshort-mejor-mario-retro",
+      "titulo": "Tarrobot y el mejor Mario retro",
+      "texto": "¿SMB3, Mario World o Mario 64? ¿Cuál es tu Mario favorito de toda la vida?"
+    },
+    {
+      "video": "XPOrXhKZQ-Y",
+      "slug": "tarroshort-mejor-consola-retro-sega",
+      "titulo": "Tarrobot y las consolas Sega",
+      "texto": "¿Cuál es tu consola SEGA favorita? ¿Master System, Mega Drive, Saturn o Dreamcast? Peleen en los comentarios 😄"
+    }
+  ]
+}
