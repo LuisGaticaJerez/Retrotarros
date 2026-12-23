@@ -16,7 +16,7 @@ Doc para copiar/pegar al subir la reseña. Español chileno neutro, con tildes.
 ```
 Parte 3 de la miniserie que nos pidió @ginko2218: Warcraft III: Reign of Chaos (2002) con su expansión, The Frozen Throne (2003). El juego de Arthas, Thrall, Jaina e Illidan ❄️
 
-Partió como un juego de estrategia y rol, cambió mucho en el camino y vendió más de un millón de copias en su primer mes. Te contamos cómo se hizo, cómo se juega con cuatro razas, héroes que suben de nivel, creeps y mantención, los trucos de la comunidad (el arte del creepeo) y los códigos que eran citas de películas, y lo comparamos con Warcraft III: Reforged. En la expansión llega el Trono Helado… y el editor de mapas del que salió el primer DotA.
+Partió como un juego de estrategia y rol, cambió mucho en el camino y vendió más de un millón de copias en su primer mes. Te contamos cómo se hizo, cómo se juega con cuatro razas, héroes que suben de nivel, creeps y mantención, los trucos de la comunidad (el arte del creepeo) y los códigos que eran citas de películas, y lo comparamos con Warcraft III: Reforged. En la expansión llega el Trono Helado. Y cerramos con el editor de mapas del que salió DotA.
 
 ¿Cuál era tu raza? ¿Y qué mapa personalizado jugabas en el ciber? Cuéntanos en los comentarios 👇
 

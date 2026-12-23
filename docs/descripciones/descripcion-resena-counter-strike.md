@@ -38,7 +38,7 @@ counter-strike, counter strike 1.6, cs 1.6, counter-strike reseña, half-life co
 ## Comentario fijado (copiar/pegar)
 
 ```
-Dato random: Counter-Strike fue el primer juego hecho por fans que se vendió comercialmente en tiendas. ¿En qué cyber lo jugabas y cuál era tu mapa favorito: de_dust2, de_inferno o cs_office?
+Dato random: Counter-Strike partió como un mod gratuito hecho por fans y terminó vendiéndose en tiendas. ¿En qué cyber lo jugabas y cuál era tu mapa favorito: de_dust2, de_inferno o cs_office?
 ```
 
 ---

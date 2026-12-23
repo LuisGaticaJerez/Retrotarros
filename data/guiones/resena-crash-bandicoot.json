@@ -15,10 +15,10 @@
    "guion": [
     "Vamos a la ficha. Crash Bandicoot salio en 1996, solo para PlayStation. No tuvo arcade ni version en otra consola de la epoca.",
     "Lo hizo Naughty Dog, que en ese momento eran basicamente sus dos fundadores, Andy Gavin y Jason Rubin, y un puñado de gente. Rubin habla de unas ocho personas.",
-    "Andy Gavin, uno de los fundadores, conto despues el desglose exacto: tres programadores, cuatro artistas, un diseñador y una persona de apoyo. Nueve en total. Para comparar, Crash 2 ya tuvo catorce.",
+    "Andy Gavin, uno de los fundadores, y Jason Rubin, el otro, hablan de un equipo de ocho o nueve personas en total.",
     "En el equipo estaban Dave Baggett, el primer empleado del estudio, que hizo las herramientas para armar los niveles, y Taylor Kurosaki, que diseño cerca de tres cuartos de los niveles del juego. El director de arte fue Bob Rafei.",
     "Llego a Norteamerica en septiembre, a Europa en noviembre y a Japon en diciembre. Y para Japon lo ajustaron: lo encontraron muy dificil, asi que acortaron niveles, agrandaron plataformas y pusieron a Aku Aku a explicar las mecanicas.",
-    "Fue de los primeros exclusivos de PlayStation con mascota propia. Sony, hasta ese momento, no tenia ninguna.",
+    "Y Sony, hasta ese momento, no tenia ninguna mascota.",
     "Y el nombre tiene su historia. Durante el desarrollo se llamaba 'Willie the Wombat'. Las versiones no coinciden en quien queria ese nombre: unos dicen que los mismos fundadores, otros que Universal.",
     "Al final lo cambiaron por Crash, y el wombat paso a ser bandicoot, otro marsupial australiano. Y habia otra razon: Hudson ya tenia un juego de Saturn que se llamaba Willy Wombat.",
     "Las fechas exactas: el 9 de septiembre de 1996 en Norteamerica, el 8 de noviembre en Europa y el 9 de diciembre en Japon.",
@@ -51,7 +51,7 @@
     "Y otro detalle de esa epoca: Super Mario 64 salio en Japon unos meses antes que Crash. Los dos venian a resolver lo mismo, como hacer un plataformas en tres dimensiones, y cada uno lo resolvio a su manera.",
     "Y armo una guerra de mascotas: en el comercial, un tipo disfrazado de Crash iba con un megafono a molestar a Mario afuera de un edificio de Nintendo.",
     "Y Crash se volvio la cara de la PlayStation. El juego salio justo cuando la consola cumplia un año en Norteamerica, y en los comerciales el tipo disfrazado hacia de todo, hasta meterse en pizzerias.",
-    "El comercial se grabo en el estacionamiento de un edificio de Nintendo en Seattle, y Crash terminaba escoltado afuera.",
+    "Y al final, un guardia de seguridad se lo llevaba.",
     "Y en la revista GamePro salio un aviso parecido: Crash tratando de colarse en las oficinas de Nintendo y saliendo acompañado por seguridad.",
     "Era otra epoca de la publicidad de videojuegos: las marcas se picaban de frente, y los niños de los noventa lo viviamos como una pelea de patio.",
     "[PAUSA: ¿alguien se acuerda de ese comercial?]"
@@ -82,8 +82,8 @@
    "minutos": 2.5,
    "guion": [
     "Ahora lo comparamos consigo mismo. A la izquierda, el original de PlayStation de 1996. A la derecha, la N. Sane Trilogy de 2017.",
-    "La gracia es que es el mismo juego con otro traje: el remaster rehizo todo el arte desde cero, pero respeto el trazado exacto de cada nivel.",
-    "Mismos saltos, mismas cajas, misma dificultad. Veinte años de diferencia en la tecnica, y el diseño intacto.",
+    "La gracia es que es el mismo juego con otro traje: el remaster rehizo todo el arte desde cero, siguiendo el diseño de los niveles originales.",
+    "Los mismos niveles, con veinte años de diferencia en la tecnica.",
     "La N. Sane Trilogy salio el 30 de junio de 2017 para PS4, con los tres primeros juegos juntos.",
     "Y trajo de vuelta algo que en 1996 quedo afuera: Stormy Ascent, un nivel que se corto del juego original porque era casi cuatro veces mas largo que los demas. Igual quedo escondido en el disco, y solo se podia entrar con un GameShark. En 2017 lo terminaron rehaciendo como contenido descargable.",
     "[PAUSA: dejar correr el gameplay de las dos versiones y comentar]"
@@ -100,7 +100,7 @@
     "[PAUSA: mostrar el giro y un par de cajas]",
     "Despues estan las cajas, que son el alma del juego. Sueltan frutas Wumpa, vidas o mascaras. Cada cien frutas, una vida. Y las cajas con la letra C son los puntos de control.",
     "Las mascaras de Aku Aku te aguantan un golpe cada una, y con tres seguidas te vuelves invencible por un rato.",
-    "Tambien hay fichas con la cara de Tawna, de Brio o de Cortex. Con tres abres una ronda de bonus. La de Tawna era la importante, porque era la unica forma de guardar la partida.",
+    "Tambien hay fichas con la cara de Tawna, de Brio o de Cortex. Con tres abres una ronda de bonus. La de Tawna era la importante, porque al completarla podias guardar la partida. La otra forma de guardar era ganarse una gema.",
     "Y para los completistas, las gemas: si terminas un nivel sin perder vidas y rompiendo todas las cajas, te ganas una. Las de color abren caminos en niveles anteriores, y con todas ves el final completo.",
     "La ficha de Cortex, en cambio, te da una llave para un nivel secreto. Y las rondas de bonus son cortas, con muchas cajas y sin poder morir de verdad: un respiro entre nivel y nivel.",
     "[PAUSA: improvisa con la parte que mas te costo]",
@@ -130,11 +130,11 @@
    "minutos": 4.5,
    "guion": [
     "Vamos a los graficos y el sonido.",
-    "Naughty Dog hizo sus propias herramientas para exprimir la PlayStation. Usaron tecnicas que ni Sony tenia documentadas, para meter mas poligonos de los que se creia posible en la consola.",
+    "Naughty Dog hizo sus propias herramientas para exprimir la PlayStation. Gavin cuenta que se saltaron las librerias de Sony para sacarle mas poligonos a la consola.",
     "Por ejemplo, inventaron su propio lenguaje de programacion, GOOL, para manejar a los enemigos y los objetos. El primer Crash tiene unas cuarenta y nueve mil lineas escritas en ese lenguaje.",
     "Y la memoria era el gran problema. Cada nivel pesaba varios megas, y la consola tenia muy poquito espacio libre. Asi que el juego va leyendo el nivel desde el disco mientras avanzas, de a pedacitos, para que nunca se llene la memoria. Por eso los niveles son pasillos largos: el truco tecnico y el diseño van de la mano.",
     "Los modelos y el arte se hicieron en estaciones de trabajo Silicon Graphics, que en esa epoca eran las maquinas del cine.",
-    "Y se nota en los escenarios: la selva, los templos y las ruinas tienen una densidad que llamaba la atencion para uno de los primeros juegos de la consola.",
+    "Y se nota en los escenarios: la selva, los templos y las ruinas tienen una densidad que llamaba la atencion en 1996.",
     "[PAUSA: mostrar un nivel de selva en la TarroVision]",
     "Pero lo que mas se recuerda es Crash mismo: las caras que pone, como se cae, como se muere de mil formas distintas. Era un dibujo animado que se podia jugar.",
     "La musica es de Josh Mancell, con Mutato Muzika, el estudio de Mark Mothersbaugh, de la banda Devo.",
@@ -155,7 +155,7 @@
     "La critica de la epoca lo celebro: en Electronic Gaming Monthly saco ocho y medio en casi todas las notas y fue juego del mes. Y en GameFan le pusieron cien, noventa y nueve y noventa y nueve.",
     "Y se vendio como pan caliente. Mas de un millon de copias solo en 1996. Fue el primer juego no japones en ganar el premio de oro de PlayStation en Japon, por pasar el medio millon de copias alla. Y para 2003 iba en mas de seis millones ochocientas mil.",
     "Abrio una saga: Cortex Strikes Back en 1997, Warped en 1998 y Crash Team Racing en 1999. Y Naughty Dog nunca lo olvido: en Uncharted 4 hay un guiño donde se puede jugar un nivel de Crash.",
-    "Despues Crash paso a manos de Activision. Y el exito de la N. Sane Trilogy, en 2017, hizo posible el primer Crash completamente nuevo en dos decadas.",
+    "Despues Crash paso a manos de Activision. Y el exito de la N. Sane Trilogy, en 2017, abrio la puerta a Crash Bandicoot 4, en 2020.",
     "Nuestro veredicto: JUEGAZO.",
     "Y una pregunta: ¿donde lo jugaron por primera vez? ¿En su casa, donde un amigo, en un local de arriendo o en un disco demo?"
    ]

@@ -133,7 +133,7 @@
           "EN CAMARA: Crash falla la prueba de Cortex (la maquina no lo convence del todo) y por eso es descartado: de ahi su rebeldia. Contarlo como chiste.",
           "Aku Aku es la mascara que lo protege: cada una que recoge es un golpe extra, y es la forma en que el juego te explica los 'puntos de vida'.",
           "El Dr. Nitrus Brio es el cientifico que lo ayuda a mutar; suele aparecer como jefe. Dato de trivia.",
-          "POR CONFIRMAR: nombres de las islas y orden exacto de los jefes en la version original de PS1.",
+          "No hace falta nombrar cada isla ni el orden de los jefes.",
           "TRANSICION: de 'por que corre' a 'como se compara con otros plataformeros'."
         ]
       }
@@ -1283,7 +1283,7 @@
       "actos": [
         [
           "EL MUNDO",
-          "Europa, Tierra Santa y Asia entre los años 1100 y 1450: castillos, cruzadas, ciudades y ejercitos medievales."
+          "Europa, Tierra Santa y Asia en la Edad Media: castillos, cruzadas, ciudades y ejercitos medievales."
         ],
         [
           "EL CONFLICTO",
@@ -1323,10 +1323,10 @@
           "JUANA DE ARCO (Francos contra Britones): ultima etapa de la Guerra de los Cien Años, hacia 1429-1453. Escenarios como 'La Doncella de Orleans' y 'El asedio de Paris'. Tambien controlas una unidad que es ella.",
           "SALADINO (Sarracenos): defiende Tierra Santa de los cruzados, hacia 1168-1191. Escenarios como 'El asedio de Jerusalen' y 'Jihad!'. Una fuente fan la llama la mas dificil de las originales.",
           "GENGIS KHAN (Mongoles): seis escenarios, de 'Crisol' a 'Pax Mongolia', 1206-1241 segun la wiki fan. Sigue la unificacion de las tribus y la conquista de Eurasia. Aqui y en Barbarroja no controlas al lider: recibes ordenes de un espiritu guia.",
-          "BARBARROJA (Federico I, Sacro Imperio, civilizacion Teutones): hacia 1152-1191. Se describe como unir a los alemanes y luego defender la nueva nacion. Dato de la wiki fan, por confirmar el detalle de cada escenario.",
+          "BARBARROJA (Federico I, Sacro Imperio, civilizacion Teutones): hacia 1152-1191. Se describe como unir a los alemanes y luego defender la nueva nacion. Dato de la wiki fan: no entrar en el detalle de cada escenario.",
           "NO CONTAR EN PANTALLA el final de las campañas de Juana de Arco y Barbarroja: segun fuentes fan el lider muere (es un cierre agridulce, no feliz). Si lo hablan en camara, avisar de spoiler.",
           "Atila, Montezuma y El Cid NO estan en este juego base: llegan con la expansion The Conquerors (2000). Si salen en la conversacion, aclararlo para no confundir.",
-          "POR CONFIRMAR: fechas exactas de cada campaña (vienen de una wiki fan, no de Microsoft) y la lista de escenarios de Barbarroja."
+          "No dar fechas exactas de las campañas al aire: vienen de una wiki de fans."
         ]
       }
     }
@@ -1429,7 +1429,7 @@
           "EN CAMARA: para la TarroVision, montar gameplay de una ronda de Dust2 o Office, que es lo que hace especial al juego.",
           "Hay 8 modelos de personaje por defecto: cuatro por bando. Cada jugador parte con USP (antiterroristas) o Glock 18c (terroristas), 800 dolares y cuchillo; antes de cada ronda hay una breve fase de compra.",
           "Objetivos segun el mapa: desactivar la bomba (prefijo de_, bombsite A o B), rescatar rehenes (prefijo cs_) y escoltar al VIP (prefijo as_). Existio un cuarto objetivo, 'Escape', hoy retirado.",
-          "Facciones: Phoenix Connexion es la mas antigua del lado terrorista y SEAL Team 6 la mas antigua del lado antiterrorista (desde la Beta 1.0, segun el wiki de Counter-Strike). POR CONFIRMAR el listado completo de las ocho para 1.6 (Elite Crew, Arctic Avengers, Guerilla Warfare, GSG-9, SAS y GIGN son los nombres habituales).",
+          "Facciones: Phoenix Connexion es la mas antigua del lado terrorista y SEAL Team 6 la mas antigua del lado antiterrorista (desde la Beta 1.0, segun el wiki de Counter-Strike). No hace falta nombrar las ocho al aire.",
           "La campaña con historia (Condition Zero, 'Deleted Scenes') es otro juego distinto; no mezclar con este.",
           "Si Luis prefiere no mostrar la slide: Counter-Strike es el caso claro de 'sin trama que valga una slide'. Mientras no diga nada va con la premisa real, sin inventar historia; con su ok se marca sin_trama y se quita."
         ]

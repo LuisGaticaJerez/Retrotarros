@@ -14,7 +14,7 @@ Doc para copiar/pegar al subir la reseña. Español chileno neutro, con tildes.
 ## Descripción (copiar/pegar)
 
 ```
-Volvemos a 1999 para revisar Age of Empires II: The Age of Kings, el juego de estrategia que llenó cybers y redes LAN con castillos, monjes y mucho "wololo" 🏰
+Volvemos a 1999 para revisar Age of Empires II: The Age of Kings, el juego de estrategia que llenó cybers y redes LAN con castillos, monjes y aldeanos cortando leña 🏰
 
 Ensemble Studios pensaba terminarlo en un año, pero necesitó otro, y por eso sacó la expansión Rise of Rome en 1998. Te contamos cómo se hizo, cómo se juega hoy (las cuatro edades, los recursos, las 13 civilizaciones y las campañas de Juana de Arco y Saladino), y comparamos el original con la Definitive Edition de 2019.
 
