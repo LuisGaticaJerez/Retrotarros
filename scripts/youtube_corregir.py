@@ -39,7 +39,12 @@ def main() -> None:
     if input("Escribir la correccion en YouTube? escribe SI: ").strip() != "SI":
         sys.exit("Cancelado.")
     yt.videos().update(part="snippet", body=A.cuerpo_snippet(c["video"], sn, description=nueva)).execute()
-    print("OK" if A.leer_snippets(yt, [c["video"]])[c["video"]]["description"] == nueva else "AVISO: la descripcion leida no calza")
+    for _ in range(6):   # YouTube demora unos segundos en devolver la descripcion nueva
+        time.sleep(5)
+        if A.leer_snippets(yt, [c["video"]])[c["video"]]["description"] == nueva:
+            print("OK")
+            return
+    print("AVISO: la descripcion leida no calza")
 
 
 if __name__ == "__main__":
