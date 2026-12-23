@@ -2,6 +2,7 @@
 
 Guarda data/youtube/estado-canal.json (el ultimo) y una copia por dia en data/youtube/historial/estado-AAAA-MM-DD.json, y muestra los
 cambios contra la corrida anterior (videos nuevos publicados, nuevos programados, fechas que cambiaron).
+Al final muestra a que videos publicados les falta su comentario fijado (youtube_comentarios.py --revisar).
 Usa el token de .cache/youtube/token.json (el de youtube_aplicar.py). Si caduco, vuelve a abrir el navegador para autorizar.
 Al terminar hace un commit local solo del estado y su historial, para que no quede huerfano. --no-commit lo omite.
 Con --push ademas lo sube a origin/master, pero solo si es seguro: la rama es master, el unico commit local sin subir es el
@@ -16,6 +17,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import youtube_aplicar as A  # noqa: E402
+import youtube_comentarios  # noqa: E402
 
 REPO = A.REPO
 DEST = REPO / "data" / "youtube"
@@ -70,6 +72,7 @@ def main() -> None:
         print("  fecha programada cambio:", [v["titulo"][:45] for v in cambios])
     else:
         print("\n(primera corrida: sin base para comparar)")
+    youtube_comentarios.mostrar_revision()
     if "--no-commit" not in sys.argv:
         commitear(hoy)
         if "--push" in sys.argv:

@@ -32,6 +32,7 @@ Los demás rankings publicados (Master System Top Mundial y Top Precios, Mega Dr
 ## Cómo se aplica en la revisión del inventario
 
 1. Correr `python scripts/youtube_estado.py` y actualizar el inventario.
+1b. Revisar los comentarios fijados (lo muestra el mismo script al final) y completar los que falten **antes** de retirar kits: pasos en `CLAUDE.md`, "Sesiones en paralelo y estado del canal".
 2. Listar los publicados que siguen en `studio/` o `docs/descripciones/`, **menos** los de la tabla de excepciones.
 3. Mostrarle a Luis la lista con el nombre exacto de cada uno y preguntar si los retira.
 4. Con su dale: borrar HTML, capturas, imágenes, kit y discusión (repo y Drive), commitear y anotar el retiro en el registro de abajo y en la sección 1.1 del inventario.

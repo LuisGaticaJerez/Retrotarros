@@ -1,6 +1,51 @@
 {
-  "nota": "Comentario del canal para fijar en cada video publicado. \"cambio\": por que difiere del kit original.",
+  "nota": "Comentario del canal para fijar en cada video publicado. \"cambio\": por que difiere del kit original. \"video\" puede ser \"buscar:<texto>\" (se resuelve por titulo cuando el video sale publicado). \"sin_comentario\": videos (casi todos shorts) que nunca tuvieron comentario escrito; la revision no los reclama.",
+  "sin_comentario": [
+    "FoFmWs-hO-A",
+    "KawQUTft0j4",
+    "p-7JlgwN-_A",
+    "1UvXNpDRuTU",
+    "YR3t7WxPEJ8",
+    "sW0pkX9VXvw",
+    "yhVTV0bXpJE",
+    "-iwTSB8VF34",
+    "Bqw7jk-DuvQ",
+    "cxvUJ0sGyrE",
+    "whOLONC3Plc",
+    "jj3dnQ8jyoI",
+    "_teHuXUsSrg",
+    "47mcHXOanGk",
+    "e0RwMSkOU00",
+    "fzRjkQdSpvw",
+    "3aycnTFs_LU",
+    "J9d-wQVlrWI",
+    "ImgD0paUuBg",
+    "6enUQglk3nA",
+    "FViCtPNBlpg",
+    "tpoIF2NwSfY",
+    "pJfQ8syh4lc",
+    "8XjoYUVhbbM",
+    "oeo5w3yg4Jk",
+    "oISeNYjxuFo",
+    "Oa7TrC_aNM4",
+    "6Kmuin1R_pg",
+    "1sIn7akq_Oo"
+  ],
   "comentarios": [
+    {
+      "video": "buscar:the last of us",
+      "slug": "resena-the-last-of-us-pedido",
+      "titulo": "The Last of Us (2013)",
+      "texto": "Gracias @antopopcake por pedirnos tu juego favorito. Dato random: para el chasquido de los chasqueadores, el equipo de sonido investigó cómo algunas personas ciegas se orientan con el eco de los sonidos que hacen. ¿Qué parte del viaje te marcó más?",
+      "cambio": "DATO: la entrevista a Phillip Kovats (thesoundarchitect.co.uk) habla de investigar la ecolocalizacion humana; el reportaje de niños ciegos no se pudo confirmar"
+    },
+    {
+      "video": "e36H5GSyzGk",
+      "slug": "resena-warcraft-orcs-and-humans-pedido",
+      "titulo": "Warcraft: Orcs & Humans (1994): ¿cómo se juega hoy el comienzo de todo? | RetroReseñas",
+      "texto": "Gracias @ginko2218 por pedirnos la saga completa: esta es la parte 1. Dato random: el multijugador estuvo a punto de quedar fuera porque las partidas se desincronizaban, y el equipo peleó para dejarlo. ¿Jugaste el primer Warcraft? ¿Humanos u orcos?",
+      "cambio": "DATO: GamesRadar (making of) dice que casi sacan el multijugador por errores de sincronizacion; lo de la Navidad de 1994 no se pudo confirmar"
+    },
     {
       "video": "RA6kBfhyI14",
       "slug": "n64-top-mundial",

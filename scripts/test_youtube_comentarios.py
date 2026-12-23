@@ -33,6 +33,12 @@ def main() -> None:
     assert C.decidir("Hola a todos", propios) == "ya-esta"
     assert C.decidir("Otra cosa", propios) == "otro"
     assert C.decidir("Otra cosa", []) == "publicar"
+    vids = [{"id": x, "estado": "publicado", "titulo": t} for x, t in [("v1", "Uno"), ("v2", "Dos"), ("v3", "Tres"), ("v4", "Cuatro"), ("v5", "Short")]]
+    vids.append({"id": "v6", "estado": "programado", "titulo": "Seis"})
+    its = C.resolver([{"video": "v1"}, {"video": "buscar:dos"}, {"video": "buscar:seis"}, {"video": "v3"}], vids)
+    assert [i["video"] for i in its] == ["v1", "v2", "v3"]
+    f = C.revisar({"comentarios": its, "sin_comentario": ["v5"]}, vids, {"v1": {"fijado": True}, "v3": {"fijado": False}})
+    assert {k: [v["id"] for v in x] for k, x in f.items()} == {"sin_texto": ["v4"], "sin_publicar": ["v2"], "sin_fijar": ["v3"]}
     items = json.loads(C.TEXTOS.read_text(encoding="utf-8"))["comentarios"]
     assert len({i["video"] for i in items}) == len(items), "video repetido"
     for i in items:
