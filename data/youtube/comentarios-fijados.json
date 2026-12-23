@@ -119,7 +119,8 @@
       "video": "ZaN5vLmoaNc",
       "slug": "atari-2600-top-precios",
       "titulo": "Cuánto valen hoy los juegos de Atari 2600 (Top 10)🕹️",
-      "texto": "¿Cuál de estos te gustaría tener en tu colección? ¿Y sabías que existe un juego de Atari 2600 con una sola copia conocida en el mundo entero?"
+      "texto": "¿Cuál de estos te gustaría tener en tu colección? ¿Y tuviste alguno de la lista sin saber lo que vale hoy?",
+      "cambio": "DATO: lo de la unica copia conocida no se pudo confirmar"
     },
     {
       "video": "APJ991DXV7Y",
@@ -260,8 +261,8 @@
       "video": "geqtJjvYw7I",
       "slug": "resena-top-gear-pedido",
       "titulo": "Top Gear: el juego de carreras que crecio con toda Latinoamerica | RetroReseñas",
-      "texto": "Dato random: Top Gear NO usa Mode 7 para la pista, eso es solo en la pantalla de título. La sensación de velocidad viene de sprites escalados cuadro a cuadro. ¿Sabías este dato?",
-      "cambio": "TILDES"
+      "texto": "¿Qué auto elegías siempre en Top Gear, y con quién jugabas a pantalla dividida?",
+      "cambio": "DATO: lo del Mode 7 no tiene fuente que lo confirme"
     },
     {
       "video": "Ub33C3AjKKU",
@@ -273,14 +274,14 @@
       "video": "pHtdPA_CEIU",
       "slug": "resena-jewel-master-pedido",
       "titulo": "Jewel Master y los anillos elementales de Sega 💍 | RetroReseñas",
-      "texto": "Este pedido tiene una historia curiosa: Jewel Master iba a ser un juego completamente distinto y para otra plataforma (el X68000, como \"Blade of the Great Elements\") antes de terminar siendo exclusivo de Sega Genesis. ¿Sabías este dato?",
+      "texto": "Este pedido tiene una historia curiosa: Jewel Master partió como un juego para el computador japonés Sharp X68000, con el nombre \"Blade of the Great Elements\", y terminó saliendo en Sega Genesis. ¿Lo conocías antes de este video?",
       "cambio": "TILDES"
     },
     {
       "video": "_XCCPtZAgzo",
       "slug": "resena-cadillacs-and-dinosaurs-pedido",
       "titulo": "Cadillacs and Dinosaurs: el beat-em-up que nunca salio de la maquinita | RetroReseñas",
-      "texto": "Dato curioso: este beat 'em up nunca tuvo port a consola casera. Todo lo que jugamos en la casa fue por emulador. ¿Tú lo conociste en la maquinita o en el computador?",
+      "texto": "Dato curioso: este beat 'em up de Capcom nunca tuvo una versión oficial para consola casera. ¿Tú lo conociste en la maquinita o en un emulador?",
       "cambio": "TILDES"
     },
     {
@@ -337,15 +338,15 @@
       "video": "hoUQHUQjTqE",
       "slug": "resena-doom-pedido",
       "titulo": "Doom: el juego que id Software regaló... y Nintendo tuvo que censurar | RetroReseñas",
-      "texto": "Dato curioso: el port de Doom para Super Nintendo no usa el motor original del juego. Randy Linden programó uno propio desde cero, el \"Reality Engine\", porque Doom no cabía tal cual en el hardware del SNES. ¿Dónde jugaste Doom por primera vez: PC, Super Nintendo u otra consola?",
-      "cambio": "DATO: el que se llamó \"Zombies\" en Europa fue Zombies Ate My Neighbors, no Doom"
+      "texto": "Fe de erratas: en el video dijimos que Doom se llamó \"Zombies!\" en Europa, y nos equivocamos. Ese fue otro juego, Zombies Ate My Neighbors, que allá salió como \"Zombies\" y donde también cambiaron la motosierra por un hacha. Doom salió allá con su mismo nombre.\n\nLo que sí es cierto: el Doom de Super Nintendo no usa el motor del original, sino uno propio que programó Randy Linden, el Reality Engine. ¿Dónde lo jugaste por primera vez: PC, Super Nintendo u otra consola?",
+      "cambio": "FE DE ERRATAS: pedida por Luis"
     },
     {
       "video": "ValpUS4I0iI",
       "slug": "resena-samurai-shodown-pedido",
       "titulo": "Samurai Shodown: el fighting game que cambió los puños por espadas | RetroReseñas",
-      "texto": "Dato curioso: el port de Samurai Shodown para Super Nintendo trajo los efectos de sonido y las voces del Neo Geo a un cartucho de 16 bits. ¿Lo jugaste en arcade o en alguna consola casera?",
-      "cambio": "REDACCION: sin la critica dura al port"
+      "texto": "¿Jugaste Samurai Shodown en arcade o en alguna consola casera? ¿Y con qué personaje?",
+      "cambio": "DATO: la comparacion de audio no tiene fuente que la confirme"
     },
     {
       "video": "P9Fr4TbBL_k",
@@ -385,7 +386,8 @@
       "video": "itup-OCeeTU",
       "slug": "resena-international-superstar-soccer",
       "titulo": "International Superstar Soccer: el juego que inventó el futbol \"serio\" en 16 bits | RetroReseñas",
-      "texto": "¿Cuál selección usaban siempre para jugar ISS? El modo Copa Internacional de este juego (grupos + eliminación directa) lo sigue usando la saga treinta años después."
+      "texto": "¿Qué selección usabas siempre para jugar ISS, y contra quién eran los partidos más peleados?",
+      "cambio": "DATO: no se puede respaldar que la saga siga usando ese modo"
     },
     {
       "video": "jSBcr_VcPWw",
@@ -404,8 +406,8 @@
       "video": "Ak9sksl598E",
       "slug": "resena-ocarina-of-time-pedido",
       "titulo": "The Legend of Zelda: Ocarina of Time (1998): ¿envejeció bien la obra maestra de N64? | RetroReseñas",
-      "texto": "Dato random: según Guinness, Ocarina of Time es el único videojuego con un Metascore de 99. ¿Cuál fue la mazmorra o el momento que más te marcó? Y si ya jugaste el remake de Switch 2, ¿con cuál te quedas?",
-      "cambio": "AL DIA: el remake ya salio (5 de noviembre)"
+      "texto": "Dato random: Ocarina of Time fue por décadas el único videojuego con un Metascore de 99, hasta que GTA VI lo alcanzó este diciembre. ¿Cuál fue la mazmorra o el momento que más te marcó? Y si ya jugaste el remake de Switch 2, ¿con cuál te quedas?",
+      "cambio": "DATO: GTA VI llego a 99 en diciembre de 2026 (Guinness)"
     },
     {
       "video": "QVHtIZNaPtg",
@@ -435,13 +437,15 @@
       "video": "6aRBfJZjjgA",
       "slug": "resena-diablo",
       "titulo": "Diablo (1996): ¿sigue dando miedo bajar un nivel más? | RetroReseñas",
-      "texto": "Dato random: Diablo iba a ser un juego por turnos y David Brevik lo convirtió a tiempo real en un solo fin de semana para sorprender a Blizzard. ¿Qué clase elegías: Warrior, Rogue o Sorcerer?"
+      "texto": "Dato random: Diablo iba a ser un juego por turnos. Después de que Blizzard insistiera, David Brevik se sentó un viernes en la tarde y en unas horas lo tenía andando en tiempo real. ¿Qué clase elegías: Warrior, Rogue o Sorcerer?",
+      "cambio": "DATO: fueron unas horas de un viernes, no un fin de semana"
     },
     {
       "video": "-hWfqWZx59Y",
       "slug": "resena-metal-slug",
       "titulo": "Metal Slug (1996): ¿sigue siendo tan divertido jugar de a dos? | Retroreseñas",
-      "texto": "Dato random: casi no hay texto para contar la historia, todo se entiende con las animaciones, y el equipo que lo hizo venía de Irem. ¿En qué fichín o en qué máquina lo jugaron por primera vez?"
+      "texto": "Dato random: casi no hay texto para contar la historia, todo se entiende con las animaciones, y el equipo que lo hizo venía de Irem. ¿En qué arcade o en qué consola lo jugaron por primera vez?",
+      "cambio": "REDACCION: \"fichín\" es argentino"
     },
     {
       "video": "pu17MHHYORs",
