@@ -247,7 +247,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - Como se juega: es una carrera de plataformas. Saltas, haces doble salto, golpeas a tus rivales, y el primero que llega al trofeo gana. Pero hay un truco: el fondo cambia de color cada pocos segundos, y las plataformas y obstaculos del mismo color que el fondo desaparecen. Si estabas parado en una plataforma azul y el fondo se pone azul, te caes.
 - Y lo mas loco: se juega hasta de a nueve personas a la vez, en la misma tele, con controles de Wii. Nueve. Es de los juegos con mas jugadores locales de la historia de las consolas.
 - Ademas tiene invitados de otros indies, como Shovel Knight, CommanderVideo de Bit.Trip, Gunvolt y, despues, Shantae, la misma del Top Precios.
-- La edicion en disco llego el 1 de noviembre de 2016, despues de un atraso, y se imprimio poco. Es la mejor nota de esta lista, y casi nadie lo jugo.
+- La edicion en disco llego el 1 de noviembre de 2016, despues de un atraso. Es la mejor nota de esta lista, y casi nadie lo jugo.
 - Metacritic 82 (34 criticas, version Wii U). Otras versiones: Switch 79, PS4 71, 3DS 66.
 - Disco: Deluxe Edition de Wii U, 1 de noviembre de 2016 (Wikipedia). Editora fisica Nighthawk Interactive (logo en la caja). La caja dice que trae el juego, la aventura extra Satura's Space Adventure, los 4 packs de contenido descargable y la banda sonora, volumenes 1 y 2.
 - Nacio exclusivo de Wii U (2015); las otras versiones son de 2016 en adelante. Por eso entra.

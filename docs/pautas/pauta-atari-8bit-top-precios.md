@@ -27,7 +27,7 @@ La familia Atari de 8 bits casi no tiene ventas completas registradas: muchos de
 | 6 | Captain Beeble | 1983 | InHome Software | USD 325.00 | Cartucho 16K de Bob Connell, el cristal de Borinium |
 | 5 | Attack of the Mutant Camels | 1983 | Llamasoft | USD 516.00 | Jeff Minter; en EE.UU. lo vendio HesWare como Gridrunner II |
 | 4 | Diamond Mine | 1983 | Roklan | USD 525.00 | Cartucho Roklan/IDSI de 20 pantallas; completo casi no aparece |
-| 3 | Ultima I: The Original | 1986 | Origin Systems | USD 810.00 | Reedicion del primer Ultima de Richard Garriott (año por confirmar) |
+| 3 | Ultima I: The Original | 1983 | Sierra On-Line | USD 810.00 | Reedicion del primer Ultima de Richard Garriott |
 | 2 | Alley Cat | 1983 | Synapse Software | USD 894.24 | Tambien esta en el Top Mundial |
 | 1 | Softporn Adventure | 1981 | On-Line Systems | USD 920.00 | Aventura de texto para adultos; sus acertijos volvieron en Leisure Suit Larry. Va SIN caja (etiqueta de color): la portada original es un desnudo. Una sola venta completa registrada (2023, disquete y manual): por confirmar |
 

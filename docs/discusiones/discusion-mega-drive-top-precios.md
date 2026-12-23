@@ -44,7 +44,7 @@ Santo grial: Tetris de Mega Drive (Japon, 1989), USD 16.000 a 30.000 documentado
 
 ## Por confirmar antes de decirlo en camara
 
-- Ano de Outback Joey (1991) y Blockbuster Championship II (1995): vienen del armado anterior; conviene una segunda fuente.
+- Ano de Outback Joey: 1993 (Giant Bomb y Lost Media Wiki; antes decia 1991). Blockbuster Championship II: 1995 (Sega-16).
 - Datos de PriceCharting con fecha "1 de enero" (Aero 2, Zero, Sparkster, Punisher, Elemental Master): se uso solo el ano.
 
 ## Auditoria de precios (regla CANON, 2026-10-15)

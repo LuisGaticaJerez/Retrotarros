@@ -205,7 +205,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - La musica: treinta y ocho compositores, con el tema principal de Nobuo Uematsu, el de Final Fantasy.
 - La critica: Famitsu le dio cuarenta de cuarenta. IGN, GameSpot y Game Informer, nueve y medio. Vendio un millon cuatrocientas mil copias en su primera semana en Estados Unidos, y trece millones trescientas veinte mil en total.
 - Ojo con el hilo del canal: el Smash de N64 esta en el Top Mundial de N64. Es otro juego.
-- El tropezon (los personajes que se caen solos al correr) es de lo mas comentado por la comunidad competitiva, pero no esta en la fuente que leimos: por confirmar antes de decirlo como dato.
+- El tropezon (los personajes que se caen solos al correr) es de lo mas comentado por la comunidad competitiva (es opinion, no dato de ventas).
 - Fuentes: Metacritic, Wikipedia (Super Smash Bros. Brawl).
 - En la coleccion de Retrotarros: Super Smash Bros. Brawl. Mostrarlo en mano.
 
@@ -248,7 +248,7 @@ Es **episodio nuevo**: no toca ningun episodio publicado ni grabado.
 - La critica: diez de diez en IGN, GameSpot y Edge. GameSpot dijo que era un nuevo estandar para los plataformas. Fue juego del año para Nintendo Power, Edge y GamesTM, entre otros. Vendio seis millones trescientas sesenta mil copias al año de salir.
 - Por que no el primer Super Mario Galaxy (97): una entrada por franquicia, y Galaxy 2 tiene la nota mas alta. Decir al aire que el primero empata casi en todo y que muchos lo prefieren: buen tema para discutir con Coco.
 - La musica es de Mahito Yokota, Ryo Nagamatsu y Koji Kondo, con orquesta en vivo. Buen tema para la bateria de Coco: el de la Gusty Garden o Yoshi Star Galaxy.
-- En Switch salio el 2 de octubre de 2025 (Nintendo Switch, version propia). Por confirmar antes de decirlo.
+- En Switch salio el 2 de octubre de 2025 (Nintendo Switch, version propia).
 - Fuentes: Metacritic (lista de Wii), Wikipedia (Super Mario Galaxy 2).
 - En la coleccion de Retrotarros no esta Galaxy 2, pero si el primer Super Mario Galaxy: mostrarlo en mano.
 
