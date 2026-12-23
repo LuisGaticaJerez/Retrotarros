@@ -24,7 +24,7 @@ Esta reseña nos la pidió @antopopcake en el video de Double Dragon: es su jueg
 
 🔔 Suscríbete a RETROTARROS para más reseñas retro: nostalgia + juegos + música.
 
-Sigue con: Metal Gear Solid, el juego que inventó el sigilo https://youtu.be/OxgvNe4iYM0
+Sigue con: Metal Gear Solid, el juego que popularizó el sigilo https://youtu.be/OxgvNe4iYM0
 Y el ranking: los 10 mejores de PS2 según la crítica https://youtu.be/ZZwq09BZunQ
 Todas las reseñas: https://www.youtube.com/playlist?list=PLOBtQJdDMEDA
 
@@ -44,7 +44,7 @@ the last of us, the last of us reseña, the last of us ps3, the last of us 2013,
 ## Comentario fijado (copiar/pegar)
 
 ```
-Gracias @antopopcake por pedirnos tu juego favorito. Dato random: el chasquido de los chasqueadores se inspiró en un reportaje sobre niños ciegos que se orientaban haciendo clic con la lengua. ¿Qué parte del viaje te marcó más?
+Gracias @antopopcake por pedirnos tu juego favorito. Dato random: para el chasquido de los chasqueadores, el equipo de sonido investigó cómo algunas personas ciegas se orientan con el eco de los sonidos que hacen. ¿Qué parte del viaje te marcó más?
 ```
 
 ---

@@ -43,7 +43,7 @@ warcraft, warcraft orcs and humans, warcraft 1, warcraft 1994, warcraft reseña,
 ## Comentario fijado (copiar/pegar)
 
 ```
-Gracias @ginko2218 por pedirnos la saga completa: esta es la parte 1. Dato random: Blizzard estuvo cerca de sacar el multijugador para llegar a tiempo a la Navidad de 1994, y el equipo peleó para dejarlo. ¿Jugaste el primer Warcraft? ¿Humanos u orcos?
+Gracias @ginko2218 por pedirnos la saga completa: esta es la parte 1. Dato random: el multijugador estuvo a punto de quedar fuera porque las partidas se desincronizaban, y el equipo peleó para dejarlo. ¿Jugaste el primer Warcraft? ¿Humanos u orcos?
 ```
 
 ---

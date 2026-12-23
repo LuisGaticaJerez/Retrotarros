@@ -125,7 +125,7 @@ superadas, playlist muerta, no cuentan como activo). **Colecciones** (4 de 4 pub
 
 ### 1.1 Programados (leídos de YouTube con la API, 2026-12-21)
 
-**Calendario de publicación: martes, jueves y domingo a las 20:30 (hora de Chile).** Se actualiza solo los lunes, miércoles y viernes (el día siguiente) con `scripts/youtube_estado.py` (datos en `data/youtube/estado-canal.json`). **Un video programado ya está grabado: no tocar su HTML ni sus textos.**
+**Calendario de publicación: martes, jueves y domingo a las 20:30 (hora de Chile).** Se actualiza solo los lunes, miércoles y viernes (el día siguiente) con `scripts/youtube_estado.py` (datos en `data/youtube/estado-canal.json`). **Un video programado ya está grabado: no tocar su HTML ni sus textos.** En cada revisión se comprueba también que los publicados tengan su comentario fijado (`python scripts/youtube_comentarios.py --revisar`).
 
 | Publicación (hora de Chile) | Título | Contenido del repo |
 |---|---|---|
