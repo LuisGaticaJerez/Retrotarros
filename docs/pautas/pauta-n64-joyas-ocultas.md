@@ -6,7 +6,7 @@
 
 **Joyas ocultas del N64 — Los juegos buenos que nadie recuerda**
 
-*Generación 5 · Nintendo 64 · Curaduría · 10 joyas de la colección de Coco*
+*Generación 5 · Nintendo 64 · Curaduría · 10 joyas, 7 de ellas en la colección de Retrotarros*
 
 Documento de trabajo · Luis Balbrigame & Coco
 
@@ -14,9 +14,9 @@ Documento de trabajo · Luis Balbrigame & Coco
 
 ## Propósito de esta pauta
 
-Este episodio es la **curaduría del arco N64**. Después de mostrar lo que el mundo amó (top mundial) y lo que paga el mercado (top precios), este episodio extrae **10 juegos olvidados pero objetivamente buenos** que están en la colección de Coco.
+Este episodio es la **curaduría del arco N64**. Después de mostrar lo que el mundo amó (top mundial) y lo que paga el mercado (top precios), este episodio extrae **10 juegos poco conocidos pero bien recibidos por la crítica**. Siete están en la colección de Retrotarros.
 
-El ángulo: *"Estos diez juegos estaban en la lista de los mejores cuando salieron — Metacritic 85+, prensa lo recomendaba — y hoy nadie los menciona. Eclipsados por el éxito de sus contemporáneos."*
+El ángulo: *"Estos diez juegos fueron bien recibidos cuando salieron y hoy se nombran poco. Los tapó el éxito de sus contemporáneos."*
 
 > **Estado:** episodio en pre-producción. **Pendiente revisar con Coco** antes de grabar.
 
@@ -24,7 +24,7 @@ El ángulo: *"Estos diez juegos estaban en la lista de los mejores cuando salier
 
 ## Concepto del episodio
 
-Formato curatorial: Luis presenta cada joya con HTML del estudio. Coco aporta su experiencia personal con cada juego (los tiene en la colección — los jugó en su momento).
+Formato curatorial: Luis presenta cada joya con HTML del estudio. Coco aporta su experiencia personal con los que haya jugado.
 
 - 10 slides de juegos, uno por uno.
 - Por cada uno: por qué califica como joya, qué juego más popular lo eclipsó, dato curioso de desarrollo.
@@ -39,32 +39,40 @@ Formato curatorial: Luis presenta cada joya con HTML del estudio. Coco aporta su
 
 ---
 
-## Las 10 joyas ocultas (todas en colección de Coco)
+## Las 10 joyas ocultas
 
-| # | Juego | Año · Studio | Metacritic | Eclipsado por | Por qué es joya |
-|---|-------|--------------|-----------|---------------|-----------------|
-| **1** | **Blast Corps** | 1997 · Rare | 90 | El propio Banjo de Rare meses después | Demoler edificios para que un misil nuclear pase. Concepto único, ejecución perfecta. |
-| **2** | **Jet Force Gemini** | 1999 · Rare | 80 | GoldenEye + Perfect Dark de Rare | Shooter 3D third-person pre-Halo. Mucha imaginación, poco reconocimiento. |
-| **3** | **F-Zero X** | 1998 · Nintendo EAD | 84 | Mario Kart 64 | Racer brutal a 60fps con 30 naves simultáneas. La saga eclipsada por Kart. |
-| **4** | **Pilotwings 64** | 1996 · Paradigm | 80 | Mario 64 (launch title hermano) | Simulador de vuelo relajante, hermoso para 1996. Olvidado por ser launch title. |
-| **5** | **Wave Race 64** | 1996 · Nintendo EAD | 92 | Mario Kart + Wave Race Blue Storm (GC) | Física del agua que no se igualó hasta GameCube. Hoy nadie habla. |
-| **6** | **1080° Snowboarding** | 1998 · Nintendo NST | 84 | Tony Hawk's Pro Skater | Primer simulador serio de snowboard. Tony Hawk lo enterró. |
-| **7** | **Rayman 2: The Great Escape** | 1999 · Ubisoft | 90 | Banjo-Kazooie + Mario 64 | Plataformero 3D top — eclipsado por las dos referencias del género. Ubisoft hizo magia. |
-| **8** | **Mario Party 3** | 2000 · Hudson | 79 | El estigma del género "party game" | El mejor Mario Party de N64. La saga está infravalorada como género. |
-| **9** | **Excitebike 64** | 2000 · Left Field | 84 | Mario Kart + el ciclo de vida del N64 (fines de era) | Relanzamiento moderno del clásico NES, perfectamente ejecutado. Llegó tarde. |
-| **10** | **Mario Tennis** | 2000 · Camelot | 91 | El estigma del género "Mario sports" | Camelot definiendo el "Mario sports" para siempre. Metacritic 91 — joya certificada. |
+Lista cambiada el 2026-12-24 con el ok de Luis: salieron cuatro juegos que vendieron del orden de 2 millones (Wave Race 64, Mario Tennis, 1080° Snowboarding y Excitebike 64) y entraron cuatro con buena nota y pocas ventas. **Al aire se nombra a los cuatro que quedaron fuera por este filtro.**
+
+| # | Juego | Año · Estudio | Metacritic | Ventas (aprox.) | En la colección |
+|---|-------|--------------|-----------|-----------------|-----------------|
+| **1** | **Blast Corps** | 1997 · Rare | 90 | 1 millón | Sí |
+| **2** | **Jet Force Gemini** | 1999 · Rare | 80 | 1,16 millones | Sí |
+| **3** | **F-Zero X** | 1998 · Nintendo EAD | 85 | 1,1 millones | Sí |
+| **4** | **Pilotwings 64** | 1996 · Nintendo y Paradigm | 80 | 1,12 millones | Sí |
+| **5** | **International Superstar Soccer '98** | 1998 · Konami Osaka | 91 | 0,58 millones (VGChartz) | Sí |
+| **6** | **Beetle Adventure Racing!** | 1999 · Paradigm | 90 | 0,62 millones (VGChartz); más de 320 mil en EE.UU. (Wikipedia) | No |
+| **7** | **Rayman 2: The Great Escape** | 1999 · Ubisoft | 90 | Sin cifra confirmada | Sí |
+| **8** | **Mario Party 3** | 2001 en EE.UU. · Hudson | 74 | 1,91 millones | Sí |
+| **9** | **Space Station Silicon Valley** | 1998 · DMA Design | 83 | 0,15 millones (VGChartz) | No |
+| **10** | **Ogre Battle 64** | 2000 en EE.UU. · Quest | 82 | 0,41 millones (VGChartz) | No |
+
+Las cifras de VGChartz son estimaciones: sirven para el filtro, no para decirlas al aire.
+
+**Fuentes de los cuatro nuevos:**
+
+- **ISS '98:** nota en Metacritic (5 críticas); modos, editor y falta de licencia en Wikipedia y MobyGames; Valderrama en la caja y en GameSpot ("Konami Teams With Valderrama").
+- **Beetle Adventure Racing:** nota en Metacritic (14 críticas); origen como Need for Speed en Top Gear y Retro XP; seis pistas en Nintendo Life y Retro XP; modo batalla en Wikipedia.
+- **Space Station Silicon Valley:** nota en Metacritic (10 críticas); equipo, paso a Rockstar North y ventas bajo lo esperado en Game Developer; animales en TechRaptor.
+- **Ogre Battle 64:** nota en Metacritic (10 críticas); pocas copias por un problema con un chip en GameSpot ("Atlus to Have Less Ogre Than Expected") y Wikipedia; unidades de cinco y finales en Retroware, Wikipedia y RPGFan.
 
 ---
 
 ## Patrones que se ven en la lista
 
-**1. Tres son de Rare** — Blast Corps, Jet Force Gemini, y el podio sigue con que el mismo Rare hizo Banjo / GoldenEye / Perfect Dark que los eclipsaron. **Rare se eclipsó a sí mismo.**
-
-**2. Cuatro son Nintendo first/second-party de Sports** — F-Zero X, Wave Race 64, 1080° Snowboarding, Mario Tennis + Mario Party 3 + Excitebike 64. La fórmula olvidada: Nintendo hacía deporte de calidad y nadie le daba bola porque Mario y Zelda eran la noticia.
-
-**3. Casi todos tienen Metacritic 84+** — son joyas objetivas, no "guilty pleasures". La prensa les dio crédito cuando salieron. El público los olvidó.
-
-**4. Eclipsados por contemporáneos del mismo studio** — el más claro: Blast Corps por Banjo (mismo año, mismo studio).
+1. **Dos son de Rare:** Blast Corps y Jet Force Gemini, tapados por GoldenEye, Banjo y Perfect Dark.
+2. **Dos pasaron por Paradigm:** Pilotwings 64 y Beetle Adventure Racing.
+3. **Nueve de los diez tienen 80 o más en Metacritic.** Mario Party 3 tiene 74 y entra por cariño.
+4. **Siete están en la colección de Retrotarros y tres nos faltan.**
 
 ---
 
@@ -72,11 +80,11 @@ Formato curatorial: Luis presenta cada joya con HTML del estudio. Coco aporta su
 
 ### Bloque 1 · Cold open (0:00 – 0:45)
 
-Luis a cámara: *"En el episodio anterior te mostré los 58 cartuchos de mi colección de N64. Hoy vamos a hablar de diez. Diez que sacaron 84 puntos o más en Metacritic cuando salieron, que la prensa recomendó, que ganaron premios. Y que hoy nadie menciona en ninguna lista de mejores N64. Esto es lo que pasa cuando un juego bueno nace al lado de un juego perfecto."*
+Luis a cámara: *"Hoy vamos a hablar de diez juegos de N64 que fueron bien recibidos cuando salieron y que hoy se nombran poco. Siete están en la colección y tres los andamos buscando. Esto es lo que pasa cuando un juego bueno nace al lado de un juego gigante."*
 
 ### Bloque 2 · Definición (0:45 – 1:30)
 
-- ¿Qué es una "joya oculta" en este episodio? Tres criterios: (1) Metacritic 84+ al salir, (2) hoy fuera de los rankings, (3) está en la colección de Coco.
+- ¿Qué es una "joya oculta" en este episodio? Tres criterios: (1) buena nota, nueve de diez con 80 o más, (2) hoy se nombran poco, (3) poco conocidos: quedan fuera los que pasaron los dos millones de copias.
 - Aclarar que NO son juegos malos. Son juegos buenos eclipsados por algo más grande.
 - Anunciar el patrón principal: muchos fueron eclipsados por OTRO juego del MISMO estudio o del MISMO género.
 
@@ -93,14 +101,14 @@ Luis a cámara: *"En el episodio anterior te mostré los 58 cartuchos de mi cole
 
 **Slides más importantes:**
 - **#1 Blast Corps** — el arquetipo de joya oculta: Metacritic 90, concepto único, eclipsado por Banjo del mismo studio.
-- **#5 Wave Race 64** — Metacritic 92. La física del agua. Argumento técnico fuerte.
-- **#10 Mario Tennis** — Metacritic 91. Camelot definió el género Mario sports para siempre.
+- **#5 ISS '98** — Metacritic 91 y Valderrama en la caja.
+- **#9 Space Station Silicon Valley** — del estudio que después fue Rockstar North.
 
 ### Bloque 4 · Cierre (17:00 – 19:30)
 
 **Frase fija de cierre (memorizar):**
 
-> *"Estos diez juegos están en la colección y los volveríamos a jugar mañana. Se nombran poco cuando se habla del N64. Y eso es lo injusto: la historia premia al primero, al más vendido, al más recordado — no al mejor ejecutado. Si tení uno de estos en tu casa, no lo vendas. Y si no, ya sabés cuáles buscar."*
+> *"Siete de estos diez juegos están en la colección, y los otros tres los andamos buscando. Se nombran poco cuando se habla del N64. Y eso es lo injusto: la historia premia al primero, al más vendido, al más recordado — no siempre al mejor hecho. Si tienes uno de estos en tu casa, no lo vendas. Y si no, ya sabes cuáles buscar."*
 
 - Outro: comentar tu joya oculta favorita del N64. Próximo episodio del arco.
 
@@ -108,18 +116,18 @@ Luis a cámara: *"En el episodio anterior te mostré los 58 cartuchos de mi cole
 
 ## Anclas para cámara
 
-**Datos clave a memorizar (uno por joya):**
+Una por joya, tomadas del HTML:
 
-1. **Blast Corps:** *"Rare lo lanzó en 1997. Metacritic 90. Cuatro meses después salió Banjo-Kazooie. Adivina cuál seguís recordando."*
-2. **Jet Force Gemini:** *"El mismo Rare hizo GoldenEye, Perfect Dark, Banjo, Conker y Diddy Kong Racing en cuatro años. Jet Force Gemini quedó enterrado abajo del resto."*
-3. **F-Zero X:** *"Sesenta cuadros por segundo con treinta naves en pantalla. En 1998. Físicamente imposible para la consola, pero lo hicieron igual."*
-4. **Pilotwings 64:** *"Launch title de la consola. La gente compró Mario 64 con la N64. Pilotwings se quedó en la repisa."*
-5. **Wave Race 64:** *"Metacritic 92. La física del agua no se volvió a igualar hasta el sucesor en GameCube — seis años después."*
-6. **1080° Snowboarding:** *"Primer simulador serio de snowboard en consola. Tony Hawk's Pro Skater salió un año después y enterró el género para siempre."*
-7. **Rayman 2:** *"Metacritic 90. Hubiera sido el mejor plataformero 3D de cualquier consola que NO tenía Mario 64 y Banjo. Ubisoft tuvo mala suerte."*
-8. **Mario Party 3:** *"El género 'party game' se considera infravalorado por la prensa pero Mario Party 3 es objetivamente bueno. Tres minijuegos por turno, 71 totales."*
-9. **Excitebike 64:** *"Llegó en agosto del 2000. El N64 estaba muriendo. GameCube se anunció dos meses después. Metacritic 84 y nadie lo compró."*
-10. **Mario Tennis:** *"Metacritic 91. Camelot — el mismo studio de Golden Sun después — definió aquí el formato 'Mario sports' que Nintendo va a copiar por veinte años."*
+1. **Blast Corps:** demueles edificios para que pase un camión con misiles nucleares. Rare se tapó a sí mismo.
+2. **Jet Force Gemini:** 282 Tribals para rescatar si quieres llegar al final.
+3. **F-Zero X:** sesenta cuadros por segundo con hasta treinta naves en pantalla.
+4. **Pilotwings 64:** en Estados Unidos salió el mismo día que Super Mario 64.
+5. **ISS '98:** Metacritic 91, y Carlos Valderrama en la caja de Estados Unidos.
+6. **Beetle Adventure Racing:** partió como un Need for Speed y terminó con puros escarabajos.
+7. **Rayman 2:** Metacritic 90, y le tocó competir con Mario 64 y Banjo.
+8. **Mario Party 3:** el último Mario Party del N64.
+9. **Space Station Silicon Valley:** del estudio que después fue Rockstar North. Parte de ese equipo hizo GTA III.
+10. **Ogre Battle 64:** llegó a Estados Unidos en octubre del 2000, con menos copias de las previstas por un problema con un chip del cartucho.
 
 ---
 
@@ -129,10 +137,10 @@ Luis a cámara: *"En el episodio anterior te mostré los 58 cartuchos de mi cole
 
 1. "El juego de Rare con Metacritic 90 que nadie recuerda" — Blast Corps.
 2. "El simulador de vuelo del N64 que vino con la consola y se olvidó" — Pilotwings 64.
-3. "El N64 con la mejor física del agua de la generación 5" — Wave Race 64.
-4. "El primer simulador de snowboard que enterró Tony Hawk" — 1080° Snowboarding.
+3. "El juego de escarabajos que partió como Need for Speed" — Beetle Adventure Racing.
+4. "El juego de animales robot del estudio que después hizo GTA III" — Space Station Silicon Valley.
 5. "El plataformero 3D que tuvo la peor mala suerte: salió con Mario 64 y Banjo" — Rayman 2.
-6. "El N64 deportivo con Metacritic 91 que nadie menciona" — Mario Tennis + Camelot.
+6. "El fútbol del N64 con Metacritic 91 y Valderrama en la caja" — ISS '98.
 
 ---
 
@@ -144,10 +152,10 @@ Luis a cámara: *"En el episodio anterior te mostré los 58 cartuchos de mi cole
 - Iluminación cálida — el episodio es íntimo, no game show.
 
 **Imágenes en HTML:**
-Las 10 box arts están en `studio/img/n64-joyas-ocultas/` (descargadas de Wikipedia mayo 2026). Si conseguís fotos del cartucho físico de Coco, las podemos sustituir.
+Las 10 cajas están en `studio/curaduria-n64/img/n64-joyas-ocultas/`.
 
 **Miniatura recomendada:**
-- Plano cenital con los 10 cartuchos físicos de Coco en grilla.
+- Plano cenital con los 7 cartuchos que tenemos en grilla.
 - Título grande: "10 JOYAS OCULTAS DEL N64" o "LOS JUEGOS QUE EL MUNDO OLVIDÓ".
 - Etiqueta arriba: "GEN 5 · CURADURÍA".
 
@@ -159,7 +167,7 @@ Las 10 box arts están en `studio/img/n64-joyas-ocultas/` (descargadas de Wikipe
 - [ ] Memorizar las 10 anclas (un dato por juego, máximo).
 - [ ] Memorizar la frase fija de cierre.
 - [ ] Coco prepara anécdota personal por cada joya: ¿la jugó? ¿la recuerda con cariño? ¿le rompe la cabeza ahora?
-- [ ] Los 10 cartuchos físicos sobre la mesa.
+- [ ] Los 7 cartuchos que tenemos sobre la mesa.
 - [ ] Cronómetro visible. ~90 seg promedio por juego.
 - [ ] **Decisión a confirmar con Coco**: ¿algún juego de la lista no le convence? ¿quiere agregar otro de los 58 que no esté?
 - [ ] **Decisión a confirmar con Coco**: ¿el orden actual (más al menos importante) funciona o lo cambia?
@@ -177,20 +185,20 @@ Las 10 box arts están en `studio/img/n64-joyas-ocultas/` (descargadas de Wikipe
 
 *Luis fija este comentario el día del estreno:*
 
-**LAS 10 JOYAS OCULTAS DEL N64 (en mi colección, Metacritic 84+):**
+**Las 10 joyas ocultas del N64:**
 
 1. Blast Corps (Rare, 1997 · MC 90)
 2. Jet Force Gemini (Rare, 1999 · MC 80)
-3. F-Zero X (Nintendo EAD, 1998 · MC 84)
-4. Pilotwings 64 (Paradigm, 1996 · MC 80)
-5. Wave Race 64 (Nintendo EAD, 1996 · MC 92)
-6. 1080° Snowboarding (Nintendo NST, 1998 · MC 84)
+3. F-Zero X (Nintendo EAD, 1998 · MC 85)
+4. Pilotwings 64 (Nintendo y Paradigm, 1996 · MC 80)
+5. International Superstar Soccer '98 (Konami, 1998 · MC 91)
+6. Beetle Adventure Racing! (Paradigm, 1999 · MC 90)
 7. Rayman 2: The Great Escape (Ubisoft, 1999 · MC 90)
-8. Mario Party 3 (Hudson, 2000 · MC 79)
-9. Excitebike 64 (Left Field, 2000 · MC 84)
-10. Mario Tennis (Camelot, 2000 · MC 91)
+8. Mario Party 3 (Hudson, 2001 en EE.UU. · MC 74)
+9. Space Station Silicon Valley (DMA Design, 1998 · MC 83)
+10. Ogre Battle 64 (Quest, 2000 en EE.UU. · MC 82)
 
-**Comentá tu joya oculta favorita del N64 abajo.** Si tu lista tiene otros que no aparecieron acá, los queremos conocer.
+**Cuéntanos cuál es tu joya oculta favorita del N64.** Si falta alguna, la queremos conocer.
 
 ---
 

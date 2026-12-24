@@ -12,14 +12,14 @@
 ## 1. Acuerdo rápido
 
 **Qué SÍ es:**
-- Curaduría de 10 juegos N64 que están en la colección de Coco y son joyas olvidadas.
-- Criterio claro: Metacritic 84+ al salir + hoy fuera de rankings + propiedad confirmada de Coco.
+- Curaduría de 10 juegos de N64 buenos y poco conocidos. Siete están en la colección de Retrotarros.
+- Criterio: buena nota + pocas ventas o poca fama. Por eso el 2026-12-24 salieron Wave Race 64, Mario Tennis, 1080° Snowboarding y Excitebike 64, que se nombran al aire como los famosos que quedaron fuera.
 - Tono nostálgico-pedagógico (no triste, no compensatorio).
 - Duración objetivo: **18-22 min**.
 
 **Qué NO es:**
 - No es "guilty pleasures". Son juegos objetivamente buenos eclipsados.
-- No incluye juegos que Coco NO tiene (lo descartamos en la definición de scope).
+- Tres no están en la colección (Beetle Adventure Racing, Space Station Silicon Valley y Ogre Battle 64): se dice al aire.
 - No es ranking — los 10 están parejos, ninguno es mejor que el otro.
 - No es batería en el cierre.
 
@@ -37,12 +37,12 @@ Repaso rápido (detalle completo en la pauta):
 | 2 | Jet Force Gemini | [ ] | [ ] |
 | 3 | F-Zero X | [ ] | [ ] |
 | 4 | Pilotwings 64 | [ ] | [ ] |
-| 5 | Wave Race 64 | [ ] | [ ] |
-| 6 | 1080° Snowboarding | [ ] | [ ] |
+| 5 | International Superstar Soccer '98 | [ ] | [ ] |
+| 6 | Beetle Adventure Racing! | [ ] | [ ] |
 | 7 | Rayman 2: The Great Escape | [ ] | [ ] |
 | 8 | Mario Party 3 | [ ] | [ ] |
-| 9 | Excitebike 64 | [ ] | [ ] |
-| 10 | Mario Tennis | [ ] | [ ] |
+| 9 | Space Station Silicon Valley | [ ] | [ ] |
+| 10 | Ogre Battle 64 | [ ] | [ ] |
 
 **Para la reunión:** Coco llena las casillas de los 10. Si hay alguno que NO recuerda haber jugado, hablamos qué hacer (puede igual entrar al episodio si tiene buena historia de "lo tengo pero nunca lo probé bien").
 
@@ -51,15 +51,15 @@ Repaso rápido (detalle completo en la pauta):
 ## 3. Preguntas para resolver juntos antes de grabar
 
 ### 3.1 — ¿La lista te convence?
-- [ ] ¿Hay alguno de los 10 que sacarías?
-- [ ] ¿Hay otro de tus 58 cartuchos que crees que merece estar y no está? (de los descartados los más probables serían **Turok**, **South Park**, **Star Wars: Rogue Squadron**, **Tony Hawk Pro Skater 1**).
+- [ ] ¿Hay alguno de los 10 que sacarías? Mario Party 3 es el que más roza la regla: 74 en Metacritic y 1,91 millones vendidos.
+- [ ] ¿Hay otro cartucho de la colección que crees que merece estar y no está? (de los descartados los más probables serían **Turok**, **South Park**, **Star Wars: Rogue Squadron**, **Tony Hawk Pro Skater 1**).
 - [ ] **Si cambia la lista, el HTML se actualiza fácil — son slides modulares.**
 
 ### 3.2 — Orden de los 10
 La pauta los lista alfabético-ish. Otras opciones para el episodio:
 - (a) Del menos al más eclipsado (suspenso ascendente — termina con el más injustamente olvidado).
 - (b) Por género agrupado (los 4 de deporte/racing juntos, los 2 de Rare juntos, etc.).
-- (c) Por Metacritic descendente (#1 Wave Race 64 con 92, hasta #10 Mario Party 3 con 79).
+- (c) Por Metacritic descendente (#1 ISS '98 con 91, hasta #10 Mario Party 3 con 74).
 
 **Recomendación:** (a). Cerrar con el más injusto pega más fuerte.
 
@@ -74,15 +74,15 @@ Lo más valioso del episodio: **tu memoria de cada juego.**
 - [ ] Frases como "no le dieron la oportunidad que merecía" funcionan. Frases como "deberían haber sido más famosos" se sienten quejosas — evitarlas.
 
 ### 3.5 — Cierre fija
-- [ ] Confirmamos la frase de cierre que está en la pauta (la del "ya sabés cuáles buscar").
-- [ ] ¿Querés modificarla o agregarle algo?
+- [ ] Confirmamos la frase de cierre que está en la pauta (la del "ya sabes cuáles buscar").
+- [ ] ¿Quieres modificarla o agregarle algo?
 
 ---
 
 ## 4. La estructura en un minuto
 
 ```
-0:00–0:45    Cold open    Diez cartuchos sobre la mesa + hook
+0:00–0:45    Cold open    Siete cartuchos sobre la mesa + hook
 0:45–1:30    Setup        Definición de joya oculta (3 criterios)
 1:30–17:00   1→10         Los 10 juegos (~90 seg c/u)
 17:00–19:30  Cierre       Frase fija + invitación a comentar
@@ -114,7 +114,7 @@ Lo más valioso del episodio: **tu memoria de cada juego.**
 - [ ] Lista final de 10 confirmada (con posibles ajustes según anécdotas de Coco).
 - [ ] Orden definitivo (alfabético / del menos al más eclipsado / por Metacritic).
 - [ ] Día de grabación.
-- [ ] ¿Foto de los 10 cartuchos juntos como B-roll inicial?
+- [ ] ¿Foto de los 7 cartuchos juntos como B-roll inicial?
 - [ ] ¿Pinned comment con la lista completa + Metacritic? Recomendación: sí.
 
 ---

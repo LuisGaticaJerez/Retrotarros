@@ -19,18 +19,18 @@ Doc para copiar/pegar al subir el video. Español chileno neutro, con tildes. Ca
 ```
 Diez juegos de Nintendo 64 que fueron bien recibidos cuando salieron y que hoy se nombran poco 🎮 Esto es lo que pasa cuando un juego bueno nace al lado de un juego perfecto.
 
-Blast Corps con Metacritic 90, tapado por GoldenEye y Banjo, del mismo estudio. Wave Race 64 y su física del agua. Rayman 2, F-Zero X, Mario Tennis con 91 puntos.
+Blast Corps con Metacritic 90, tapado por GoldenEye y Banjo, del mismo estudio. Beetle Adventure Racing, que partió como un Need for Speed. Space Station Silicon Valley, del estudio que después fue Rockstar North. Rayman 2, F-Zero X e International Superstar Soccer '98 con 91 puntos.
 
 Cuéntanos en los comentarios cuál de estas jugaste y debería volver a la conversación.
 
 00:00 Cold open · diez juegos buenos y poco nombrados
 00:30 Setup · el criterio de la lista
-02:00 #10 Mario Tennis · 91 · el estigma Mario sports
-04:00 #9 Excitebike 64 · 88 · llegó tarde
+02:00 #10 Ogre Battle 64 · 82 · rol y estrategia en tiempo real
+04:00 #9 Space Station Silicon Valley · 83 · un microchip en animales robot
 05:30 #8 Mario Party 3 · 74 · la elección de cariño
 07:00 #7 Rayman 2 · 90 · Ubisoft hizo magia
-09:00 #6 1080° Snowboarding · 88 · y llegó Tony Hawk
-11:00 #5 Wave Race 64 · 92 · la física del agua
+09:00 #6 Beetle Adventure Racing · 90 · escarabajos y atajos
+11:00 #5 International Superstar Soccer '98 · 91 · el fútbol de Konami
 13:00 #4 Pilotwings 64 · 80 · olvidado por launch title
 14:30 #3 F-Zero X · 85 · eclipsado por Mario Kart
 16:00 #2 Jet Force Gemini · 80 · el shooter de Rare que casi nadie nombra
@@ -48,12 +48,12 @@ Retrotarros — Nostalgia + Juegos + Música.
 ## Hashtags adicionales (pool — preferir los MÁS MASIVOS, elegir 3-5)
 
 Masivos (alto volumen, primero): `#N64 #Nintendo64 #Retrogaming #JoyasOcultas #HiddenGems #Videojuegos`
-Nicho/relleno (opcional): `#BlastCorps #WaveRace64 #RetroTarros #Chile`
+Nicho/relleno (opcional): `#BlastCorps #OgreBattle64 #RetroTarros #Chile`
 
 ## Tags YouTube (keywords, separadas por coma)
 
 ```
-n64 joyas ocultas, blast corps, wave race 64, rayman 2 the great escape, f-zero x, jet force gemini, mario tennis n64, 1080 snowboarding, mario party 3, excitebike 64, pilotwings 64, retrogaming, retrotarros
+n64 joyas ocultas, blast corps, international superstar soccer 98, rayman 2 the great escape, f-zero x, jet force gemini, beetle adventure racing, space station silicon valley, mario party 3, ogre battle 64, pilotwings 64, retrogaming, retrotarros
 ```
 
 ---
@@ -67,7 +67,7 @@ n64 joyas ocultas, blast corps, wave race 64, rayman 2 the great escape, f-zero 
 ## Post para redes (TikTok / IG / X)
 
 ```
-Diez joyas ocultas del N64. Blast Corps con 90 en Metacritic, tapado por Banjo. Wave Race y sus olas. Buenos juegos de los que hoy se habla poco.
+Diez joyas ocultas del N64. Blast Corps con 90 en Metacritic, tapado por Banjo. Space Station Silicon Valley y sus animales robot. Buenos juegos de los que hoy se habla poco.
 
 Video completo en el canal. ¿Cuál jugaste tú?
 
@@ -104,4 +104,4 @@ Video completo en el canal. ¿Cuál jugaste tú?
 ---
 
 **Slug:** `n64-joyas-ocultas`
-**Última actualización:** 2026-08-11
+**Última actualización:** 2026-12-24
