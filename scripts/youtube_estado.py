@@ -24,14 +24,46 @@ DEST = REPO / "data" / "youtube"
 CANAL_UPLOADS = "UUMTWPCGLwJV1L262vCdCz9g"   # playlist de subidas del canal Retrotarros (UC... -> UU...)
 
 
-def leer_todo(yt) -> list[dict]:
-    ids, tok = [], None
+def leer_todo(yt, conocidos: dict[str, str] | None = None) -> list[dict]:
+    """Todos los videos del canal, una vez cada uno.
+
+    La lista de subidas de YouTube a veces repite videos entre paginas y deja otros afuera (visto desde el 2026-12-11: cada
+    repetido tapaba a uno que faltaba). Por eso se sacan los repetidos y los videos ya conocidos que la lista no trajo se
+    piden por id: si siguen en el canal se agregan, y si YouTube no los devuelve es que se borraron.
+    conocidos = {id: titulo}; por defecto, los de estado-canal.json y su historial."""
+    if conocidos is None:
+        conocidos = videos_conocidos()
+    crudos, tok = [], None
     while True:
         r = yt.playlistItems().list(part="contentDetails", playlistId=CANAL_UPLOADS, maxResults=50, pageToken=tok).execute()
-        ids += [i["contentDetails"]["videoId"] for i in r["items"]]
+        crudos += [i["contentDetails"]["videoId"] for i in r["items"]]
         tok = r.get("nextPageToken")
         if not tok:
             break
+    ids = list(dict.fromkeys(crudos))
+    faltan = [i for i in conocidos if i not in set(ids)]
+    out = _detalle(yt, ids + faltan)
+    vivos = {v["id"] for v in out}
+    recuperados = [i for i in faltan if i in vivos]
+    repetidos = len(crudos) - len(ids)
+    if recuperados:
+        print("AVISO: la lista de YouTube no traia estos videos y se pidieron por id:", [conocidos[i][:45] for i in recuperados])
+    if repetidos > len(recuperados):
+        print(f"AVISO: la lista trajo {repetidos} repetidos y solo se recuperaron {len(recuperados)}: puede faltar un video que nunca se habia visto.")
+    out.sort(key=lambda v: (v["publicacion_programada"] or v["subido"]), reverse=True)
+    return out
+
+
+def videos_conocidos() -> dict[str, str]:
+    """{id: titulo} de todos los videos vistos en corridas anteriores (historial y ultimo estado)."""
+    conocidos = {}
+    for p in [*sorted((DEST / "historial").glob("estado-*.json")), DEST / "estado-canal.json"]:
+        if p.exists():
+            conocidos.update({v["id"]: v["titulo"] for v in json.loads(p.read_text(encoding="utf-8"))["videos"]})
+    return conocidos
+
+
+def _detalle(yt, ids: list[str]) -> list[dict]:
     out = []
     for i in range(0, len(ids), 50):
         r = yt.videos().list(part="snippet,status,statistics,contentDetails", id=",".join(ids[i:i + 50])).execute()
@@ -41,7 +73,6 @@ def leer_todo(yt) -> list[dict]:
             estado = "publicado" if st["privacyStatus"] == "public" else ("programado" if pub_at else st["privacyStatus"])
             out.append({"id": it["id"], "titulo": sn["title"], "estado": estado, "privacidad": st["privacyStatus"], "publicacion_programada": pub_at,
                         "subido": sn["publishedAt"], "vistas": int(ss.get("viewCount", 0)), "duracion": it["contentDetails"]["duration"]})
-    out.sort(key=lambda v: (v["publicacion_programada"] or v["subido"]), reverse=True)
     return out
 
 
