@@ -1,15 +1,15 @@
 {
-  "fecha": "2026-12-23",
-  "generado": "2026-12-23T12:45:03+00:00",
+  "fecha": "2026-12-26",
+  "generado": "2026-12-26T14:06:33+00:00",
   "videos": [
     {
       "id": "UgYU8fik7eE",
       "titulo": "The Last of Us (2013): ¿sigue siendo la mejor historia del PS3? | RetroReseñas",
-      "estado": "programado",
-      "privacidad": "private",
-      "publicacion_programada": "2026-12-24T23:30:00Z",
-      "subido": "2026-12-23T04:02:00Z",
-      "vistas": 0,
+      "estado": "publicado",
+      "privacidad": "public",
+      "publicacion_programada": null,
+      "subido": "2026-12-24T23:30:28Z",
+      "vistas": 179,
       "duracion": "PT35M7S"
     },
     {
@@ -19,7 +19,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-22T23:30:30Z",
-      "vistas": 89,
+      "vistas": 417,
       "duracion": "PT33M20S"
     },
     {
@@ -29,7 +29,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-17T23:30:03Z",
-      "vistas": 65,
+      "vistas": 68,
       "duracion": "PT32M53S"
     },
     {
@@ -39,7 +39,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-16T00:07:42Z",
-      "vistas": 199,
+      "vistas": 202,
       "duracion": "PT30M41S"
     },
     {
@@ -49,7 +49,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-13T23:30:32Z",
-      "vistas": 341,
+      "vistas": 350,
       "duracion": "PT43M10S"
     },
     {
@@ -59,7 +59,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-10T23:30:35Z",
-      "vistas": 203,
+      "vistas": 204,
       "duracion": "PT33M10S"
     },
     {
@@ -69,7 +69,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-06T23:30:14Z",
-      "vistas": 583,
+      "vistas": 587,
       "duracion": "PT45M44S"
     },
     {
@@ -79,7 +79,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-03T23:30:30Z",
-      "vistas": 429,
+      "vistas": 430,
       "duracion": "PT26M9S"
     },
     {
@@ -89,7 +89,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-01T23:30:18Z",
-      "vistas": 909,
+      "vistas": 911,
       "duracion": "PT22M47S"
     },
     {
@@ -99,7 +99,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-30T02:18:47Z",
-      "vistas": 1296,
+      "vistas": 1298,
       "duracion": "PT41M18S"
     },
     {
@@ -109,7 +109,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-26T23:30:30Z",
-      "vistas": 164,
+      "vistas": 165,
       "duracion": "PT24M26S"
     },
     {
@@ -119,7 +119,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-24T23:30:03Z",
-      "vistas": 873,
+      "vistas": 875,
       "duracion": "PT31M32S"
     },
     {
@@ -129,7 +129,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-22T23:30:13Z",
-      "vistas": 442,
+      "vistas": 445,
       "duracion": "PT43M37S"
     },
     {
@@ -139,7 +139,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-19T23:30:37Z",
-      "vistas": 178,
+      "vistas": 179,
       "duracion": "PT23M21S"
     },
     {
@@ -149,7 +149,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-17T23:30:08Z",
-      "vistas": 191,
+      "vistas": 193,
       "duracion": "PT29M45S"
     },
     {
@@ -169,7 +169,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-12T23:30:22Z",
-      "vistas": 131,
+      "vistas": 132,
       "duracion": "PT17M40S"
     },
     {
@@ -189,7 +189,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-08T23:30:39Z",
-      "vistas": 85,
+      "vistas": 86,
       "duracion": "PT41M21S"
     },
     {
@@ -199,7 +199,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-11-06T00:03:10Z",
-      "vistas": 274,
+      "vistas": 275,
       "duracion": "PT32M15S"
     },
     {
@@ -239,7 +239,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-25T23:30:35Z",
-      "vistas": 245,
+      "vistas": 248,
       "duracion": "PT40M47S"
     },
     {
@@ -259,7 +259,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-20T23:30:35Z",
-      "vistas": 183,
+      "vistas": 184,
       "duracion": "PT23M37S"
     },
     {
@@ -269,7 +269,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-18T23:30:00Z",
-      "vistas": 1655,
+      "vistas": 1657,
       "duracion": "PT39M53S"
     },
     {
@@ -289,7 +289,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-13T23:30:25Z",
-      "vistas": 164,
+      "vistas": 165,
       "duracion": "PT23M57S"
     },
     {
@@ -299,7 +299,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-10-11T23:30:00Z",
-      "vistas": 933,
+      "vistas": 934,
       "duracion": "PT34M36S"
     },
     {
@@ -334,7 +334,7 @@
     },
     {
       "id": "hoUQHUQjTqE",
-      "titulo": "Doom: el juego que id Software regaló... y Nintendo tuvo que censurar | RetroReseñas",
+      "titulo": "Doom: el juego que id Software regaló y que llegó hasta el Super Nintendo | RetroReseñas",
       "estado": "publicado",
       "privacidad": "public",
       "publicacion_programada": null,
@@ -369,7 +369,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-09-24T23:30:23Z",
-      "vistas": 443,
+      "vistas": 444,
       "duracion": "PT11M39S"
     },
     {
@@ -379,7 +379,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-09-24T23:30:23Z",
-      "vistas": 443,
+      "vistas": 444,
       "duracion": "PT11M39S"
     },
     {
@@ -419,7 +419,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-09-17T23:30:34Z",
-      "vistas": 930,
+      "vistas": 931,
       "duracion": "PT11M28S"
     },
     {
@@ -429,7 +429,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-09-17T23:30:34Z",
-      "vistas": 930,
+      "vistas": 931,
       "duracion": "PT11M28S"
     },
     {
@@ -449,7 +449,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-09-13T23:30:35Z",
-      "vistas": 1124,
+      "vistas": 1125,
       "duracion": "PT37M38S"
     },
     {
@@ -489,7 +489,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-09-08T21:32:36Z",
-      "vistas": 35391,
+      "vistas": 35392,
       "duracion": "PT58S"
     },
     {
@@ -529,7 +529,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-08-31T00:30:14Z",
-      "vistas": 329,
+      "vistas": 331,
       "duracion": "PT39M19S"
     },
     {
@@ -619,7 +619,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-08-06T02:00:34Z",
-      "vistas": 138,
+      "vistas": 139,
       "duracion": "PT11M39S"
     },
     {
@@ -1019,7 +1019,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-06-01T02:00:22Z",
-      "vistas": 156,
+      "vistas": 159,
       "duracion": "PT43M31S"
     },
     {
@@ -1059,7 +1059,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-05-20T03:38:22Z",
-      "vistas": 109,
+      "vistas": 110,
       "duracion": "PT32M53S"
     },
     {
@@ -1079,7 +1079,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-05-16T02:00:06Z",
-      "vistas": 363,
+      "vistas": 364,
       "duracion": "PT25M28S"
     },
     {
