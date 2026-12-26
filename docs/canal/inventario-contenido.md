@@ -82,6 +82,10 @@
 > que **no están publicados en YouTube** (los únicos Top Peores publicados son N64, SNES y PS1). Se
 > restauraron desde el historial de git (`e3dbd5e^`), con capturas regeneradas y sync a Drive.
 
+> **Verificación con la API de YouTube: 2026-12-26** (110 publicados + 0 programados). Desde el
+> 2026-12-21 se publicaron las reseñas pedidas Warcraft: Orcs & Humans (mar 22 dic, 20:30) y The
+> Last of Us (jue 24 dic, 20:30). Nada programado. Todos los comentarios fijados están al día.
+
 ## Cómo leer esto
 
 - **Publicado** = está subido a YouTube ahora mismo (verificado en vivo).
@@ -97,7 +101,7 @@
 
 ### 1.0 Resumen
 
-> **Verificado con la API de YouTube el 2026-12-21** (108 videos publicados, 0 programados; sin cambios desde el 2026-12-18). Desde el 2026-12-04 se publicaron: Top 10 PS1 Más Caros (dom 6 dic), The Lost Vikings (jue 10 dic), Top 10 PS2 Top Mundial (dom 13 dic), Double Dragon (mar 15 dic, hora de Chile) y Captain Commando (jue 17 dic). Conteos recalculados contra `studio/` y la API; ya incluyen los packs de PS2, Wii, Wii U y Xbox 360 y las 4 reseñas nuevas (GoldenEye 007, GTA San Andreas, Devil May Cry, Shadow of the Colossus).
+> **Verificado con la API de YouTube el 2026-12-26** (110 videos publicados, 0 programados). Desde el 2026-12-04 se publicaron: Top 10 PS1 Más Caros (dom 6 dic), The Lost Vikings (jue 10 dic), Top 10 PS2 Top Mundial (dom 13 dic), Double Dragon (mar 15 dic, hora de Chile), Captain Commando (jue 17 dic), Warcraft: Orcs & Humans (mar 22 dic) y The Last of Us (jue 24 dic). Conteos recalculados contra `studio/` y la API.
 
 > **Actualizado el 2026-12-21 (reseña pedida por @antopopcake en la reseña de Double Dragon):** armada, sin grabar, la reseña `resena-the-last-of-us-pedido` (PS3, 2013, con Left Behind en la slide LA EXPANSION). En la colección está The Last of Us Remastered de PS4, no el de PS3. Es la reseña más nueva del canal por año.
 
@@ -107,14 +111,14 @@
 
 | Categoría | Armados | Publicados | Programados | Backlog sin fecha |
 |---|---:|---:|---:|---:|
-| Reseñas | 74 | 43 | 0 | 31 |
+| Reseñas | 75 | 45 | 0 | 30 |
 | Rankings (Top Mundial + Top Precios, Top Peores y Joyas ocultas por consola; los publicados que ya se retiraron siguen contados) | 57 | 24 | 0 | 33 |
 | Sagas de videojuegos | 13 | 1 | 0 | 12 |
 | Specials | 7 | 2 | 0 | 5 |
 | Curaduría N64-only | 5 | 0 | 0 | 5 |
 | RetroNotas | 3 | 0 | 0 | 3 |
 | Colecciones | 4 | 4 | 0 | 0 |
-| **TOTAL** | **163** | **74** | **0** | **89** |
+| **TOTAL** | **164** | **76** | **0** | **88** |
 
 Aparte, fuera de esta tabla: **Abriendo el tarro** (2 publicados: Arturo y Rodrigo; formato dependiente de
 invitado, no tiene "backlog" fijo) y **2 episodios G-OLD** archivados (versiones viejas
@@ -123,15 +127,15 @@ superadas, playlist muerta, no cuentan como activo). **Colecciones** (4 de 4 pub
 
 ---
 
-### 1.1 Programados (leídos de YouTube con la API, 2026-12-21)
+### 1.1 Programados (leídos de YouTube con la API, 2026-12-26)
 
 **Calendario de publicación: martes, jueves y domingo a las 20:30 (hora de Chile).** Se actualiza solo los lunes, miércoles y viernes (el día siguiente) con `scripts/youtube_estado.py` (datos en `data/youtube/estado-canal.json`). **Un video programado ya está grabado: no tocar su HTML ni sus textos.** En cada revisión se comprueba también que los publicados tengan su comentario fijado (`python scripts/youtube_comentarios.py --revisar`).
 
 | Publicación (hora de Chile) | Título | Contenido del repo |
 |---|---|---|
-| (ninguno) | Nada programado a 2026-12-21 | |
+| (ninguno) | Nada programado a 2026-12-26 | |
 
-**Grabado y todavía sin fecha de publicación:** nada conocido a 2026-12-21 aparte de los programados (confirmar con Luis si hay algo grabado que no esté en YouTube). La reseña de Mighty Morphin Power Rangers se publicó el 2026-10-20. Todo lo demás del backlog (resto de reseñas y rankings) sigue sin grabar y se puede actualizar.
+**Grabado y todavía sin fecha de publicación:** nada conocido a 2026-12-26 aparte de los programados (confirmar con Luis si hay algo grabado que no esté en YouTube). La reseña de Mighty Morphin Power Rangers se publicó el 2026-10-20. Todo lo demás del backlog (resto de reseñas y rankings) sigue sin grabar y se puede actualizar.
 
 Tras la publicación, esos HTML y kits se retiran del estudio como el resto de lo ya publicado (regla de 2026-10-09). Qué se retira, qué se exceptúa (rankings y reforges), pendientes y registro: `docs/canal/retiro-publicados.md`.
 
@@ -155,7 +159,7 @@ Tras la publicación, esos HTML y kits se retiran del estudio como el resto de l
 
 ### 1.2 Publicados (26 + Abriendo el Tarro + 2 G-OLD, más las Reseñas nuevas de abajo)
 
-**Reseñas (43) — API de YouTube 2026-12-18, del más reciente al más antiguo:** Captain Commando (17 dic), Double Dragon (15 dic), The Lost Vikings (pedida, 10 dic), Gears of War (Xbox 360, 3 dic), Commandos: Behind Enemy Lines (1 dic), Metal Slug (26 nov), Diablo (24 nov), Final Fight (19 nov), The Witcher (pedida, 17 nov), Contra (12 nov), Need for Speed Underground 2 (10 nov), The Legend of Zelda: Ocarina of Time (pedida, 5 nov), Yoshi's Island (3 nov), God of War (PS2, 29 oct), International Superstar Soccer (27 oct),
+**Reseñas (45) — API de YouTube 2026-12-26, del más reciente al más antiguo:** The Last of Us (pedida, 24 dic), Warcraft: Orcs & Humans (pedida, 22 dic), Captain Commando (17 dic), Double Dragon (15 dic), The Lost Vikings (pedida, 10 dic), Gears of War (Xbox 360, 3 dic), Commandos: Behind Enemy Lines (1 dic), Metal Slug (26 nov), Diablo (24 nov), Final Fight (19 nov), The Witcher (pedida, 17 nov), Contra (12 nov), Need for Speed Underground 2 (10 nov), The Legend of Zelda: Ocarina of Time (pedida, 5 nov), Yoshi's Island (3 nov), God of War (PS2, 29 oct), International Superstar Soccer (27 oct),
 Montezuma's Revenge (pedida), Mighty Morphin Power Rangers (pedida), Melee (pedida), Metal Warriors (pedida), Worms Armageddon (pedida), Samurai Shodown (pedida), Doom (pedida), King of Fighters '94,
 Battletoads, Super Mario World, Street Fighter II, Golden Axe, Metal Gear Solid (pedida),
 Chrono Trigger, The Legend of Zelda (pedida), Cadillacs and Dinosaurs (pedida), Jewel Master
@@ -184,11 +188,11 @@ Precios, GameCube Top Mundial, PS1 Top Mundial (dom 18 oct), N64 Top Peores (dom
 
 ---
 
-### 1.3 Backlog armado — listo para programar, sin fecha (89)
+### 1.3 Backlog armado — listo para programar, sin fecha (88)
 
-**Reseñas (31) — consolidado 2026-12-18 contra `studio/resenas/` (34 HTML, 3 ya publicados; sumadas desde el 2026-12-04: GoldenEye 007, GTA San Andreas, Devil May Cry, Shadow of the Colossus y las 3 Warcraft pedidas; Lost Vikings, Double Dragon y Captain Commando salen por publicadas; todas con slide LA TRAMA salvo The Sims, que se omite por decisión de Luis):** Age of Empires II (PC), Aladdin, Altered Beast, Counter-Strike (PC), Crash Bandicoot, Earthbound, Earthworm Jim, Fatal Fury, Halo: Combat Evolved (Xbox), JoJo's Bizarre Adventure (pedida), Kingdom Hearts (PS2), Kirby Super Star, A Link to the Past, Sonic the Hedgehog, Sonic the Hedgehog 2, Star Fox, The Sims (PC), más las 4 armadas el 2026-12-02 sin grabar (World of Warcraft pedida, The House of the Dead de arcade con póster, The Lost Vikings y Heroes of the Storm pedida). Más **7 reseñas de juegos de origen arcade armadas el 2026-11-22**, con el póster oficial del arcade como imagen principal y gráfica nueva (PR 30 a 36, ya en master y en Drive, sin grabar): Tumble Pop (arcade 1991, port Game Boy), Snow Bros., Michael Jackson's Moonwalker (arcade y Mega Drive, 1990), Bubble Bobble (arcade 1986), Double Dragon (arcade 1987) y Captain Commando (la séptima de la tanda, Metal Slug, se publicó el 26 nov). Tumble Pop, Moonwalker y Captain Commando tienen aún el "Sigue con" por elegir al publicar; a las siete les falta `proxima` tras grabar. Ya publicadas y retiradas del estudio: Gears of War, Commandos, Diablo, Metal Slug, Contra, Final Fight, The Witcher, Yoshi's Island, Ocarina of Time, Need for Speed: Underground 2, Mighty Morphin Power Rangers, Metal Warriors, Melee, Montezuma's Revenge, International Superstar Soccer y God of War (PS2).
+**Reseñas (30) — consolidado 2026-12-26 contra `studio/resenas/` (32 HTML; 2 ya publicados y pendientes de retiro: The Last of Us y Warcraft: Orcs & Humans; todas con slide LA TRAMA salvo The Sims, que se omite por decisión de Luis):** Age of Empires II (PC), Aladdin, Altered Beast, Counter-Strike (PC), Crash Bandicoot, Devil May Cry, Earthbound, Earthworm Jim, Fatal Fury, GoldenEye 007, GTA San Andreas, Halo: Combat Evolved (Xbox), JoJo's Bizarre Adventure (pedida), Kingdom Hearts (PS2), Kirby Super Star, A Link to the Past, Shadow of the Colossus, Sonic the Hedgehog, Sonic the Hedgehog 2, Star Fox, The Sims (PC), The House of the Dead (arcade, con póster), Heroes of the Storm (pedida), World of Warcraft (pedida), Warcraft II y Warcraft III (pedidas). Más **4 reseñas de juegos de origen arcade armadas el 2026-11-22**, con el póster del arcade y gráfica nueva: Tumble Pop, Snow Bros., Michael Jackson's Moonwalker y Bubble Bobble. Tumble Pop y Moonwalker tienen aún el "Sigue con" por elegir al publicar; a las cuatro les falta `proxima` tras grabar.
 
-**Rankings (33) — consolidado 2026-12-18 contra `studio/rankings/` (Dreamcast Top Mundial y PS1 Joyas ocultas ya se publicaron y se retiraron; PS1 Top Precios y PS2 Top Mundial se publicaron y esperan retiro):**
+**Rankings (33) — consolidado 2026-12-18 contra `studio/rankings/` (Dreamcast Top Mundial, PS1 Joyas ocultas, PS1 Top Precios y PS2 Top Mundial ya se publicaron y se retiraron):**
 - **Top Mundial (6):** Atari 8-bit, Saturn, Xbox, Wii, Wii U y Xbox 360.
 - **Top Precios (10):** Atari 8-bit, Dreamcast, GameCube, Mega Drive, PS2, PS Vita, Saturn, Wii, Wii U y Xbox 360 (Top Precios con la auditoría canon de grial y rarezas aplicada).
 - **Top Peores (11):** Atari 2600 (el piloto del formato, restaurado el 2026-11-22), Dreamcast, Game Boy (restaurado el 2026-11-22), GameCube, Mega Drive, NES, PS2, Saturn, Wii, Wii U y Xbox 360 (Saturn relaja la regla NTSC USA con 2 juegos solo Japón, avisado en pantalla). Todos con gráfica nueva y notas largas; ver sus pautas en `docs/pautas/`.
@@ -260,12 +264,12 @@ se publica tal cual.
 
 ## 3. La brecha principal: se produce más rápido de lo que se publica
 
-- **Sagas:** 12 armadas, 1 publicada (11 de backlog) — **sigue siendo la brecha más
-  grande del canal**, sin cambios desde julio.
-- **Reseñas:** 67 armadas, 40 publicadas, 0 programadas y 27 de backlog sin
+- **Sagas:** 13 armadas, 1 publicada (12 de backlog) — **sigue siendo la brecha más
+  grande del canal** en proporción.
+- **Reseñas:** 75 armadas, 45 publicadas, 0 programadas y 30 de backlog sin
   fecha — el formato que más rápido está publicando, y aun así sigue siendo el mayor
-  backlog en volumen absoluto tras sumar las 7 de arcade.
-- **Rankings:** 42 armados, 22 publicados, 0 programados y 20 de backlog.
+  backlog junto con los rankings.
+- **Rankings:** 57 armados, 24 publicados, 0 programados y 33 de backlog.
 - **Specials:** 7 armados, 2 publicados, 5 de backlog (con los dos de juegos de película).
 - **Curaduría N64:** 5 armados, 0 publicados — sigue sin casa en el menú de playlists.
 - **RetroNotas:** 3 armadas, 0 publicadas — formato nuevo, sin playlist propia todavía.
