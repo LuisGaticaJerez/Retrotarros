@@ -4,6 +4,8 @@
 
 Se publica el domingo 3 de enero de 2027, 20:30. Los capítulos salen de recopilatorio-v2.mp4 con la primera intro (30,8 s) puesta entera en lugar de su placa. Si en CapCut se recorta algo, hay que correrlos.
 
+**Miniatura:** `studio/resenas/img/thumbnails/recopilatorio-numeros-1-2026-thumb.png` (aprobada por Luis el 2026-12-28)
+
 ## Títulos sugeridos (elegir uno)
 
 1. **Los 24 NÚMEROS 1 de 2026: de los peores a los mejores juegos retro** (Recomendado)
