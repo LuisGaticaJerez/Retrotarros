@@ -1,7 +1,8 @@
 # Recopilatorio: los numeros 1 de 2026
 
 Se publica el domingo 3 de enero de 2027. Orden de edicion: pieza de TarroBot, tramo del video, y si hay pieza "b", TarroBot otra vez.
-Los tiempos salen de los subtitulos automaticos: afinar cada corte de oido.
+Version aprobada por Luis el 2026-12-28: recopilatorio-v2.mp4, 38:36 (39:41 con las dos intros). Varios cortes quedaron mas largos que los de este guion, para no dejar ideas a medias: los finales estan en `por editar\Recopilatorio numeros 1 2026\tramos-v2\lista-tramos.txt`, en el PC.
+Primera intro al comienzo y ultima intro al final. Los tramos van dentro del marco `studio/templates/marco-tarrovision-ancho.png` (video debajo, centrado, escala 89 %), con estatica entre TarroBot y cada tramo. 21 de los 24 tramos ya traen musica mezclada con las voces.
 
 ## 00 · LOS NUMEROS 1 DE 2026
 
