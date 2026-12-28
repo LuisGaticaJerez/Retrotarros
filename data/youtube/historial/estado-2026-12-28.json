@@ -1,6 +1,6 @@
 {
   "fecha": "2026-12-28",
-  "generado": "2026-12-28T17:12:53+00:00",
+  "generado": "2026-12-28T19:14:20+00:00",
   "videos": [
     {
       "id": "UgYU8fik7eE",
@@ -9,7 +9,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-24T23:30:28Z",
-      "vistas": 369,
+      "vistas": 372,
       "duracion": "PT35M7S"
     },
     {
@@ -19,7 +19,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-22T23:30:30Z",
-      "vistas": 418,
+      "vistas": 419,
       "duracion": "PT33M20S"
     },
     {
@@ -89,7 +89,7 @@
       "privacidad": "public",
       "publicacion_programada": null,
       "subido": "2026-12-01T23:30:18Z",
-      "vistas": 917,
+      "vistas": 918,
       "duracion": "PT22M47S"
     },
     {
@@ -373,26 +373,6 @@
       "duracion": "PT11M39S"
     },
     {
-      "id": "nfWhA1bcO3Y",
-      "titulo": "Yoshi estuvo 5 años esperando este juego para nacer | RetroReseñas: Super Mario World",
-      "estado": "publicado",
-      "privacidad": "public",
-      "publicacion_programada": null,
-      "subido": "2026-09-24T23:30:23Z",
-      "vistas": 444,
-      "duracion": "PT11M39S"
-    },
-    {
-      "id": "FV5PEI6LaHs",
-      "titulo": "Street Fighter 2: El juego que Capcom no le tenia Fe | RetroReseñas",
-      "estado": "publicado",
-      "privacidad": "public",
-      "publicacion_programada": null,
-      "subido": "2026-09-22T23:30:26Z",
-      "vistas": 702,
-      "duracion": "PT13M47S"
-    },
-    {
       "id": "FV5PEI6LaHs",
       "titulo": "Street Fighter 2: El juego que Capcom no le tenia Fe | RetroReseñas",
       "estado": "publicado",
@@ -423,16 +403,6 @@
       "duracion": "PT11M28S"
     },
     {
-      "id": "kXYLtNJhGsQ",
-      "titulo": "El juego que Sega inspiró en las películas de Conan | RetroReseñas Golden Axe",
-      "estado": "publicado",
-      "privacidad": "public",
-      "publicacion_programada": null,
-      "subido": "2026-09-17T23:30:34Z",
-      "vistas": 931,
-      "duracion": "PT11M28S"
-    },
-    {
       "id": "OxgvNe4iYM0",
       "titulo": "Metal Gear Solid: el juego que popularizó el sigilo | RetroReseñas",
       "estado": "publicado",
@@ -451,16 +421,6 @@
       "subido": "2026-09-13T23:30:35Z",
       "vistas": 1125,
       "duracion": "PT37M38S"
-    },
-    {
-      "id": "BwORaLTNdv8",
-      "titulo": "Chrono Trigger: el RPG de un viaje de 4 días entre 3 leyendas | RetroReseñas",
-      "estado": "publicado",
-      "privacidad": "public",
-      "publicacion_programada": null,
-      "subido": "2026-09-10T23:30:14Z",
-      "vistas": 142,
-      "duracion": "PT13M48S"
     },
     {
       "id": "BwORaLTNdv8",
@@ -541,6 +501,46 @@
       "subido": "2026-08-30T00:00:04Z",
       "vistas": 22095,
       "duracion": "PT1M6S"
+    },
+    {
+      "id": "p-7JlgwN-_A",
+      "titulo": "Coleccion Mortal Kombat",
+      "estado": "publicado",
+      "privacidad": "public",
+      "publicacion_programada": null,
+      "subido": "2026-08-28T22:01:46Z",
+      "vistas": 27925,
+      "duracion": "PT1M2S"
+    },
+    {
+      "id": "geqtJjvYw7I",
+      "titulo": "Top Gear: el juego de carreras que crecio con toda Latinoamerica | RetroReseñas",
+      "estado": "publicado",
+      "privacidad": "public",
+      "publicacion_programada": null,
+      "subido": "2026-08-28T00:30:26Z",
+      "vistas": 891,
+      "duracion": "PT14M47S"
+    },
+    {
+      "id": "Ub33C3AjKKU",
+      "titulo": "Pokémon Rojo/Azul: ¿envejeció bien el juego que inventó \"atraparlos a todos\"? | RetroReseñas",
+      "estado": "publicado",
+      "privacidad": "public",
+      "publicacion_programada": null,
+      "subido": "2026-08-26T00:30:15Z",
+      "vistas": 487,
+      "duracion": "PT15M21S"
+    },
+    {
+      "id": "ae8ZUFLveyI",
+      "titulo": "Atari 2600: el Top 10 mundial según la crítica 🕹️",
+      "estado": "publicado",
+      "privacidad": "public",
+      "publicacion_programada": null,
+      "subido": "2026-08-24T00:30:33Z",
+      "vistas": 291,
+      "duracion": "PT37M32S"
     },
     {
       "id": "RkRTO4KBRBg",
