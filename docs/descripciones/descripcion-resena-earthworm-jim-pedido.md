@@ -24,6 +24,10 @@ Esta reseña nos la pidió @joelaraneda142 en el video de The Last of Us. ¡Grac
 
 🔔 Suscríbete a RETROTARROS para más reseñas retro — nostalgia + juegos + música.
 
+Sigue con: Donkey Kong Country y sus gráficos del futuro https://youtu.be/vcxs-epemtg
+Y el ranking: las joyas ocultas de Super Nintendo https://youtu.be/8IrmXyGd9-8
+Todas las reseñas: https://www.youtube.com/playlist?list=PLOBtQJdDMEDA
+
 #RetroReseñas #EarthwormJim #MegaDrive #Retrogaming #Retrotarros
 ```
 
