@@ -4,13 +4,23 @@
   "01": {
    "minutos": 1,
    "guion": [
+    "Este pedido llego hace un rato, y viene con anecdota de colegio.",
+    "@joelaraneda142 nos escribio: 'Wena, Coco. Llegaba tarde a la escuela y vivia al lado. Chicos, una reseña de Earthworm Jim'.",
+    "Vivir al lado y llegar tarde igual. Eso ya es talento.",
+    "[PAUSA: preguntarle a Coco por esa anecdota]",
+    "Gracias, Joel. La lombriz con traje espacial es toda tuya."
+   ]
+  },
+  "02": {
+   "minutos": 1,
+   "guion": [
     "Groovy.",
     "Hoy en la reseña retrotarristica: Earthworm Jim. El plataformas mas absurdo de los noventa. Una lombriz con un traje espacial, que dispara, que usa su propio cuerpo como latigo, y que en el primer nivel... lanza una vaca al espacio.",
     "Y el dato para partir: el que invento a Jim, Doug TenNapel, no solo lo dibujo y diseño los niveles. Tambien le puso la voz.",
     "Hoy vamos a ver como nacio, como se juega, y si este gusano envejecio bien."
    ]
   },
-  "02": {
+  "03": {
    "minutos": 2,
    "guion": [
     "La ficha. Earthworm Jim salio en 1994, en Sega Genesis y en Super Nintendo, desarrollado en paralelo para las dos consolas. A Japon llego en 1995, en Super Famicom.",
@@ -20,7 +30,7 @@
     "Ojo, que hay una diferencia: a la de Super Nintendo le falta un nivel que si tiene la de Genesis, Intestinal Distress. Ya vamos a llegar a eso."
    ]
   },
-  "03": {
+  "04": {
    "minutos": 3,
    "guion": [
     "Para entender a Jim hay que conocer a David Perry. Escribio su primer juego en 1982, a los quince años, en un Sinclair ZX81, en Irlanda del Norte. A los diecisiete se fue a Londres a hacer juegos para el ZX Spectrum.",
@@ -42,7 +52,7 @@
     "Y la vaca tiene su historia: David Perry cuenta que la gente creia que el estaba obsesionado con las vacas, porque le empezaron a regalar cosas de vacas. Y el chiste crecio solo."
    ]
   },
-  "04": {
+  "05": {
    "minutos": 3.5,
    "guion": [
     "La trama. Jim es una lombriz comun y corriente. Hasta que cae del espacio un super traje cibernetico, y aterriza justo encima de el.",
@@ -56,7 +66,7 @@
     "Todo es parodia y comedia, de principio a fin. No hay ninguna pretension de historia seria, y ese es justamente el gancho."
    ]
   },
-  "05": {
+  "06": {
    "minutos": 2.5,
    "guion": [
     "La comparativa: a la izquierda, Genesis. A la derecha, Super Nintendo. Mismo juego, mismo año, y hechos al mismo tiempo. Shiny creo su propio lenguaje de programacion para hacerlo en las dos consolas a la vez.",
@@ -68,7 +78,7 @@
     "¿Ustedes cual jugaron? ¿La de Genesis o la de Super Nintendo?"
    ]
   },
-  "06": {
+  "07": {
    "minutos": 5.5,
    "guion": [
     "Vamos a como se juega.",
@@ -87,7 +97,7 @@
     "[PAUSA: improvisa con tu nivel favorito o con el que mas te costo]"
    ]
   },
-  "07": {
+  "08": {
    "minutos": 2.5,
    "guion": [
     "Y ahora, trucos y tecnicas. Y Earthworm Jim es un juego que se toma en broma hasta sus propios trucos.",
@@ -96,12 +106,12 @@
     "[PAUSA: mostrar a Jim planeando en la TarroVision]",
     "Segundo, los codigos de pausa. En Super Nintendo, pones pausa y metes una secuencia de botones. Hay para todo: energia llena, municion, vidas extra, y hasta para saltarte el nivel.",
     "Y hay un modo trampa completo, con invencibilidad y eleccion de nivel. Eso si, la guia advierte que con ese modo puede que no te deje terminar el juego.",
-    "Y tercero, el mas Earthworm Jim de todos: el codigo trampa. Uno de los codigos de la lista, Y, A, B, B, A, Y, A, B, B, A, no hace absolutamente nada. Es una broma.",
+    "Y tercero, el mas Earthworm Jim de todos: el codigo trampa. Hay una secuencia que parece un truco, pero al meterla no te regala nada: te sale un mensaje en broma.",
     "O sea, los desarrolladores sabian que la gente iba a buscar codigos, y les dejaron uno de mentira. Muy en el humor de este gusano.",
     "[PAUSA: preguntarle a Coco si jugaba con codigos o a la mala]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 4.5,
    "guion": [
     "Graficos y sonido. Y aqui hay una conexion con el Aladdin de Genesis.",
@@ -116,7 +126,7 @@
     "[PAUSA: dejar sonar un tema del juego]"
    ]
   },
-  "09": {
+  "10": {
    "minutos": 2,
    "guion": [
     "El veredicto.",
@@ -130,7 +140,7 @@
     "Nuestro veredicto: MEMORABLE."
    ]
   },
-  "10": {
+  "11": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿jugaste la version con o sin el nivel Intestinal Distress? ¿Y te acuerdas de la vaca?",
