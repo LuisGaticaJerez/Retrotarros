@@ -4,13 +4,23 @@
   "01": {
    "minutos": 1,
    "guion": [
+    "Este pedido viene de un fanatico de la saga.",
+    "@arturomolina6223 nos escribio: 'Hola Retrotarros, cuando hablamos de Halo, soy fanatico sobre todo de Halo Reach'.",
+    "Arturo, hoy partimos por el principio: el primer Halo.",
+    "Reach tiene su turno despues, tal como te respondimos en los comentarios.",
+    "[PAUSA: preguntar quien jugo Halo y en que pantalla dividida]"
+   ]
+  },
+  "02": {
+   "minutos": 1,
+   "guion": [
     "¿Te acuerdas de las tardes en pantalla dividida, con el Warthog volcado y alguien gritando por la escopeta?",
     "Hoy en la reseña retrotarristica: Halo: Combat Evolved.",
     "El juego que le dio una razon de existir a la Xbox. Y un dato para partir: Halo no iba a ser un shooter, ni un juego de Xbox. Empezo como un juego de estrategia en tiempo real.",
     "Hoy vamos a ver como se hizo, contra el reloj, como se juega, y por que tantos lo seguimos recordando con un control de Xbox en la mano."
    ]
   },
-  "02": {
+  "03": {
    "minutos": 2,
    "guion": [
     "Vamos a la ficha. Halo salio el 15 de noviembre de 2001 en Norteamerica, el mismo dia que la Xbox. Lo hizo Bungie y lo publico Microsoft Game Studios.",
@@ -24,7 +34,7 @@
     "[Mostrar Halo 4 y Halo Infinite a camara]"
    ]
   },
-  "03": {
+  "04": {
    "minutos": 3,
    "guion": [
     "Para entenderlo hay que volver a 1997. Bungie venia de Marathon y de la saga Myth, y empezo un juego de estrategia en tiempo real.",
@@ -43,7 +53,7 @@
     "Y aun asi, ese juego hecho contra el reloj termino cambiando los shooters en consola."
    ]
   },
-  "04": {
+  "05": {
    "minutos": 3.5,
    "guion": [
     "Vamos con la historia.",
@@ -60,7 +70,7 @@
     "[PAUSA: si quieren comentar el giro del anillo o los Flood, avisar antes de spoilers (apuntes)]"
    ]
   },
-  "05": {
+  "06": {
    "minutos": 2.5,
    "guion": [
     "Ahora lo comparamos consigo mismo: el original de Xbox, de 2001, contra Halo Anniversary, de Xbox 360, de 2011.",
@@ -72,7 +82,7 @@
     "¿Con cual se quedan? ¿Los graficos clasicos o los nuevos?"
    ]
   },
-  "06": {
+  "07": {
    "minutos": 5.5,
    "guion": [
     "Vamos a lo importante: como se juega.",
@@ -98,7 +108,7 @@
     "[PAUSA: improvisa con sus recuerdos de pantalla dividida o de LAN]"
    ]
   },
-  "07": {
+  "08": {
    "minutos": 2.5,
    "guion": [
     "Y ahora, trucos y tecnicas. Y en Halo, la comunidad tiene un arma de culto: la pistola.",
@@ -113,7 +123,7 @@
     "[PAUSA: preguntarle a Coco si jugaba con pistola o con rifle]"
    ]
   },
-  "08": {
+  "09": {
    "minutos": 4.5,
    "guion": [
     "Vamos a los graficos y el sonido.",
@@ -130,7 +140,7 @@
     "[PAUSA: dejar sonar el tema principal unos segundos]"
    ]
   },
-  "09": {
+  "10": {
    "minutos": 2,
    "guion": [
     "Llegamos al veredicto.",
@@ -146,7 +156,7 @@
     "Nuestro veredicto: IMPRESCINDIBLE."
    ]
   },
-  "10": {
+  "11": {
    "minutos": 1,
    "guion": [
     "Cuentanos en los comentarios: ¿con quien lo jugaban en pantalla dividida? ¿Y cual era su mapa favorito?",
