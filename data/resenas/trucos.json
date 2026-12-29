@@ -1967,5 +1967,176 @@
    "https://tcrf.net/Superman_(Nintendo_64)",
    "https://speedrun.com/superman_64/guides/zuw1a"
   ]
+ },
+ "resena-ratchet-and-clank-going-commando-pedido": {
+  "trucos": [
+   [
+    "ARMAS DE REGRESO",
+    "Con una partida guardada del primer juego, algunas armas vuelven gratis"
+   ],
+   [
+    "USALAS PARA CRECER",
+    "Cada arma sube de nivel disparando: rota las que estan por subir"
+   ],
+   [
+    "MODO DESAFIO",
+    "Al terminar conservas tus armas y compras versiones Mega"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS Y TECNICAS",
+   "lineas": [
+    "Armas de regreso: partida del primer Ratchet en la memory card; las consigues en el planeta Barlow y no suben a Ultra (Ratchet and Clank Wiki; Wikipedia).",
+    "Modo desafio: versiones Mega y multiplicador de tuercas mientras no te peguen (Ratchet and Clank Wiki)."
+   ],
+   "cue": "Mostrar un arma subiendo de nivel en pantalla."
+  },
+  "guion": [
+   "Vamos con los trucos, que este juego premia a los ordenados.",
+   "Primero: si todavia tienes en la memory card tu partida del primer Ratchet, no la borres. Este juego la reconoce y te deja recuperar gratis algunas armas de antes.",
+   "Ojo que esas armas clasicas no suben de nivel como las nuevas, pero sirven para partir con ventaja.",
+   "Segundo: la tecnica de oro es rotar armas. Cada una junta experiencia solo cuando la usas. Si una esta a punto de subir, usa esa.",
+   "[PAUSA: mostrar la barra de experiencia]",
+   "Y guarda las mas fuertes para los jefes, con la municion llena.",
+   "Tercero: cuando terminas la historia viene el modo desafio. Te quedas con tus armas y puedes comprar las versiones Mega.",
+   "En ese modo hay ademas un premio por jugar limpio: mientras no te peguen, las tuercas se multiplican.",
+   "O sea, el que esquiva bien se hace millonario.",
+   "Cuentanos cual fue tu multiplicador mas alto."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://ratchetandclank.fandom.com/wiki/Ratchet_%26_Clank_2",
+   "https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Going_Commando"
+  ]
+ },
+ "resena-the-lord-of-the-rings-the-two-towers-pedido": {
+  "trucos": [
+   [
+    "BUSCA EL PERFECT",
+    "Encadena golpes: un Perfect entrega el doble de experiencia"
+   ],
+   [
+    "CODIGOS EN PAUSA",
+    "Con L1, L2, R1 y R2 apretados se recupera salud y municion"
+   ],
+   [
+    "PREMIOS ESCONDIDOS",
+    "Terminar el juego abre la Torre de Orthanc y nuevos codigos"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS Y TECNICAS",
+   "lineas": [
+    "Pausa y manten L1+L2+R1+R2: salud Triangulo, Abajo, X, Arriba; municion X, Abajo, Triangulo, Arriba; mas 1000 de experiencia X, Abajo, Abajo, Abajo (GameGenie y Level80).",
+    "Tras terminar el juego: invencibilidad Triangulo, Cuadrado, X, Circulo; enemigos chicos Triangulo, Triangulo, X, X (mismas fuentes).",
+    "Torre de Orthanc: terminar el juego con un personaje en nivel 10 (GameGenie; Level80 dice con Aragorn)."
+   ],
+   "cue": "Mostrar un Perfect y despues el codigo de salud."
+  },
+  "guion": [
+   "Vamos con los trucos.",
+   "La tecnica principal no es un codigo: es el Perfect. Si encadenas golpes sin parar y variando, la nota sube, y en Perfect la experiencia se duplica.",
+   "Eso significa mas combos comprados antes, y el resto del juego se pone mas facil.",
+   "[PAUSA: mostrar la nota en pantalla]",
+   "Ahora si, los codigos. Pones pausa y dejas apretados L1, L2, R1 y R2.",
+   "Para recuperar salud: Triangulo, Abajo, X, Arriba.",
+   "Para recuperar municion: X, Abajo, Triangulo, Arriba.",
+   "Y para mil puntos de experiencia: X y tres veces Abajo.",
+   "[PAUSA: probar el de salud]",
+   "Cuando terminas el juego se abren cosas mas locas, como la invencibilidad o los enemigos chiquititos.",
+   "Y ademas se desbloquea un nivel escondido, la Torre de Orthanc.",
+   "Cuentanos si usabas los codigos o los guardabas para la emergencia."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://gamegenie.com/cheats/ps2/lotrtt.html",
+   "https://www.level80.co.uk/ps2_lord_of_the_rings_the_two_towers_cheats.htm",
+   "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers_(video_game)"
+  ]
+ },
+ "resena-the-legend-of-zelda-the-wind-waker-pedido": {
+  "trucos": [
+   [
+    "GIRO HURACAN",
+    "Junta diez emblemas de caballero y llevalos con Orca"
+   ],
+   [
+    "BOTELLA VACIA",
+    "Sirve para devolver las esferas de Phantom Ganon"
+   ],
+   [
+    "PARAR Y SALTAR",
+    "Cuando aparece el aviso, contraataca y rompe la defensa"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS Y TECNICAS",
+   "lineas": [
+    "Hurricane Spin: Orca, en la isla Outset, lo enseña al entregar 10 Knight's Crests; gasta magia y Link queda mareado un momento (Zelda Dungeon; Zelda Wiki de Fandom).",
+    "Phantom Ganon: sus esferas se devuelven con la espada o con una botella vacia (StrategyWiki; Zelda Wiki de Fandom).",
+    "Darknut: parar apuntando a la cabeza para sacar el casco, o a la union de la espalda para sacar la armadura (StrategyWiki)."
+   ],
+   "cue": "Mostrar el giro huracan."
+  },
+  "guion": [
+   "Vamos con los trucos y tecnicas.",
+   "Primero, el mas lucido: el Giro Huracan. Hay que juntar diez emblemas de caballero y llevarselos a Orca, en la isla de partida.",
+   "Se carga como el giro normal y sale un torbellino que limpia a todos. Eso si, gasta magia y Link queda mareado un ratito.",
+   "[PAUSA: mostrar el giro]",
+   "Segundo, el truco que parece broma: contra Phantom Ganon, las esferas de energia se devuelven con la espada, pero tambien con una botella vacia.",
+   "Si, una botella. Es un guiño que viene de Zelda anteriores.",
+   "Tercero: contra los caballeros con armadura, no sirve pegar a lo loco. Hay que esperar el aviso y contraatacar.",
+   "Con eso se les saca primero el casco o la armadura, y despues ya se les puede atacar normal.",
+   "[PAUSA: pelear con un Darknut]",
+   "Cuentanos si ya sabias el de la botella."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.zeldadungeon.net/wiki/Hurricane_Spin",
+   "https://strategywiki.org/wiki/The_Legend_of_Zelda:_The_Wind_Waker/Enemies",
+   "https://zelda.fandom.com/wiki/Phantom_Ganon"
+  ]
+ },
+ "resena-predator-concrete-jungle-pedido": {
+  "trucos": [
+   [
+    "IMITA VOCES",
+    "En primera persona atrae al enemigo y esperalo desde arriba"
+   ],
+   [
+    "CAMBIA DE VISION",
+    "Termica y escaneres muestran lo que a simple vista no se ve"
+   ],
+   [
+    "TRAJE CAZADOR",
+    "Vence al jefe irlandes de Midsummer Night's Massacre"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS Y TECNICAS",
+   "lineas": [
+    "Traje Jungle Hunter: matar al jefe irlandes en la mision Midsummer Night's Massacre (GameFAQs y SuperCheats coinciden).",
+    "Las misiones extra dan trajes, armas y mejoras de vida (GameFAQs, SuperCheats y Wikipedia).",
+    "Imitacion de voz y sonidos en primera persona (Wikipedia)."
+   ],
+   "cue": "Mostrar una emboscada con voz imitada."
+  },
+  "guion": [
+   "Vamos con las tecnicas de cazador.",
+   "La primera es la mas entretenida: en primera persona puedes imitar voces y sonidos. El enemigo va a mirar, y tu lo estas esperando.",
+   "[PAUSA: mostrar la emboscada]",
+   "La segunda: no quedarse con una sola vision. La termica muestra calor, y los escaneres muestran cosas que a simple vista pasan piola.",
+   "Antes de saltar, un barrido rapido.",
+   "Tercera, para los coleccionistas de trajes: en la mision Midsummer Night's Massacre hay un jefe irlandes. Al vencerlo se desbloquea el traje del cazador de la selva, el de la primera pelicula.",
+   "[PAUSA: mostrar el traje]",
+   "Y las misiones extra tambien entregan trajes, armas y mas vida, asi que no se las salten.",
+   "Cuentanos cual traje usabas."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://gamefaqs.gamespot.com/ps2/920520-predator-concrete-jungle/cheats",
+   "https://www.supercheats.com/playstation2/predatorconcretejungle.htm",
+   "https://en.wikipedia.org/wiki/Predator:_Concrete_Jungle"
+  ]
  }
 }
