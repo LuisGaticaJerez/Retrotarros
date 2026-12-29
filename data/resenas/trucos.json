@@ -556,7 +556,7 @@
    "https://www.giantbomb.com/captain-commando/3030-9663/guide/"
   ]
  },
- "resena-earthworm-jim": {
+ "resena-earthworm-jim-pedido": {
   "trucos": [
    [
     "CABEZA HELICOPTERO",
@@ -568,7 +568,7 @@
    ],
    [
     "EL CODIGO TRAMPA",
-    "Uno de los codigos es una broma: no hace nada"
+    "Uno de los codigos es una broma: solo sale un mensaje"
    ]
   ],
   "notas": {
@@ -577,7 +577,7 @@
     "Helicoptero: apretando salto repetido en el aire, la cabeza de Jim gira como helice y lo hace bajar suave (StrategyWiki, Earthworm Jim/Controls). Clave para corregir saltos largos y caidas.",
     "Codigos de pausa en SNES (Ethereal Games): Energia llena: A+X, B, A, B, B, X+Y, B, A. Municion llena: A, B, B+L, B, X, A, X, X. Vida extra: B+X, B, B, B, A, A, X, A. Saltar nivel: A, B, X, A, A+X, B+X, B+X, A+X.",
     "Modo trampa en SNES: izquierda+A, B, X, A, A, B, X, A, Start. Abre invencibilidad, eleccion de nivel y vista del mapa. Ethereal Games advierte que puede impedir terminar el juego.",
-    "El codigo trampa: Y, A, B, B, A, Y, A, B, B, A esta listado como Wrong Cheat Code: no hace nada. Una broma del propio juego, muy en el tono de Earthworm Jim.",
+    "El codigo trampa no activa nada: muestra un mensaje en broma dirigido a Nick Jones, programador del juego (TCRF). La secuencia difiere segun la fuente: TCRF da Y, A, B, B, A, Y, A, B y la lista de trucos agrega B, A al final. Probarla en la consola antes de grabar.",
     "En Genesis los codigos son otros (secuencias distintas): si se graba con la version de Genesis, verificar antes en la consola.",
     "Hay codigos para ir directo a cada nivel: What the Heck, Down the Tubes, Snot a Problem, For Pete's Sake, Buttville, Andy Asteroids y Who Turned Out the Light."
    ],
@@ -590,7 +590,7 @@
    "[PAUSA: mostrar a Jim planeando en la TarroVision]",
    "Segundo, los codigos de pausa. En Super Nintendo, pones pausa y metes una secuencia de botones. Hay para todo: energia llena, municion, vidas extra, y hasta para saltarte el nivel.",
    "Y hay un modo trampa completo, con invencibilidad y eleccion de nivel. Eso si, la guia advierte que con ese modo puede que no te deje terminar el juego.",
-   "Y tercero, el mas Earthworm Jim de todos: el codigo trampa. Uno de los codigos de la lista, Y, A, B, B, A, Y, A, B, B, A, no hace absolutamente nada. Es una broma.",
+   "Y tercero, el mas Earthworm Jim de todos: el codigo trampa. Hay una secuencia que parece un truco, pero al meterla no te regala nada: te sale un mensaje en broma.",
    "O sea, los desarrolladores sabian que la gente iba a buscar codigos, y les dejaron uno de mentira. Muy en el humor de este gusano.",
    "[PAUSA: preguntarle a Coco si jugaba con codigos o a la mala]"
   ],
@@ -1797,6 +1797,175 @@
    "https://www.gamerevolution.com/?p=29614",
    "https://www.supercheats.com/pc/walkthroughs/medalofhonoralliedassault-walkthrough08.txt",
    "https://en.wikipedia.org/wiki/Medal_of_Honor:_Allied_Assault"
+  ]
+ },
+ "resena-the-lion-king-pedido": {
+  "trucos": [
+   [
+    "RUGE PARA GIRAR MONOS",
+    "En el nivel 2 el rugido cambia hacia donde te lanzan"
+   ],
+   [
+    "HIENAS: ESPERA EL SALTO",
+    "Deja que ataquen y salta encima cuando se cansan"
+   ],
+   [
+    "EL MENU SECRETO",
+    "En opciones: B, A, R, R, Y abre trucos del juego"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Monos (guia de jugadores): rugir a los monos rosados cambia la direccion en que lanzan a Simba. Mirar hacia donde apuntan antes de saltar.",
+    "Primer jefe hiena (guia de jugadores): correr a la derecha para esquivar el primer salto, quedarse cerca en el segundo y saltarle encima cuando jadea.",
+    "Scar: arañarlo hasta que jadee y lanzarlo. Al final hay que tirarlo desde la Roca del Rey.",
+    "Menu secreto en SNES (TCRF y TV Tropes): en la pantalla de opciones, B, A, R, R, Y. TV Tropes suma Start. Permite invencibilidad y elegir nivel. Se llama BARRY por Barry Green, programador del juego.",
+    "Dentro de ese menu, R, A, A, B pone a Simba de cabeza (TCRF)."
+   ],
+   "cue": "Mostrar el acertijo de los monos resuelto de una."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas. Este es el momento que muchos esperaron treinta años.",
+   "El primero, los monos. La clave es que el rugido no es para asustarlos: es para darlos vuelta.",
+   "Antes de saltar, mira para que lado esta apuntando el mono. Si apunta mal, ruges, cambia y ahi recien saltas.",
+   "Y con calma. El nivel castiga al apurado.",
+   "[PAUSA: mostrar el acertijo de los monos resuelto]",
+   "El segundo, las hienas. No las persigas. Deja que salten, sales de ahi, y cuando quedan jadeando les caes encima.",
+   "Esa paciencia sirve tambien con Scar al final: araña hasta que se canse y ahi lo lanzas.",
+   "Y el tercero, para los que ya no quieren sufrir. En la pantalla de opciones aprietas B, A, R, R, Y.",
+   "Barry. Es el nombre de uno de los programadores. Se abre un menu con invencibilidad y eleccion de nivel.",
+   "No le digan a Disney.",
+   "[PAUSA: mostrar el menu secreto]"
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://tcrf.net/The_Lion_King_(SNES)",
+   "https://tvtropes.org/pmwiki/pmwiki.php/VideoGame/TheLionKing",
+   "https://www.video-games-museum.com/en/faqs/Super%20NES/2464-Lion-King-The.pdf"
+  ]
+ },
+ "resena-call-of-duty-2-pedido": {
+  "trucos": [
+   [
+    "HUMO PARA CRUZAR",
+    "Lanza humo antes de salir a campo abierto o ir por un tanque"
+   ],
+   [
+    "AGACHADO Y DETRAS",
+    "De pie eres blanco facil: cubrete y espera a que vengan"
+   ],
+   [
+    "ESCALERAS CON CUIDADO",
+    "Espalda a la pared y sube mirando la abertura"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Humo (StrategyWiki y guia de GameSpot): sirve para cruzar campo abierto, acercarse a tanques, flanquear nidos de ametralladora y entrar a edificios. Se llevan como maximo cuatro.",
+    "En dificultad alta (GameSpot): no pelear de pie, tirar granadas en la ruta de los que vienen y esperarlos a cubierto.",
+    "Peloton: avanzar con ellos, porque reciben parte del fuego (GameSpot).",
+    "Armas: recoger las de los enemigos; conviene un fusil y un subfusil (GameSpot).",
+    "Escaleras (StrategyWiki): subir de lado con la espalda en la pared, mirando la abertura."
+   ],
+   "cue": "Mostrar un cruce con humo y la subida de una escalera."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas, para los que van a volver a jugarlo.",
+   "Primero: el humo no es adorno. Antes de cruzar una calle o ir por un tanque, humo, y despues corres.",
+   "Pero llevas pocas, asi que no las gastes por deporte.",
+   "[PAUSA: mostrar un cruce con humo]",
+   "Segundo: no seas valiente de pie. Agachate, busca algo solido y deja que ellos vengan. Una granada en su camino ayuda harto.",
+   "Y avanza con tu peloton. Si te adelantas solo, todas las balas son para ti.",
+   "Tercero, las escaleras. La espalda a la pared y subes de lado, mirando el hueco.",
+   "Suena a manual militar, y en Veterano lo vas a agradecer."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://strategywiki.org/wiki/Call_of_Duty_2/Tips",
+   "https://www.gamespot.com/features/6136916/p-2.html"
+  ]
+ },
+ "resena-super-tennis-pedido": {
+  "trucos": [
+   [
+    "MEZCLA LOS GOLPES",
+    "Globo, efecto y corto: que el rival no se acomode"
+   ],
+   [
+    "SUBE A LA RED",
+    "Despues de un tiro profundo, avanza y voleas"
+   ],
+   [
+    "ELIGE TU JUGADOR",
+    "Cada uno tiene su fuerte: saque, fondo o red"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Jugadas armadas (guia de GameFAQs): alternar volea, golpe suave, volea y golpe fuerte a una esquina.",
+    "Saque rapido (misma guia): apretar A y enseguida B.",
+    "Elegir un jugador mas rapido que el rival y mirar sus puntos debiles (misma guia). Brian es el mas parejo, Rich rinde en la red y Rob en el saque.",
+    "Mantener el boton da mas fuerza (Mini-Revver). En la gira, descansar para no llegar cansado."
+   ],
+   "cue": "Mostrar un punto armado: globo y despues subida a la red."
+  },
+  "guion": [
+   "Vamos con trucos, para que ganen como @Shinolio.",
+   "Primero, no pegues siempre igual. Un globo, uno cortado, uno fuerte a la esquina. Que el otro no sepa que viene.",
+   "[PAUSA: mostrar un punto con tres golpes distintos]",
+   "Segundo, la red. Si le mandas la pelota bien al fondo, sube altiro. Desde ahi la volea casi no tiene respuesta.",
+   "Eso si, si te tiran un globo, a correr para atras con la cola entre las piernas.",
+   "Tercero, elige bien. Si te gusta el saque, busca un sacador. Si recien partes, uno parejo como Brian.",
+   "Y en la gira, descansa cuando tu jugador este cansado. Los campeones tambien duermen siesta."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://gamefaqs.gamespot.com/snes/588759-super-tennis/faqs/6390",
+   "https://minirevver.weebly.com/super-tennis.html"
+  ]
+ },
+ "resena-superman-64-pedido": {
+  "trucos": [
+   [
+    "MIRA EL SIGUIENTE ARO",
+    "Palanca suave y la vista puesta un aro mas alla"
+   ],
+   [
+    "MODO TRUCOS",
+    "En el menu: C arriba, abajo, izquierda y derecha"
+   ],
+   [
+    "SALTAR DE NIVEL",
+    "Con el modo activo, pausa y C arriba, C abajo"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Modo trucos (TCRF, CheatCC y guia de speedrun): en el menu principal, C arriba, C abajo, C izquierda, C derecha. Clark confirma con una frase.",
+    "Con el modo activo, en pausa: saltar nivel C arriba, C abajo; recuperar vida Z, R; super velocidad R, Z; super golpe L, Z; aliento helado Z, L; vision de calor R, L.",
+    "Selector de niveles (TCRF): con una partida guardada, reiniciar, cargarla y en el aviso del Rumble Pak mantener L y B un segundo y apretar A.",
+    "El consejo de los aros es de manejo, no un truco oficial: contarlo como experiencia propia despues de probarlo."
+   ],
+   "cue": "Mostrar la frase de Clark al activar el modo trucos."
+  },
+  "guion": [
+   "Vamos con trucos, que en este juego se agradecen.",
+   "Para los aros, dos cosas: la palanca con suavidad y los ojos puestos en el aro que viene despues.",
+   "[PAUSA: probar el consejo en camara y ver si resulta]",
+   "Y ahora el secreto. En el menu principal aprietas C arriba, C abajo, C izquierda y C derecha.",
+   "Si lo hiciste bien, Clark te lo confirma.",
+   "Despues, en pausa, C arriba y C abajo, y saltas de nivel.",
+   "Tambien hay combinaciones para recuperar vida y para activar poderes.",
+   "Kal-El no se va a enojar. Lex Luthor hizo trampa primero."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://tcrf.net/Superman_(Nintendo_64)",
+   "https://speedrun.com/superman_64/guides/zuw1a"
   ]
  }
 }
