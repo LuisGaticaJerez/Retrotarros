@@ -20,9 +20,14 @@ Bungie lo empezó en 1997 como un juego de estrategia, Microsoft compró el estu
 
 También comparamos la versión original de Xbox con Halo: Combat Evolved Anniversary, donde puedes cambiar entre los gráficos nuevos y los clásicos con un botón, y te damos nuestro veredicto retrotarrista.
 
+Esta reseña la pidió @arturomolina6223, fanático sobre todo de Halo Reach, en el video de The Last of Us. ¡Gracias por el pedido!
+
 ¿Con quién lo jugaste en pantalla dividida y cuál era tu mapa favorito? Cuéntanos en los comentarios 👇
 
 🔔 Suscríbete a RETROTARROS para más reseñas retro: nostalgia + juegos + música.
+
+Sigue con: Gears of War, el shooter que definió la Xbox 360 https://youtu.be/baYfqgJpCiw
+Todas las reseñas: https://www.youtube.com/playlist?list=PLOBtQJdDMEDA
 
 #RetroReseñas #Halo #Xbox #Retrogaming #Retrotarros
 ```
@@ -40,11 +45,11 @@ halo combat evolved, halo xbox, halo 2001, halo reseña, master chief, halo retr
 ## Comentario fijado (copiar/pegar)
 
 ```
-Dato random: Halo empezó como un juego de estrategia en tiempo real y tuvo nombres de trabajo como "Blam!". ¿Con quién lo jugaste en pantalla dividida y cuál era tu mapa favorito?
+Gracias @arturomolina6223 por el pedido. Dato random: Halo empezó como un juego de estrategia en tiempo real y tuvo nombres de trabajo como "Blam!". ¿Con quién lo jugaste en pantalla dividida y cuál era tu mapa favorito?
 ```
 
 ---
 
-**Slug:** `resena-halo-combat-evolved`
-**Formato:** Reseña (horizontal, hasta 10 min)
-**Última actualización:** 2026-10-27
+**Slug:** `resena-halo-combat-evolved-pedido`
+**Formato:** Reseña (horizontal, 20 a 30 min)
+**Última actualización:** 2026-12-29
