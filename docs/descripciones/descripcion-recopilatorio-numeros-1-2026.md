@@ -2,7 +2,7 @@
 
 **Slug:** `recopilatorio-numeros-1-2026`
 
-Se publica el domingo 3 de enero de 2027, 20:30. Los capítulos salen de recopilatorio-v2.mp4 con la primera intro (30,8 s) puesta entera en lugar de su placa. Si en CapCut se recorta algo, hay que correrlos.
+Se publica el domingo 3 de enero de 2027, 20:30. Video BRsHD3kfeQg (39:35), programado para el 2027-01-03 20:30. Los capítulos son los del video subido, corregidos en YouTube el 2026-12-29.
 
 **Miniatura:** `studio/resenas/img/thumbnails/recopilatorio-numeros-1-2026-thumb.png` (aprobada por Luis el 2026-12-28)
 
@@ -27,23 +27,23 @@ Los precios son valores aproximados en dólares, del juego completo con su caja,
 
 00:00 Intro
 00:31 TarroBot toma el control
-00:55 Los peores
-06:20 Las joyas ocultas
-09:56 Los más caros
-21:12 Los mejores
-21:29 El mejor de Atari 2600
-23:01 El mejor de NES
-24:28 El mejor de Master System
-25:53 El mejor de Mega Drive
-27:01 El mejor de Game Boy
-28:13 El mejor de Super Nintendo
-29:53 El mejor de PlayStation
-31:10 El mejor de Nintendo 64
-32:42 El mejor de Dreamcast
-34:19 El mejor de PlayStation 2
-35:25 El mejor de GameCube
-37:01 El mejor de PS Vita
-38:27 Vota por el campeón
+00:49 Los peores
+06:14 Las joyas ocultas
+09:50 Los más caros
+21:06 Los mejores
+21:23 El mejor de Atari 2600
+22:55 El mejor de NES
+24:21 El mejor de Master System
+25:47 El mejor de Mega Drive
+26:55 El mejor de Game Boy
+28:07 El mejor de Super Nintendo
+29:47 El mejor de PlayStation
+31:04 El mejor de Nintendo 64
+32:36 El mejor de Dreamcast
+34:12 El mejor de PlayStation 2
+35:19 El mejor de GameCube
+36:55 El mejor de PS Vita
+38:21 Vota por el campeón
 
 Sigue con: Super Mario Bros. 3, ¿envejeció bien el clásico de NES? https://youtu.be/fAuqU-YuOAE
 Y el ranking: los 10 mejores de PS1 según la crítica https://youtu.be/2MHSObcJmys
