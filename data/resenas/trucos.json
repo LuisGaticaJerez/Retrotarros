@@ -1582,5 +1582,221 @@
    "https://www.gamepressure.com/thelastofus/tips/zecab8",
    "https://en.wikipedia.org/wiki/The_Last_of_Us_(video_game)"
   ]
+ },
+ "resena-donkey-kong-country-2-pedido": {
+  "trucos": [
+   [
+    "BARRIL CON ATAJO",
+    "Lanza al compañero en Pirate Panic y salta casi al final"
+   ],
+   [
+    "SIGUE LAS BANANAS",
+    "Una flecha o una banana sola marcan un secreto"
+   ],
+   [
+    "PLANEA CON DIXIE",
+    "Sal de la plataforma girando el pelo y revisa abajo"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Barriles con atajo (Mariowiki, Warp Barrel): estan escondidos en los primeros niveles y te dejan cerca del final. En Pirate Panic esta arriba de la primera plataforma con barriles, despues del primer cajon: se llega lanzando al compañero hacia arriba.",
+    "Otros dos para mostrar (misma fuente): en Mainbrace Mayhem, al partir, Dixie sale de la primera verga planeando hacia la izquierda y abajo; en Gangplank Galley, lanzamiento en equipo a la derecha del primer barril de bonus.",
+    "Bananas como pistas: las flechas de bananas apuntan a secretos. Con Rambi, cargar la embestida contra las paredes abre entradas a bonus.",
+    "La cabina de Pirate Panic: apenas parte el juego se puede entrar a la cabina del barco. Hay un globo rojo de vida extra y la nota de rescate de K. Rool.",
+    "Lo descubierto por la comunidad: existe un menu secreto con codigos (uno saca todos los barriles DK para jugar en dificil). Es anecdota, no recomendacion: aca hablamos de tecnica."
+   ],
+   "cue": "Mostrar el lanzamiento en equipo en Pirate Panic y el barril con atajo."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas, que en este juego sobran.",
+   "El primero: los barriles con atajo. En el primer nivel, Pirate Panic, despues del primer cajon hay una plataforma con barriles. Subete, lanza a tu compañero hacia arriba y aparece un barril escondido.",
+   "Ese barril te deja casi al final del nivel. Y no es el unico: los primeros niveles tienen varios.",
+   "[PAUSA: mostrar el barril con atajo de Pirate Panic]",
+   "El segundo: sigan las bananas. En este juego nunca estan puestas por ponerlas. Si ves una flecha de bananas o una sola banana al borde de un vacio, hay algo ahi.",
+   "Y el tercero: Dixie. Cuando no sepas si abajo hay un hoyo o un secreto, usa a Dixie. Sales de la plataforma, giras el pelo y bajas planeando con calma.",
+   "Un bonus: al partir el primer nivel, entra a la cabina del barco. Hay una vida de regalo y la nota de rescate de K. Rool."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.mariowiki.com/Warp_Barrel",
+   "https://www.mariowiki.com/Pirate_Panic_(Donkey_Kong_Country_2:_Diddy%27s_Kong_Quest)",
+   "https://www.mariowiki.com/Donkey_Kong_Country_2:_Diddy%27s_Kong_Quest"
+  ]
+ },
+ "resena-super-mario-rpg-pedido": {
+  "trucos": [
+   [
+    "EL MOMENTO JUSTO",
+    "Aprieta en el impacto: sirve para pegar y para defender"
+   ],
+   [
+    "CIEN SALTOS SEGUIDOS",
+    "Super salto perfecto: a los 30 y a los 100 hay premio"
+   ],
+   [
+    "LA SEMILLA DE ROSE TOWN",
+    "Semilla y fertilizante al jardinero: sale el Lazy Shell"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Golpes a tiempo: el boton se aprieta cuando el golpe conecta, no antes. Con los enemigos pasa igual: apretar al recibir baja el daño, y con algunos ataques lo anula (RPGClassics, Mariowiki).",
+    "Super Jump (RPGClassics): cada vez que Mario pisa al enemigo hay que apretar justo cuando los pies lo tocan y sigue saltando. A los 30 seguidos el Chow de Monstro Town regala la Attack Scarf; a los 100, el Super Suit, la mejor armadura del juego.",
+    "Lazy Shell (RPGClassics): la semilla sale despues de vencer a Megasmilax y el fertilizante lo tiene un Shy Away, al lado derecho de Rose Town, despues de la parte de Valentina. Se le entregan las dos cosas al jardinero de Rose Town y crece una planta con el Lazy Shell, arma y armadura.",
+    "Cajas ocultas: hay 39 bloques invisibles. El Signal Ring suena cuando hay uno en la pantalla.",
+    "Jefe secreto Culex: con la Shiny Stone, que se consigue cambiando fuegos artificiales en Moleville, se abre la puerta sellada de Monstro Town.",
+    "Cameos para mostrar: Link durmiendo en la posada de Rose Town y Samus descansando en el castillo del Reino Champiñon."
+   ],
+   "cue": "Mostrar el contador de super saltos o a Link en la posada."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas.",
+   "El primero es la base de todo: el momento justo. No aprietes cuando Mario parte, aprieta cuando el golpe llega. Y haz lo mismo cuando te peguen a ti.",
+   "Con eso solo, el juego cambia.",
+   "El segundo es de leyenda de recreo: el super salto. Si aprietas perfecto cada vez que Mario pisa al enemigo, sigue saltando.",
+   "Treinta seguidos y te ganas un premio. Cien seguidos, y te dan la mejor armadura del juego. Practica, porque a los noventa y ocho te vas a poner nervioso.",
+   "[PAUSA: mostrar una cadena de super saltos]",
+   "El tercero: en Rose Town hay un jardinero. Llevale una semilla y un fertilizante, y te crece una planta gigante con el Lazy Shell, de lo mas fuerte que hay.",
+   "Y un bonus: entra a la posada de Rose Town y mira quien esta durmiendo. Si, es Link."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://shrines.rpgclassics.com/snes/smrpg/secrets.shtml",
+   "https://www.nintendolife.com/guides/super-mario-rpg-how-to-do-100-super-jumps-and-get-the-best-armor-in-the-game",
+   "https://www.mariowiki.com/Super_Mario_RPG_Secrets"
+  ]
+ },
+ "resena-final-fight-3-pedido": {
+  "trucos": [
+   [
+    "NO GUARDES EL SUPER",
+    "La barra llena se vacia sola: usala altiro en un grupo"
+   ],
+   [
+    "BUSCA EL OTRO CAMINO",
+    "Rompe puertas y paneles: hay rutas y finales distintos"
+   ],
+   [
+    "TU ARMA FAVORITA",
+    "Con la suya, cada personaje pega distinto"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Supers con la barra llena (guias de jugadores): Guy y Haggar, agarrar y luego adelante, abajo y ataque; Dean, agarrar y luego abajo, arriba y ataque; Lucia no necesita agarrar: abajo, abajo, adelante y ataque. Probarlos en la consola antes de grabar.",
+    "Rutas (guias de jugadores): etapa 2, romper la puerta del bar en la ultima pantalla de la calle; etapa 3, romper el panel del paradero de buses; etapa 5, elegir la segunda puerta de la fabrica.",
+    "Armas favoritas: Guy nunchaku, Haggar tubo, Lucia baston y Dean martillo.",
+    "Tecnica general: que los enemigos queden todos al mismo lado antes de soltar el super. En dos jugadores, uno a cada lado de la pantalla.",
+    "Jugando solo: el modo Auto 2P pone a la consola como compañero."
+   ],
+   "cue": "Mostrar la puerta del bar en la etapa 2 y un super contra un grupo grande."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas.",
+   "El primero: no seas tacaño con el super. En este juego, si tienes la barra llena y no la usas, se vacia sola.",
+   "Asi que junta a los enemigos a un solo lado y sueltalo ahi. Vale por tres.",
+   "[PAUSA: mostrar un super contra un grupo]",
+   "El segundo: rompe todo. En la segunda etapa, en la ultima parte de la calle, hay una puerta de un bar que se puede romper. Entras y sigues por otro camino.",
+   "En la tercera pasa lo mismo con el panel del paradero. Y segun por donde vayas, cambia el final.",
+   "El tercero: el arma favorita. Haggar con el fierro, Guy con los nunchakus, Lucia con el baston y Dean con el martillo. Si ves la tuya en el suelo, es para ti.",
+   "Y si no tienes con quien jugar, prueba el modo donde te acompaña la consola."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://almarsguides.com/retro/walkthroughs/snes/games/finalfight3/misc/lists/move-list/",
+   "https://speedrun.com/finalfight3/guides/9eega",
+   "https://www.hardcoregaming101.net/final-fight-3/"
+  ]
+ },
+ "resena-metal-gear-solid-3-pedido": {
+  "trucos": [
+   [
+    "THE END, ANTES DE TIEMPO",
+    "Se le puede disparar de lejos en el muelle, mucho antes de su pelea"
+   ],
+   [
+    "SIN COMIDA NO PELEAN",
+    "Explota las bodegas y los guardias de la zona se debilitan"
+   ],
+   [
+    "GANAR SIN MATAR",
+    "Vence a los jefes por cansancio y te llevas su camuflaje"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "The End en el muelle (GamesRadar, StrategyWiki): apenas se consigue el rifle SVD, despues de la escena del muelle, se lo ve un momento en su silla de ruedas. Un disparo a tiempo y su pelea no ocurre: en su lugar aparecen soldados.",
+    "La otra forma, la mas famosa: guardar en plena pelea con The End y volver una semana despues, o adelantar el reloj de la consola. Snake lo encuentra muerto de viejo.",
+    "Bodegas (StrategyWiki): poner TNT en las de comida deja a los guardias con hambre y sin fuerzas; en las de municion, los deja con menos balas.",
+    "Jefes sin matar: con la pistola tranquilizante se les baja la energia en vez de la vida. Al ganar asi, dejan su uniforme de camuflaje.",
+    "Ocelot: en su pelea se le puede disparar a los nidos de avispas que cuelgan cerca de el.",
+    "Ranas Kerotan: hay 64 escondidas, una por zona. Dispararles a todas da el camuflaje invisible. Es para la segunda vuelta."
+   ],
+   "cue": "Mostrar a The End en el muelle desde la mira del rifle."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas, y este juego tiene algunos de los mas geniales de la historia.",
+   "El primero es The End, el francotirador de mas de cien años. Su pelea puede durar una hora. Pero mucho antes, en un muelle, lo ves pasar en su silla de ruedas.",
+   "Si alcanzas a dispararle con el rifle ahi, te ahorras la pelea completa.",
+   "[PAUSA: mostrar la escena del muelle]",
+   "Y hay otra forma. Guardas en medio de la pelea, apagas la consola y vuelves en una semana. El viejito se murio de viejo. En serio.",
+   "El segundo: las bodegas. Si le pones un explosivo a la bodega de comida, los guardias de la zona quedan con hambre y pelean peor. Logica pura.",
+   "Y el tercero: gana sin matar. Si vences a los jefes con tranquilizantes, te llevas su camuflaje, y algunos cambian el juego.",
+   "Nada de esto es un error del juego. Alguien en Konami lo penso todo."
+  ],
+  "minutos": 3,
+  "fuentes": [
+   "https://www.gamesradar.com/games/metal-gear/metal-gear-solid-delta-the-end-old-age-kill-snipe-mgs-3",
+   "https://metalgear.fandom.com/wiki/Metal_Gear_Solid_3_secrets",
+   "https://en.wikipedia.org/wiki/Metal_Gear_Solid_3:_Snake_Eater"
+  ]
+ },
+ "resena-medal-of-honor-allied-assault-pedido": {
+  "trucos": [
+   [
+    "OMAHA, FIERRO A FIERRO",
+    "Corre entre obstaculos cuando la ametralladora se detiene"
+   ],
+   [
+    "PAPELES EN LA MANO",
+    "Disfrazado: guarda el arma y esquiva a los oficiales"
+   ],
+   [
+    "CAZAR FRANCOTIRADORES",
+    "Agachado, mira ventanas y techos antes de cruzar"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS · APUNTES",
+   "lineas": [
+    "Omaha (guias de GameRevolution y Supercheats): avanzar de obstaculo en obstaculo y moverse solo cuando el fuego apunta a otro lado o hace pausa. Arriba se buscan los bangalores y se llevan al alambrado. Desde un crater, con el rifle de mira, se puede callar a los artilleros.",
+    "Infiltracion en Noruega (mismas guias): con el uniforme puesto, el arma guardada. Cuando un guardia pide los papeles, se muestran. Los oficiales reconocen el disfraz, asi que se los rodea.",
+    "Pueblo de los francotiradores: guardar seguido, avanzar agachado y revisar ventanas y techos antes de cruzar cada calle. Escuchar de donde viene el tiro.",
+    "Pistola con silenciador: un tiro a la cabeza evita la alarma en las misiones de sigilo.",
+    "La vida no se recupera sola: conviene recordar donde quedaron los botiquines y volver por ellos."
+   ],
+   "cue": "Mostrar el avance en Omaha de obstaculo en obstaculo."
+  },
+  "guion": [
+   "Vamos con trucos y tecnicas, que aca varios quedamos pegados.",
+   "El primero: Omaha. El error es correr derecho. Lo que hay que hacer es ir de fierro en fierro y mirar para donde apunta la ametralladora.",
+   "Cuando dispara a otro lado, corres. Cuando vuelve, te tiras detras del obstaculo. Con paciencia, se pasa.",
+   "[PAUSA: mostrar el avance por la playa]",
+   "El segundo: la mision del disfraz. Guarda el arma, lleva los papeles en la mano y camina tranquilo. Pero no te acerques a los oficiales, porque esos te reconocen.",
+   "Y el tercero: el pueblo de los francotiradores. El que lo jugo ya esta sudando.",
+   "Agachate, guarda la partida seguido y no cruces una calle sin revisar cada ventana y cada techo.",
+   "Y juega con audifonos, porque el sonido te dice de donde viene el tiro."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://www.gamerevolution.com/?p=29614",
+   "https://www.supercheats.com/pc/walkthroughs/medalofhonoralliedassault-walkthrough08.txt",
+   "https://en.wikipedia.org/wiki/Medal_of_Honor:_Allied_Assault"
+  ]
  }
 }

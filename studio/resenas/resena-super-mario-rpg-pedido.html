@@ -1,0 +1,330 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>RETROTARROS · RESEÑA · SUPER MARIO RPG</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+:root{--mg:#FF2E88;--cy:#00E5FF;--ye:#FFD23F;--dk:#06030f;--bo:#F5F0E8;--card-bg:rgba(12,6,32,.92)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--dk);font-family:'Share Tech Mono',monospace;color:var(--bo)}
+body{background-image:radial-gradient(ellipse 100% 50% at 50% -5%,rgba(255,46,136,.12) 0,transparent 65%),repeating-linear-gradient(0deg,transparent 0 39px,rgba(255,255,255,.014) 39px 40px),repeating-linear-gradient(90deg,transparent 0 39px,rgba(255,255,255,.014) 39px 40px)}
+header{position:fixed;top:0;left:0;right:0;height:56px;z-index:200;background:rgba(6,3,15,.97);border-bottom:2px solid var(--mg);display:flex;align-items:center;justify-content:space-between;padding:0 28px}
+.hdr-logo{font-family:'Orbitron';font-weight:900;font-size:23px;color:var(--mg);text-shadow:0 0 14px rgba(255,46,136,.6);letter-spacing:3px}
+.hdr-tag{font-family:'Share Tech Mono';font-size:14px;color:var(--ye);letter-spacing:3px}
+.hdr-rec{display:flex;align-items:center;gap:8px;font-family:'Press Start 2P';font-size:9px;color:var(--mg)}
+.dot{width:10px;height:10px;background:var(--mg);border-radius:50%;animation:blink 1.2s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+.deck{position:fixed;top:56px;left:0;right:0;bottom:64px;overflow:hidden;cursor:pointer}
+.slide{position:absolute;inset:0;padding:24px 40px;opacity:0;pointer-events:none;transition:opacity .22s;display:flex;flex-direction:column}
+.slide.active{opacity:1;pointer-events:auto}
+.slide-num{position:absolute;top:14px;right:22px;font-family:'Press Start 2P';font-size:10px;color:rgba(255,255,255,.22);letter-spacing:2px}
+
+/* PORTADA (sin nombre de presentador: se identifica hablando, no en pantalla) */
+.portada{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.portada .ep-tag{font-family:'Press Start 2P';font-size:15px;color:var(--cy);letter-spacing:5px;margin-bottom:24px}
+.portada .ep-title{font-family:'Orbitron';font-weight:900;font-size:90px;line-height:1;color:#fff;margin-bottom:20px}
+.portada .ep-sub{font-family:'Share Tech Mono';font-size:25px;color:var(--ye);letter-spacing:2px;max-width:1100px}
+
+/* PEDIDO (00, opcional -- captura del comentario que pidio el juego) */
+.pedido{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:28px}
+.pedido .ped-tag{font-family:'Press Start 2P';font-size:15px;color:var(--cy);letter-spacing:5px}
+.pedido .ped-shot{width:1500px;max-width:92vw;height:auto;max-height:700px;border-radius:14px;border:2px solid rgba(255,255,255,.25);box-shadow:0 22px 60px rgba(0,0,0,.7)}
+.pedido .ped-cta{font-family:'Orbitron';font-weight:900;font-size:38px;color:var(--ye)}
+
+/* FICHA TECNICA -- columna de la caja con ancho dinamico (minmax) para que
+   quepan bien tanto cajas verticales (3:4, la mayoria NTSC) como horizontales
+   (algunas ediciones/plataformas) sin comprimirse (regla Luis 2026-07-29) */
+.ficha-detail{flex:1;display:grid;grid-template-columns:minmax(320px,440px) 1fr;gap:40px;align-items:center;padding:0 30px;min-height:0}
+.ficha-cart{display:flex;align-items:center;justify-content:center;height:100%;max-height:440px}
+.ficha-cart img{max-height:440px;max-width:100%;width:auto;height:auto;object-fit:contain;border:3px solid rgba(255,255,255,.85);border-radius:8px;box-shadow:0 18px 50px rgba(0,0,0,.7)}
+.ficha-fallback{width:100%;max-width:340px;aspect-ratio:3/4;background:linear-gradient(160deg,var(--mg),#7a0044);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-shadow:0 18px 50px rgba(0,0,0,.7);border:3px solid rgba(255,255,255,.3)}
+.ficha-fallback .ff-title{font-family:'Orbitron';font-weight:900;font-size:30px;color:#fff;line-height:1.15;margin-bottom:14px}
+.ficha-fallback .ff-sub{font-family:'Press Start 2P';font-size:12px;color:rgba(255,255,255,.85);letter-spacing:2px}
+.ficha-info{display:flex;flex-direction:column;gap:18px}
+.ficha-title{font-family:'Orbitron';font-weight:900;font-size:57px;color:#fff;line-height:1.05}
+.ficha-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;background:rgba(255,255,255,.04);border-left:4px solid var(--cy);padding:20px 24px}
+.ficha-stat .lbl{display:block;font-family:'Press Start 2P';font-size:10px;color:var(--cy);letter-spacing:2px;margin-bottom:7px}
+.ficha-stat .val{font-family:'Share Tech Mono';font-size:25px;color:#fff}
+.ficha-owned{align-self:flex-start;font-family:'Orbitron';font-weight:900;font-size:32px;color:var(--dk);background:var(--ye);padding:9px 24px;border-radius:5px;letter-spacing:1px;box-shadow:0 0 22px rgba(255,210,63,.6)}
+.ficha-owned.faltan{color:var(--bo);background:transparent;border:2px solid rgba(255,255,255,.3);box-shadow:none;font-size:25px}
+
+/* CONTEXTO DE EPOCA */
+.contexto{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:28px;padding:0 60px}
+.contexto .ctx-tag{font-family:'Press Start 2P';font-size:15px;color:var(--mg);letter-spacing:5px}
+.contexto .ctx-year{font-family:'Orbitron';font-weight:900;font-size:67px;color:#fff}
+.contexto .ctx-year b{color:var(--ye)}
+.contexto .ctx-body{font-family:'Share Tech Mono';font-size:30px;line-height:1.6;color:rgba(255,255,255,.92);max-width:1300px;background:rgba(255,255,255,.04);border-left:4px solid var(--mg);padding:26px 34px;text-align:left}
+
+/* TARROVISION */
+.gp-head{text-align:center;flex:none;padding-top:6px;margin-bottom:8px}
+.gp-title{font-family:'Orbitron';font-weight:900;font-size:46px;color:#fff;line-height:1}
+.gp-meta{font-family:'Share Tech Mono';font-size:17px;color:var(--ye);letter-spacing:3px;margin-top:4px}
+.gp-body{flex:1;display:grid;grid-template-columns:1fr 480px;gap:40px;align-items:center;min-height:0;padding:0 16px 8px}
+.gp-tv{height:100%;display:flex;align-items:center;justify-content:center;min-height:0}
+.gp-tv .tarrovision{height:min(100%,780px);aspect-ratio:4/3;max-width:100%}
+.gp-side{display:flex;flex-direction:column;gap:18px}
+.gp-dato{background:rgba(255,255,255,.04);border-left:4px solid var(--cy);padding:20px 24px;font-family:'Share Tech Mono';font-size:28px;line-height:1.5;color:rgba(255,255,255,.92)}
+.gp-dato .lbl{display:block;font-family:'Press Start 2P';font-size:14px;color:var(--cy);letter-spacing:2px;margin-bottom:12px}
+.tarrovision{position:relative;background:linear-gradient(180deg,#1a1a1f,#0d0d12);border-radius:22px;padding:20px 24px;box-shadow:0 0 0 2px rgba(255,255,255,.04),0 22px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08),inset 0 -2px 0 rgba(0,0,0,.4);display:grid;grid-template-rows:auto 1fr auto;gap:12px}
+
+/* TARROVISION VS (comparativa dual, regla Luis 2026-07-26 -- SIN dato, solo
+   las dos pantallas + VS, todo el alto disponible) */
+.dual-grid{flex:1;display:flex;justify-content:center;align-items:center;gap:28px;min-height:0;padding:0 20px 20px}
+.dual-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;min-height:0;height:100%;flex:0 1 900px;max-width:900px;min-width:0}
+.dual-cell .tarrovision{height:min(100%,675px);aspect-ratio:4/3;max-width:100%}
+.dual-vs{font-family:'Orbitron';font-weight:900;font-size:56px;color:var(--ye);text-shadow:0 0 18px rgba(255,210,63,.55);flex:0 0 auto}
+/* namebox VACIA a proposito: solo el marco, el nombre se escribe encima en la edicion */
+.tv-namebox{display:inline-flex;align-items:center;justify-content:center;padding:8px 24px;border:1px solid var(--ye);background:rgba(255,210,63,.04);position:relative;border-radius:2px;max-width:90%;min-width:220px;min-height:46px}
+.tv-namebox::before,.tv-namebox::after{content:"";position:absolute;width:7px;height:7px;background:var(--dk);border:1px solid var(--ye)}
+.tv-namebox::before{top:-4px;left:-4px}
+.tv-namebox::after{bottom:-4px;right:-4px}
+.tv-controls-top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 6px}
+.tv-led{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#ff8fb8,var(--mg) 60%,#7a0030);box-shadow:0 0 10px rgba(255,46,136,.8)}
+.tv-brand{flex:1;text-align:center;font-family:'Press Start 2P';font-size:14px;color:var(--ye);letter-spacing:4px}
+.tv-channel{font-family:'Share Tech Mono';font-size:14px;color:var(--cy);padding:4px 10px;border:1px solid rgba(0,229,255,.4);background:rgba(0,229,255,.06)}
+.tv-screen{position:relative;background:#2a2a2f;border-radius:14px;padding:16px;box-shadow:inset 0 0 0 2px #3a3a3f,inset 0 0 14px rgba(0,0,0,.6);min-height:0}
+.tv-screen-inner{position:relative;width:100%;height:100%;background:#000;border-radius:18px/8px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.05),inset 0 0 40px rgba(0,0,0,.95)}
+.tv-screen-inner::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.18) 2px 3px);z-index:3;mix-blend-mode:multiply}
+.tv-noscreen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 50%,rgba(45,27,105,.6),#000 80%);color:rgba(255,255,255,.35);text-align:center;padding:30px;z-index:2}
+.tv-noscreen-big{font-family:'Press Start 2P';font-size:21px;color:var(--mg);letter-spacing:4px;margin-bottom:12px;text-shadow:0 0 12px rgba(255,46,136,.5)}
+.tv-noscreen-sub{font-family:'Share Tech Mono';font-size:14px;color:rgba(0,229,255,.55)}
+.tv-controls-bottom{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:14px;padding:4px 6px 0}
+.tv-knob{width:32px;height:32px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#5a5a60,#2a2a30 60%,#0a0a0e);box-shadow:inset 0 1px 0 rgba(255,255,255,.15),inset 0 -2px 0 rgba(0,0,0,.4),0 2px 4px rgba(0,0,0,.6);position:relative}
+.tv-knob::after{content:"";position:absolute;top:6px;left:50%;width:2px;height:10px;background:var(--ye);transform:translateX(-50%) rotate(45deg)}
+.tv-knob.cy::after{background:var(--cy);transform:translateX(-50%) rotate(-30deg)}
+.tv-speaker{height:26px;background:repeating-linear-gradient(90deg,#0a0a0e 0 3px,#1a1a1f 3px 6px);border-radius:4px}
+
+/* VEREDICTO */
+.veredicto{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
+.veredicto .ver-pre{font-family:'Press Start 2P';font-size:15px;color:var(--cy);letter-spacing:5px}
+.veredicto .ver-tag{font-family:'Orbitron';font-weight:900;font-size:76px;color:var(--dk);background:var(--ye);padding:22px 52px;border-radius:8px;letter-spacing:2px;box-shadow:0 0 40px rgba(255,210,63,.6)}
+.veredicto .ver-resumen{font-family:'Share Tech Mono';font-size:28px;line-height:1.6;color:rgba(255,255,255,.92);max-width:1100px}
+
+/* DIVIDER (cierre) */
+.divider{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.divider .pre{font-family:'Press Start 2P';font-size:14px;letter-spacing:6px;margin-bottom:22px}
+.divider .pre.cy{color:var(--cy)}.divider .pre.mg{color:var(--mg)}
+.divider .title{font-family:'Orbitron';font-weight:900;font-size:76px;line-height:1;color:#fff;margin-bottom:20px}
+.divider .title.cy{color:var(--cy);text-shadow:0 0 22px rgba(0,229,255,.5)}.divider .title.mg{color:var(--mg);text-shadow:0 0 22px rgba(255,46,136,.55)}
+.divider .sub{font-family:'Share Tech Mono';font-size:25px;color:rgba(255,255,255,.75);letter-spacing:2px;max-width:900px;line-height:1.6}
+
+/* CAPA DE NOTAS (teleprompter · tecla N) - copiado 1:1 del patron SEGA */
+.notas{position:absolute;top:0;right:0;width:460px;height:100%;z-index:150;display:none;flex-direction:column;gap:10px;padding:26px 22px 30px;overflow-y:auto;background:linear-gradient(90deg,rgba(6,3,15,.55) 0%,rgba(6,3,15,.96) 26%);border-left:2px solid var(--ye);backdrop-filter:blur(2px)}
+body.read-mode .slide.active .notas{display:flex}
+.notas h4{font-family:'Press Start 2P';font-size:10px;color:var(--ye);letter-spacing:2px;margin-top:4px}
+.notas h4:first-child{margin-top:0}
+.notas .n-line{font-family:'Share Tech Mono';font-size:16.7px;line-height:1.5;color:rgba(255,255,255,.92);border-left:3px solid var(--cy);padding:3px 0 3px 11px}
+.notas .n-cue{border-left-color:var(--mg);color:var(--ye)}
+.notas .n-cue b{color:#fff}
+.read-indicator{position:fixed;top:64px;right:16px;z-index:300;font-family:'Press Start 2P';font-size:9px;color:#000;background:var(--ye);padding:6px 10px;border-radius:3px;display:none;box-shadow:0 0 14px rgba(255,210,63,.5)}
+body.read-mode .read-indicator{display:block}
+.notas-hotzone{position:fixed;bottom:0;right:0;width:230px;height:150px;z-index:299}
+.notas-toggle{position:fixed;bottom:74px;right:16px;z-index:300;font-family:'Press Start 2P';font-size:10px;letter-spacing:1px;color:var(--ye);background:rgba(6,3,15,.92);border:2px solid var(--ye);padding:10px 14px;border-radius:4px;cursor:pointer;box-shadow:0 0 14px rgba(255,210,63,.3);transition:opacity .2s,background .15s,color .15s;opacity:0}
+.notas-hotzone:hover ~ .notas-toggle,.notas-toggle:hover{opacity:1}
+.notas-toggle:hover{background:var(--ye);color:#000}
+body.read-mode .notas-toggle{opacity:1;background:var(--ye);color:#000;box-shadow:0 0 18px rgba(255,210,63,.6)}
+
+nav.footer{position:fixed;bottom:0;left:0;right:0;height:64px;background:rgba(6,3,15,.97);border-top:2px solid var(--cy);display:flex;align-items:center;justify-content:space-between;padding:0 28px;z-index:200}
+.nav-btn{background:transparent;border:2px solid var(--cy);color:var(--cy);font-family:'Press Start 2P';font-size:10px;padding:10px 18px;letter-spacing:2px;cursor:pointer;border-radius:2px}
+.nav-btn:disabled{opacity:.25}
+.nav-center{display:flex;flex-direction:column;align-items:center;gap:6px;flex:1;margin:0 24px}
+.nav-counter{font-family:'Press Start 2P';font-size:12px;color:var(--mg);letter-spacing:3px}
+.nav-progress{width:100%;max-width:480px;height:4px;background:rgba(255,255,255,.08);border-radius:2px;overflow:hidden}
+.nav-progress .bar{height:100%;background:linear-gradient(90deg,var(--mg),var(--cy));width:0;transition:width .25s}
+.nav-hint{font-family:'Share Tech Mono';font-size:13px;color:rgba(255,255,255,.4);letter-spacing:2px}
+
+.portada-fondo{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(18px) brightness(.38) saturate(1.2);z-index:0}
+.portada-caja{position:absolute;right:120px;top:50%;transform:translateY(-50%) rotate(3deg);height:70%;border-radius:6px;box-shadow:0 0 60px rgba(255,46,136,.55),0 18px 50px rgba(0,0,0,.8);z-index:1}
+.portada.con-caja{position:relative;z-index:2;align-items:flex-start;text-align:left;padding-left:90px;max-width:58%}
+.ver-escala{display:flex;gap:14px;margin-top:6px}
+.ver-pill{font-family:'Orbitron';font-weight:700;font-size:20px;letter-spacing:1px;padding:10px 20px;border-radius:6px;border:2px solid rgba(255,255,255,.25);color:rgba(255,255,255,.4)}
+.ver-pill.on{border-color:var(--ye);color:var(--ye);box-shadow:0 0 20px rgba(255,210,63,.5)}
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.chip{display:inline-flex;flex-direction:column;align-items:center;padding:6px 14px;border:2px solid rgba(0,229,255,.55);border-radius:6px;color:var(--cy);font-family:'Orbitron';font-size:20px;line-height:1.1}
+.chip b{font-weight:700}
+.chip i{font-style:normal;font-family:'Share Tech Mono';font-size:14px;color:rgba(255,255,255,.65)}
+.chip.first{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.55)}
+.chip.first i{color:var(--dk)}
+.chips .arr{color:var(--mg);font-size:20px}
+.contexto.con-imagen{flex-direction:row;gap:80px;padding:0 90px;align-items:center;justify-content:center}
+.ctx-img{width:auto;height:62vh;flex:none;border-radius:6px;box-shadow:0 0 40px rgba(0,229,255,.4);border:2px solid rgba(255,255,255,.25)}
+.ctx-texto{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;text-align:left;max-width:1000px}
+.vineta{display:flex;gap:22px;align-items:center;margin-bottom:26px}
+.vn{font-family:'Press Start 2P';font-size:20px;color:var(--dk);background:var(--ye);padding:16px 14px;border-radius:6px;min-width:72px;text-align:center}
+.vtit{font-family:'Orbitron';font-weight:900;font-size:26px;color:#fff;letter-spacing:1px}
+.vtxt{font-family:'Share Tech Mono';font-size:21px;color:rgba(255,255,255,.78);margin-top:4px}
+.gp-compositor{margin-top:26px;border:2px solid var(--cy);border-radius:8px;padding:16px 22px;display:flex;flex-direction:column;gap:6px}
+.gc-lbl{font-family:'Press Start 2P';font-size:12px;letter-spacing:3px;color:var(--cy)}
+.gc-txt{font-family:'Orbitron';font-weight:700;font-size:28px;color:#fff}
+.cierre-proxima{margin-top:38px;display:flex;align-items:center;gap:30px;border:2px solid var(--mg);border-radius:10px;padding:18px 34px;background:rgba(255,46,136,.08);text-align:left}
+.cp-img{height:170px;border-radius:5px;box-shadow:0 0 24px rgba(255,46,136,.5)}
+.cp-lbl{font-family:'Press Start 2P';font-size:14px;letter-spacing:4px;color:var(--ye)}
+.cp-juego{font-family:'Orbitron';font-weight:900;font-size:50px;color:#fff;margin-top:10px;text-transform:uppercase}
+.cp-meta{font-family:'Share Tech Mono';font-size:22px;color:rgba(255,255,255,.75);margin-top:8px}
+.tarrovision.tvn{border:2px solid transparent;border-radius:16px;padding:14px 16px;gap:8px;background:linear-gradient(180deg,#1d1d25,#0a0a10) padding-box,linear-gradient(135deg,var(--mg),var(--cy)) border-box;box-shadow:0 0 28px rgba(255,46,136,.22),0 0 44px rgba(0,229,255,.16),0 22px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08)}
+.tvn .tv-controls-top{height:26px}
+.tvn .tv-brand{font-size:13px;text-shadow:0 0 10px rgba(255,210,63,.45)}
+.tvn .tv-channel{font-size:13px;padding:2px 10px}
+.tvn .tv-screen{padding:10px;border-radius:10px;background:#14141a;box-shadow:inset 0 0 0 2px #2c2c36,inset 0 0 14px rgba(0,0,0,.7)}
+.tvn .tv-screen-inner{border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),inset 0 0 50px rgba(0,0,0,.9)}
+.tvn .tv-screen-inner::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;background:linear-gradient(115deg,rgba(255,255,255,.045) 0,rgba(255,255,255,.045) 12%,transparent 12.2%)}
+.tvn .tv-bars{position:absolute;left:0;right:0;bottom:0;height:9%;opacity:.5;background:linear-gradient(90deg,#c8c8c8 0 14.28%,#c8c800 0 28.57%,#00c8c8 0 42.85%,#00c800 0 57.14%,#c800c8 0 71.43%,#c80000 0 85.71%,#0000c8 0 100%)}
+.tvn .tv-noscreen-big{font-size:24px}
+.tvn .tv-noscreen-sub{font-size:15px;letter-spacing:1px}
+.tvn .tv-c{position:absolute;width:26px;height:26px;border:0 solid var(--cy);opacity:.75;z-index:4}
+.tvn .tv-c.tl{top:14px;left:14px;border-top-width:3px;border-left-width:3px}
+.tvn .tv-c.tr{top:14px;right:14px;border-top-width:3px;border-right-width:3px}
+.tvn .tv-c.bl{bottom:14px;left:14px;border-bottom-width:3px;border-left-width:3px}
+.tvn .tv-c.br{bottom:14px;right:14px;border-bottom-width:3px;border-right-width:3px}
+.tvn .tv-controls-bottom{height:24px;grid-template-columns:auto auto 1fr auto;padding:0 6px;gap:12px}
+.tvn .tv-knob{width:22px;height:22px}
+.tvn .tv-knob::after{top:4px;height:7px}
+.tvn .tv-speaker{height:16px}
+.tvn .tv-power{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8cffb0,#19b45a 60%,#07391c);box-shadow:0 0 8px rgba(25,180,90,.7)}
+.tarrovision.tvn.cuatro3{grid-template-rows:auto auto auto}
+.tarrovision.tvn.cuatro3 .tv-screen-inner{height:auto;aspect-ratio:4/3}
+.gp-tv.tvw{container-type:size;width:100%}
+.gp-tv .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;max-width:none;width:calc(min(100cqw - 56px,(min(100cqh,780px) - 118px)*4/3) + 56px)}
+.dual-grid.tvw{position:relative;gap:14px;padding:0 4px 20px}
+.dual-grid.tvw .dual-cell{flex:1 1 0;max-width:none}
+.dual-cell.tvw .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;width:100%;max-width:none}
+.dual-grid.tvw .dual-vs{position:absolute;left:50%;top:calc(50% - 38px);transform:translate(-50%,-50%);z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;background:var(--dk);border:3px solid var(--ye);box-shadow:0 0 26px rgba(255,210,63,.55)}
+
+.trama{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:38px;padding:0 70px}
+.tr-head{display:flex;align-items:center;gap:22px}
+.tr-tag{font-family:'Press Start 2P';font-size:17px;color:var(--mg);letter-spacing:6px}
+.tr-sin{font-family:'Share Tech Mono';font-size:16px;color:var(--cy);letter-spacing:3px;border:1px solid rgba(0,229,255,.5);padding:4px 12px;border-radius:3px}
+.tr-premisa{font-family:'Orbitron';font-weight:700;font-size:44px;line-height:1.28;color:#fff;text-align:center;max-width:1480px;text-shadow:0 0 26px rgba(255,46,136,.35)}
+.tr-actos{display:flex;align-items:flex-start;width:100%;max-width:1640px}
+.tr-acto{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:0 22px;position:relative}
+.tr-acto+.tr-acto::before{content:"";position:absolute;top:30px;left:-50%;right:50%;height:3px;background:linear-gradient(90deg,var(--mg),var(--cy))}
+.tr-n{position:relative;z-index:2;width:62px;height:62px;border-radius:50%;background:var(--dk);border:3px solid var(--ye);color:var(--ye);font-family:'Press Start 2P';font-size:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 20px rgba(255,210,63,.5)}
+.tr-at{font-family:'Orbitron';font-weight:900;font-size:28px;color:#fff;letter-spacing:1px;margin-top:6px}
+.tr-atxt{font-family:'Share Tech Mono';font-size:23px;line-height:1.5;color:rgba(255,255,255,.84);max-width:480px}
+.tr-pers{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.tr-p{border:2px solid rgba(0,229,255,.55);border-radius:6px;padding:8px 20px;text-align:center}
+.tr-p b{display:block;font-family:'Orbitron';font-weight:700;font-size:21px;color:var(--cy)}
+.tr-p i{display:block;font-style:normal;font-family:'Share Tech Mono';font-size:16px;color:rgba(255,255,255,.68);margin-top:2px}
+/* con cinematica: TarroVision 16:9 a la izquierda y la grafica de la trama en columna a la derecha */
+.trama.con-tv{flex-direction:row;justify-content:center;align-items:center;gap:44px;padding:0 44px}
+.tr-tv{flex:0 0 1090px;display:flex;align-items:center}
+.tr-tv .tarrovision.tvn.ancha{width:100%}
+.tr-lado{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:20px}
+.con-tv .tr-head{gap:14px;flex-wrap:wrap}
+.con-tv .tr-tag{font-size:15px;letter-spacing:5px}
+.con-tv .tr-premisa{font-size:29px;line-height:1.3;text-align:left;max-width:none;text-shadow:none}
+.con-tv .tr-actos{flex-direction:column;align-items:stretch;max-width:none;gap:14px}
+.con-tv .tr-acto{flex-direction:row;align-items:flex-start;text-align:left;gap:16px;padding:0}
+.con-tv .tr-acto+.tr-acto::before{top:-14px;left:26px;right:auto;width:3px;height:14px;background:linear-gradient(180deg,var(--mg),var(--cy))}
+.con-tv .tr-n{flex:none;width:54px;height:54px;font-size:19px}
+.con-tv .tr-act-t{min-width:0}
+.con-tv .tr-at{font-size:22px;margin-top:0}
+.con-tv .tr-atxt{font-size:19px;line-height:1.4;max-width:none;margin-top:3px}
+.con-tv .tr-pers{justify-content:flex-start;gap:10px}
+.con-tv .tr-p{padding:6px 14px}
+.con-tv .tr-p b{font-size:17px}
+.con-tv .tr-p i{font-size:14px}
+.tarrovision.tvn{border:2px solid transparent;border-radius:16px;padding:14px 16px;gap:8px;background:linear-gradient(180deg,#1d1d25,#0a0a10) padding-box,linear-gradient(135deg,var(--mg),var(--cy)) border-box;box-shadow:0 0 28px rgba(255,46,136,.22),0 0 44px rgba(0,229,255,.16),0 22px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08)}
+.tvn .tv-controls-top{height:26px}
+.tvn .tv-brand{font-size:13px;text-shadow:0 0 10px rgba(255,210,63,.45)}
+.tvn .tv-channel{font-size:13px;padding:2px 10px}
+.tvn .tv-screen{padding:10px;border-radius:10px;background:#14141a;box-shadow:inset 0 0 0 2px #2c2c36,inset 0 0 14px rgba(0,0,0,.7)}
+.tvn .tv-screen-inner{border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),inset 0 0 50px rgba(0,0,0,.9)}
+.tvn .tv-screen-inner::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;background:linear-gradient(115deg,rgba(255,255,255,.045) 0,rgba(255,255,255,.045) 12%,transparent 12.2%)}
+.tvn .tv-bars{position:absolute;left:0;right:0;bottom:0;height:9%;opacity:.5;background:linear-gradient(90deg,#c8c8c8 0 14.28%,#c8c800 0 28.57%,#00c8c8 0 42.85%,#00c800 0 57.14%,#c800c8 0 71.43%,#c80000 0 85.71%,#0000c8 0 100%)}
+.tvn .tv-noscreen-big{font-size:24px}
+.tvn .tv-noscreen-sub{font-size:15px;letter-spacing:1px}
+.tvn .tv-c{position:absolute;width:26px;height:26px;border:0 solid var(--cy);opacity:.75;z-index:4}
+.tvn .tv-c.tl{top:14px;left:14px;border-top-width:3px;border-left-width:3px}
+.tvn .tv-c.tr{top:14px;right:14px;border-top-width:3px;border-right-width:3px}
+.tvn .tv-c.bl{bottom:14px;left:14px;border-bottom-width:3px;border-left-width:3px}
+.tvn .tv-c.br{bottom:14px;right:14px;border-bottom-width:3px;border-right-width:3px}
+.tvn .tv-controls-bottom{height:24px;grid-template-columns:auto auto 1fr auto;padding:0 6px;gap:12px}
+.tvn .tv-knob{width:22px;height:22px}
+.tvn .tv-knob::after{top:4px;height:7px}
+.tvn .tv-speaker{height:16px}
+.tvn .tv-power{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8cffb0,#19b45a 60%,#07391c);box-shadow:0 0 8px rgba(25,180,90,.7)}
+.tarrovision.tvn.ancha{grid-template-rows:auto auto auto}
+.tarrovision.tvn.ancha .tv-screen-inner{height:auto;aspect-ratio:16/9}
+.gp-tv.tvw{container-type:size;width:100%}
+.gp-tv .tarrovision.tvn.ancha{height:auto;aspect-ratio:auto;max-width:none;width:calc(min(100cqw - 56px,(min(100cqh,780px) - 118px)*16/9) + 56px)}
+.dual-grid.tvw{position:relative;gap:14px;padding:0 4px 20px}
+.dual-grid.tvw .dual-cell{flex:1 1 0;max-width:none}
+.dual-cell.tvw .tarrovision.tvn.ancha{height:auto;aspect-ratio:auto;width:100%;max-width:none}
+.dual-grid.tvw .dual-vs{position:absolute;left:50%;top:calc(50% - 38px);transform:translate(-50%,-50%);z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;background:var(--dk);border:3px solid var(--ye);box-shadow:0 0 26px rgba(255,210,63,.55)}
+/* comparativa-nueva */
+.tarrovision.tvn{border:2px solid transparent;border-radius:16px;padding:14px 16px;gap:8px;background:linear-gradient(180deg,#1d1d25,#0a0a10) padding-box,linear-gradient(135deg,var(--mg),var(--cy)) border-box;box-shadow:0 0 28px rgba(255,46,136,.22),0 0 44px rgba(0,229,255,.16),0 22px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08)}
+.tvn .tv-controls-top{height:26px}
+.tvn .tv-brand{font-size:13px;text-shadow:0 0 10px rgba(255,210,63,.45)}
+.tvn .tv-channel{font-size:13px;padding:2px 10px}
+.tvn .tv-screen{padding:10px;border-radius:10px;background:#14141a;box-shadow:inset 0 0 0 2px #2c2c36,inset 0 0 14px rgba(0,0,0,.7)}
+.tvn .tv-screen-inner{border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),inset 0 0 50px rgba(0,0,0,.9)}
+.tvn .tv-screen-inner::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;background:linear-gradient(115deg,rgba(255,255,255,.045) 0,rgba(255,255,255,.045) 12%,transparent 12.2%)}
+.tvn .tv-bars{position:absolute;left:0;right:0;bottom:0;height:9%;opacity:.5;background:linear-gradient(90deg,#c8c8c8 0 14.28%,#c8c800 0 28.57%,#00c8c8 0 42.85%,#00c800 0 57.14%,#c800c8 0 71.43%,#c80000 0 85.71%,#0000c8 0 100%)}
+.tvn .tv-noscreen-big{font-size:24px}
+.tvn .tv-noscreen-sub{font-size:15px;letter-spacing:1px}
+.tvn .tv-c{position:absolute;width:26px;height:26px;border:0 solid var(--cy);opacity:.75;z-index:4}
+.tvn .tv-c.tl{top:14px;left:14px;border-top-width:3px;border-left-width:3px}
+.tvn .tv-c.tr{top:14px;right:14px;border-top-width:3px;border-right-width:3px}
+.tvn .tv-c.bl{bottom:14px;left:14px;border-bottom-width:3px;border-left-width:3px}
+.tvn .tv-c.br{bottom:14px;right:14px;border-bottom-width:3px;border-right-width:3px}
+.tvn .tv-controls-bottom{height:24px;grid-template-columns:auto auto 1fr auto;padding:0 6px;gap:12px}
+.tvn .tv-knob{width:22px;height:22px}
+.tvn .tv-knob::after{top:4px;height:7px}
+.tvn .tv-speaker{height:16px}
+.tvn .tv-power{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8cffb0,#19b45a 60%,#07391c);box-shadow:0 0 8px rgba(25,180,90,.7)}
+.tarrovision.tvn.cuatro3{grid-template-rows:auto auto auto}
+.tarrovision.tvn.cuatro3 .tv-screen-inner{height:auto;aspect-ratio:4/3}
+.gp-tv.tvw{container-type:size;width:100%}
+.gp-tv .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;max-width:none;width:calc(min(100cqw - 56px,(min(100cqh,780px) - 118px)*4/3) + 56px)}
+.dual-grid.tvw{position:relative;gap:14px;padding:0 4px 20px}
+.dual-grid.tvw .dual-cell{flex:1 1 0;max-width:none}
+.dual-cell.tvw .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;width:100%;max-width:none}
+.dual-grid.tvw .dual-vs{position:absolute;left:50%;top:calc(50% - 38px);transform:translate(-50%,-50%);z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;background:var(--dk);border:3px solid var(--ye);box-shadow:0 0 26px rgba(255,210,63,.55)}
+.slide.cmpn{padding:6px 12px}
+.cmpn-title{flex:none;text-align:center;font-family:'Orbitron';font-weight:900;font-size:46px;line-height:1;color:#fff;letter-spacing:2px;margin-bottom:10px}
+.cmpn-grid{flex:1;min-height:0;position:relative;display:flex;gap:16px}
+.cmpn-cell{flex:1 1 0;min-width:0;container-type:size;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.cmpn-cell .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;max-width:none;max-height:none;width:calc(min(100cqw - 56px,(100cqh - 62px - 118px)*4/3) + 56px)}
+.cmpn-cell .tv-namebox{min-width:260px;min-height:54px;border-color:transparent;background:none}
+.cmpn-cell .tv-namebox::before,.cmpn-cell .tv-namebox::after{display:none}
+.cmpn-grid .cmpn-vs{position:absolute;left:50%;top:calc(50% - 31px);transform:translate(-50%,-50%);z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;background:var(--dk);border:3px solid var(--ye);box-shadow:0 0 26px rgba(255,210,63,.55)}
+
+.notas .n-pc{border:2px solid var(--ye);background:rgba(255,210,63,.1);border-radius:4px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.notas .n-pc .n-line{border-left-color:var(--ye)}
+
+.notas .n-guion{border:2px solid var(--mg);background:rgba(255,46,136,.1);border-radius:4px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.notas .n-guion .n-line{border-left-color:var(--mg);color:#fff;font-size:18px}
+</style></head><body><div class="read-indicator no-capture">● MODO LECTURA (N)</div><div class="notas-hotzone no-capture"></div><button class="notas-toggle no-capture" id="notasToggle">📖 NOTAS (N)</button><header><div class="hdr-logo">RETROTARROS</div><div class="hdr-tag">RESEÑA · SUPER MARIO RPG</div><div class="hdr-rec"><div class="dot"></div>EN VIVO</div></header><div class="deck" id="deck">
+<section class="slide active"><span class="slide-num">01</span><div class="pedido"><div class="ped-tag">NOS LO PIDIERON</div><img class="ped-shot" src="img/resenas/super-mario-rpg-pedido.png" alt="" onerror="this.style.display='none'"><div class="ped-cta">Su favorito. Hoy le toca a Mario.</div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Este pedido llego donde menos lo esperabamos: en el video de los peores juegos de Nintendo 64.</div><div class="n-line">Nos escribio @yotardo5960: 'Holaaa, quisiera una reseña de mi favorito, el Mario RPG o Final Fantasy VI'.</div><div class="n-line">Nos dio a elegir. Y como es su favorito, y ademas lo tenemos, vamos con Mario RPG.</div><div class="n-line">Gracias, @yotardo5960. Y Final Fantasy VI queda anotado.</div></div><h4>APUNTES · PEDIDO · COLD OPEN</h4><div class="n-line">Mostrar la captura del comentario de @yotardo5960 en el Top Peores de Nintendo 64.</div><div class="n-line">Final Fantasy VI no esta en la coleccion de Retrotarros: por eso partimos por Mario RPG. Se puede decir al aire que el otro sigue anotado.</div><div class="n-line">Dato que une los dos pedidos: Mario RPG trae musica de Final Fantasy. Se cuenta mas adelante.</div><div class="n-cue">GANCHO: 'mi favorito'. Leerlo con cariño y prometer la sorpresa de Final Fantasy.</div></aside></section>
+<section class="slide" style="overflow:hidden"><span class="slide-num">02</span><div class="portada-fondo" style="background-image:url(img/resenas/super-mario-rpg.jpg)"></div><img class="portada-caja" style="width:30%;height:auto" src="img/resenas/super-mario-rpg.jpg" alt=""><div class="portada con-caja"><div class="ep-tag">RESEÑA RETROTARRISTICA</div><div class="ep-title">SUPER MARIO RPG</div><div class="ep-sub">El dia que Nintendo se junto con los creadores de Final Fantasy para que Mario tuviera su propio RPG</div></div><aside class="notas"><div class="n-pc"><h4>POR CONFIRMAR ANTES DE GRABAR</h4><div class="n-line">Traduccion de los nombres: en el cartucho de SNES estan en ingles y la princesa es Toadstool; en la version de Switch se llama Peach. Revisar como se llaman los demas en español en la copia de Switch antes de decirlos.</div></div><div class="n-guion"><h4>GUION</h4><div class="n-line">Hoy en la reseña retrotarristica: Super Mario RPG, Legend of the Seven Stars.</div><div class="n-line">Imaginate esto. Año 1996. De un lado, Nintendo, con Mario. Del otro, Square, los de Final Fantasy.</div><div class="n-line">Y se juntan para hacer un solo juego.</div><div class="n-line">Un RPG donde Mario pelea por turnos, Bowser es tu compañero y la princesa te salva a ti con un sarten.</div><div class="n-line">Suena a sueño de recreo, pero existio. Y lo tenemos en la coleccion, dos veces.</div><div class="n-line">Vamos a ver como se hizo, como se juega y si envejecio bien.</div></div><h4>APUNTES · PORTADA</h4><div class="n-line">La caja es la de Super Nintendo de Norteamerica.</div><div class="n-line">En la coleccion de Retrotarros estan los dos: el cartucho suelto de Super Nintendo y la version de Switch completa en caja. Mostrarlos juntos en camara.</div><div class="n-line">La princesa Toadstool pelea de verdad: entre sus armas estan el sarten, el abanico y el quitasol.</div></aside></section>
+<section class="slide"><span class="slide-num">03</span><div class="ficha-detail"><div class="ficha-cart"><img src="img/resenas/super-mario-rpg.jpg" alt="" onerror="this.style.display='none'"></div><div class="ficha-info"><div class="ficha-title">SUPER MARIO RPG</div><div class="ficha-stats"><div class="ficha-stat"><span class="lbl">CONSOLA</span><span class="val"><div class="chips"><span class="chip first"><b>SNES</b><i>1996</i></span><span class="arr">▸</span><span class="chip"><b>SWITCH</b><i>2023</i></span></div></span></div><div class="ficha-stat"><span class="lbl">AÑO</span><span class="val">1996</span></div><div class="ficha-stat"><span class="lbl">DESARROLLADOR</span><span class="val">Square</span></div><div class="ficha-stat"><span class="lbl">GENERO</span><span class="val">RPG</span></div></div><div class="ficha-owned">EN LA COLECCION</div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Vamos a la ficha.</div><div class="n-line">Super Mario RPG salio primero en Super Nintendo: el 9 de marzo de 1996 en Japon y el 13 de mayo en Norteamerica.</div><div class="n-line">No tuvo version arcade: nacio directo en consola.</div><div class="n-line">A Europa no llego en su momento. Tuvieron que esperar hasta 2008, en la consola virtual de Wii.</div><div class="n-line">Y el 17 de noviembre de 2023 volvio en grande, con una version nueva para Nintendo Switch.</div><div class="n-line">Lo desarrollo Square y lo publico Nintendo. Lo dirigieron Chihiro Fujioka y Yoshihiko Maekawa, y el productor fue Shigeru Miyamoto.</div><div class="n-line">La musica es de Yoko Shimomura.</div><div class="n-line">En la coleccion de Retrotarros tenemos los dos: el cartucho original y el de Switch.</div></div><h4>APUNTES · FICHA</h4><div class="n-line">Orden: SNES Japon 9 de marzo de 1996, Norteamerica 13 de mayo de 1996; consola virtual de Wii en Europa 22 de agosto de 2008; SNES Classic en 2017; Switch 17 de noviembre de 2023 (Wikipedia). No tuvo arcade.</div><div class="n-line">La version de Switch la hizo el estudio ArtePiazza (Wikipedia).</div><div class="n-line">Ventas (Wikipedia): 1,47 millones en Japon, tercero mas vendido de 1996 alla. En Estados Unidos fue el juego mas arrendado durante 14 semanas seguidas. Buen dato para la nostalgia del videoclub.</div><div class="n-line">La version de Switch llego a 3,31 millones al 31 de marzo de 2024 (Wikipedia).</div><div class="n-line">Nota: 89% en GameRankings, el sitio que promediaba criticas (Wikipedia).</div></aside></section>
+<section class="slide"><span class="slide-num">04</span><div class="contexto con-imagen"><img class="ctx-img" style="width:30vw;height:auto" src="img/resenas/super-mario-rpg.jpg" alt=""><div class="ctx-texto"><div class="ctx-tag">CONTEXTO DE EPOCA</div><div class="ctx-year">Llegamos a <b>1996</b></div><div class="ctx-body">Nintendo queria un juego de rol con Mario y Square queria llegar a mas publico fuera de Japon. Se juntaron, trabajaron desde 1994 y en 1996 salio el primer RPG de Mario, que fue tambien el ultimo juego de Mario en Super Nintendo.</div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">A mediados de los 90, Square era la reina de los juegos de rol en Japon. Pero fuera de Japon, el genero todavia no era masivo.</div><div class="n-line">Y Miyamoto tenia ganas de hacer un juego de rol con Mario.</div><div class="n-line">Se juntaron las dos empresas y a comienzos de 1994 partio el proyecto.</div><div class="n-line">Hubo discusiones divertidas. Square queria que Mario usara armas como cualquier heroe de RPG. Miyamoto insistio en que tenia que ser un martillo.</div><div class="n-line">El juego salio en marzo de 1996 en Japon. Tres meses despues salia la Nintendo 64, con Super Mario 64.</div><div class="n-line">O sea, este fue el ultimo Mario del Super Nintendo. La despedida.</div><div class="n-line">En Norteamerica fue tambien el ultimo juego de Square para la consola. Despues se fueron a PlayStation con Final Fantasy VII, y pasaron años antes de volver a Nintendo.</div></div><h4>APUNTES · CONTEXTO</h4><div class="n-line">Lo que se corto de pantalla: la reunion Nintendo y Square, y el inicio del desarrollo a comienzos de 1994 (Wikipedia).</div><div class="n-line">La Nintendo 64 salio en Japon el 23 de junio de 1996: el cartucho llego casi junto con la consola nueva.</div><div class="n-line">Es mas facil de entrar que un Final Fantasy, y mucha gente lo recuerda como su primer RPG. Preguntarlo a la comunidad.</div><div class="n-line">Legado (Wikipedia): se planeo un Super Mario RPG 2 para Nintendo 64 que termino convertido en Paper Mario. Fujioka y Maekawa trabajaron despues en AlphaDream, el estudio de Mario &amp; Luigi.</div><div class="n-line">TRAMA RESUMIDA (para llevar el hilo): Bowser rapta a la princesa Toadstool y Mario llega al castillo. En plena pelea cae Exor, una espada gigante, y salen todos volando. El golpe rompe el Camino de las Estrellas en siete pedazos y los deseos dejan de cumplirse. Mario parte a buscarlos y se le suman Mallow, Geno, Bowser y la princesa. El enemigo es Smithy, que fabrica armas con vida para quedarse con el mundo.</div></aside></section>
+<section class="slide"><span class="slide-num">05</span><div class="trama con-tv"><div class="tr-tv"><div class="tarrovision tvn ancha"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 16:9</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div></div><div class="tr-lado"><div class="tr-head"><div class="tr-tag">LA TRAMA</div><div class="tr-sin">SIN SPOILERS</div></div><div class="tr-premisa">Todo parte como siempre: Bowser rapta a la princesa. Pero una espada gigante cae del cielo sobre su castillo y cambia la historia.</div><div class="tr-actos"><div class="tr-acto"><div class="tr-n">1</div><div class="tr-act-t"><div class="tr-at">EL MUNDO</div><div class="tr-atxt">El Reino Champiñon y sus alrededores: minas, barcos hundidos, pueblos de monstruos y un reino en las nubes.</div></div></div><div class="tr-acto"><div class="tr-n">2</div><div class="tr-act-t"><div class="tr-at">EL CONFLICTO</div><div class="tr-atxt">La espada Exor rompe el Camino de las Estrellas. Sin el, los deseos de la gente ya no se cumplen.</div></div></div><div class="tr-acto"><div class="tr-n">3</div><div class="tr-act-t"><div class="tr-at">LA META</div><div class="tr-atxt">Encontrar las siete estrellas y enfrentar a la banda de Smithy, con ayuda de quien menos esperas.</div></div></div></div><div class="tr-pers"><div class="tr-p"><b>MALLOW</b><i>niño nube que se cree renacuajo</i></div><div class="tr-p"><b>GENO</b><i>espiritu de estrella en un muñeco</i></div><div class="tr-p"><b>BOWSER</b><i>por primera vez de tu lado</i></div><div class="tr-p"><b>TOADSTOOL</b><i>la princesa, y tambien pelea</i></div></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">La historia parte como todas las de Mario: Bowser se roba a la princesa. Mario va, le pega y listo.</div><div class="n-line">Pero a los cinco minutos se cae una espada gigante del cielo, se entierra en el castillo de Bowser y los manda a todos volando.</div><div class="n-line">[PAUSA: mostrar la llegada de Exor al castillo]</div><div class="n-line">La espada se llama Exor y rompio algo importante: el Camino de las Estrellas, el lugar donde se cumplen los deseos.</div><div class="n-line">Las siete estrellas quedaron repartidas por el mundo, y hay que juntarlas.</div><div class="n-line">En el camino aparece Mallow, un niño que jura que es un renacuajo, aunque claramente es una nube.</div><div class="n-line">Despues llega Geno, un espiritu de estrella que se mete en el muñeco de un niño. Es de los personajes mas queridos de Nintendo, y casi no ha vuelto a aparecer.</div><div class="n-line">Y despues, lo mejor. Bowser. Se quedo sin castillo, sin tropas y esta muerto de verguenza. Pero no lo va a reconocer, asi que dice que Mario se une a SU ejercito.</div><div class="n-line">Es un juego que se rie de si mismo. Mario no habla: actua las escenas con mimica, se transforma en otros personajes y todos lo entienden.</div><div class="n-line">El final no lo contamos, pero quedense a los creditos.</div></div><h4>APUNTES · LA TRAMA</h4><div class="n-line">EN CAMARA: la pelea con Bowser arriba de las lamparas y la espada cayendo.</div><div class="n-line">Mallow: tiene pena y hace llover. Su origen es una de las lineas mas lindas del juego: el reino de las nubes, Nimbus Land (no contar entero).</div><div class="n-line">Geno: el espiritu tiene un nombre impronunciable hecho de simbolos, y por eso usa el del muñeco. Los fans piden hace años que este en Smash Bros. En Smash Ultimate salio como traje para Mii (Wikipedia).</div><div class="n-line">La banda de Smithy es puro humor: enemigos inspirados en armas, y un grupo que parodia a los equipos de heroes de la television japonesa.</div><div class="n-line">Booster, el de la torre, es otro favorito: quiere casarse con la princesa y no sabe bien que es casarse.</div></aside></section>
+<section class="slide cmpn"><span class="slide-num">06</span><div class="cmpn-title">COMPARATIVA</div><div class="cmpn-grid"><div class="cmpn-cell"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div><div class="tv-namebox"></div></div><div class="dual-vs cmpn-vs">VS</div><div class="cmpn-cell"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div><div class="tv-namebox"></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Y esta comparativa la podemos hacer con lo que hay en la repisa, porque tenemos las dos.</div><div class="n-line">A la izquierda, el original de Super Nintendo, de 1996. A la derecha, la version de Nintendo Switch, de 2023.</div><div class="n-line">La historia es la misma y los mapas tambien. Los que lo jugaron de niños van a reconocer cada rincon.</div><div class="n-line">[PAUSA: la misma escena en las dos versiones y comentar]</div><div class="n-line">La de Switch lo rehizo entero en 3D, y deja elegir entre la musica nueva y la original.</div><div class="n-line">Tambien agrego cosas: puedes cambiar compañeros en plena pelea, hay ataques entre tres y, si aprietas en el momento perfecto, el golpe le llega a todos los enemigos.</div><div class="n-line">Y un detalle: en 1996 la princesa se llamaba Toadstool. En la de Switch ya es Peach.</div></div><h4>APUNTES · COMPARATIVA</h4><div class="n-line">Comparamos la MISMA obra: SNES 1996 (izquierda) contra Switch 2023 (derecha). Las dos estan en la coleccion de Retrotarros.</div><div class="n-line">Novedades de Switch (Wikipedia, Mariowiki): cambio de personajes en batalla, movimientos triples, daño en area con el golpe perfecto, modo mas facil, enciclopedia de monstruos y peleas de revancha contra jefes.</div><div class="n-line">La musica la arreglo la misma Yoko Shimomura y se puede cambiar a la original desde el menu.</div><div class="n-line">Escena ideal: la pelea inicial con Bowser o la torre de Booster. Tono neutral: es un regalo tener las dos.</div></aside></section>
+<section class="slide"><span class="slide-num">07</span><div class="gp-head"><div class="gp-title">JUGABILIDAD HOY</div><div class="gp-meta">SUPER NINTENDO · 1996 · GAMEPLAY</div></div><div class="gp-body"><div class="gp-tv tvw"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div></div><div class="gp-side"><div class="gp-vinetas"><div class="vineta"><div class="vn">01</div><div class="vt"><div class="vtit">GOLPES A TIEMPO</div><div class="vtxt">Apretar en el momento justo sube el daño</div></div></div><div class="vineta"><div class="vn">02</div><div class="vt"><div class="vtit">ENEMIGOS A LA VISTA</div><div class="vtxt">Los ves en el mapa y decides si pelear</div></div></div><div class="vineta"><div class="vn">03</div><div class="vt"><div class="vtit">SALTOS Y MINIJUEGOS</div><div class="vtxt">Plataformas, carreras de Yoshi y un carro minero</div></div></div></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Vamos a como se juega.</div><div class="n-line">Es un RPG por turnos: tu atacas, ellos atacan. Tienes objetos, magia, experiencia y niveles.</div><div class="n-line">Pero la gracia esta en los golpes a tiempo. Cuando Mario va a pegar, si aprietas el boton justo en el impacto, el golpe sale mas fuerte.</div><div class="n-line">Y lo mismo al defender: aprietas cuando te pegan y recibes menos daño.</div><div class="n-line">[PAUSA: mostrar un golpe normal y un golpe a tiempo]</div><div class="n-line">Parece un detalle, pero cambia todo. Nunca estas solo mirando: siempre estas jugando.</div><div class="n-line">Otra cosa muy buena: no hay peleas sorpresa. A los enemigos los ves caminando en el mapa. Si quieres los esquivas, si quieres los enfrentas.</div><div class="n-line">Peleas con tres personajes. Mario va siempre, y eliges a los otros dos entre Mallow, Geno, Bowser y la princesa.</div><div class="n-line">La magia sale de una bolsa comun, los puntos flor. Todos sacan de ahi, asi que hay que administrarla.</div><div class="n-line">Y cuando subes de nivel eliges un premio: mas vida, mas fuerza o mas magia.</div><div class="n-line">Fuera de las peleas sigue siendo Mario: se salta. Hay bloques, plataformas, tesoros escondidos.</div><div class="n-line">Y minijuegos por todos lados: bajar un rio en barril, correr con Yoshis, escapar en un carro minero.</div><div class="n-line">Dura unas 15 a 20 horas. Es de esos RPG que se terminan.</div></div><h4>APUNTES · JUGABILIDAD</h4><div class="n-line">Sistema: turnos, tres en pelea, golpes a tiempo en ataque, defensa y magia; cada boton del control abre un menu (atacar, magia, objetos, defender).</div><div class="n-line">Puntos flor compartidos por todo el equipo; nivel maximo 30 (Wikipedia, Mariowiki).</div><div class="n-line">Roles: Mallow magia contra grupos, Geno daño fuerte, Bowser fuerza, Toadstool curacion. Con Toadstool en el equipo el juego se vuelve mucho mas llevadero.</div><div class="n-line">Minijuegos para mostrar: rio Midas, torre de Booster, carrera de Yoshis en Yo'ster Isle y carro minero de Moleville.</div><div class="n-line">Tesoros ocultos: hay 39 cajas invisibles repartidas por el juego (RPGClassics). Da para el bloque de trucos.</div><div class="n-line">Duracion: 15 a 20 horas es un estimado para una primera vuelta; decirlo asi, como aproximado.</div></aside></section>
+<section class="slide"><span class="slide-num">08</span><div class="gp-head"><div class="gp-title">TRUCOS Y TECNICAS</div><div class="gp-meta">SUPER NINTENDO · 1996 · GAMEPLAY</div></div><div class="gp-body"><div class="gp-tv tvw"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 04</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div></div><div class="gp-side"><div class="gp-vinetas"><div class="vineta"><div class="vn">01</div><div class="vt"><div class="vtit">EL MOMENTO JUSTO</div><div class="vtxt">Aprieta en el impacto: sirve para pegar y para defender</div></div></div><div class="vineta"><div class="vn">02</div><div class="vt"><div class="vtit">CIEN SALTOS SEGUIDOS</div><div class="vtxt">Super salto perfecto: a los 30 y a los 100 hay premio</div></div></div><div class="vineta"><div class="vn">03</div><div class="vt"><div class="vtit">LA SEMILLA DE ROSE TOWN</div><div class="vtxt">Semilla y fertilizante al jardinero: sale el Lazy Shell</div></div></div></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Vamos con trucos y tecnicas.</div><div class="n-line">El primero es la base de todo: el momento justo. No aprietes cuando Mario parte, aprieta cuando el golpe llega. Y haz lo mismo cuando te peguen a ti.</div><div class="n-line">Con eso solo, el juego cambia.</div><div class="n-line">El segundo es de leyenda de recreo: el super salto. Si aprietas perfecto cada vez que Mario pisa al enemigo, sigue saltando.</div><div class="n-line">Treinta seguidos y te ganas un premio. Cien seguidos, y te dan la mejor armadura del juego. Practica, porque a los noventa y ocho te vas a poner nervioso.</div><div class="n-line">[PAUSA: mostrar una cadena de super saltos]</div><div class="n-line">El tercero: en Rose Town hay un jardinero. Llevale una semilla y un fertilizante, y te crece una planta gigante con el Lazy Shell, de lo mas fuerte que hay.</div><div class="n-line">Y un bonus: entra a la posada de Rose Town y mira quien esta durmiendo. Si, es Link.</div></div><h4>APUNTES · TRUCOS · APUNTES</h4><div class="n-line">Golpes a tiempo: el boton se aprieta cuando el golpe conecta, no antes. Con los enemigos pasa igual: apretar al recibir baja el daño, y con algunos ataques lo anula (RPGClassics, Mariowiki).</div><div class="n-line">Super Jump (RPGClassics): cada vez que Mario pisa al enemigo hay que apretar justo cuando los pies lo tocan y sigue saltando. A los 30 seguidos el Chow de Monstro Town regala la Attack Scarf; a los 100, el Super Suit, la mejor armadura del juego.</div><div class="n-line">Lazy Shell (RPGClassics): la semilla sale despues de vencer a Megasmilax y el fertilizante lo tiene un Shy Away, al lado derecho de Rose Town, despues de la parte de Valentina. Se le entregan las dos cosas al jardinero de Rose Town y crece una planta con el Lazy Shell, arma y armadura.</div><div class="n-line">Cajas ocultas: hay 39 bloques invisibles. El Signal Ring suena cuando hay uno en la pantalla.</div><div class="n-line">Jefe secreto Culex: con la Shiny Stone, que se consigue cambiando fuegos artificiales en Moleville, se abre la puerta sellada de Monstro Town.</div><div class="n-line">Cameos para mostrar: Link durmiendo en la posada de Rose Town y Samus descansando en el castillo del Reino Champiñon.</div><div class="n-cue">Mostrar el contador de super saltos o a Link en la posada.</div></aside></section>
+<section class="slide"><span class="slide-num">09</span><div class="gp-head"><div class="gp-title">GRAFICOS Y SONIDO HOY</div><div class="gp-meta">SUPER NINTENDO · 1996 · GAMEPLAY</div></div><div class="gp-body"><div class="gp-tv tvw"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 05</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div></div><div class="gp-side"><div class="gp-dato"><span class="lbl">EL DATO</span>Escenarios isometricos con graficos prerenderizados y el chip SA-1 dentro del cartucho: Mario se veia en tres dimensiones antes de Super Mario 64.</div><div class="gp-compositor"><div class="gc-lbl">BANDA SONORA</div><div class="gc-txt">Musica de Yoko Shimomura</div></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">En 1996 esto no parecia Super Nintendo. Todo se ve en una vista de costado y desde arriba, como maqueta, con personajes hechos en 3D y convertidos en dibujos.</div><div class="n-line">Para lograrlo, el cartucho trae un chip extra, el SA-1, que ayuda a la consola a trabajar mas rapido.</div><div class="n-line">Fuera de Japon solo siete juegos de Super Nintendo lo usaron.</div><div class="n-line">Y la musica es de Yoko Shimomura, que venia de Street Fighter II. Despues haria Kingdom Hearts.</div><div class="n-line">Ella ha dicho que este juego marco un antes y un despues en su carrera.</div><div class="n-line">[PAUSA: dejar sonar el tema del bosque, Forest Maze]</div><div class="n-line">El del bosque es el que todos tararean.</div><div class="n-line">Y aqui viene la sorpresa para el que pidio Final Fantasy: hay un jefe secreto, Culex, que llega de otra dimension. Y cuando peleas con el suena musica de Final Fantasy IV.</div><div class="n-line">Asi que, @yotardo5960, algo de Final Fantasy tuviste igual.</div></div><h4>APUNTES · GRAFICOS Y SONIDO</h4><div class="n-line">Shimomura (Wikipedia): considera este trabajo un punto de quiebre. La banda sonora incluye arreglos de temas de Koji Kondo y tres piezas de Nobuo Uematsu, de Final Fantasy IV.</div><div class="n-line">SA-1: uno de los siete juegos con ese chip fuera de Japon (Wikipedia).</div><div class="n-line">Los modelos 3D los lidero Shinya Takahashi, que hoy es uno de los jefes de Nintendo (Wikipedia).</div><div class="n-line">Street Fighter II lo compuso ella casi completo en 1991; Kingdom Hearts es de 2002.</div><div class="n-line">IDEA DE SHORT: Coco con el tema de Forest Maze en bateria.</div></aside></section>
+<section class="slide"><span class="slide-num">10</span><div class="veredicto"><div class="ver-pre">VEREDICTO RETROTARROS</div><div class="ver-tag">JUEGAZO</div><div class="ver-escala"><div class="ver-pill">IMPRESCINDIBLE</div><div class="ver-pill on">JUEGAZO</div><div class="ver-pill">MEMORABLE</div><div class="ver-pill">COLECCIONABLE</div></div><div class="ver-resumen">Divertido, chistoso y facil de querer. Invento el camino que despues siguieron Paper Mario y Mario &amp; Luigi, y es una puerta de entrada perfecta para el que nunca jugo un RPG.</div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Llegamos al veredicto.</div><div class="n-line">Super Mario RPG es un juego feliz. Tiene humor, tiene ritmo y no te hace perder el tiempo.</div><div class="n-line">Si nunca jugaste un RPG, este es el lugar para partir. Y si ya jugaste veinte, igual te va a sacar una sonrisa.</div><div class="n-line">Sin este juego no existirian Paper Mario ni Mario y Luigi como los conocemos.</div><div class="n-line">Y hoy se puede jugar facil, en la version de Switch.</div><div class="n-line">Nuestro veredicto: JUEGAZO.</div></div><h4>APUNTES · VEREDICTO</h4><div class="n-line">JUEGAZO: excelente en si mismo y muy querido. Si Luis o Coco sienten que es IMPRESCINDIBLE, avisar antes de grabar para cambiarlo en pantalla.</div><div class="n-line">Defenderlo en camara: los golpes a tiempo, el humor de Bowser y la musica.</div><div class="n-line">Pregunta a la comunidad: '¿Cual era tu equipo de tres?'</div></aside></section>
+<section class="slide"><span class="slide-num">11</span><div class="divider"><div class="pre mg">RETROTARROS</div><div class="title mg">SUSCRIBETE</div><div class="sub">Activa la campana para no perderte la proxima reseña. ¿Que juego quieres que revisemos? Comenta abajo.</div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Gracias, @yotardo5960, por pedirnos tu favorito. Final Fantasy VI sigue anotado en la lista.</div><div class="n-line">Cuentanos en los comentarios: ¿Geno o Mallow?</div><div class="n-line">Si te gusto, suscribete y activa la campana.</div><div class="n-line">Nos vemos en la proxima reseña retrotarristica.</div></div><h4>APUNTES · CIERRE</h4><div class="n-line">Proxima reseña: se decide despues de grabar y se completa en el campo proxima.</div><div class="n-line">Se puede enlazar Yoshi's Island o Super Mario World, que ya estan publicadas.</div></aside></section>
+</div><nav class="footer"><button class="nav-btn" id="prevBtn">◀ ANTERIOR</button><div class="nav-center"><div class="nav-counter" id="counter">01 / 07</div><div class="nav-progress"><div class="bar" id="bar"></div></div></div><div class="nav-hint">← → NAVEGAR</div><button class="nav-btn" id="nextBtn">SIGUIENTE ▶</button></nav><script>
+const slides=document.querySelectorAll('.slide');const prevBtn=document.getElementById('prevBtn');
+const nextBtn=document.getElementById('nextBtn');const counter=document.getElementById('counter');const bar=document.getElementById('bar');
+let current=0;const total=slides.length;function pad(n){return String(n).padStart(2,'0')}
+function go(i){if(i<0||i>=total)return;slides[current].classList.remove('active');current=i;slides[current].classList.add('active');
+prevBtn.disabled=current===0;nextBtn.disabled=current===total-1;counter.textContent=pad(current+1)+' / '+pad(total);bar.style.width=((current+1)/total*100)+'%'}
+prevBtn.addEventListener('click',()=>go(current-1));nextBtn.addEventListener('click',()=>go(current+1));
+// Click en el deck: mitad derecha avanza, mitad izquierda retrocede (util grabando:
+// no hay que apuntar al boton chico). No cambia de slide si el click fue dentro
+// del panel de notas (para poder hacer scroll/leer sin querer cambiar de slide).
+document.getElementById('deck').addEventListener('click',(e)=>{
+  if(e.target.closest('.notas'))return;
+  if(e.clientX<window.innerWidth/2)go(current-1);else go(current+1);
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();go(current+1)}
+  if(e.key==='ArrowLeft'){e.preventDefault();go(current-1)}
+  if(e.key==='Home'){go(0)}
+  if(e.key==='End'){go(total-1)}
+  if(e.key==='n'||e.key==='N'){toggleRead()}
+});
+function toggleRead(){document.body.classList.toggle('read-mode')}
+document.getElementById('notasToggle').addEventListener('click',toggleRead);
+go(0);
+</script></body></html>
