@@ -52,7 +52,7 @@
   "jugadores": "1",
   "fuentes": [
    "https://en.wikipedia.org/wiki/Aladdin_(Virgin_Games_video_game)",
-   "apuntes del deck (pasada de verificacion dic 2026)"
+   "https://en.wikipedia.org/wiki/Disney%27s_Aladdin_(SNES_video_game)"
   ]
  },
  "resena-altered-beast": {
@@ -106,7 +106,8 @@
   },
   "fuentes": [
    "https://en.wikipedia.org/wiki/Bubble_Bobble",
-   "apuntes del deck (pasada de verificacion dic 2026)"
+   "https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)",
+   "https://raw.githubusercontent.com/mamedev/mame/master/src/mame/taito/bublbobl.cpp"
   ]
  },
  "resena-call-of-duty-2-pedido": {
@@ -278,7 +279,7 @@
   },
   "fuentes": [
    "https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters",
-   "apuntes del deck (pasada de verificacion dic 2026)"
+   "https://en.wikipedia.org/wiki/Neo_Geo"
   ]
  },
  "resena-final-fight-3-pedido": {
@@ -377,7 +378,8 @@
   },
   "fuentes": [
    "https://en.wikipedia.org/wiki/JoJo's_Bizarre_Adventure_(video_game)",
-   "apuntes del deck (pasada de verificacion dic 2026)"
+   "https://jojowiki.com/Heritage_for_the_Future_OST",
+   "https://raw.githubusercontent.com/mamedev/mame/master/src/mame/capcom/cps3.cpp"
   ]
  },
  "resena-kingdom-hearts": {
@@ -447,7 +449,9 @@
   },
   "fuentes": [
    "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past",
-   "https://datacrystal.tcrf.net/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past"
+   "https://datacrystal.tcrf.net/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past",
+   "https://themushroomkingdom.net/games/lozalttp",
+   "https://snescentral.com/article.php?id=0164"
   ]
  },
  "resena-medal-of-honor-allied-assault-pedido": {
@@ -463,12 +467,12 @@
    "titulo": "LO QUE PEDIA TU PC EN 2002",
    "items": [
     [
-     "PENTIUM 450",
-     "MHz, o Athlon 500"
+     "PENTIUM II",
+     "450 MHz"
     ],
     [
      "128 MB",
-     "de RAM en Windows 98"
+     "de RAM"
     ],
     [
      "1,2 GB",
@@ -485,12 +489,15 @@
    ]
   },
   "notas": [
-   "Requisitos minimos: Pentium 450 MHz o Athlon 500, 128 MB de RAM (256 MB en Windows 2000 o XP), video de 16 MB, 1,2 GB de disco y unidad 8x."
+   "Requisitos minimos de la caja: Pentium II 450 (Pentium III 450 en Windows XP), 128 MB de RAM, 1,2 GB de disco y lector 8x. El video de 16 MB sale de dos sitios de requisitos, no de la caja que vimos."
   ],
   "fuentes": [
    "https://en.wikipedia.org/wiki/Medal_of_Honor:_Spearhead",
    "https://gamesystemrequirements.com/game/medal-of-honor-allied-assault",
-   "https://www.systemrequirementslab.com/cyri/requirements/medal-of-honor-allied-assault/10539"
+   "https://www.systemrequirementslab.com/cyri/requirements/medal-of-honor-allied-assault/10539",
+   "https://elisoftware.org/wiki/Medal_Of_Honor:_Allied_Assault_(PC,_CD-ROM)_Electronic_Arts_-_2002_USA,_Canada_Release",
+   "https://www.gamespark.jp/article/2022/01/22/115299.html",
+   "https://www.gamepressure.com/games/medal-of-honor-allied-assault/zd192a"
   ]
  },
  "resena-metal-gear-solid-3-pedido": {
@@ -591,11 +598,11 @@
   },
   "fuentes": [
    "https://en.wikipedia.org/wiki/Snow_Bros.",
-   "apuntes del deck (pasada de verificacion dic 2026)"
+   "https://raw.githubusercontent.com/mamedev/mame/master/src/mame/kaneko/snowbros.cpp"
   ]
  },
  "resena-sonic-the-hedgehog": {
-  "lanzamiento": "23 de junio de 1991 (Norteamerica)",
+  "lanzamiento": "Junio de 1991 (Norteamerica)",
   "publicado_por": "Sega",
   "direccion": [
    "DISEÑO",
@@ -708,7 +715,8 @@
   },
   "fuentes": [
    "https://en.wikipedia.org/wiki/Superman_(1999_video_game)",
-   "https://nintendo64ever.com/Nintendo-64-Game,850,Superman.html"
+   "https://nintendo64ever.com/Nintendo-64-Game,850,Superman.html",
+   "https://ia800809.us.archive.org/27/items/Nintendo64Manuals_201812/Superman%20(USA)%20(En,Fr,Es)_text.pdf"
   ]
  },
  "resena-the-house-of-the-dead": {
@@ -850,7 +858,7 @@
   "jugadores": "1 o 2",
   "fuentes": [
    "https://en.wikipedia.org/wiki/Tumble_Pop",
-   "apuntes del deck (pasada de verificacion dic 2026)"
+   "https://raw.githubusercontent.com/mamedev/mame/master/src/mame/dataeast/tumbleb.cpp"
   ]
  },
  "resena-warcraft-ii-tides-of-darkness-pedido": {
