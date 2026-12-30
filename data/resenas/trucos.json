@@ -2189,7 +2189,7 @@
    ],
    [
     "ARMADURA FINAL",
-    "Con un codigo al elegir a X se obtiene la armadura completa"
+    "Codigo al elegir a X y despues la capsula en la etapa de la araña"
    ],
    [
     "SOUL BODY Y COMPAÑIA",
@@ -2200,7 +2200,7 @@
    "titulo": "TRUCOS Y TECNICAS",
    "lineas": [
     "Debilidades con X: Web Spider Twin Slasher; Split Mushroom Lightning Web; Cyber Peacock Soul Body; Storm Owl Aiming Laser; Magma Dragoon Double Cyclone; Jet Stingray Frost Tower; Slash Beast Ground Hunter; Frost Walrus Rising Fire (PSU y GameRevolution).",
-    "Armadura final, PlayStation: en la seleccion, sobre X, Circulo dos veces, Izquierda seis veces, mantener L1 y R2 y apretar Start (MMHP; GameRevolution da la version de Saturn equivalente)."
+    "Armadura final, PlayStation: en la seleccion, sobre X, Circulo dos veces, Izquierda seis veces, mantener L1 y R2 y apretar Start (MMHP; GameRevolution da la version de Saturn equivalente). Despues hay que ir a la etapa de Web Spider y tomar la capsula (CheatCC, SuperCheats y GameRevolution)."
    ],
    "cue": "Mostrar el codigo en la pantalla de seleccion."
   },
@@ -2212,7 +2212,7 @@
    "El caballo de batalla es partir por el que se les haga mas facil y seguir la cadena.",
    "[PAUSA: mostrar un jefe con su debilidad]",
    "Segundo, el codigo famoso: en la pantalla de seleccion, con X marcado, Circulo dos veces, Izquierda seis veces, dejar apretados L1 y R2 y Start.",
-   "Aparece la armadura final, con un ataque especial sin gasto de energia.",
+   "Ojo que falta un paso: hay que ir a la etapa de la araña y entrar en la capsula. Ahi aparece la armadura final.",
    "[PAUSA: probar el codigo]",
    "Cuentanos si lo conocian o lo aprendieron en el recreo."
   ],
@@ -2220,7 +2220,7 @@
   "fuentes": [
    "https://psu.com/news/mega-man-x-legacy-collection-12-mega-man-x4-boss-guide-and-boss-order",
    "https://gamerevolution.com/guides/31358-mega-man-x4-cheats-tips-boss-weaknesses-sub-tank-heart-tank-locations",
-   "https://mmhp.net/GameHints/MMX4.html"
+   "https://mmhp.net/GameHints/MMX4.html", "https://www.cheatcc.com/?p=92405", "https://www.supercheats.com/playstation/mega-man-x4/15199/unlock-ultimate-armor-x/"
   ]
  },
  "resena-a-league-soccer-pedido": {

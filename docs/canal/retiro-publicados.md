@@ -37,7 +37,7 @@ Los demás rankings publicados (Master System Top Mundial y Top Precios, Mega Dr
 3. Mostrarle a Luis la lista con el nombre exacto de cada uno y preguntar si los retira.
 4. Con su dale: borrar HTML, capturas, imágenes, kit y discusión (repo y Drive), commitear y anotar el retiro en el registro de abajo y en la sección 1.1 del inventario.
 
-## Pendientes de retiro (al 2026-12-18)
+## Pendientes de retiro (al 2026-12-30)
 
 Ninguno.
 
@@ -55,5 +55,6 @@ Ninguno.
 | 2026-11-30 | Reseñas Diablo y Metal Slug y ranking PS1 Joyas ocultas (publicados el 24, 26 y 30 nov): HTML, capturas, imágenes, kit, discusión y pauta, y carpetas y `.docx` del Drive. Las tramas de `data/resenas/trama.json` se conservan |
 | 2026-12-04 | Reseñas Commandos: Behind Enemy Lines y Gears of War (publicadas el 1 y 3 dic): HTML, capturas, imágenes, kit y carpetas del Drive. Las tramas de `data/resenas/trama.json` se conservan |
 | 2026-12-18 | Reseñas The Lost Vikings (pedida), Double Dragon y Captain Commando, y rankings PS1 Top Precios y PS2 Top Mundial (publicados del 6 al 17 dic): HTML, capturas, teleprompter, guion, imágenes, kit, discusión y pauta, y carpetas y `.docx` del Drive. Se conservan las tramas y trucos de `data/resenas/` y la imagen de Captain Commando de la colección SNES |
+| 2026-12-30 | Reseñas pedidas The Last of Us, Warcraft: Orcs & Humans y Super Tennis (publicadas el 24, 22 y 29 dic): HTML, capturas, teleprompter, imágenes, kit y carpetas del Drive. Se conservan las tramas y trucos de `data/resenas/` y la caja de Super Tennis de la colección SNES |
 
 Cada retiro nuevo suma una fila aquí.

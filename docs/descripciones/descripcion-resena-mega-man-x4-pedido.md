@@ -16,7 +16,7 @@ Doc para copiar/pegar al subir la reseña. Español chileno neutro, con tildes.
 ```
 Volvemos a 1997 con Mega Man X4, el salto de la serie X a PlayStation y Saturn, con dos héroes para elegir 🔵🔴
 
-Te contamos cómo Capcom lo armó, la historia de la Repliforce sin spoilers, cómo se juega con X y con Zero, la cadena de debilidades de los jefes, el código de la armadura final y cómo se ve en PS1 y Saturn.
+Te contamos cómo Capcom lo armó, la historia de la Repliforce sin spoilers, cómo se juega con X y con Zero, la cadena de debilidades de los jefes, cómo conseguir la armadura final y cómo se ve en PS1 y Saturn.
 
 Esta reseña nos la pidió @visarronico6376. ¡Gracias por el pedido!
 
