@@ -2262,5 +2262,89 @@
    "https://retogenofu.hateblo.jp/entry/2016/03/24/%E3%83%89%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E3%81%AEA%E3%83%AA%E3%83%BC%E3%81%90%E3%81%95%E3%81%A3%E3%81%8B%E3%83%BC%E3%81%AE%E6%84%9F%E6%83%B3_%E6%9A%B4%E5%8A%9B%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC",
    "https://www.gavas.jp/blog/archives/19093"
   ]
+ },
+ "resena-dororo-pedido": {
+  "trucos": [
+   [
+    "BUSCA A LOS ESCONDIDOS",
+    "Hay demonios ocultos: vuelve a los capitulos y usa a Dororo"
+   ],
+   [
+    "CAMBIA DE ESPADA",
+    "Hay hojas de fuego, hielo, rayo y veneno en vasijas y escondites"
+   ],
+   [
+    "GUARDA EL ESPIRITU",
+    "El ataque especial rinde mas contra los jefes"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS Y TECNICAS",
+   "lineas": [
+    "Demonios escondidos: Dororo puede buscarlos (GameSpot) y al repetir un capitulo aparecen como brillos rojos en el mapa (GameFAQs, DEngel).",
+    "Espadas con elementos, muchas bien escondidas (GameSpot y GameFAQs).",
+    "Guardar espiritu y municion para jefes (guia de GameFAQs). Pergaminos suman mas ataques de espiritu (GameSpot)."
+   ],
+   "cue": "Mostrar el mapa con el brillo rojo."
+  },
+  "guion": [
+   "Vamos con los trucos.",
+   "El primero es para completistas: hay demonios que no salen en el camino principal.",
+   "Se le pide a Dororo que busque, y al volver a un capitulo ya jugado aparecen marcados con un brillo rojo en el mapa.",
+   "[PAUSA: mostrar el mapa]",
+   "El segundo: no quedarse con una sola espada. Hay de fuego, de hielo, de rayo y de veneno, y varias estan bien escondidas.",
+   "Rompan vasijas y revisen rincones.",
+   "El tercero: la barra de espiritu vale oro. Lleguen al jefe con ella llena y con municion en los cañones.",
+   "[PAUSA: ataque de espiritu contra un jefe]",
+   "Si conocen otro, dejenlo en los comentarios."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://gamefaqs.gamespot.com/ps2/914717-blood-will-tell/faqs/35936",
+   "https://www.gamespot.com/reviews/blood-will-tell-review/1900-6108051/"
+  ]
+ },
+ "resena-nintendo-world-cup-pedido": {
+  "trucos": [
+   [
+    "SUPERTIRO",
+    "Cinco por tiempo: sale con chilena o palomita"
+   ],
+   [
+    "BARRE SIN MIEDO",
+    "No hay faltas, asi que quita la pelota con todo"
+   ],
+   [
+    "ELIGE LA CANCHA",
+    "El hielo resbala y la arena frena la pelota"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS Y TECNICAS",
+   "lineas": [
+    "Cinco supertiros por tiempo, con chilena o palomita (Wikipedia y Giant Bomb).",
+    "Tambien salen caminando una cantidad de pasos antes de rematar (Wikipedia); las cifras por jugador o pais estan en una sola guia: Japon y Francia 3, Brasil y España 7, Argentina 10. Probar antes de decirlo.",
+    "La misma guia dice que A y B juntos hacen un tiro potente. Probar antes de decirlo."
+   ],
+   "cue": "Buscar el pelotazo de los ojos."
+  },
+  "guion": [
+   "Vamos con los trucos.",
+   "El primero es el arma secreta: el supertiro. Hay cinco por tiempo.",
+   "La forma clasica es rematar de chilena o de palomita, cuando la pelota viene por el aire.",
+   "Y con un buen supertiro el arquero puede salir volando.",
+   "[PAUSA: intentar una chilena]",
+   "El segundo: aca no se cobra nada. Barrerse es la mejor forma de quitar la pelota.",
+   "Si le dan seguido al mejor del rival, lo dejan tirado y juegan con uno mas.",
+   "El tercero: elegir bien la cancha. Con amigos, el hielo es la mas divertida y la mas dificil.",
+   "[PAUSA: probar el hielo]",
+   "Si conocen otro truco, dejenlo en los comentarios."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Nintendo_World_Cup",
+   "https://www.giantbomb.com/games/3030-17062/",
+   "https://gopherproxy.meulie.net/tilde.pink/0/~bencollver/gamefaqs/text/nes/nintendo-world-cup/FAQ-by--DHouston.txt"
+  ]
  }
 }

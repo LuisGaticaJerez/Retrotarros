@@ -108,6 +108,8 @@
 
 > **Verificado con la API de YouTube el 2026-12-30** (112 videos publicados, 18 programados: 1 recopilatorio y 17 shorts). Desde el 2026-12-04 se publicaron: Top 10 PS1 Más Caros (dom 6 dic), The Lost Vikings (jue 10 dic), Top 10 PS2 Top Mundial (dom 13 dic), Double Dragon (mar 15 dic, hora de Chile), Captain Commando (jue 17 dic), Warcraft: Orcs & Humans (mar 22 dic), The Last of Us (jue 24 dic) y Super Tennis (mar 29 dic). Conteos recalculados contra `studio/` y la API.
 
+> **Actualizado el 2026-12-30 (noche):** armadas, sin grabar, las pedidas Blood Will Tell / Dororo (@rodrigorivera5519) y Nintendo World Cup (@yeivier1). Ninguna está en la colección.
+>
 > **Actualizado el 2026-12-30:** armadas, sin grabar, las pedidas Sunset Riders (@SebastianRojoPerez369, con el flyer del arcade), Mega Man X4 (@visarronico6376) y la recomendada Dolucky's A-League Soccer (@mmontoyaf). Ninguna está en la colección.
 >
 > **Actualizado el 2026-12-29 (cuatro pedidas más):** armadas, sin grabar, Ratchet & Clank: Going Commando (@Wasoney), The Lord of the Rings: The Two Towers de PS2 (@marcoaraneda1190, elegida por Luis), The Wind Waker (@erickalfonso7912) y Predator: Concrete Jungle (@joaquinmarrugo6169). Predator no está en la colección; de las otras tres hay otra versión o edición.
@@ -126,7 +128,7 @@
 
 | Categoría | Armados | Publicados | Programados | Backlog sin fecha |
 |---|---:|---:|---:|---:|
-| Reseñas | 91 | 46 | 0 | 45 |
+| Reseñas | 93 | 46 | 0 | 47 |
 | Rankings (Top Mundial + Top Precios, Top Peores y Joyas ocultas por consola; los publicados que ya se retiraron siguen contados) | 57 | 24 | 0 | 33 |
 | Sagas de videojuegos | 13 | 1 | 0 | 12 |
 | Specials | 7 | 2 | 0 | 5 |
@@ -134,7 +136,7 @@
 | RetroNotas | 3 | 0 | 0 | 3 |
 | Colecciones | 4 | 4 | 0 | 0 |
 | Recopilatorios (Los 24 números 1 de 2026) | 1 | 0 | 1 | 0 |
-| **TOTAL** | **181** | **77** | **1** | **103** |
+| **TOTAL** | **183** | **77** | **1** | **105** |
 
 Aparte, fuera de esta tabla: **Abriendo el tarro** (2 publicados: Arturo y Rodrigo; formato dependiente de
 invitado, no tiene "backlog" fijo) y **2 episodios G-OLD** archivados (versiones viejas
@@ -223,9 +225,9 @@ Precios, GameCube Top Mundial, PS1 Top Mundial (dom 18 oct), N64 Top Peores (dom
 
 ---
 
-### 1.3 Backlog armado — listo para programar, sin fecha (103)
+### 1.3 Backlog armado — listo para programar, sin fecha (105)
 
-**Reseñas (45) — consolidado 2026-12-30 contra `studio/resenas/` (45 HTML; las publicadas ya se retiraron; todas con slide LA TRAMA salvo The Sims, que se omite por decisión de Luis):** Age of Empires II (PC), Aladdin, Altered Beast, Counter-Strike (PC), Crash Bandicoot, Devil May Cry, Earthbound, Earthworm Jim (pedida), Fatal Fury, GoldenEye 007, GTA San Andreas, Halo: Combat Evolved (Xbox, pedida), JoJo's Bizarre Adventure (pedida), Kingdom Hearts (PS2), Kirby Super Star, A Link to the Past, Shadow of the Colossus, Sonic the Hedgehog, Sonic the Hedgehog 2, Star Fox, The Sims (PC), The House of the Dead (arcade, con póster), Heroes of the Storm (pedida), World of Warcraft (pedida), Warcraft II y Warcraft III (pedidas), Donkey Kong Country 2, Super Mario RPG, Final Fight 3, Metal Gear Solid 3 y Medal of Honor: Allied Assault (pedidas, 2026-12-29), El Rey León, Call of Duty 2 y Superman 64 (pedidas, 2026-12-29), Ratchet & Clank: Going Commando, The Lord of the Rings: The Two Towers, The Wind Waker y Predator: Concrete Jungle (pedidas, 2026-12-29), Sunset Riders, Mega Man X4 y Dolucky's A-League Soccer (pedidas, 2026-12-30). Más **4 reseñas de juegos de origen arcade armadas el 2026-11-22**, con el póster del arcade y gráfica nueva: Tumble Pop, Snow Bros., Michael Jackson's Moonwalker y Bubble Bobble. Tumble Pop y Moonwalker tienen aún el "Sigue con" por elegir al publicar; a las cuatro les falta `proxima` tras grabar.
+**Reseñas (47) — consolidado 2026-12-30 contra `studio/resenas/` (47 HTML; las publicadas ya se retiraron; todas con slide LA TRAMA salvo The Sims, que se omite por decisión de Luis):** Age of Empires II (PC), Aladdin, Altered Beast, Counter-Strike (PC), Crash Bandicoot, Devil May Cry, Earthbound, Earthworm Jim (pedida), Fatal Fury, GoldenEye 007, GTA San Andreas, Halo: Combat Evolved (Xbox, pedida), JoJo's Bizarre Adventure (pedida), Kingdom Hearts (PS2), Kirby Super Star, A Link to the Past, Shadow of the Colossus, Sonic the Hedgehog, Sonic the Hedgehog 2, Star Fox, The Sims (PC), The House of the Dead (arcade, con póster), Heroes of the Storm (pedida), World of Warcraft (pedida), Warcraft II y Warcraft III (pedidas), Donkey Kong Country 2, Super Mario RPG, Final Fight 3, Metal Gear Solid 3 y Medal of Honor: Allied Assault (pedidas, 2026-12-29), El Rey León, Call of Duty 2 y Superman 64 (pedidas, 2026-12-29), Ratchet & Clank: Going Commando, The Lord of the Rings: The Two Towers, The Wind Waker y Predator: Concrete Jungle (pedidas, 2026-12-29), Sunset Riders, Mega Man X4 y Dolucky's A-League Soccer (pedidas, 2026-12-30), Blood Will Tell (Dororo, PS2) y Nintendo World Cup (pedidas, 2026-12-30). Más **4 reseñas de juegos de origen arcade armadas el 2026-11-22**, con el póster del arcade y gráfica nueva: Tumble Pop, Snow Bros., Michael Jackson's Moonwalker y Bubble Bobble. Tumble Pop y Moonwalker tienen aún el "Sigue con" por elegir al publicar; a las cuatro les falta `proxima` tras grabar.
 
 **Rankings (33) — consolidado 2026-12-18 contra `studio/rankings/` (Dreamcast Top Mundial, PS1 Joyas ocultas, PS1 Top Precios y PS2 Top Mundial ya se publicaron y se retiraron):**
 - **Top Mundial (6):** Atari 8-bit, Saturn, Xbox, Wii, Wii U y Xbox 360.
