@@ -1,0 +1,330 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>RETROTARROS · RESEÑA · SUNSET RIDERS</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+:root{--mg:#FF2E88;--cy:#00E5FF;--ye:#FFD23F;--dk:#06030f;--bo:#F5F0E8;--card-bg:rgba(12,6,32,.92)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--dk);font-family:'Share Tech Mono',monospace;color:var(--bo)}
+body{background-image:radial-gradient(ellipse 100% 50% at 50% -5%,rgba(255,46,136,.12) 0,transparent 65%),repeating-linear-gradient(0deg,transparent 0 39px,rgba(255,255,255,.014) 39px 40px),repeating-linear-gradient(90deg,transparent 0 39px,rgba(255,255,255,.014) 39px 40px)}
+header{position:fixed;top:0;left:0;right:0;height:56px;z-index:200;background:rgba(6,3,15,.97);border-bottom:2px solid var(--mg);display:flex;align-items:center;justify-content:space-between;padding:0 28px}
+.hdr-logo{font-family:'Orbitron';font-weight:900;font-size:23px;color:var(--mg);text-shadow:0 0 14px rgba(255,46,136,.6);letter-spacing:3px}
+.hdr-tag{font-family:'Share Tech Mono';font-size:14px;color:var(--ye);letter-spacing:3px}
+.hdr-rec{display:flex;align-items:center;gap:8px;font-family:'Press Start 2P';font-size:9px;color:var(--mg)}
+.dot{width:10px;height:10px;background:var(--mg);border-radius:50%;animation:blink 1.2s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+.deck{position:fixed;top:56px;left:0;right:0;bottom:64px;overflow:hidden;cursor:pointer}
+.slide{position:absolute;inset:0;padding:24px 40px;opacity:0;pointer-events:none;transition:opacity .22s;display:flex;flex-direction:column}
+.slide.active{opacity:1;pointer-events:auto}
+.slide-num{position:absolute;top:14px;right:22px;font-family:'Press Start 2P';font-size:10px;color:rgba(255,255,255,.22);letter-spacing:2px}
+
+/* PORTADA (sin nombre de presentador: se identifica hablando, no en pantalla) */
+.portada{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.portada .ep-tag{font-family:'Press Start 2P';font-size:15px;color:var(--cy);letter-spacing:5px;margin-bottom:24px}
+.portada .ep-title{font-family:'Orbitron';font-weight:900;font-size:90px;line-height:1;color:#fff;margin-bottom:20px}
+.portada .ep-sub{font-family:'Share Tech Mono';font-size:25px;color:var(--ye);letter-spacing:2px;max-width:1100px}
+
+/* PEDIDO (00, opcional -- captura del comentario que pidio el juego) */
+.pedido{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:28px}
+.pedido .ped-tag{font-family:'Press Start 2P';font-size:15px;color:var(--cy);letter-spacing:5px}
+.pedido .ped-shot{width:1500px;max-width:92vw;height:auto;max-height:700px;border-radius:14px;border:2px solid rgba(255,255,255,.25);box-shadow:0 22px 60px rgba(0,0,0,.7)}
+.pedido .ped-cta{font-family:'Orbitron';font-weight:900;font-size:38px;color:var(--ye)}
+
+/* FICHA TECNICA -- columna de la caja con ancho dinamico (minmax) para que
+   quepan bien tanto cajas verticales (3:4, la mayoria NTSC) como horizontales
+   (algunas ediciones/plataformas) sin comprimirse (regla Luis 2026-07-29) */
+.ficha-detail{flex:1;display:grid;grid-template-columns:minmax(320px,440px) 1fr;gap:40px;align-items:center;padding:0 30px;min-height:0}
+.ficha-cart{display:flex;align-items:center;justify-content:center;height:100%;max-height:440px}
+.ficha-cart img{max-height:440px;max-width:100%;width:auto;height:auto;object-fit:contain;border:3px solid rgba(255,255,255,.85);border-radius:8px;box-shadow:0 18px 50px rgba(0,0,0,.7)}
+.ficha-fallback{width:100%;max-width:340px;aspect-ratio:3/4;background:linear-gradient(160deg,var(--mg),#7a0044);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-shadow:0 18px 50px rgba(0,0,0,.7);border:3px solid rgba(255,255,255,.3)}
+.ficha-fallback .ff-title{font-family:'Orbitron';font-weight:900;font-size:30px;color:#fff;line-height:1.15;margin-bottom:14px}
+.ficha-fallback .ff-sub{font-family:'Press Start 2P';font-size:12px;color:rgba(255,255,255,.85);letter-spacing:2px}
+.ficha-info{display:flex;flex-direction:column;gap:18px}
+.ficha-title{font-family:'Orbitron';font-weight:900;font-size:57px;color:#fff;line-height:1.05}
+.ficha-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;background:rgba(255,255,255,.04);border-left:4px solid var(--cy);padding:20px 24px}
+.ficha-stat .lbl{display:block;font-family:'Press Start 2P';font-size:10px;color:var(--cy);letter-spacing:2px;margin-bottom:7px}
+.ficha-stat .val{font-family:'Share Tech Mono';font-size:25px;color:#fff}
+.ficha-owned{align-self:flex-start;font-family:'Orbitron';font-weight:900;font-size:32px;color:var(--dk);background:var(--ye);padding:9px 24px;border-radius:5px;letter-spacing:1px;box-shadow:0 0 22px rgba(255,210,63,.6)}
+.ficha-owned.faltan{color:var(--bo);background:transparent;border:2px solid rgba(255,255,255,.3);box-shadow:none;font-size:25px}
+
+/* CONTEXTO DE EPOCA */
+.contexto{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:28px;padding:0 60px}
+.contexto .ctx-tag{font-family:'Press Start 2P';font-size:15px;color:var(--mg);letter-spacing:5px}
+.contexto .ctx-year{font-family:'Orbitron';font-weight:900;font-size:67px;color:#fff}
+.contexto .ctx-year b{color:var(--ye)}
+.contexto .ctx-body{font-family:'Share Tech Mono';font-size:30px;line-height:1.6;color:rgba(255,255,255,.92);max-width:1300px;background:rgba(255,255,255,.04);border-left:4px solid var(--mg);padding:26px 34px;text-align:left}
+
+/* TARROVISION */
+.gp-head{text-align:center;flex:none;padding-top:6px;margin-bottom:8px}
+.gp-title{font-family:'Orbitron';font-weight:900;font-size:46px;color:#fff;line-height:1}
+.gp-meta{font-family:'Share Tech Mono';font-size:17px;color:var(--ye);letter-spacing:3px;margin-top:4px}
+.gp-body{flex:1;display:grid;grid-template-columns:1fr 480px;gap:40px;align-items:center;min-height:0;padding:0 16px 8px}
+.gp-tv{height:100%;display:flex;align-items:center;justify-content:center;min-height:0}
+.gp-tv .tarrovision{height:min(100%,780px);aspect-ratio:4/3;max-width:100%}
+.gp-side{display:flex;flex-direction:column;gap:18px}
+.gp-dato{background:rgba(255,255,255,.04);border-left:4px solid var(--cy);padding:20px 24px;font-family:'Share Tech Mono';font-size:28px;line-height:1.5;color:rgba(255,255,255,.92)}
+.gp-dato .lbl{display:block;font-family:'Press Start 2P';font-size:14px;color:var(--cy);letter-spacing:2px;margin-bottom:12px}
+.tarrovision{position:relative;background:linear-gradient(180deg,#1a1a1f,#0d0d12);border-radius:22px;padding:20px 24px;box-shadow:0 0 0 2px rgba(255,255,255,.04),0 22px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08),inset 0 -2px 0 rgba(0,0,0,.4);display:grid;grid-template-rows:auto 1fr auto;gap:12px}
+
+/* TARROVISION VS (comparativa dual, regla Luis 2026-07-26 -- SIN dato, solo
+   las dos pantallas + VS, todo el alto disponible) */
+.dual-grid{flex:1;display:flex;justify-content:center;align-items:center;gap:28px;min-height:0;padding:0 20px 20px}
+.dual-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;min-height:0;height:100%;flex:0 1 900px;max-width:900px;min-width:0}
+.dual-cell .tarrovision{height:min(100%,675px);aspect-ratio:4/3;max-width:100%}
+.dual-vs{font-family:'Orbitron';font-weight:900;font-size:56px;color:var(--ye);text-shadow:0 0 18px rgba(255,210,63,.55);flex:0 0 auto}
+/* namebox VACIA a proposito: solo el marco, el nombre se escribe encima en la edicion */
+.tv-namebox{display:inline-flex;align-items:center;justify-content:center;padding:8px 24px;border:1px solid var(--ye);background:rgba(255,210,63,.04);position:relative;border-radius:2px;max-width:90%;min-width:220px;min-height:46px}
+.tv-namebox::before,.tv-namebox::after{content:"";position:absolute;width:7px;height:7px;background:var(--dk);border:1px solid var(--ye)}
+.tv-namebox::before{top:-4px;left:-4px}
+.tv-namebox::after{bottom:-4px;right:-4px}
+.tv-controls-top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 6px}
+.tv-led{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#ff8fb8,var(--mg) 60%,#7a0030);box-shadow:0 0 10px rgba(255,46,136,.8)}
+.tv-brand{flex:1;text-align:center;font-family:'Press Start 2P';font-size:14px;color:var(--ye);letter-spacing:4px}
+.tv-channel{font-family:'Share Tech Mono';font-size:14px;color:var(--cy);padding:4px 10px;border:1px solid rgba(0,229,255,.4);background:rgba(0,229,255,.06)}
+.tv-screen{position:relative;background:#2a2a2f;border-radius:14px;padding:16px;box-shadow:inset 0 0 0 2px #3a3a3f,inset 0 0 14px rgba(0,0,0,.6);min-height:0}
+.tv-screen-inner{position:relative;width:100%;height:100%;background:#000;border-radius:18px/8px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.05),inset 0 0 40px rgba(0,0,0,.95)}
+.tv-screen-inner::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.18) 2px 3px);z-index:3;mix-blend-mode:multiply}
+.tv-noscreen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 50%,rgba(45,27,105,.6),#000 80%);color:rgba(255,255,255,.35);text-align:center;padding:30px;z-index:2}
+.tv-noscreen-big{font-family:'Press Start 2P';font-size:21px;color:var(--mg);letter-spacing:4px;margin-bottom:12px;text-shadow:0 0 12px rgba(255,46,136,.5)}
+.tv-noscreen-sub{font-family:'Share Tech Mono';font-size:14px;color:rgba(0,229,255,.55)}
+.tv-controls-bottom{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:14px;padding:4px 6px 0}
+.tv-knob{width:32px;height:32px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#5a5a60,#2a2a30 60%,#0a0a0e);box-shadow:inset 0 1px 0 rgba(255,255,255,.15),inset 0 -2px 0 rgba(0,0,0,.4),0 2px 4px rgba(0,0,0,.6);position:relative}
+.tv-knob::after{content:"";position:absolute;top:6px;left:50%;width:2px;height:10px;background:var(--ye);transform:translateX(-50%) rotate(45deg)}
+.tv-knob.cy::after{background:var(--cy);transform:translateX(-50%) rotate(-30deg)}
+.tv-speaker{height:26px;background:repeating-linear-gradient(90deg,#0a0a0e 0 3px,#1a1a1f 3px 6px);border-radius:4px}
+
+/* VEREDICTO */
+.veredicto{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
+.veredicto .ver-pre{font-family:'Press Start 2P';font-size:15px;color:var(--cy);letter-spacing:5px}
+.veredicto .ver-tag{font-family:'Orbitron';font-weight:900;font-size:76px;color:var(--dk);background:var(--ye);padding:22px 52px;border-radius:8px;letter-spacing:2px;box-shadow:0 0 40px rgba(255,210,63,.6)}
+.veredicto .ver-resumen{font-family:'Share Tech Mono';font-size:28px;line-height:1.6;color:rgba(255,255,255,.92);max-width:1100px}
+
+/* DIVIDER (cierre) */
+.divider{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.divider .pre{font-family:'Press Start 2P';font-size:14px;letter-spacing:6px;margin-bottom:22px}
+.divider .pre.cy{color:var(--cy)}.divider .pre.mg{color:var(--mg)}
+.divider .title{font-family:'Orbitron';font-weight:900;font-size:76px;line-height:1;color:#fff;margin-bottom:20px}
+.divider .title.cy{color:var(--cy);text-shadow:0 0 22px rgba(0,229,255,.5)}.divider .title.mg{color:var(--mg);text-shadow:0 0 22px rgba(255,46,136,.55)}
+.divider .sub{font-family:'Share Tech Mono';font-size:25px;color:rgba(255,255,255,.75);letter-spacing:2px;max-width:900px;line-height:1.6}
+
+/* CAPA DE NOTAS (teleprompter · tecla N) - copiado 1:1 del patron SEGA */
+.notas{position:absolute;top:0;right:0;width:460px;height:100%;z-index:150;display:none;flex-direction:column;gap:10px;padding:26px 22px 30px;overflow-y:auto;background:linear-gradient(90deg,rgba(6,3,15,.55) 0%,rgba(6,3,15,.96) 26%);border-left:2px solid var(--ye);backdrop-filter:blur(2px)}
+body.read-mode .slide.active .notas{display:flex}
+.notas h4{font-family:'Press Start 2P';font-size:10px;color:var(--ye);letter-spacing:2px;margin-top:4px}
+.notas h4:first-child{margin-top:0}
+.notas .n-line{font-family:'Share Tech Mono';font-size:16.7px;line-height:1.5;color:rgba(255,255,255,.92);border-left:3px solid var(--cy);padding:3px 0 3px 11px}
+.notas .n-cue{border-left-color:var(--mg);color:var(--ye)}
+.notas .n-cue b{color:#fff}
+.read-indicator{position:fixed;top:64px;right:16px;z-index:300;font-family:'Press Start 2P';font-size:9px;color:#000;background:var(--ye);padding:6px 10px;border-radius:3px;display:none;box-shadow:0 0 14px rgba(255,210,63,.5)}
+body.read-mode .read-indicator{display:block}
+.notas-hotzone{position:fixed;bottom:0;right:0;width:230px;height:150px;z-index:299}
+.notas-toggle{position:fixed;bottom:74px;right:16px;z-index:300;font-family:'Press Start 2P';font-size:10px;letter-spacing:1px;color:var(--ye);background:rgba(6,3,15,.92);border:2px solid var(--ye);padding:10px 14px;border-radius:4px;cursor:pointer;box-shadow:0 0 14px rgba(255,210,63,.3);transition:opacity .2s,background .15s,color .15s;opacity:0}
+.notas-hotzone:hover ~ .notas-toggle,.notas-toggle:hover{opacity:1}
+.notas-toggle:hover{background:var(--ye);color:#000}
+body.read-mode .notas-toggle{opacity:1;background:var(--ye);color:#000;box-shadow:0 0 18px rgba(255,210,63,.6)}
+
+nav.footer{position:fixed;bottom:0;left:0;right:0;height:64px;background:rgba(6,3,15,.97);border-top:2px solid var(--cy);display:flex;align-items:center;justify-content:space-between;padding:0 28px;z-index:200}
+.nav-btn{background:transparent;border:2px solid var(--cy);color:var(--cy);font-family:'Press Start 2P';font-size:10px;padding:10px 18px;letter-spacing:2px;cursor:pointer;border-radius:2px}
+.nav-btn:disabled{opacity:.25}
+.nav-center{display:flex;flex-direction:column;align-items:center;gap:6px;flex:1;margin:0 24px}
+.nav-counter{font-family:'Press Start 2P';font-size:12px;color:var(--mg);letter-spacing:3px}
+.nav-progress{width:100%;max-width:480px;height:4px;background:rgba(255,255,255,.08);border-radius:2px;overflow:hidden}
+.nav-progress .bar{height:100%;background:linear-gradient(90deg,var(--mg),var(--cy));width:0;transition:width .25s}
+.nav-hint{font-family:'Share Tech Mono';font-size:13px;color:rgba(255,255,255,.4);letter-spacing:2px}
+
+.portada-fondo{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(18px) brightness(.38) saturate(1.2);z-index:0}
+.portada-caja{position:absolute;right:120px;top:50%;transform:translateY(-50%) rotate(3deg);height:70%;border-radius:6px;box-shadow:0 0 60px rgba(255,46,136,.55),0 18px 50px rgba(0,0,0,.8);z-index:1}
+.portada.con-caja{position:relative;z-index:2;align-items:flex-start;text-align:left;padding-left:90px;max-width:58%}
+.ver-escala{display:flex;gap:14px;margin-top:6px}
+.ver-pill{font-family:'Orbitron';font-weight:700;font-size:20px;letter-spacing:1px;padding:10px 20px;border-radius:6px;border:2px solid rgba(255,255,255,.25);color:rgba(255,255,255,.4)}
+.ver-pill.on{border-color:var(--ye);color:var(--ye);box-shadow:0 0 20px rgba(255,210,63,.5)}
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.chip{display:inline-flex;flex-direction:column;align-items:center;padding:6px 14px;border:2px solid rgba(0,229,255,.55);border-radius:6px;color:var(--cy);font-family:'Orbitron';font-size:20px;line-height:1.1}
+.chip b{font-weight:700}
+.chip i{font-style:normal;font-family:'Share Tech Mono';font-size:14px;color:rgba(255,255,255,.65)}
+.chip.first{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.55)}
+.chip.first i{color:var(--dk)}
+.chips .arr{color:var(--mg);font-size:20px}
+.contexto.con-imagen{flex-direction:row;gap:80px;padding:0 90px;align-items:center;justify-content:center}
+.ctx-img{width:auto;height:62vh;flex:none;border-radius:6px;box-shadow:0 0 40px rgba(0,229,255,.4);border:2px solid rgba(255,255,255,.25)}
+.ctx-texto{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;text-align:left;max-width:1000px}
+.vineta{display:flex;gap:22px;align-items:center;margin-bottom:26px}
+.vn{font-family:'Press Start 2P';font-size:20px;color:var(--dk);background:var(--ye);padding:16px 14px;border-radius:6px;min-width:72px;text-align:center}
+.vtit{font-family:'Orbitron';font-weight:900;font-size:26px;color:#fff;letter-spacing:1px}
+.vtxt{font-family:'Share Tech Mono';font-size:21px;color:rgba(255,255,255,.78);margin-top:4px}
+.gp-compositor{margin-top:26px;border:2px solid var(--cy);border-radius:8px;padding:16px 22px;display:flex;flex-direction:column;gap:6px}
+.gc-lbl{font-family:'Press Start 2P';font-size:12px;letter-spacing:3px;color:var(--cy)}
+.gc-txt{font-family:'Orbitron';font-weight:700;font-size:28px;color:#fff}
+.cierre-proxima{margin-top:38px;display:flex;align-items:center;gap:30px;border:2px solid var(--mg);border-radius:10px;padding:18px 34px;background:rgba(255,46,136,.08);text-align:left}
+.cp-img{height:170px;border-radius:5px;box-shadow:0 0 24px rgba(255,46,136,.5)}
+.cp-lbl{font-family:'Press Start 2P';font-size:14px;letter-spacing:4px;color:var(--ye)}
+.cp-juego{font-family:'Orbitron';font-weight:900;font-size:50px;color:#fff;margin-top:10px;text-transform:uppercase}
+.cp-meta{font-family:'Share Tech Mono';font-size:22px;color:rgba(255,255,255,.75);margin-top:8px}
+.tarrovision.tvn{border:2px solid transparent;border-radius:16px;padding:14px 16px;gap:8px;background:linear-gradient(180deg,#1d1d25,#0a0a10) padding-box,linear-gradient(135deg,var(--mg),var(--cy)) border-box;box-shadow:0 0 28px rgba(255,46,136,.22),0 0 44px rgba(0,229,255,.16),0 22px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08)}
+.tvn .tv-controls-top{height:26px}
+.tvn .tv-brand{font-size:13px;text-shadow:0 0 10px rgba(255,210,63,.45)}
+.tvn .tv-channel{font-size:13px;padding:2px 10px}
+.tvn .tv-screen{padding:10px;border-radius:10px;background:#14141a;box-shadow:inset 0 0 0 2px #2c2c36,inset 0 0 14px rgba(0,0,0,.7)}
+.tvn .tv-screen-inner{border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),inset 0 0 50px rgba(0,0,0,.9)}
+.tvn .tv-screen-inner::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;background:linear-gradient(115deg,rgba(255,255,255,.045) 0,rgba(255,255,255,.045) 12%,transparent 12.2%)}
+.tvn .tv-bars{position:absolute;left:0;right:0;bottom:0;height:9%;opacity:.5;background:linear-gradient(90deg,#c8c8c8 0 14.28%,#c8c800 0 28.57%,#00c8c8 0 42.85%,#00c800 0 57.14%,#c800c8 0 71.43%,#c80000 0 85.71%,#0000c8 0 100%)}
+.tvn .tv-noscreen-big{font-size:24px}
+.tvn .tv-noscreen-sub{font-size:15px;letter-spacing:1px}
+.tvn .tv-c{position:absolute;width:26px;height:26px;border:0 solid var(--cy);opacity:.75;z-index:4}
+.tvn .tv-c.tl{top:14px;left:14px;border-top-width:3px;border-left-width:3px}
+.tvn .tv-c.tr{top:14px;right:14px;border-top-width:3px;border-right-width:3px}
+.tvn .tv-c.bl{bottom:14px;left:14px;border-bottom-width:3px;border-left-width:3px}
+.tvn .tv-c.br{bottom:14px;right:14px;border-bottom-width:3px;border-right-width:3px}
+.tvn .tv-controls-bottom{height:24px;grid-template-columns:auto auto 1fr auto;padding:0 6px;gap:12px}
+.tvn .tv-knob{width:22px;height:22px}
+.tvn .tv-knob::after{top:4px;height:7px}
+.tvn .tv-speaker{height:16px}
+.tvn .tv-power{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8cffb0,#19b45a 60%,#07391c);box-shadow:0 0 8px rgba(25,180,90,.7)}
+.tarrovision.tvn.cuatro3{grid-template-rows:auto auto auto}
+.tarrovision.tvn.cuatro3 .tv-screen-inner{height:auto;aspect-ratio:4/3}
+.gp-tv.tvw{container-type:size;width:100%}
+.gp-tv .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;max-width:none;width:calc(min(100cqw - 56px,(min(100cqh,780px) - 118px)*4/3) + 56px)}
+.dual-grid.tvw{position:relative;gap:14px;padding:0 4px 20px}
+.dual-grid.tvw .dual-cell{flex:1 1 0;max-width:none}
+.dual-cell.tvw .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;width:100%;max-width:none}
+.dual-grid.tvw .dual-vs{position:absolute;left:50%;top:calc(50% - 38px);transform:translate(-50%,-50%);z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;background:var(--dk);border:3px solid var(--ye);box-shadow:0 0 26px rgba(255,210,63,.55)}
+
+.trama{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:38px;padding:0 70px}
+.tr-head{display:flex;align-items:center;gap:22px}
+.tr-tag{font-family:'Press Start 2P';font-size:17px;color:var(--mg);letter-spacing:6px}
+.tr-sin{font-family:'Share Tech Mono';font-size:16px;color:var(--cy);letter-spacing:3px;border:1px solid rgba(0,229,255,.5);padding:4px 12px;border-radius:3px}
+.tr-premisa{font-family:'Orbitron';font-weight:700;font-size:44px;line-height:1.28;color:#fff;text-align:center;max-width:1480px;text-shadow:0 0 26px rgba(255,46,136,.35)}
+.tr-actos{display:flex;align-items:flex-start;width:100%;max-width:1640px}
+.tr-acto{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:0 22px;position:relative}
+.tr-acto+.tr-acto::before{content:"";position:absolute;top:30px;left:-50%;right:50%;height:3px;background:linear-gradient(90deg,var(--mg),var(--cy))}
+.tr-n{position:relative;z-index:2;width:62px;height:62px;border-radius:50%;background:var(--dk);border:3px solid var(--ye);color:var(--ye);font-family:'Press Start 2P';font-size:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 20px rgba(255,210,63,.5)}
+.tr-at{font-family:'Orbitron';font-weight:900;font-size:28px;color:#fff;letter-spacing:1px;margin-top:6px}
+.tr-atxt{font-family:'Share Tech Mono';font-size:23px;line-height:1.5;color:rgba(255,255,255,.84);max-width:480px}
+.tr-pers{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.tr-p{border:2px solid rgba(0,229,255,.55);border-radius:6px;padding:8px 20px;text-align:center}
+.tr-p b{display:block;font-family:'Orbitron';font-weight:700;font-size:21px;color:var(--cy)}
+.tr-p i{display:block;font-style:normal;font-family:'Share Tech Mono';font-size:16px;color:rgba(255,255,255,.68);margin-top:2px}
+/* con cinematica: TarroVision 16:9 a la izquierda y la grafica de la trama en columna a la derecha */
+.trama.con-tv{flex-direction:row;justify-content:center;align-items:center;gap:44px;padding:0 44px}
+.tr-tv{flex:0 0 1090px;display:flex;align-items:center}
+.tr-tv .tarrovision.tvn.ancha{width:100%}
+.tr-lado{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:20px}
+.con-tv .tr-head{gap:14px;flex-wrap:wrap}
+.con-tv .tr-tag{font-size:15px;letter-spacing:5px}
+.con-tv .tr-premisa{font-size:29px;line-height:1.3;text-align:left;max-width:none;text-shadow:none}
+.con-tv .tr-actos{flex-direction:column;align-items:stretch;max-width:none;gap:14px}
+.con-tv .tr-acto{flex-direction:row;align-items:flex-start;text-align:left;gap:16px;padding:0}
+.con-tv .tr-acto+.tr-acto::before{top:-14px;left:26px;right:auto;width:3px;height:14px;background:linear-gradient(180deg,var(--mg),var(--cy))}
+.con-tv .tr-n{flex:none;width:54px;height:54px;font-size:19px}
+.con-tv .tr-act-t{min-width:0}
+.con-tv .tr-at{font-size:22px;margin-top:0}
+.con-tv .tr-atxt{font-size:19px;line-height:1.4;max-width:none;margin-top:3px}
+.con-tv .tr-pers{justify-content:flex-start;gap:10px}
+.con-tv .tr-p{padding:6px 14px}
+.con-tv .tr-p b{font-size:17px}
+.con-tv .tr-p i{font-size:14px}
+.tarrovision.tvn{border:2px solid transparent;border-radius:16px;padding:14px 16px;gap:8px;background:linear-gradient(180deg,#1d1d25,#0a0a10) padding-box,linear-gradient(135deg,var(--mg),var(--cy)) border-box;box-shadow:0 0 28px rgba(255,46,136,.22),0 0 44px rgba(0,229,255,.16),0 22px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08)}
+.tvn .tv-controls-top{height:26px}
+.tvn .tv-brand{font-size:13px;text-shadow:0 0 10px rgba(255,210,63,.45)}
+.tvn .tv-channel{font-size:13px;padding:2px 10px}
+.tvn .tv-screen{padding:10px;border-radius:10px;background:#14141a;box-shadow:inset 0 0 0 2px #2c2c36,inset 0 0 14px rgba(0,0,0,.7)}
+.tvn .tv-screen-inner{border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),inset 0 0 50px rgba(0,0,0,.9)}
+.tvn .tv-screen-inner::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;background:linear-gradient(115deg,rgba(255,255,255,.045) 0,rgba(255,255,255,.045) 12%,transparent 12.2%)}
+.tvn .tv-bars{position:absolute;left:0;right:0;bottom:0;height:9%;opacity:.5;background:linear-gradient(90deg,#c8c8c8 0 14.28%,#c8c800 0 28.57%,#00c8c8 0 42.85%,#00c800 0 57.14%,#c800c8 0 71.43%,#c80000 0 85.71%,#0000c8 0 100%)}
+.tvn .tv-noscreen-big{font-size:24px}
+.tvn .tv-noscreen-sub{font-size:15px;letter-spacing:1px}
+.tvn .tv-c{position:absolute;width:26px;height:26px;border:0 solid var(--cy);opacity:.75;z-index:4}
+.tvn .tv-c.tl{top:14px;left:14px;border-top-width:3px;border-left-width:3px}
+.tvn .tv-c.tr{top:14px;right:14px;border-top-width:3px;border-right-width:3px}
+.tvn .tv-c.bl{bottom:14px;left:14px;border-bottom-width:3px;border-left-width:3px}
+.tvn .tv-c.br{bottom:14px;right:14px;border-bottom-width:3px;border-right-width:3px}
+.tvn .tv-controls-bottom{height:24px;grid-template-columns:auto auto 1fr auto;padding:0 6px;gap:12px}
+.tvn .tv-knob{width:22px;height:22px}
+.tvn .tv-knob::after{top:4px;height:7px}
+.tvn .tv-speaker{height:16px}
+.tvn .tv-power{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8cffb0,#19b45a 60%,#07391c);box-shadow:0 0 8px rgba(25,180,90,.7)}
+.tarrovision.tvn.ancha{grid-template-rows:auto auto auto}
+.tarrovision.tvn.ancha .tv-screen-inner{height:auto;aspect-ratio:16/9}
+.gp-tv.tvw{container-type:size;width:100%}
+.gp-tv .tarrovision.tvn.ancha{height:auto;aspect-ratio:auto;max-width:none;width:calc(min(100cqw - 56px,(min(100cqh,780px) - 118px)*16/9) + 56px)}
+.dual-grid.tvw{position:relative;gap:14px;padding:0 4px 20px}
+.dual-grid.tvw .dual-cell{flex:1 1 0;max-width:none}
+.dual-cell.tvw .tarrovision.tvn.ancha{height:auto;aspect-ratio:auto;width:100%;max-width:none}
+.dual-grid.tvw .dual-vs{position:absolute;left:50%;top:calc(50% - 38px);transform:translate(-50%,-50%);z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;background:var(--dk);border:3px solid var(--ye);box-shadow:0 0 26px rgba(255,210,63,.55)}
+/* comparativa-nueva */
+.tarrovision.tvn{border:2px solid transparent;border-radius:16px;padding:14px 16px;gap:8px;background:linear-gradient(180deg,#1d1d25,#0a0a10) padding-box,linear-gradient(135deg,var(--mg),var(--cy)) border-box;box-shadow:0 0 28px rgba(255,46,136,.22),0 0 44px rgba(0,229,255,.16),0 22px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08)}
+.tvn .tv-controls-top{height:26px}
+.tvn .tv-brand{font-size:13px;text-shadow:0 0 10px rgba(255,210,63,.45)}
+.tvn .tv-channel{font-size:13px;padding:2px 10px}
+.tvn .tv-screen{padding:10px;border-radius:10px;background:#14141a;box-shadow:inset 0 0 0 2px #2c2c36,inset 0 0 14px rgba(0,0,0,.7)}
+.tvn .tv-screen-inner{border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),inset 0 0 50px rgba(0,0,0,.9)}
+.tvn .tv-screen-inner::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;background:linear-gradient(115deg,rgba(255,255,255,.045) 0,rgba(255,255,255,.045) 12%,transparent 12.2%)}
+.tvn .tv-bars{position:absolute;left:0;right:0;bottom:0;height:9%;opacity:.5;background:linear-gradient(90deg,#c8c8c8 0 14.28%,#c8c800 0 28.57%,#00c8c8 0 42.85%,#00c800 0 57.14%,#c800c8 0 71.43%,#c80000 0 85.71%,#0000c8 0 100%)}
+.tvn .tv-noscreen-big{font-size:24px}
+.tvn .tv-noscreen-sub{font-size:15px;letter-spacing:1px}
+.tvn .tv-c{position:absolute;width:26px;height:26px;border:0 solid var(--cy);opacity:.75;z-index:4}
+.tvn .tv-c.tl{top:14px;left:14px;border-top-width:3px;border-left-width:3px}
+.tvn .tv-c.tr{top:14px;right:14px;border-top-width:3px;border-right-width:3px}
+.tvn .tv-c.bl{bottom:14px;left:14px;border-bottom-width:3px;border-left-width:3px}
+.tvn .tv-c.br{bottom:14px;right:14px;border-bottom-width:3px;border-right-width:3px}
+.tvn .tv-controls-bottom{height:24px;grid-template-columns:auto auto 1fr auto;padding:0 6px;gap:12px}
+.tvn .tv-knob{width:22px;height:22px}
+.tvn .tv-knob::after{top:4px;height:7px}
+.tvn .tv-speaker{height:16px}
+.tvn .tv-power{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8cffb0,#19b45a 60%,#07391c);box-shadow:0 0 8px rgba(25,180,90,.7)}
+.tarrovision.tvn.cuatro3{grid-template-rows:auto auto auto}
+.tarrovision.tvn.cuatro3 .tv-screen-inner{height:auto;aspect-ratio:4/3}
+.gp-tv.tvw{container-type:size;width:100%}
+.gp-tv .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;max-width:none;width:calc(min(100cqw - 56px,(min(100cqh,780px) - 118px)*4/3) + 56px)}
+.dual-grid.tvw{position:relative;gap:14px;padding:0 4px 20px}
+.dual-grid.tvw .dual-cell{flex:1 1 0;max-width:none}
+.dual-cell.tvw .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;width:100%;max-width:none}
+.dual-grid.tvw .dual-vs{position:absolute;left:50%;top:calc(50% - 38px);transform:translate(-50%,-50%);z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;background:var(--dk);border:3px solid var(--ye);box-shadow:0 0 26px rgba(255,210,63,.55)}
+.slide.cmpn{padding:6px 12px}
+.cmpn-title{flex:none;text-align:center;font-family:'Orbitron';font-weight:900;font-size:46px;line-height:1;color:#fff;letter-spacing:2px;margin-bottom:10px}
+.cmpn-grid{flex:1;min-height:0;position:relative;display:flex;gap:16px}
+.cmpn-cell{flex:1 1 0;min-width:0;container-type:size;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.cmpn-cell .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;max-width:none;max-height:none;width:calc(min(100cqw - 56px,(100cqh - 62px - 118px)*4/3) + 56px)}
+.cmpn-cell .tv-namebox{min-width:260px;min-height:54px;border-color:transparent;background:none}
+.cmpn-cell .tv-namebox::before,.cmpn-cell .tv-namebox::after{display:none}
+.cmpn-grid .cmpn-vs{position:absolute;left:50%;top:calc(50% - 31px);transform:translate(-50%,-50%);z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;background:var(--dk);border:3px solid var(--ye);box-shadow:0 0 26px rgba(255,210,63,.55)}
+
+.notas .n-pc{border:2px solid var(--ye);background:rgba(255,210,63,.1);border-radius:4px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.notas .n-pc .n-line{border-left-color:var(--ye)}
+
+.notas .n-guion{border:2px solid var(--mg);background:rgba(255,46,136,.1);border-radius:4px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.notas .n-guion .n-line{border-left-color:var(--mg);color:#fff;font-size:18px}
+</style></head><body><div class="read-indicator no-capture">● MODO LECTURA (N)</div><div class="notas-hotzone no-capture"></div><button class="notas-toggle no-capture" id="notasToggle">📖 NOTAS (N)</button><header><div class="hdr-logo">RETROTARROS</div><div class="hdr-tag">RESEÑA · SUNSET RIDERS</div><div class="hdr-rec"><div class="dot"></div>EN VIVO</div></header><div class="deck" id="deck">
+<section class="slide active"><span class="slide-num">01</span><div class="pedido"><div class="ped-tag">NOS LO PIDIERON</div><img class="ped-shot" src="img/resenas/sunset-riders-pedido.png" alt="" onerror="this.style.display='none'"><div class="ped-cta">Se busca reseña. Recompensa cobrada.</div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Este pedido nos llego gritando.</div><div class="n-line">Nos escribio @SebastianRojoPerez369: 'Buena cabros, cuando su reseña de Sunset Riders', con harto signo de exclamacion.</div><div class="n-line">Cuando? Ahora mismo.</div><div class="n-line">[PAUSA: musica de Oeste]</div><div class="n-line">Gracias, @SebastianRojoPerez369. Sacamos el cartel de se busca.</div></div><h4>APUNTES · PEDIDO · COLD OPEN</h4><div class="n-line">Mostrar la captura y despues el flyer del arcade.</div><div class="n-cue">GANCHO: silbido del Oeste.</div></aside></section>
+<section class="slide" style="overflow:hidden"><span class="slide-num">02</span><div class="portada-fondo" style="background-image:url(img/resenas/sunset-riders.jpg)"></div><img class="portada-caja" src="img/resenas/sunset-riders.jpg" alt=""><div class="portada con-caja"><div class="ep-tag">RESEÑA RETROTARRISTICA</div><div class="ep-title">SUNSET RIDERS</div><div class="ep-sub">Cuatro cazarrecompensas, un Oeste de caricatura y carteles de SE BUSCA</div></div><aside class="notas"><div class="n-pc"><h4>POR CONFIRMAR ANTES DE GRABAR</h4><div class="n-line">Fecha del arcade: las fuentes difieren entre julio y noviembre de 1991, decir "1991".</div><div class="n-line">Probar los codigos de Super Nintendo en la consola antes de grabar.</div><div class="n-line">No esta en la coleccion: ver de donde sale el material de juego.</div></div><div class="n-guion"><h4>GUION</h4><div class="n-line">Hoy en la reseña retrotarristica: Sunset Riders.</div><div class="n-line">Año 1991. Entras a los juegos de la esquina y hay una maquina con cuatro controles y vaqueros en pantalla.</div><div class="n-line">Cada uno elige su personaje, mete la ficha y a disparar.</div><div class="n-line">Y despues en la casa, en Genesis o en Super Nintendo, a seguir la persecucion.</div><div class="n-line">Hoy vemos como era, como se juega, que cambia entre versiones y los trucos.</div><div class="n-line">Antes de partir: cuentennos donde lo jugaron por primera vez, en la maquina o en la casa.</div><div class="n-line">[PAUSA: cada uno cuenta su recuerdo]</div><div class="n-line">Miren bien el flyer: el caballo encima, el cielo rojo y el revolver apuntando al frente. Eso vendia la maquina desde la puerta del local.</div><div class="n-line">Los textos en japones invitan a hacerles hoyos a los bandidos, asi de directo era el aviso.</div><div class="n-line">[PAUSA: comentar el flyer en pantalla]</div><div class="n-line">Vamos por orden: ficha, contexto, historia, comparativa, como se juega, trucos, como suena y veredicto.</div></div><h4>APUNTES · PORTADA</h4><div class="n-line">La imagen es el flyer japones del arcade, no la caja de consola. No esta en la coleccion de Retrotarros.</div></aside></section>
+<section class="slide"><span class="slide-num">03</span><div class="ficha-detail"><div class="ficha-cart"><img src="img/resenas/sunset-riders.jpg" alt="" onerror="this.style.display='none'"></div><div class="ficha-info"><div class="ficha-title">SUNSET RIDERS</div><div class="ficha-stats"><div class="ficha-stat"><span class="lbl">CONSOLA</span><span class="val"><div class="chips"><span class="chip first"><b>ARCADE</b><i>1991</i></span><span class="arr">▸</span><span class="chip"><b>GENESIS</b><i>1992</i></span><span class="arr">▸</span><span class="chip"><b>SNES</b><i>1993</i></span></div></span></div><div class="ficha-stat"><span class="lbl">AÑO</span><span class="val">1991</span></div><div class="ficha-stat"><span class="lbl">DESARROLLADOR</span><span class="val">Konami</span></div><div class="ficha-stat"><span class="lbl">GENERO</span><span class="val">Accion y disparos</span></div></div><div class="ficha-owned faltan">NO ESTA EN LA COLECCION</div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Vamos a la ficha.</div><div class="n-line">Desarrollado y publicado por Konami.</div><div class="n-line">Nacio en arcade en 1991.</div><div class="n-line">Llego a Genesis en diciembre de 1992 en Norteamerica, y a Super Nintendo en octubre de 1993.</div><div class="n-line">En 2020 volvio en la linea Arcade Archives para Switch y PlayStation 4.</div><div class="n-line">El director fue Hideyuki Tsujimoto.</div><div class="n-line">En la coleccion de Retrotarros no esta.</div><div class="n-line">Konami es la misma casa de Contra, asi que de correr y disparar sabian harto.</div><div class="n-line">Guarden los cuatro nombres, porque en la historia volvemos.</div></div><h4>APUNTES · FICHA</h4><div class="n-line">Fuente: Wikipedia. Si tuvo arcade: es el original. Europa: Genesis abril 1993, SNES noviembre 1993.</div></aside></section>
+<section class="slide"><span class="slide-num">04</span><div class="contexto con-imagen"><img class="ctx-img" src="img/resenas/sunset-riders.jpg" alt=""><div class="ctx-texto"><div class="ctx-tag">CONTEXTO DE EPOCA</div><div class="ctx-year">Llegamos a <b>1991</b></div><div class="ctx-body">Konami llevo el Viejo Oeste a los arcades en 1991, con hasta cuatro jugadores a la vez. Despues llego a Genesis y a Super Nintendo, y en las casas se quedo como uno de esos juegos para terminar de a dos.</div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">A comienzos de los 90 Konami estaba intratable en los arcades.</div><div class="n-line">Era la epoca de los juegos para cuatro personas: uno al lado del otro, gritandose.</div><div class="n-line">Sunset Riders tomo la formula de correr y disparar y la puso en un Oeste lleno de humor.</div><div class="n-line">En Japon la revista Game Machine lo puso tercero entre las maquinas de mesa mas exitosas a fines de 1991.</div><div class="n-line">Las versiones caseras fueron distintas entre si.</div><div class="n-line">La de Super Nintendo quedo muy parecida al arcade, con algunos cambios.</div><div class="n-line">La de Genesis se armo de otra manera, con sus propios modos.</div><div class="n-line">Para muchos en Chile los flippers y los locales de arcade eran el punto de reunion, y jugar de a cuatro era todo un evento.</div><div class="n-line">Despues en la casa habia que turnarse, porque las consolas dejaban jugar de a dos.</div><div class="n-line">Y por eso el juego se recuerda tanto como juego de compañia: hermanos, primos y vecinos.</div><div class="n-line">[PAUSA: anecdota de arriendo o de local]</div><div class="n-line">Para ponerse en la epoca: uno llegaba con las monedas contadas y habia que elegir bien en que maquina gastarlas.</div><div class="n-line">Las de cuatro jugadores tenian ventaja, porque se armaba grupo y los que esperaban miraban por encima del hombro.</div><div class="n-line">Y si alguien se quedaba sin fichas, el resto seguia y lo contaba despues.</div><div class="n-line">El Oeste ademas era un tema que todos entendian, por las peliculas que daban en la tele los fines de semana.</div><div class="n-line">[PAUSA: cual era la pelicula del Oeste de la casa]</div><div class="n-line">Konami le puso su sello: personajes grandes, humor y jefes con nombre y apellido.</div></div><h4>APUNTES · CONTEXTO</h4><div class="n-line">Fuente: Wikipedia y Hardcore Gaming 101.</div><div class="n-line">TRAMA RESUMIDA (para llevar el hilo): cuatro cazarrecompensas (Steve, Billy, Bob y Cormano) persiguen a los bandidos de los carteles de SE BUSCA; el ultimo es Sir Richard Rose.</div></aside></section>
+<section class="slide"><span class="slide-num">05</span><div class="trama con-tv"><div class="tr-tv"><div class="tarrovision tvn ancha"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 16:9</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div></div><div class="tr-lado"><div class="tr-head"><div class="tr-tag">LA TRAMA</div><div class="tr-sin">SIN SPOILERS</div></div><div class="tr-premisa">En un Oeste de caricatura, cuatro cazarrecompensas salen a cobrar por los bandidos mas buscados.</div><div class="tr-actos"><div class="tr-acto"><div class="tr-n">1</div><div class="tr-act-t"><div class="tr-at">EL MUNDO</div><div class="tr-atxt">Pueblos, saloons, trenes y caminos a caballo.</div></div></div><div class="tr-acto"><div class="tr-n">2</div><div class="tr-act-t"><div class="tr-at">EL CONFLICTO</div><div class="tr-atxt">Cada cartel de SE BUSCA tiene un jefe con muy malas pulgas.</div></div></div><div class="tr-acto"><div class="tr-n">3</div><div class="tr-act-t"><div class="tr-at">LA META</div><div class="tr-atxt">Cobrar cada recompensa hasta llegar a Sir Richard Rose.</div></div></div></div><div class="tr-pers"><div class="tr-p"><b>STEVE</b><i>revolver</i></div><div class="tr-p"><b>BILLY</b><i>revolver</i></div><div class="tr-p"><b>BOB</b><i>rifle</i></div><div class="tr-p"><b>CORMANO</b><i>escopeta de dos cañones</i></div></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">La historia es simple y por eso funciona: hay bandidos con precio y cuatro personajes que quieren cobrar.</div><div class="n-line">Cada etapa empieza con un cartel de se busca, con la cara del jefe.</div><div class="n-line">[PAUSA: mostrar un cartel]</div><div class="n-line">Estan Simon Greedwell, un millonario que pide que lo entierren con su plata.</div><div class="n-line">Y al final espera Sir Richard Rose, que tiene sus trucos para no morirse.</div><div class="n-line">Entre medio hay saloons con baile, trenes en movimiento y persecuciones a caballo.</div><div class="n-line">Es una pelicula del Oeste contada como dibujo animado.</div><div class="n-line">Lo simpatico es que los villanos tienen personalidad: hablan, se burlan y uno quiere ganarles solo para callarlos.</div><div class="n-line">No hay que saber nada antes: se entra, se ve el cartel y se entiende todo.</div><div class="n-line">El final de cada jefe deja una frase, y esas frases son parte del recuerdo.</div><div class="n-line">Los cazarrecompensas no son santos: cobran por cada uno, y esa es la gracia.</div><div class="n-line">Hagan el ejercicio de elegir personaje como si fuera de verdad: quien se ve mas confiable y quien mas loco.</div><div class="n-line">[PAUSA: cada uno elige y explica]</div><div class="n-line">Cormano llega con sombrero y escopeta, y ya con eso se gana a medio publico.</div><div class="n-line">Cada jefe es una pagina distinta del cuento, y por eso dan ganas de ver quien viene despues.</div><div class="n-line">Si no llegan al final en una sentada, no importa: la gracia tambien esta en el camino.</div></div><h4>APUNTES · LA TRAMA</h4><div class="n-line">No contar el truco final del ultimo jefe si no quieren spoiler.</div><div class="n-line">EN CAMARA: cartel y primera etapa.</div></aside></section>
+<section class="slide cmpn"><span class="slide-num">06</span><div class="cmpn-title">COMPARATIVA</div><div class="cmpn-grid"><div class="cmpn-cell"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div><div class="tv-namebox"></div></div><div class="dual-vs cmpn-vs">VS</div><div class="cmpn-cell"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div><div class="tv-namebox"></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">La comparativa: Super Nintendo contra Genesis.</div><div class="n-line">En Super Nintendo estan los cuatro personajes y las ocho etapas, muy cerca del arcade.</div><div class="n-line">En Genesis juegan solo Billy y Cormano, y los jefes son cuatro, con capitulos de dos etapas.</div><div class="n-line">[PAUSA: el comienzo en los dos]</div><div class="n-line">Genesis tiene un modo versus de dos jugadores y un boton para quedarse quieto apuntando.</div><div class="n-line">En Super Nintendo el juego tiene voces con subtitulos.</div><div class="n-line">Son dos formas de vivir el mismo Oeste. Cuentanos con cual te criaste.</div><div class="n-line">Las etapas extra tambien cambian: en el arcade y Super Nintendo son de tiro, y en Genesis se corre detras de una carreta a caballo.</div><div class="n-line">Luis mira la de la izquierda y Coco la de la derecha, y cada uno dice que es lo primero que nota.</div><div class="n-line">[PAUSA: comentarios en vivo]</div><div class="n-line">Despues cambiamos de lado.</div><div class="n-line">Fijense primero en los personajes: cuantos se pueden elegir y como se ven en pantalla.</div><div class="n-line">Despues miren los escenarios, el movimiento y la forma de disparar.</div><div class="n-line">Escuchen tambien las voces, que es donde se nota rapido la diferencia.</div><div class="n-line">[PAUSA: escuchar un jefe en cada version]</div><div class="n-line">Quien tuvo una sola de las dos en la casa la defiende a muerte, y esta bien.</div><div class="n-line">Para el que nunca las jugo, cualquiera es buena puerta de entrada.</div></div><h4>APUNTES · COMPARATIVA</h4><div class="n-line">Fuente: Wikipedia y Hardcore Gaming 101. Tono neutral: dos versiones distintas.</div></aside></section>
+<section class="slide"><span class="slide-num">07</span><div class="gp-head"><div class="gp-title">JUGABILIDAD HOY</div><div class="gp-meta">ARCADE · 1991 · GAMEPLAY</div></div><div class="gp-body"><div class="gp-tv tvw"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div></div><div class="gp-side"><div class="gp-vinetas"><div class="vineta"><div class="vn">01</div><div class="vt"><div class="vtit">DISPARA A TODOS LADOS</div><div class="vtxt">Arriba, abajo y en diagonal</div></div></div><div class="vineta"><div class="vn">02</div><div class="vt"><div class="vtit">PLACAS</div><div class="vtxt">La dorada da fuego automatico y la plateada una segunda arma</div></div></div><div class="vineta"><div class="vn">03</div><div class="vt"><div class="vtit">EN EQUIPO</div><div class="vtxt">Hasta cuatro en el arcade y dos en casa</div></div></div></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Vamos a como se juega.</div><div class="n-line">Es correr y disparar de lado. Se dispara hacia arriba, hacia abajo y en diagonal.</div><div class="n-line">Cada escenario tiene dos pisos, y se puede saltar entre ellos.</div><div class="n-line">Un golpe y pierdes una vida, asi que hay que moverse harto.</div><div class="n-line">Hay ocho etapas: cinco a pie, dos a caballo y una en un tren.</div><div class="n-line">Las placas son la clave: la dorada de sheriff da disparo automatico, la plateada una segunda arma, y se pueden tener las dos.</div><div class="n-line">Te tiran dinamita, y se puede devolver antes de que explote.</div><div class="n-line">Despues de la segunda y la quinta etapa hay minijuegos de tiro.</div><div class="n-line">[PAUSA: probar de a dos]</div><div class="n-line">Los personajes se diferencian por el arma: revolver, rifle y escopeta.</div><div class="n-line">El consejo: no quedarse parado y aprender el patron de cada jefe.</div><div class="n-line">En las etapas a caballo conviene mirar lejos y disparar antes de que lleguen.</div><div class="n-line">En el tren el espacio es chico, y eso hace la etapa mas intensa.</div><div class="n-line">De a dos conviene repartirse: uno toma el piso de arriba y el otro el de abajo.</div><div class="n-line">[PAUSA: turno de Coco]</div><div class="n-line">Las puertas a veces regalan cosas, asi que vale la pena pasar y mirar.</div><div class="n-line">Y ojo con las placas: el que las agarra primero se lleva la ventaja, y ahi parten las peleas entre amigos.</div><div class="n-line">Desafio para la mesa: terminar la primera etapa sin perder vidas.</div><div class="n-line">[PAUSA: intento del desafio]</div><div class="n-line">Si sale a la primera, el otro paga las bebidas.</div><div class="n-line">La clave de los jefes es mirar una vuelta completa antes de lanzarse.</div><div class="n-line">Casi todos repiten un patron, y cuando uno lo aprende se vuelve mucho mas manejable.</div><div class="n-line">Usen los dos pisos: si abajo se pone feo, salten arriba, y al reves.</div><div class="n-line">Las balas enemigas se ven venir, asi que la vista tiene que estar en ellas y no solo en el blanco.</div><div class="n-line">[PAUSA: un jefe completo en camara]</div><div class="n-line">Comentemos que etapa fue la mas entretenida y por que.</div><div class="n-line">El que se cae primero, que cuente que paso, sin excusas.</div><div class="n-line">Cuando pesquen una placa dorada, disfrutenla, porque al perder la vida se va la ventaja. Comprobemoslo en pantalla.</div></div><h4>APUNTES · JUGABILIDAD</h4><div class="n-line">Fuente: Wikipedia. Al terminar las ocho etapas vuelve a empezar con mas dificultad.</div><div class="n-line">Controles de ocho direcciones (Hardcore Gaming 101).</div><div class="n-line">Guiño: si ganas la etapa 5 con Cormano, se queda con el sombrero del jefe.</div></aside></section>
+<section class="slide"><span class="slide-num">08</span><div class="gp-head"><div class="gp-title">TRUCOS Y TECNICAS</div><div class="gp-meta">ARCADE · 1991 · GAMEPLAY</div></div><div class="gp-body"><div class="gp-tv tvw"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 04</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div></div><div class="gp-side"><div class="gp-vinetas"><div class="vineta"><div class="vn">01</div><div class="vt"><div class="vtit">DEVUELVE LA DINAMITA</div><div class="vtxt">Recogela y devuelvela antes de que explote</div></div></div><div class="vineta"><div class="vn">02</div><div class="vt"><div class="vtit">VIDAS EXTRA</div><div class="vtxt">En Super Nintendo, un codigo en el titulo deja elegir hasta 5 vidas y continuaciones</div></div></div><div class="vineta"><div class="vn">03</div><div class="vt"><div class="vtit">SELECCION DE ETAPA</div><div class="vtxt">En la pantalla de personajes, con L y R se abre el selector</div></div></div></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Vamos con los trucos.</div><div class="n-line">El primero es tecnica pura: la dinamita que te tiran se puede devolver. Hay que ser rapido.</div><div class="n-line">[PAUSA: intentar devolver una]</div><div class="n-line">El segundo es de Super Nintendo: en la pantalla de elegir personaje, se aprieta L cinco veces y R cinco veces, y aparece el selector de etapas.</div><div class="n-line">Sirve para practicar el jefe que se les resiste.</div><div class="n-line">El tercero: en la pantalla del titulo hay una secuencia con R, L y los botones A y Y que deja elegir hasta cinco vidas y cinco continuaciones.</div><div class="n-line">Mejor anotarla y probarla con calma.</div><div class="n-line">[PAUSA: probar el codigo]</div><div class="n-line">Cuentanos si terminabas el juego con o sin ayuda.</div></div><h4>APUNTES · TRUCOS Y TECNICAS</h4><div class="n-line">SNES, selector de etapa y prueba de sonido: en la pantalla de personajes, L cinco veces y R cinco veces, y elegir personaje (TCRF y CheatCC).</div><div class="n-line">Vidas y continuaciones: en el titulo, R L R L R L A R L R L R L y Y; despues en opciones hasta 5 (CheatCC; TCRF describe una secuencia de R, L y A/Y).</div><div class="n-line">Dinamita devuelta (Wikipedia).</div><div class="n-cue">Mostrar la dinamita.</div></aside></section>
+<section class="slide"><span class="slide-num">09</span><div class="gp-head"><div class="gp-title">GRAFICOS Y SONIDO HOY</div><div class="gp-meta">ARCADE · 1991 · GAMEPLAY</div></div><div class="gp-body"><div class="gp-tv tvw"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 05</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div></div><div class="gp-side"><div class="gp-dato"><span class="lbl">EL DATO</span>Personajes grandes y coloridos, carteles de SE BUSCA y voces digitalizadas que se repiten de memoria.</div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Vamos con los graficos y el sonido.</div><div class="n-line">Lo primero es el tamaño y la expresion de los personajes.</div><div class="n-line">Los carteles, los saloons y los trenes se ven como de pelicula animada.</div><div class="n-line">Y las voces: en el arcade y en Super Nintendo los jefes hablan, y esas frases se quedan pegadas.</div><div class="n-line">[PAUSA: escuchar a un jefe]</div><div class="n-line">La musica de Super Nintendo es casi igual a la del arcade.</div><div class="n-line">Coco, aqui la bateria va a galope.</div><div class="n-line">Hagamos el ejercicio de cerrar los ojos diez segundos y adivinar la etapa solo por el sonido.</div><div class="n-line">[PAUSA: solo audio]</div><div class="n-line">El titulo habla de atardecer: miremos como se ven los fondos.</div><div class="n-line">Miren los detalles del fondo: la gente, los carteles y los edificios de madera.</div><div class="n-line">Las animaciones de cuando cae un jefe tambien merecen repetirse.</div><div class="n-line">[PAUSA: cada uno elige su escena favorita]</div><div class="n-line">Y si recuerdan una frase de memoria, este es el momento de decirla en voz alta.</div></div><h4>APUNTES · GRAFICOS Y SONIDO</h4><div class="n-line">Voces y musica: Hardcore Gaming 101.</div><div class="n-line">IDEA DE SHORT: Cormano y el sombrero.</div></aside></section>
+<section class="slide"><span class="slide-num">10</span><div class="veredicto"><div class="ver-pre">VEREDICTO RETROTARROS</div><div class="ver-tag">JUEGAZO</div><div class="ver-escala"><div class="ver-pill">IMPRESCINDIBLE</div><div class="ver-pill on">JUEGAZO</div><div class="ver-pill">MEMORABLE</div><div class="ver-pill">COLECCIONABLE</div></div><div class="ver-resumen">Un Oeste lleno de humor y accion sin pausa, perfecto para jugar acompañado. Se entiende en diez segundos y cuesta soltarlo.</div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Llegamos al veredicto.</div><div class="n-line">Sunset Riders es facil de entender, divertido y con mucho humor.</div><div class="n-line">De a dos sube un monton, y de a cuatro en la maquina era una fiesta.</div><div class="n-line">Es de los que uno le pone a alguien que no juega nunca, y al minuto esta riendose.</div><div class="n-line">Y cuando se termina, la primera reaccion es: otra vez.</div><div class="n-line">Una frase cada uno antes de cerrar.</div><div class="n-line">Repasemos rapido: lo mejor de la historia, lo mejor del control y lo mejor del sonido.</div><div class="n-line">[PAUSA: una frase de Luis y una de Coco]</div><div class="n-line">Para quien lo recomendarian: para dos amigos en un sillon, con las bebidas al lado.</div><div class="n-line">Nuestro veredicto: JUEGAZO.</div></div><h4>APUNTES · VEREDICTO</h4><div class="n-line">JUEGAZO; cambiar antes de grabar si no estan de acuerdo.</div><div class="n-line">Pregunta: '¿con quien jugabas?'</div></aside></section>
+<section class="slide"><span class="slide-num">11</span><div class="divider"><div class="pre mg">RETROTARROS</div><div class="title mg">SUSCRIBETE</div><div class="sub">Activa la campana para no perderte la proxima reseña. ¿Que juego quieres que revisemos? Comenta abajo.</div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Gracias, @SebastianRojoPerez369. Recompensa cobrada.</div><div class="n-line">Cuentanos tu personaje favorito en los comentarios.</div><div class="n-line">Si te gusto, suscribete y activa la campana.</div><div class="n-line">Y si hay otro juego que quieran ver en la mesa, dejenlo escrito abajo.</div><div class="n-line">Si todavia tienen el cartucho, mandennos una foto.</div><div class="n-line">Y si jugaban de a cuatro en un local, cuentennos donde quedaba.</div><div class="n-line">Nos vemos en la proxima reseña retrotarristica.</div></div><h4>APUNTES · CIERRE</h4><div class="n-line">Proxima reseña: se completa despues de grabar.</div></aside></section>
+</div><nav class="footer"><button class="nav-btn" id="prevBtn">◀ ANTERIOR</button><div class="nav-center"><div class="nav-counter" id="counter">01 / 07</div><div class="nav-progress"><div class="bar" id="bar"></div></div></div><div class="nav-hint">← → NAVEGAR</div><button class="nav-btn" id="nextBtn">SIGUIENTE ▶</button></nav><script>
+const slides=document.querySelectorAll('.slide');const prevBtn=document.getElementById('prevBtn');
+const nextBtn=document.getElementById('nextBtn');const counter=document.getElementById('counter');const bar=document.getElementById('bar');
+let current=0;const total=slides.length;function pad(n){return String(n).padStart(2,'0')}
+function go(i){if(i<0||i>=total)return;slides[current].classList.remove('active');current=i;slides[current].classList.add('active');
+prevBtn.disabled=current===0;nextBtn.disabled=current===total-1;counter.textContent=pad(current+1)+' / '+pad(total);bar.style.width=((current+1)/total*100)+'%'}
+prevBtn.addEventListener('click',()=>go(current-1));nextBtn.addEventListener('click',()=>go(current+1));
+// Click en el deck: mitad derecha avanza, mitad izquierda retrocede (util grabando:
+// no hay que apuntar al boton chico). No cambia de slide si el click fue dentro
+// del panel de notas (para poder hacer scroll/leer sin querer cambiar de slide).
+document.getElementById('deck').addEventListener('click',(e)=>{
+  if(e.target.closest('.notas'))return;
+  if(e.clientX<window.innerWidth/2)go(current-1);else go(current+1);
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();go(current+1)}
+  if(e.key==='ArrowLeft'){e.preventDefault();go(current-1)}
+  if(e.key==='Home'){go(0)}
+  if(e.key==='End'){go(total-1)}
+  if(e.key==='n'||e.key==='N'){toggleRead()}
+});
+function toggleRead(){document.body.classList.toggle('read-mode')}
+document.getElementById('notasToggle').addEventListener('click',toggleRead);
+go(0);
+</script></body></html>
