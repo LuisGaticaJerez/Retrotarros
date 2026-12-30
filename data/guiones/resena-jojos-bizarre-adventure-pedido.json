@@ -139,6 +139,9 @@
  "fuentes": [
   "https://en.wikipedia.org/wiki/JoJo%27s_Bizarre_Adventure_(video_game)",
   "https://jojowiki.com/Heritage_for_the_Future",
-  "https://capcom.fandom.com/wiki/JoJo%27s_Bizarre_Adventure:_Heritage_for_the_Future"
+  "https://capcom.fandom.com/wiki/JoJo%27s_Bizarre_Adventure:_Heritage_for_the_Future",
+  "https://en.wikipedia.org/wiki/JoJo's_Bizarre_Adventure_(video_game)",
+  "https://jojowiki.com/Heritage_for_the_Future_OST",
+  "https://raw.githubusercontent.com/mamedev/mame/master/src/mame/capcom/cps3.cpp"
  ]
 }

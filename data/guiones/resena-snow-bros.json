@@ -134,6 +134,7 @@
  "fuentes": [
   "https://en.wikipedia.org/wiki/Snow_Bros.",
   "https://www.vidaextra.com/analisis/snow-bros-analisis-review-video-experiencia-juego-para-mega-drive-arcade",
-  "https://www.arcade-history.com/game/2482/"
+  "https://www.arcade-history.com/game/2482/",
+  "https://raw.githubusercontent.com/mamedev/mame/master/src/mame/kaneko/snowbros.cpp"
  ]
 }

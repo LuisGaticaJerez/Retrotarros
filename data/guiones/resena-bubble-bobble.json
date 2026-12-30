@@ -142,6 +142,7 @@
   "https://en.wikipedia.org/wiki/Fukio_Mitsuji",
   "https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)",
   "https://bubblebobble.fandom.com/wiki/Secret_Room",
-  "https://www.lysator.liu.se/~/wizkid/arcade/info/bubble.faq"
+  "https://www.lysator.liu.se/~/wizkid/arcade/info/bubble.faq",
+  "https://raw.githubusercontent.com/mamedev/mame/master/src/mame/taito/bublbobl.cpp"
  ]
 }
