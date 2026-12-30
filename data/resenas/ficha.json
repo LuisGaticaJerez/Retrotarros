@@ -1,23 +1,942 @@
 {
+ "resena-age-of-empires-ii": {
+  "lanzamiento": "27 de septiembre de 1999",
+  "publicado_por": "Microsoft",
+  "direccion": [
+   "DISEÑO",
+   "Bruce Shelley"
+  ],
+  "musica": "Stephen Rippy",
+  "jugadores": "1 a 8 (red local o internet)",
+  "notas": [
+   "Requisitos minimos segun Microsoft: Pentium 166, 32 MB de RAM, 200 MB de disco mas 100 de intercambio, video de 2 MB y CD-ROM 4x."
+  ],
+  "hardware": {
+   "titulo": "LO QUE PEDIA TU PC EN 1999",
+   "items": [
+    [
+     "PENTIUM 166",
+     "procesador, 166 MHz"
+    ],
+    [
+     "32 MB",
+     "de RAM"
+    ],
+    [
+     "200 MB",
+     "de disco"
+    ],
+    [
+     "2 MB",
+     "de video, 800 x 600"
+    ],
+    [
+     "CD 4X",
+     "Windows 95, 98 o NT"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://jeffpar.github.io/kbarchive/kb/266/Q266620",
+   "https://en.wikipedia.org/wiki/Age_of_Empires_2"
+  ]
+ },
+ "resena-aladdin": {
+  "lanzamiento": "19 de octubre de 1993 (Genesis)",
+  "publicado_por": "Sega (Capcom en SNES)",
+  "direccion": [
+   "DIRECCION (GENESIS)",
+   "David Perry"
+  ],
+  "musica": "Donald Griffin y Tommy Tallarico (Genesis)",
+  "jugadores": "1",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Aladdin_(Virgin_Games_video_game)",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-altered-beast": {
+  "lanzamiento": "Junio de 1988 (arcade)",
+  "publicado_por": "Sega",
+  "direccion": [
+   "DIRECCION",
+   "Makoto Uchida"
+  ],
+  "musica": "Tohru Nakabayashi",
+  "jugadores": "1 o 2 en el arcade",
+  "hardware": {
+   "titulo": "DENTRO DE LA MAQUINA",
+   "items": [
+    [
+     "SEGA SYSTEM 16",
+     "la placa de arcade"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Altered_Beast",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-bubble-bobble": {
+  "lanzamiento": "1986 (Japon, arcade)",
+  "publicado_por": "Taito",
+  "direccion": [
+   "DISEÑO",
+   "Fukio Mitsuji"
+  ],
+  "musica": "Tadashi Kimijima",
+  "jugadores": "1 o 2",
+  "hardware": {
+   "titulo": "DENTRO DE LA MAQUINA",
+   "items": [
+    [
+     "3 x Z80",
+     "procesadores a 6 y 3 MHz"
+    ],
+    [
+     "M6801",
+     "a 1 MHz"
+    ],
+    [
+     "YM2203 + YM3526",
+     "chips de sonido"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Bubble_Bobble",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-call-of-duty-2-pedido": {
+  "lanzamiento": "25 de octubre de 2005 (Norteamerica)",
+  "publicado_por": "Activision",
+  "direccion": [
+   "DIRECCION",
+   "Jason West"
+  ],
+  "musica": "Graeme Revell",
+  "jugadores": "1, hasta 64 en linea en PC",
+  "hardware": {
+   "titulo": "LO QUE PEDIA TU PC EN 2005",
+   "items": [
+    [
+     "PENTIUM 4",
+     "1,4 GHz, o Athlon XP 1700+"
+    ],
+    [
+     "256 MB",
+     "de RAM"
+    ],
+    [
+     "4 GB",
+     "de disco"
+    ],
+    [
+     "64 MB",
+     "de video"
+    ],
+    [
+     "CD 8X",
+     "o DVD 2x, Windows 2000 o XP"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Call_of_Duty_2",
+   "https://gamesystemrequirements.com/game/call-of-duty-2",
+   "https://www.systemrequirementslab.com/cyri/requirements/_/10372"
+  ]
+ },
+ "resena-counter-strike": {
+  "lanzamiento": "9 de noviembre de 2000",
+  "publicado_por": "Sierra Studios",
+  "direccion": [
+   "CREADORES",
+   "Minh Le y Jess Cliffe"
+  ],
+  "jugadores": "Multijugador",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Counter-Strike_(video_game)",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-crash-bandicoot": {
+  "lanzamiento": "9 de septiembre de 1996 (Norteamerica)",
+  "publicado_por": "Sony Computer Entertainment",
+  "direccion": [
+   "DIRECCION",
+   "Jason Rubin"
+  ],
+  "musica": "Josh Mancell",
+  "jugadores": "1",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Crash_Bandicoot_(video_game)",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-devil-may-cry": {
+  "lanzamiento": "23 de agosto de 2001 (Japon)",
+  "publicado_por": "Capcom",
+  "musica": "Masami Ueda, Masato Kouda y Misao Senbongi",
+  "jugadores": "1",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Devil_May_Cry_(video_game)",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-donkey-kong-country-2-pedido": {
+  "lanzamiento": "21 de noviembre de 1995 (Japon)",
+  "publicado_por": "Nintendo",
+  "direccion": [
+   "DIRECCION",
+   "Tim Stamper"
+  ],
+  "musica": "David Wise",
+  "jugadores": "1 o 2",
+  "copia": "Cartucho suelto de SNES",
+  "hardware": {
+   "titulo": "DENTRO DEL CARTUCHO",
+   "items": [
+    [
+     "32 MEGAS",
+     "4 MB de memoria"
+    ],
+    [
+     "CON PILA",
+     "para guardar la partida"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Donkey_Kong_Country_2:_Diddy's_Kong_Quest",
+   "https://themushroomkingdom.net/dkc2.shtml"
+  ]
+ },
+ "resena-earthbound": {
+  "lanzamiento": "27 de agosto de 1994 (Japon)",
+  "publicado_por": "Nintendo",
+  "direccion": [
+   "DIRECCION",
+   "Shigesato Itoi"
+  ],
+  "musica": "Keiichi Suzuki y Hirokazu Tanaka",
+  "jugadores": "1",
+  "hardware": {
+   "titulo": "DENTRO DEL CARTUCHO",
+   "items": [
+    [
+     "24 MEGAS",
+     "3 MB de memoria"
+    ],
+    [
+     "CON PILA",
+     "para guardar la partida"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/EarthBound",
+   "https://datacrystal.tcrf.net/wiki/EarthBound"
+  ]
+ },
+ "resena-earthworm-jim-pedido": {
+  "publicado_por": "Playmates",
+  "direccion": [
+   "DISEÑO",
+   "Doug TenNapel y Tom Tanaka"
+  ],
+  "musica": "Tommy Tallarico y Mark Miller",
+  "jugadores": "1",
+  "copia": "Cartucho suelto de SNES",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Earthworm_Jim_(video_game)",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-fatal-fury": {
+  "lanzamiento": "25 de noviembre de 1991 (arcade)",
+  "publicado_por": "SNK",
+  "direccion": [
+   "DIRECCION",
+   "Takashi Nishiyama"
+  ],
+  "musica": "Hiroshi Matsumoto, Kazuhiro Nishida y Toshikazu Tanaka",
+  "hardware": {
+   "titulo": "DENTRO DE LA MAQUINA",
+   "items": [
+    [
+     "NEO GEO MVS",
+     "la placa de arcade"
+    ],
+    [
+     "IGUAL EN CASA",
+     "mismo hardware que la consola AES"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Fatal_Fury:_King_of_Fighters",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-final-fight-3-pedido": {
+  "lanzamiento": "22 de diciembre de 1995 (Japon)",
+  "publicado_por": "Capcom",
+  "direccion": [
+   "PRODUCCION",
+   "Tokuro Fujiwara"
+  ],
+  "jugadores": "1 o 2",
+  "copia": "Cartucho suelto de SNES",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Final_Fight_3",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-goldeneye-007": {
+  "lanzamiento": "23 de agosto de 1997 (Japon)",
+  "publicado_por": "Nintendo",
+  "direccion": [
+   "DIRECCION",
+   "Martin Hollis"
+  ],
+  "musica": "Graeme Norgate y Grant Kirkhope",
+  "jugadores": "1 a 4",
+  "copia": "Cartucho suelto de Nintendo 64",
+  "hardware": {
+   "titulo": "DENTRO DEL CARTUCHO",
+   "items": [
+    [
+     "96 MEGAS",
+     "12 MB de memoria"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/GoldenEye_007_(1997_video_game)",
+   "https://nintendo64ever.com/Nintendo-64-Game,318,Goldeneye-007.html"
+  ]
+ },
+ "resena-grand-theft-auto-san-andreas": {
+  "lanzamiento": "26 de octubre de 2004 (Norteamerica)",
+  "publicado_por": "Rockstar Games",
+  "direccion": [
+   "PRODUCCION",
+   "Leslie Benzies y Dan Houser"
+  ],
+  "jugadores": "1, con modo para 2",
+  "copia": "Disco suelto de PS2",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Grand_Theft_Auto:_San_Andreas",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-halo-combat-evolved-pedido": {
+  "lanzamiento": "15 de noviembre de 2001 (Norteamerica)",
+  "publicado_por": "Microsoft Game Studios",
+  "direccion": [
+   "DIRECCION",
+   "Jason Jones"
+  ],
+  "musica": "Martin O'Donnell y Michael Salvatori",
+  "jugadores": "1 o 2 en campaña, hasta 16 en multijugador",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Halo:_Combat_Evolved",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-heroes-of-the-storm-pedido": {
+  "lanzamiento": "2 de junio de 2015",
+  "publicado_por": "Blizzard Entertainment",
+  "direccion": [
+   "DIRECCION",
+   "Dustin Browder y Alan Dabiri"
+  ],
+  "musica": "Glenn Stafford y Jason Hayes",
+  "jugadores": "Partidas de 5 contra 5",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Heroes_of_the_Storm",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-jojos-bizarre-adventure-pedido": {
+  "lanzamiento": "Diciembre de 1998 (Japon, arcade)",
+  "publicado_por": "Capcom",
+  "musica": "Yuko Takehara y Setsuo Yamamoto",
+  "jugadores": "1 o 2",
+  "hardware": {
+   "titulo": "DENTRO DE LA MAQUINA",
+   "items": [
+    [
+     "CAPCOM CPS-3",
+     "la misma placa de Street Fighter III"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/JoJo's_Bizarre_Adventure_(video_game)",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-kingdom-hearts": {
+  "lanzamiento": "28 de marzo de 2002 (Japon)",
+  "publicado_por": "Square",
+  "musica": "Yoko Shimomura",
+  "jugadores": "1",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Kingdom_Hearts_(video_game)",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-kirby-super-star": {
+  "lanzamiento": "21 de marzo de 1996 (Japon)",
+  "publicado_por": "Nintendo",
+  "direccion": [
+   "DIRECCION",
+   "Masahiro Sakurai"
+  ],
+  "musica": "Jun Ishikawa",
+  "jugadores": "1 o 2",
+  "hardware": {
+   "titulo": "DENTRO DEL CARTUCHO",
+   "items": [
+    [
+     "32 MEGAS",
+     "4 MB de memoria"
+    ],
+    [
+     "CHIP SA-1",
+     "procesador extra a 10,74 MHz"
+    ],
+    [
+     "CON PILA",
+     "para guardar la partida"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Kirby_Super_Star",
+   "https://datacrystal.tcrf.net/wiki/Kirby_Super_Star",
+   "https://en.wikipedia.org/wiki/S-DD1"
+  ]
+ },
+ "resena-link-to-the-past": {
+  "lanzamiento": "21 de noviembre de 1991 (Japon)",
+  "publicado_por": "Nintendo",
+  "direccion": [
+   "DIRECCION",
+   "Takashi Tezuka"
+  ],
+  "musica": "Koji Kondo",
+  "jugadores": "1",
+  "copia": "Cartucho suelto de SNES",
+  "hardware": {
+   "titulo": "DENTRO DEL CARTUCHO",
+   "items": [
+    [
+     "8 MEGAS",
+     "1 MB de memoria"
+    ],
+    [
+     "CON PILA",
+     "para guardar la partida"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past",
+   "https://datacrystal.tcrf.net/wiki/The_Legend_of_Zelda:_A_Link_to_the_Past"
+  ]
+ },
  "resena-medal-of-honor-allied-assault-pedido": {
   "lanzamiento": "22 de enero de 2002 (Norteamerica)",
   "publicado_por": "Electronic Arts",
-  "direccion": ["LIDER DEL EQUIPO", "Vince Zampella"],
+  "direccion": [
+   "LIDER DEL EQUIPO",
+   "Vince Zampella"
+  ],
   "musica": "Michael Giacchino",
   "jugadores": "1, con multijugador",
-  "hardware": {"titulo": "LO QUE PEDIA TU PC EN 2002", "items": [["PENTIUM 450", "MHz, o Athlon 500"], ["128 MB", "de RAM en Windows 98"], ["1,2 GB", "de disco"], ["16 MB", "de video"], ["CD 8X", "o DVD"]]},
-  "notas": ["Requisitos minimos: Pentium 450 MHz o Athlon 500, 128 MB de RAM (256 MB en Windows 2000 o XP), video de 16 MB, 1,2 GB de disco y unidad 8x."],
-  "fuentes": ["https://en.wikipedia.org/wiki/Medal_of_Honor:_Spearhead", "https://gamesystemrequirements.com/game/medal-of-honor-allied-assault", "https://www.systemrequirementslab.com/cyri/requirements/medal-of-honor-allied-assault/10539"]
+  "hardware": {
+   "titulo": "LO QUE PEDIA TU PC EN 2002",
+   "items": [
+    [
+     "PENTIUM 450",
+     "MHz, o Athlon 500"
+    ],
+    [
+     "128 MB",
+     "de RAM en Windows 98"
+    ],
+    [
+     "1,2 GB",
+     "de disco"
+    ],
+    [
+     "16 MB",
+     "de video"
+    ],
+    [
+     "CD 8X",
+     "o DVD"
+    ]
+   ]
+  },
+  "notas": [
+   "Requisitos minimos: Pentium 450 MHz o Athlon 500, 128 MB de RAM (256 MB en Windows 2000 o XP), video de 16 MB, 1,2 GB de disco y unidad 8x."
+  ],
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Medal_of_Honor:_Spearhead",
+   "https://gamesystemrequirements.com/game/medal-of-honor-allied-assault",
+   "https://www.systemrequirementslab.com/cyri/requirements/medal-of-honor-allied-assault/10539"
+  ]
+ },
+ "resena-metal-gear-solid-3-pedido": {
+  "lanzamiento": "17 de noviembre de 2004 (Norteamerica)",
+  "publicado_por": "Konami",
+  "direccion": [
+   "DIRECCION",
+   "Hideo Kojima"
+  ],
+  "musica": "Harry Gregson-Williams y Norihiko Hibino",
+  "jugadores": "1",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Metal_Gear_Solid_3:_Snake_Eater",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-michael-jacksons-moonwalker": {
+  "publicado_por": "Sega",
+  "musica": "Tohru Nakabayashi (arcade)",
+  "jugadores": "Hasta 3 en el arcade",
+  "hardware": {
+   "titulo": "DENTRO DE LA MAQUINA",
+   "items": [
+    [
+     "SEGA SYSTEM 18",
+     "la placa de arcade"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Michael_Jackson's_Moonwalker",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-predator-concrete-jungle-pedido": {
+  "lanzamiento": "15 de abril de 2005 (Europa)",
+  "publicado_por": "Vivendi Universal Games",
+  "direccion": [
+   "DIRECCION",
+   "John Whiston"
+  ],
+  "musica": "Ian Livingstone",
+  "jugadores": "1",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Predator:_Concrete_Jungle",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-ratchet-and-clank-going-commando-pedido": {
+  "lanzamiento": "11 de noviembre de 2003 (Norteamerica)",
+  "publicado_por": "Sony Computer Entertainment",
+  "direccion": [
+   "DISEÑO",
+   "Brian Allgeier"
+  ],
+  "musica": "David Bergeaud y Niels Bye Nielsen",
+  "jugadores": "1",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Ratchet_%26_Clank:_Going_Commando",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-shadow-of-the-colossus": {
+  "lanzamiento": "18 de octubre de 2005 (Norteamerica)",
+  "publicado_por": "Sony Computer Entertainment",
+  "direccion": [
+   "DIRECCION",
+   "Fumito Ueda"
+  ],
+  "musica": "Kow Otani",
+  "jugadores": "1",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Shadow_of_the_Colossus",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-snow-bros": {
+  "lanzamiento": "Abril de 1990 (Japon, arcade)",
+  "publicado_por": "Toaplan",
+  "musica": "Osamu Ota",
+  "jugadores": "1 o 2",
+  "hardware": {
+   "titulo": "DENTRO DE LA MAQUINA",
+   "items": [
+    [
+     "MOTOROLA 68000",
+     "a 8 MHz"
+    ],
+    [
+     "Z80",
+     "a 6 MHz, para el sonido"
+    ],
+    [
+     "YM3812",
+     "chip de sonido"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Snow_Bros.",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-sonic-the-hedgehog": {
+  "lanzamiento": "23 de junio de 1991 (Norteamerica)",
+  "publicado_por": "Sega",
+  "direccion": [
+   "DISEÑO",
+   "Hirokazu Yasuhara"
+  ],
+  "musica": "Masato Nakamura",
+  "jugadores": "1",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_(1991_video_game)",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-sonic-the-hedgehog-2": {
+  "lanzamiento": "21 de noviembre de 1992 (Japon)",
+  "publicado_por": "Sega",
+  "direccion": [
+   "DIRECCION",
+   "Masaharu Yoshii"
+  ],
+  "musica": "Masato Nakamura",
+  "jugadores": "1 o 2",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Sonic_the_Hedgehog_2",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-star-fox": {
+  "lanzamiento": "21 de febrero de 1993 (Japon)",
+  "publicado_por": "Nintendo",
+  "direccion": [
+   "DIRECCION",
+   "Katsuya Eguchi"
+  ],
+  "musica": "Hajime Hirasawa",
+  "jugadores": "1",
+  "hardware": {
+   "titulo": "DENTRO DEL CARTUCHO",
+   "items": [
+    [
+     "8 MEGAS",
+     "1 MB de memoria"
+    ],
+    [
+     "SUPER FX",
+     "chip para graficos 3D, a 10,74 MHz"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Star_Fox_(1993_video_game)",
+   "https://datacrystal.tcrf.net/wiki/Star_Fox",
+   "https://en.wikipedia.org/wiki/S-DD1"
+  ]
+ },
+ "resena-super-mario-rpg-pedido": {
+  "lanzamiento": "9 de marzo de 1996 (Japon)",
+  "publicado_por": "Nintendo",
+  "direccion": [
+   "DIRECCION",
+   "Chihiro Fujioka y Yoshihiko Maekawa"
+  ],
+  "musica": "Yoko Shimomura",
+  "jugadores": "1",
+  "copia": "Cartucho suelto de SNES y copia completa de Switch",
+  "hardware": {
+   "titulo": "DENTRO DEL CARTUCHO",
+   "items": [
+    [
+     "32 MEGAS",
+     "4 MB de memoria"
+    ],
+    [
+     "CHIP SA-1",
+     "procesador extra a 10,74 MHz"
+    ],
+    [
+     "CON PILA",
+     "32 KB para guardar"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Smithy_Gang",
+   "https://datacrystal.tcrf.net/wiki/Super_Mario_RPG",
+   "https://jensma.de/snes/?id=SHVC-ARWJ-JPN",
+   "https://www.fabiensanglard.net/snes_carts"
+  ]
+ },
+ "resena-superman-64-pedido": {
+  "lanzamiento": "Mayo de 1999 (Norteamerica)",
+  "publicado_por": "Titus",
+  "direccion": [
+   "DIRECCION",
+   "Rob Stevens"
+  ],
+  "jugadores": "1 a 4",
+  "copia": "Cartucho suelto de Nintendo 64",
+  "hardware": {
+   "titulo": "DENTRO DEL CARTUCHO",
+   "items": [
+    [
+     "64 MEGAS",
+     "8 MB de memoria"
+    ],
+    [
+     "CONTROLLER PAK",
+     "para guardar la partida"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Superman_(1999_video_game)",
+   "https://nintendo64ever.com/Nintendo-64-Game,850,Superman.html"
+  ]
+ },
+ "resena-the-house-of-the-dead": {
+  "lanzamiento": "1997 (arcade)",
+  "publicado_por": "Sega",
+  "direccion": [
+   "DIRECCION",
+   "Takashi Oda"
+  ],
+  "musica": "Tetsuya Kawauchi",
+  "jugadores": "1 o 2",
+  "hardware": {
+   "titulo": "DENTRO DE LA MAQUINA",
+   "items": [
+    [
+     "SEGA MODEL 2",
+     "la placa de arcade"
+    ],
+    [
+     "PISTOLA OPTICA",
+     "una para cada jugador"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/The_House_of_the_Dead_(video_game)",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-the-legend-of-zelda-the-wind-waker-pedido": {
+  "lanzamiento": "13 de diciembre de 2002 (Japon)",
+  "publicado_por": "Nintendo",
+  "direccion": [
+   "DIRECCION",
+   "Eiji Aonuma"
+  ],
+  "musica": "Kenta Nagata, Hajime Wakai, Toru Minegishi y Koji Kondo",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/The_Legend_of_Zelda:_The_Wind_Waker",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
  },
  "resena-the-lion-king-pedido": {
   "lanzamiento": "9 de noviembre de 1994 (Norteamerica)",
   "publicado_por": "Virgin Interactive",
-  "direccion": ["DIRECCION", "Louis Castle"],
+  "direccion": [
+   "DIRECCION",
+   "Louis Castle"
+  ],
   "musica": "Frank Klepacki, Matt Furniss y otros",
   "jugadores": "1",
-  "hardware": {"titulo": "DENTRO DEL CARTUCHO DE SNES", "items": [["24 MEGAS", "3 MB de memoria"], ["SIN CHIP", "extra"], ["SIN PILA", "no guarda partida"]]},
+  "hardware": {
+   "titulo": "DENTRO DEL CARTUCHO DE SNES",
+   "items": [
+    [
+     "24 MEGAS",
+     "3 MB de memoria"
+    ],
+    [
+     "SIN CHIP",
+     "extra"
+    ],
+    [
+     "SIN PILA",
+     "no guarda partida"
+    ]
+   ]
+  },
   "copia": "Cartucho suelto de SNES",
-  "notas": ["Cartucho de SNES: 24 megas (3 MB), sin chip extra y sin memoria de guardado."],
-  "fuentes": ["https://en.wikipedia.org/wiki/The_Lion_King_(video_game)", "https://datacrystal.tcrf.net/wiki/The_Lion_King_(SNES)", "https://snescentral.com/article.php?id=0442"]
+  "notas": [
+   "Cartucho de SNES: 24 megas (3 MB), sin chip extra y sin memoria de guardado."
+  ],
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/The_Lion_King_(video_game)",
+   "https://datacrystal.tcrf.net/wiki/The_Lion_King_(SNES)",
+   "https://snescentral.com/article.php?id=0442"
+  ]
+ },
+ "resena-the-lord-of-the-rings-the-two-towers-pedido": {
+  "lanzamiento": "22 de octubre de 2002 (Norteamerica)",
+  "publicado_por": "Electronic Arts",
+  "direccion": [
+   "DIRECCION",
+   "Hudson Piehl"
+  ],
+  "musica": "Howard Shore",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Two_Towers_(video_game)",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-the-sims": {
+  "lanzamiento": "4 de febrero de 2000 (Norteamerica)",
+  "publicado_por": "Electronic Arts",
+  "direccion": [
+   "CREADOR",
+   "Will Wright"
+  ],
+  "musica": "Jerry Martin, Marc Russo y otros",
+  "hardware": {
+   "titulo": "LO QUE PEDIA TU PC EN 2000",
+   "items": [
+    [
+     "PENTIUM 233",
+     "procesador, 233 MHz"
+    ],
+    [
+     "32 MB",
+     "de RAM"
+    ],
+    [
+     "300 MB",
+     "de disco"
+    ],
+    [
+     "2 MB",
+     "de video"
+    ],
+    [
+     "CD 4X",
+     "Windows 95 o 98"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/The_Sims_(video_game)",
+   "https://Www.Computerhope.com/games/games/thesims.htm",
+   "https://gamesystemrequirements.com/game/the-sims"
+  ]
+ },
+ "resena-tumble-pop": {
+  "lanzamiento": "Noviembre de 1991 (Japon, arcade)",
+  "publicado_por": "Namco (Japon)",
+  "direccion": [
+   "DISEÑO",
+   "Makoto Kikuchi"
+  ],
+  "musica": "Mihoko Ando, Tatsuya Kiuchi y Tomoyoshi Sato",
+  "jugadores": "1 o 2",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Tumble_Pop",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-warcraft-ii-tides-of-darkness-pedido": {
+  "lanzamiento": "5 de diciembre de 1995 (Norteamerica)",
+  "publicado_por": "Davidson & Associates",
+  "direccion": [
+   "DISEÑO",
+   "Ron Millar"
+  ],
+  "musica": "Glenn Stafford",
+  "jugadores": "Hasta 8 en multijugador",
+  "fuentes": [
+   "https://en.wikipedia.org/wiki/Warcraft_II:_Tides_of_Darkness",
+   "apuntes del deck (pasada de verificacion dic 2026)"
+  ]
+ },
+ "resena-warcraft-iii-reign-of-chaos-pedido": {
+  "lanzamiento": "3 de julio de 2002 (Norteamerica)",
+  "publicado_por": "Blizzard Entertainment",
+  "direccion": [
+   "DISEÑO PRINCIPAL",
+   "Rob Pardo"
+  ],
+  "musica": "Tracy Bush, Derek Duke, Glenn Stafford y Jason Hayes",
+  "hardware": {
+   "titulo": "LO QUE PEDIA TU PC EN 2002",
+   "items": [
+    [
+     "PENTIUM II",
+     "400 MHz"
+    ],
+    [
+     "128 MB",
+     "de RAM"
+    ],
+    [
+     "700 MB",
+     "de disco"
+    ],
+    [
+     "8 MB",
+     "de video 3D"
+    ],
+    [
+     "CD 4X",
+     "Windows 98, ME, 2000 o XP"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://classic.battle.net/war3/faq/features.shtml",
+   "https://en.wikipedia.org/wiki/Warcraft_III:_Reign_of_Chaos"
+  ]
+ },
+ "resena-world-of-warcraft-pedido": {
+  "lanzamiento": "23 de noviembre de 2004 (Norteamerica)",
+  "publicado_por": "Blizzard Entertainment",
+  "direccion": [
+   "DISEÑO",
+   "Rob Pardo, Jeff Kaplan y Tom Chilton"
+  ],
+  "musica": "Jason Hayes y otros",
+  "hardware": {
+   "titulo": "LO QUE PEDIA TU PC EN 2004",
+   "items": [
+    [
+     "800 MHZ",
+     "de procesador"
+    ],
+    [
+     "256 MB",
+     "de RAM"
+    ],
+    [
+     "4 GB",
+     "de disco"
+    ],
+    [
+     "32 MB",
+     "de video 3D"
+    ]
+   ]
+  },
+  "fuentes": [
+   "https://kotaku.com/world-of-warcraft-system-requirements-have-changed-a-lo-1638506551",
+   "https://en.wikipedia.org/wiki/World_of_Warcraft"
+  ]
  }
 }

@@ -161,7 +161,7 @@ def parchar_guion(guion: dict, num: int, e: dict) -> dict:
         lineas = bloque.setdefault("guion", [])
         lineas += [x for x in e.get("guion") or [] if x not in lineas]
     fuentes = list(guion.get("fuentes") or [])
-    fuentes += [f for f in e.get("fuentes") or [] if f not in fuentes]
+    fuentes += [f for f in e.get("fuentes") or [] if f.startswith("http") and f not in fuentes]
     if fuentes:
         guion["fuentes"] = fuentes
     return guion
