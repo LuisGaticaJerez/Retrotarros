@@ -2138,5 +2138,129 @@
    "https://www.supercheats.com/playstation2/predatorconcretejungle.htm",
    "https://en.wikipedia.org/wiki/Predator:_Concrete_Jungle"
   ]
+ },
+ "resena-sunset-riders-pedido": {
+  "trucos": [
+   [
+    "DEVUELVE LA DINAMITA",
+    "Recogela y devuelvela antes de que explote"
+   ],
+   [
+    "VIDAS EXTRA",
+    "En Super Nintendo, un codigo en el titulo deja elegir hasta 5 vidas y continuaciones"
+   ],
+   [
+    "SELECCION DE ETAPA",
+    "En la pantalla de personajes, con L y R se abre el selector"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS Y TECNICAS",
+   "lineas": [
+    "SNES, selector de etapa y prueba de sonido: en la pantalla de personajes, L cinco veces y R cinco veces, y elegir personaje (TCRF y CheatCC).",
+    "Vidas y continuaciones: en el titulo, R L R L R L A R L R L R L y Y; despues en opciones hasta 5 (CheatCC; TCRF describe una secuencia de R, L y A/Y).",
+    "Dinamita devuelta (Wikipedia)."
+   ],
+   "cue": "Mostrar la dinamita."
+  },
+  "guion": [
+   "Vamos con los trucos.",
+   "El primero es tecnica pura: la dinamita que te tiran se puede devolver. Hay que ser rapido.",
+   "[PAUSA: intentar devolver una]",
+   "El segundo es de Super Nintendo: en la pantalla de elegir personaje, se aprieta L cinco veces y R cinco veces, y aparece el selector de etapas.",
+   "Sirve para practicar el jefe que se les resiste.",
+   "El tercero: en la pantalla del titulo hay una secuencia con R, L y los botones A y Y que deja elegir hasta cinco vidas y cinco continuaciones.",
+   "Mejor anotarla y probarla con calma.",
+   "[PAUSA: probar el codigo]",
+   "Cuentanos si terminabas el juego con o sin ayuda."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://tcrf.net/Sunset_Riders_(SNES)",
+   "https://cheatcc.com/articles/sunset-riders-cheats-cheat-codes-for-snes-arcade-nintendo-switch-and-more/",
+   "https://en.wikipedia.org/wiki/Sunset_Riders"
+  ]
+ },
+ "resena-mega-man-x4-pedido": {
+  "trucos": [
+   [
+    "CADENA DE DEBILIDADES",
+    "Cada arma nueva le pega fuerte a otro jefe"
+   ],
+   [
+    "ARMADURA FINAL",
+    "Con un codigo al elegir a X se obtiene la armadura completa"
+   ],
+   [
+    "SOUL BODY Y COMPAÑIA",
+    "Pavo real con Soul Body, buho con Aiming Laser, dragon con Double Cyclone"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS Y TECNICAS",
+   "lineas": [
+    "Debilidades con X: Web Spider Twin Slasher; Split Mushroom Lightning Web; Cyber Peacock Soul Body; Storm Owl Aiming Laser; Magma Dragoon Double Cyclone; Jet Stingray Frost Tower; Slash Beast Ground Hunter; Frost Walrus Rising Fire (PSU y GameRevolution).",
+    "Armadura final, PlayStation: en la seleccion, sobre X, Circulo dos veces, Izquierda seis veces, mantener L1 y R2 y apretar Start (MMHP; GameRevolution da la version de Saturn equivalente)."
+   ],
+   "cue": "Mostrar el codigo en la pantalla de seleccion."
+  },
+  "guion": [
+   "Vamos con los trucos.",
+   "Primero la tecnica de siempre: la cadena de debilidades. El arma de un jefe es la kriptonita de otro.",
+   "El pavo real cibernetico sufre con Soul Body. El buho con Aiming Laser. El dragon con Double Cyclone.",
+   "La araña cae con Twin Slasher, y hasta se le puede cortar la tela.",
+   "El caballo de batalla es partir por el que se les haga mas facil y seguir la cadena.",
+   "[PAUSA: mostrar un jefe con su debilidad]",
+   "Segundo, el codigo famoso: en la pantalla de seleccion, con X marcado, Circulo dos veces, Izquierda seis veces, dejar apretados L1 y R2 y Start.",
+   "Aparece la armadura final, con un ataque especial sin gasto de energia.",
+   "[PAUSA: probar el codigo]",
+   "Cuentanos si lo conocian o lo aprendieron en el recreo."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://psu.com/news/mega-man-x-legacy-collection-12-mega-man-x4-boss-guide-and-boss-order",
+   "https://gamerevolution.com/guides/31358-mega-man-x4-cheats-tips-boss-weaknesses-sub-tank-heart-tank-locations",
+   "https://mmhp.net/GameHints/MMX4.html"
+  ]
+ },
+ "resena-a-league-soccer-pedido": {
+  "trucos": [
+   [
+    "MIDE LOS GOLPES",
+    "Si pegas mucho, llenas la barra especial del rival"
+   ],
+   [
+    "APROVECHA LA TUYA",
+    "Con la barra llena, aprieta L y remata en llamas"
+   ],
+   [
+    "CUIDA EL AUTOGOL",
+    "Un autogol deja tu barra vacia"
+   ]
+  ],
+  "notas": {
+   "titulo": "TRUCOS Y TECNICAS",
+   "lineas": [
+    "La barra se llena al recibir violencia; con ella llena, L activa el modo especial y el tiro quema (retogenofu y gavas.jp).",
+    "Autogol vacia la barra (retogenofu).",
+    "Hay modo extra y equipo escondido con un comando en el titulo (gavas.jp); el comando no esta publicado en las fuentes, no inventarlo."
+   ],
+   "cue": "Mostrar un tiro en llamas."
+  },
+  "guion": [
+   "Vamos con las tecnicas, porque aqui no hay un codigo que podamos confirmar.",
+   "La primera es la mas importante: no pegar por pegar. Cada golpe tuyo le llena la barra al otro.",
+   "[PAUSA: mostrar la barra del rival]",
+   "La segunda: cuando la tuya se llena, no la guardes mucho. Aprietas L, y los golpes lanzan lejos y el tiro sale en llamas.",
+   "Apunta al arco, porque una red quemada casi siempre es gol.",
+   "[PAUSA: tiro especial]",
+   "La tercera: cuidado en tu area. Un autogol te deja la barra en cero.",
+   "Y dicen que hay un modo y un equipo escondidos en la pantalla del titulo. Si alguien sabe el comando, que lo deje en los comentarios."
+  ],
+  "minutos": 2.5,
+  "fuentes": [
+   "https://retogenofu.hateblo.jp/entry/2016/03/24/%E3%83%89%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC%E3%81%AEA%E3%83%AA%E3%83%BC%E3%81%90%E3%81%95%E3%81%A3%E3%81%8B%E3%83%BC%E3%81%AE%E6%84%9F%E6%83%B3_%E6%9A%B4%E5%8A%9B%E3%82%B5%E3%83%83%E3%82%AB%E3%83%BC",
+   "https://www.gavas.jp/blog/archives/19093"
+  ]
  }
 }

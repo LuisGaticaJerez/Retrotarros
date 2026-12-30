@@ -1,0 +1,332 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>RETROTARROS · RESEÑA · MEGA MAN X4</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap');
+:root{--mg:#FF2E88;--cy:#00E5FF;--ye:#FFD23F;--dk:#06030f;--bo:#F5F0E8;--card-bg:rgba(12,6,32,.92)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--dk);font-family:'Share Tech Mono',monospace;color:var(--bo)}
+body{background-image:radial-gradient(ellipse 100% 50% at 50% -5%,rgba(255,46,136,.12) 0,transparent 65%),repeating-linear-gradient(0deg,transparent 0 39px,rgba(255,255,255,.014) 39px 40px),repeating-linear-gradient(90deg,transparent 0 39px,rgba(255,255,255,.014) 39px 40px)}
+header{position:fixed;top:0;left:0;right:0;height:56px;z-index:200;background:rgba(6,3,15,.97);border-bottom:2px solid var(--mg);display:flex;align-items:center;justify-content:space-between;padding:0 28px}
+.hdr-logo{font-family:'Orbitron';font-weight:900;font-size:23px;color:var(--mg);text-shadow:0 0 14px rgba(255,46,136,.6);letter-spacing:3px}
+.hdr-tag{font-family:'Share Tech Mono';font-size:14px;color:var(--ye);letter-spacing:3px}
+.hdr-rec{display:flex;align-items:center;gap:8px;font-family:'Press Start 2P';font-size:9px;color:var(--mg)}
+.dot{width:10px;height:10px;background:var(--mg);border-radius:50%;animation:blink 1.2s ease-in-out infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.15}}
+.deck{position:fixed;top:56px;left:0;right:0;bottom:64px;overflow:hidden;cursor:pointer}
+.slide{position:absolute;inset:0;padding:24px 40px;opacity:0;pointer-events:none;transition:opacity .22s;display:flex;flex-direction:column}
+.slide.active{opacity:1;pointer-events:auto}
+.slide-num{position:absolute;top:14px;right:22px;font-family:'Press Start 2P';font-size:10px;color:rgba(255,255,255,.22);letter-spacing:2px}
+
+/* PORTADA (sin nombre de presentador: se identifica hablando, no en pantalla) */
+.portada{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.portada .ep-tag{font-family:'Press Start 2P';font-size:15px;color:var(--cy);letter-spacing:5px;margin-bottom:24px}
+.portada .ep-title{font-family:'Orbitron';font-weight:900;font-size:90px;line-height:1;color:#fff;margin-bottom:20px}
+.portada .ep-sub{font-family:'Share Tech Mono';font-size:25px;color:var(--ye);letter-spacing:2px;max-width:1100px}
+
+/* PEDIDO (00, opcional -- captura del comentario que pidio el juego) */
+.pedido{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:28px}
+.pedido .ped-tag{font-family:'Press Start 2P';font-size:15px;color:var(--cy);letter-spacing:5px}
+.pedido .ped-shot{width:1500px;max-width:92vw;height:auto;max-height:700px;border-radius:14px;border:2px solid rgba(255,255,255,.25);box-shadow:0 22px 60px rgba(0,0,0,.7)}
+.pedido .ped-cta{font-family:'Orbitron';font-weight:900;font-size:38px;color:var(--ye)}
+
+/* FICHA TECNICA -- columna de la caja con ancho dinamico (minmax) para que
+   quepan bien tanto cajas verticales (3:4, la mayoria NTSC) como horizontales
+   (algunas ediciones/plataformas) sin comprimirse (regla Luis 2026-07-29) */
+.ficha-detail{flex:1;display:grid;grid-template-columns:minmax(320px,440px) 1fr;gap:40px;align-items:center;padding:0 30px;min-height:0}
+.ficha-cart{display:flex;align-items:center;justify-content:center;height:100%;max-height:440px}
+.ficha-cart img{max-height:440px;max-width:100%;width:auto;height:auto;object-fit:contain;border:3px solid rgba(255,255,255,.85);border-radius:8px;box-shadow:0 18px 50px rgba(0,0,0,.7)}
+.ficha-fallback{width:100%;max-width:340px;aspect-ratio:3/4;background:linear-gradient(160deg,var(--mg),#7a0044);border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;box-shadow:0 18px 50px rgba(0,0,0,.7);border:3px solid rgba(255,255,255,.3)}
+.ficha-fallback .ff-title{font-family:'Orbitron';font-weight:900;font-size:30px;color:#fff;line-height:1.15;margin-bottom:14px}
+.ficha-fallback .ff-sub{font-family:'Press Start 2P';font-size:12px;color:rgba(255,255,255,.85);letter-spacing:2px}
+.ficha-info{display:flex;flex-direction:column;gap:18px}
+.ficha-title{font-family:'Orbitron';font-weight:900;font-size:57px;color:#fff;line-height:1.05}
+.ficha-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;background:rgba(255,255,255,.04);border-left:4px solid var(--cy);padding:20px 24px}
+.ficha-stat .lbl{display:block;font-family:'Press Start 2P';font-size:10px;color:var(--cy);letter-spacing:2px;margin-bottom:7px}
+.ficha-stat .val{font-family:'Share Tech Mono';font-size:25px;color:#fff}
+.ficha-owned{align-self:flex-start;font-family:'Orbitron';font-weight:900;font-size:32px;color:var(--dk);background:var(--ye);padding:9px 24px;border-radius:5px;letter-spacing:1px;box-shadow:0 0 22px rgba(255,210,63,.6)}
+.ficha-owned.faltan{color:var(--bo);background:transparent;border:2px solid rgba(255,255,255,.3);box-shadow:none;font-size:25px}
+
+/* CONTEXTO DE EPOCA */
+.contexto{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:28px;padding:0 60px}
+.contexto .ctx-tag{font-family:'Press Start 2P';font-size:15px;color:var(--mg);letter-spacing:5px}
+.contexto .ctx-year{font-family:'Orbitron';font-weight:900;font-size:67px;color:#fff}
+.contexto .ctx-year b{color:var(--ye)}
+.contexto .ctx-body{font-family:'Share Tech Mono';font-size:30px;line-height:1.6;color:rgba(255,255,255,.92);max-width:1300px;background:rgba(255,255,255,.04);border-left:4px solid var(--mg);padding:26px 34px;text-align:left}
+
+/* TARROVISION */
+.gp-head{text-align:center;flex:none;padding-top:6px;margin-bottom:8px}
+.gp-title{font-family:'Orbitron';font-weight:900;font-size:46px;color:#fff;line-height:1}
+.gp-meta{font-family:'Share Tech Mono';font-size:17px;color:var(--ye);letter-spacing:3px;margin-top:4px}
+.gp-body{flex:1;display:grid;grid-template-columns:1fr 480px;gap:40px;align-items:center;min-height:0;padding:0 16px 8px}
+.gp-tv{height:100%;display:flex;align-items:center;justify-content:center;min-height:0}
+.gp-tv .tarrovision{height:min(100%,780px);aspect-ratio:4/3;max-width:100%}
+.gp-side{display:flex;flex-direction:column;gap:18px}
+.gp-dato{background:rgba(255,255,255,.04);border-left:4px solid var(--cy);padding:20px 24px;font-family:'Share Tech Mono';font-size:28px;line-height:1.5;color:rgba(255,255,255,.92)}
+.gp-dato .lbl{display:block;font-family:'Press Start 2P';font-size:14px;color:var(--cy);letter-spacing:2px;margin-bottom:12px}
+.tarrovision{position:relative;background:linear-gradient(180deg,#1a1a1f,#0d0d12);border-radius:22px;padding:20px 24px;box-shadow:0 0 0 2px rgba(255,255,255,.04),0 22px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08),inset 0 -2px 0 rgba(0,0,0,.4);display:grid;grid-template-rows:auto 1fr auto;gap:12px}
+
+/* TARROVISION VS (comparativa dual, regla Luis 2026-07-26 -- SIN dato, solo
+   las dos pantallas + VS, todo el alto disponible) */
+.dual-grid{flex:1;display:flex;justify-content:center;align-items:center;gap:28px;min-height:0;padding:0 20px 20px}
+.dual-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;min-height:0;height:100%;flex:0 1 900px;max-width:900px;min-width:0}
+.dual-cell .tarrovision{height:min(100%,675px);aspect-ratio:4/3;max-width:100%}
+.dual-vs{font-family:'Orbitron';font-weight:900;font-size:56px;color:var(--ye);text-shadow:0 0 18px rgba(255,210,63,.55);flex:0 0 auto}
+/* namebox VACIA a proposito: solo el marco, el nombre se escribe encima en la edicion */
+.tv-namebox{display:inline-flex;align-items:center;justify-content:center;padding:8px 24px;border:1px solid var(--ye);background:rgba(255,210,63,.04);position:relative;border-radius:2px;max-width:90%;min-width:220px;min-height:46px}
+.tv-namebox::before,.tv-namebox::after{content:"";position:absolute;width:7px;height:7px;background:var(--dk);border:1px solid var(--ye)}
+.tv-namebox::before{top:-4px;left:-4px}
+.tv-namebox::after{bottom:-4px;right:-4px}
+.tv-controls-top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:0 6px}
+.tv-led{width:10px;height:10px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#ff8fb8,var(--mg) 60%,#7a0030);box-shadow:0 0 10px rgba(255,46,136,.8)}
+.tv-brand{flex:1;text-align:center;font-family:'Press Start 2P';font-size:14px;color:var(--ye);letter-spacing:4px}
+.tv-channel{font-family:'Share Tech Mono';font-size:14px;color:var(--cy);padding:4px 10px;border:1px solid rgba(0,229,255,.4);background:rgba(0,229,255,.06)}
+.tv-screen{position:relative;background:#2a2a2f;border-radius:14px;padding:16px;box-shadow:inset 0 0 0 2px #3a3a3f,inset 0 0 14px rgba(0,0,0,.6);min-height:0}
+.tv-screen-inner{position:relative;width:100%;height:100%;background:#000;border-radius:18px/8px;overflow:hidden;box-shadow:inset 0 0 0 1px rgba(255,255,255,.05),inset 0 0 40px rgba(0,0,0,.95)}
+.tv-screen-inner::before{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.18) 2px 3px);z-index:3;mix-blend-mode:multiply}
+.tv-noscreen{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 50%,rgba(45,27,105,.6),#000 80%);color:rgba(255,255,255,.35);text-align:center;padding:30px;z-index:2}
+.tv-noscreen-big{font-family:'Press Start 2P';font-size:21px;color:var(--mg);letter-spacing:4px;margin-bottom:12px;text-shadow:0 0 12px rgba(255,46,136,.5)}
+.tv-noscreen-sub{font-family:'Share Tech Mono';font-size:14px;color:rgba(0,229,255,.55)}
+.tv-controls-bottom{display:grid;grid-template-columns:auto auto 1fr;align-items:center;gap:14px;padding:4px 6px 0}
+.tv-knob{width:32px;height:32px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#5a5a60,#2a2a30 60%,#0a0a0e);box-shadow:inset 0 1px 0 rgba(255,255,255,.15),inset 0 -2px 0 rgba(0,0,0,.4),0 2px 4px rgba(0,0,0,.6);position:relative}
+.tv-knob::after{content:"";position:absolute;top:6px;left:50%;width:2px;height:10px;background:var(--ye);transform:translateX(-50%) rotate(45deg)}
+.tv-knob.cy::after{background:var(--cy);transform:translateX(-50%) rotate(-30deg)}
+.tv-speaker{height:26px;background:repeating-linear-gradient(90deg,#0a0a0e 0 3px,#1a1a1f 3px 6px);border-radius:4px}
+
+/* VEREDICTO */
+.veredicto{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:30px}
+.veredicto .ver-pre{font-family:'Press Start 2P';font-size:15px;color:var(--cy);letter-spacing:5px}
+.veredicto .ver-tag{font-family:'Orbitron';font-weight:900;font-size:76px;color:var(--dk);background:var(--ye);padding:22px 52px;border-radius:8px;letter-spacing:2px;box-shadow:0 0 40px rgba(255,210,63,.6)}
+.veredicto .ver-resumen{font-family:'Share Tech Mono';font-size:28px;line-height:1.6;color:rgba(255,255,255,.92);max-width:1100px}
+
+/* DIVIDER (cierre) */
+.divider{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.divider .pre{font-family:'Press Start 2P';font-size:14px;letter-spacing:6px;margin-bottom:22px}
+.divider .pre.cy{color:var(--cy)}.divider .pre.mg{color:var(--mg)}
+.divider .title{font-family:'Orbitron';font-weight:900;font-size:76px;line-height:1;color:#fff;margin-bottom:20px}
+.divider .title.cy{color:var(--cy);text-shadow:0 0 22px rgba(0,229,255,.5)}.divider .title.mg{color:var(--mg);text-shadow:0 0 22px rgba(255,46,136,.55)}
+.divider .sub{font-family:'Share Tech Mono';font-size:25px;color:rgba(255,255,255,.75);letter-spacing:2px;max-width:900px;line-height:1.6}
+
+/* CAPA DE NOTAS (teleprompter · tecla N) - copiado 1:1 del patron SEGA */
+.notas{position:absolute;top:0;right:0;width:460px;height:100%;z-index:150;display:none;flex-direction:column;gap:10px;padding:26px 22px 30px;overflow-y:auto;background:linear-gradient(90deg,rgba(6,3,15,.55) 0%,rgba(6,3,15,.96) 26%);border-left:2px solid var(--ye);backdrop-filter:blur(2px)}
+body.read-mode .slide.active .notas{display:flex}
+.notas h4{font-family:'Press Start 2P';font-size:10px;color:var(--ye);letter-spacing:2px;margin-top:4px}
+.notas h4:first-child{margin-top:0}
+.notas .n-line{font-family:'Share Tech Mono';font-size:16.7px;line-height:1.5;color:rgba(255,255,255,.92);border-left:3px solid var(--cy);padding:3px 0 3px 11px}
+.notas .n-cue{border-left-color:var(--mg);color:var(--ye)}
+.notas .n-cue b{color:#fff}
+.read-indicator{position:fixed;top:64px;right:16px;z-index:300;font-family:'Press Start 2P';font-size:9px;color:#000;background:var(--ye);padding:6px 10px;border-radius:3px;display:none;box-shadow:0 0 14px rgba(255,210,63,.5)}
+body.read-mode .read-indicator{display:block}
+.notas-hotzone{position:fixed;bottom:0;right:0;width:230px;height:150px;z-index:299}
+.notas-toggle{position:fixed;bottom:74px;right:16px;z-index:300;font-family:'Press Start 2P';font-size:10px;letter-spacing:1px;color:var(--ye);background:rgba(6,3,15,.92);border:2px solid var(--ye);padding:10px 14px;border-radius:4px;cursor:pointer;box-shadow:0 0 14px rgba(255,210,63,.3);transition:opacity .2s,background .15s,color .15s;opacity:0}
+.notas-hotzone:hover ~ .notas-toggle,.notas-toggle:hover{opacity:1}
+.notas-toggle:hover{background:var(--ye);color:#000}
+body.read-mode .notas-toggle{opacity:1;background:var(--ye);color:#000;box-shadow:0 0 18px rgba(255,210,63,.6)}
+
+nav.footer{position:fixed;bottom:0;left:0;right:0;height:64px;background:rgba(6,3,15,.97);border-top:2px solid var(--cy);display:flex;align-items:center;justify-content:space-between;padding:0 28px;z-index:200}
+.nav-btn{background:transparent;border:2px solid var(--cy);color:var(--cy);font-family:'Press Start 2P';font-size:10px;padding:10px 18px;letter-spacing:2px;cursor:pointer;border-radius:2px}
+.nav-btn:disabled{opacity:.25}
+.nav-center{display:flex;flex-direction:column;align-items:center;gap:6px;flex:1;margin:0 24px}
+.nav-counter{font-family:'Press Start 2P';font-size:12px;color:var(--mg);letter-spacing:3px}
+.nav-progress{width:100%;max-width:480px;height:4px;background:rgba(255,255,255,.08);border-radius:2px;overflow:hidden}
+.nav-progress .bar{height:100%;background:linear-gradient(90deg,var(--mg),var(--cy));width:0;transition:width .25s}
+.nav-hint{font-family:'Share Tech Mono';font-size:13px;color:rgba(255,255,255,.4);letter-spacing:2px}
+
+.portada-fondo{position:absolute;inset:-40px;background-size:cover;background-position:center;filter:blur(18px) brightness(.38) saturate(1.2);z-index:0}
+.portada-caja{position:absolute;right:120px;top:50%;transform:translateY(-50%) rotate(3deg);height:70%;border-radius:6px;box-shadow:0 0 60px rgba(255,46,136,.55),0 18px 50px rgba(0,0,0,.8);z-index:1}
+.portada.con-caja{position:relative;z-index:2;align-items:flex-start;text-align:left;padding-left:90px;max-width:58%}
+.ver-escala{display:flex;gap:14px;margin-top:6px}
+.ver-pill{font-family:'Orbitron';font-weight:700;font-size:20px;letter-spacing:1px;padding:10px 20px;border-radius:6px;border:2px solid rgba(255,255,255,.25);color:rgba(255,255,255,.4)}
+.ver-pill.on{border-color:var(--ye);color:var(--ye);box-shadow:0 0 20px rgba(255,210,63,.5)}
+.chips{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.chip{display:inline-flex;flex-direction:column;align-items:center;padding:6px 14px;border:2px solid rgba(0,229,255,.55);border-radius:6px;color:var(--cy);font-family:'Orbitron';font-size:20px;line-height:1.1}
+.chip b{font-weight:700}
+.chip i{font-style:normal;font-family:'Share Tech Mono';font-size:14px;color:rgba(255,255,255,.65)}
+.chip.first{background:var(--ye);color:var(--dk);border-color:var(--ye);box-shadow:0 0 18px rgba(255,210,63,.55)}
+.chip.first i{color:var(--dk)}
+.chips .arr{color:var(--mg);font-size:20px}
+.contexto.con-imagen{flex-direction:row;gap:80px;padding:0 90px;align-items:center;justify-content:center}
+.ctx-img{width:auto;height:62vh;flex:none;border-radius:6px;box-shadow:0 0 40px rgba(0,229,255,.4);border:2px solid rgba(255,255,255,.25)}
+.ctx-texto{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:26px;align-items:flex-start;text-align:left;max-width:1000px}
+.vineta{display:flex;gap:22px;align-items:center;margin-bottom:26px}
+.vn{font-family:'Press Start 2P';font-size:20px;color:var(--dk);background:var(--ye);padding:16px 14px;border-radius:6px;min-width:72px;text-align:center}
+.vtit{font-family:'Orbitron';font-weight:900;font-size:26px;color:#fff;letter-spacing:1px}
+.vtxt{font-family:'Share Tech Mono';font-size:21px;color:rgba(255,255,255,.78);margin-top:4px}
+.gp-compositor{margin-top:26px;border:2px solid var(--cy);border-radius:8px;padding:16px 22px;display:flex;flex-direction:column;gap:6px}
+.gc-lbl{font-family:'Press Start 2P';font-size:12px;letter-spacing:3px;color:var(--cy)}
+.gc-txt{font-family:'Orbitron';font-weight:700;font-size:28px;color:#fff}
+.cierre-proxima{margin-top:38px;display:flex;align-items:center;gap:30px;border:2px solid var(--mg);border-radius:10px;padding:18px 34px;background:rgba(255,46,136,.08);text-align:left}
+.cp-img{height:170px;border-radius:5px;box-shadow:0 0 24px rgba(255,46,136,.5)}
+.cp-lbl{font-family:'Press Start 2P';font-size:14px;letter-spacing:4px;color:var(--ye)}
+.cp-juego{font-family:'Orbitron';font-weight:900;font-size:50px;color:#fff;margin-top:10px;text-transform:uppercase}
+.cp-meta{font-family:'Share Tech Mono';font-size:22px;color:rgba(255,255,255,.75);margin-top:8px}
+.tarrovision.tvn{border:2px solid transparent;border-radius:16px;padding:14px 16px;gap:8px;background:linear-gradient(180deg,#1d1d25,#0a0a10) padding-box,linear-gradient(135deg,var(--mg),var(--cy)) border-box;box-shadow:0 0 28px rgba(255,46,136,.22),0 0 44px rgba(0,229,255,.16),0 22px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08)}
+.tvn .tv-controls-top{height:26px}
+.tvn .tv-brand{font-size:13px;text-shadow:0 0 10px rgba(255,210,63,.45)}
+.tvn .tv-channel{font-size:13px;padding:2px 10px}
+.tvn .tv-screen{padding:10px;border-radius:10px;background:#14141a;box-shadow:inset 0 0 0 2px #2c2c36,inset 0 0 14px rgba(0,0,0,.7)}
+.tvn .tv-screen-inner{border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),inset 0 0 50px rgba(0,0,0,.9)}
+.tvn .tv-screen-inner::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;background:linear-gradient(115deg,rgba(255,255,255,.045) 0,rgba(255,255,255,.045) 12%,transparent 12.2%)}
+.tvn .tv-bars{position:absolute;left:0;right:0;bottom:0;height:9%;opacity:.5;background:linear-gradient(90deg,#c8c8c8 0 14.28%,#c8c800 0 28.57%,#00c8c8 0 42.85%,#00c800 0 57.14%,#c800c8 0 71.43%,#c80000 0 85.71%,#0000c8 0 100%)}
+.tvn .tv-noscreen-big{font-size:24px}
+.tvn .tv-noscreen-sub{font-size:15px;letter-spacing:1px}
+.tvn .tv-c{position:absolute;width:26px;height:26px;border:0 solid var(--cy);opacity:.75;z-index:4}
+.tvn .tv-c.tl{top:14px;left:14px;border-top-width:3px;border-left-width:3px}
+.tvn .tv-c.tr{top:14px;right:14px;border-top-width:3px;border-right-width:3px}
+.tvn .tv-c.bl{bottom:14px;left:14px;border-bottom-width:3px;border-left-width:3px}
+.tvn .tv-c.br{bottom:14px;right:14px;border-bottom-width:3px;border-right-width:3px}
+.tvn .tv-controls-bottom{height:24px;grid-template-columns:auto auto 1fr auto;padding:0 6px;gap:12px}
+.tvn .tv-knob{width:22px;height:22px}
+.tvn .tv-knob::after{top:4px;height:7px}
+.tvn .tv-speaker{height:16px}
+.tvn .tv-power{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8cffb0,#19b45a 60%,#07391c);box-shadow:0 0 8px rgba(25,180,90,.7)}
+.tarrovision.tvn.cuatro3{grid-template-rows:auto auto auto}
+.tarrovision.tvn.cuatro3 .tv-screen-inner{height:auto;aspect-ratio:4/3}
+.gp-tv.tvw{container-type:size;width:100%}
+.gp-tv .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;max-width:none;width:calc(min(100cqw - 56px,(min(100cqh,780px) - 118px)*4/3) + 56px)}
+.dual-grid.tvw{position:relative;gap:14px;padding:0 4px 20px}
+.dual-grid.tvw .dual-cell{flex:1 1 0;max-width:none}
+.dual-cell.tvw .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;width:100%;max-width:none}
+.dual-grid.tvw .dual-vs{position:absolute;left:50%;top:calc(50% - 38px);transform:translate(-50%,-50%);z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;background:var(--dk);border:3px solid var(--ye);box-shadow:0 0 26px rgba(255,210,63,.55)}
+
+.trama{flex:1;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:38px;padding:0 70px}
+.tr-head{display:flex;align-items:center;gap:22px}
+.tr-tag{font-family:'Press Start 2P';font-size:17px;color:var(--mg);letter-spacing:6px}
+.tr-sin{font-family:'Share Tech Mono';font-size:16px;color:var(--cy);letter-spacing:3px;border:1px solid rgba(0,229,255,.5);padding:4px 12px;border-radius:3px}
+.tr-premisa{font-family:'Orbitron';font-weight:700;font-size:44px;line-height:1.28;color:#fff;text-align:center;max-width:1480px;text-shadow:0 0 26px rgba(255,46,136,.35)}
+.tr-actos{display:flex;align-items:flex-start;width:100%;max-width:1640px}
+.tr-acto{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;padding:0 22px;position:relative}
+.tr-acto+.tr-acto::before{content:"";position:absolute;top:30px;left:-50%;right:50%;height:3px;background:linear-gradient(90deg,var(--mg),var(--cy))}
+.tr-n{position:relative;z-index:2;width:62px;height:62px;border-radius:50%;background:var(--dk);border:3px solid var(--ye);color:var(--ye);font-family:'Press Start 2P';font-size:22px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 20px rgba(255,210,63,.5)}
+.tr-at{font-family:'Orbitron';font-weight:900;font-size:28px;color:#fff;letter-spacing:1px;margin-top:6px}
+.tr-atxt{font-family:'Share Tech Mono';font-size:23px;line-height:1.5;color:rgba(255,255,255,.84);max-width:480px}
+.tr-pers{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.tr-p{border:2px solid rgba(0,229,255,.55);border-radius:6px;padding:8px 20px;text-align:center}
+.tr-p b{display:block;font-family:'Orbitron';font-weight:700;font-size:21px;color:var(--cy)}
+.tr-p i{display:block;font-style:normal;font-family:'Share Tech Mono';font-size:16px;color:rgba(255,255,255,.68);margin-top:2px}
+/* con cinematica: TarroVision 16:9 a la izquierda y la grafica de la trama en columna a la derecha */
+.trama.con-tv{flex-direction:row;justify-content:center;align-items:center;gap:44px;padding:0 44px}
+.tr-tv{flex:0 0 1090px;display:flex;align-items:center}
+.tr-tv .tarrovision.tvn.ancha{width:100%}
+.tr-lado{flex:1 1 0;min-width:0;display:flex;flex-direction:column;gap:20px}
+.con-tv .tr-head{gap:14px;flex-wrap:wrap}
+.con-tv .tr-tag{font-size:15px;letter-spacing:5px}
+.con-tv .tr-premisa{font-size:29px;line-height:1.3;text-align:left;max-width:none;text-shadow:none}
+.con-tv .tr-actos{flex-direction:column;align-items:stretch;max-width:none;gap:14px}
+.con-tv .tr-acto{flex-direction:row;align-items:flex-start;text-align:left;gap:16px;padding:0}
+.con-tv .tr-acto+.tr-acto::before{top:-14px;left:26px;right:auto;width:3px;height:14px;background:linear-gradient(180deg,var(--mg),var(--cy))}
+.con-tv .tr-n{flex:none;width:54px;height:54px;font-size:19px}
+.con-tv .tr-act-t{min-width:0}
+.con-tv .tr-at{font-size:22px;margin-top:0}
+.con-tv .tr-atxt{font-size:19px;line-height:1.4;max-width:none;margin-top:3px}
+.con-tv .tr-pers{justify-content:flex-start;gap:10px}
+.con-tv .tr-p{padding:6px 14px}
+.con-tv .tr-p b{font-size:17px}
+.con-tv .tr-p i{font-size:14px}
+.tarrovision.tvn{border:2px solid transparent;border-radius:16px;padding:14px 16px;gap:8px;background:linear-gradient(180deg,#1d1d25,#0a0a10) padding-box,linear-gradient(135deg,var(--mg),var(--cy)) border-box;box-shadow:0 0 28px rgba(255,46,136,.22),0 0 44px rgba(0,229,255,.16),0 22px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08)}
+.tvn .tv-controls-top{height:26px}
+.tvn .tv-brand{font-size:13px;text-shadow:0 0 10px rgba(255,210,63,.45)}
+.tvn .tv-channel{font-size:13px;padding:2px 10px}
+.tvn .tv-screen{padding:10px;border-radius:10px;background:#14141a;box-shadow:inset 0 0 0 2px #2c2c36,inset 0 0 14px rgba(0,0,0,.7)}
+.tvn .tv-screen-inner{border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),inset 0 0 50px rgba(0,0,0,.9)}
+.tvn .tv-screen-inner::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;background:linear-gradient(115deg,rgba(255,255,255,.045) 0,rgba(255,255,255,.045) 12%,transparent 12.2%)}
+.tvn .tv-bars{position:absolute;left:0;right:0;bottom:0;height:9%;opacity:.5;background:linear-gradient(90deg,#c8c8c8 0 14.28%,#c8c800 0 28.57%,#00c8c8 0 42.85%,#00c800 0 57.14%,#c800c8 0 71.43%,#c80000 0 85.71%,#0000c8 0 100%)}
+.tvn .tv-noscreen-big{font-size:24px}
+.tvn .tv-noscreen-sub{font-size:15px;letter-spacing:1px}
+.tvn .tv-c{position:absolute;width:26px;height:26px;border:0 solid var(--cy);opacity:.75;z-index:4}
+.tvn .tv-c.tl{top:14px;left:14px;border-top-width:3px;border-left-width:3px}
+.tvn .tv-c.tr{top:14px;right:14px;border-top-width:3px;border-right-width:3px}
+.tvn .tv-c.bl{bottom:14px;left:14px;border-bottom-width:3px;border-left-width:3px}
+.tvn .tv-c.br{bottom:14px;right:14px;border-bottom-width:3px;border-right-width:3px}
+.tvn .tv-controls-bottom{height:24px;grid-template-columns:auto auto 1fr auto;padding:0 6px;gap:12px}
+.tvn .tv-knob{width:22px;height:22px}
+.tvn .tv-knob::after{top:4px;height:7px}
+.tvn .tv-speaker{height:16px}
+.tvn .tv-power{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8cffb0,#19b45a 60%,#07391c);box-shadow:0 0 8px rgba(25,180,90,.7)}
+.tarrovision.tvn.ancha{grid-template-rows:auto auto auto}
+.tarrovision.tvn.ancha .tv-screen-inner{height:auto;aspect-ratio:16/9}
+.gp-tv.tvw{container-type:size;width:100%}
+.gp-tv .tarrovision.tvn.ancha{height:auto;aspect-ratio:auto;max-width:none;width:calc(min(100cqw - 56px,(min(100cqh,780px) - 118px)*16/9) + 56px)}
+.dual-grid.tvw{position:relative;gap:14px;padding:0 4px 20px}
+.dual-grid.tvw .dual-cell{flex:1 1 0;max-width:none}
+.dual-cell.tvw .tarrovision.tvn.ancha{height:auto;aspect-ratio:auto;width:100%;max-width:none}
+.dual-grid.tvw .dual-vs{position:absolute;left:50%;top:calc(50% - 38px);transform:translate(-50%,-50%);z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;background:var(--dk);border:3px solid var(--ye);box-shadow:0 0 26px rgba(255,210,63,.55)}
+/* comparativa-nueva */
+.tarrovision.tvn{border:2px solid transparent;border-radius:16px;padding:14px 16px;gap:8px;background:linear-gradient(180deg,#1d1d25,#0a0a10) padding-box,linear-gradient(135deg,var(--mg),var(--cy)) border-box;box-shadow:0 0 28px rgba(255,46,136,.22),0 0 44px rgba(0,229,255,.16),0 22px 60px rgba(0,0,0,.7),inset 0 1px 0 rgba(255,255,255,.08)}
+.tvn .tv-controls-top{height:26px}
+.tvn .tv-brand{font-size:13px;text-shadow:0 0 10px rgba(255,210,63,.45)}
+.tvn .tv-channel{font-size:13px;padding:2px 10px}
+.tvn .tv-screen{padding:10px;border-radius:10px;background:#14141a;box-shadow:inset 0 0 0 2px #2c2c36,inset 0 0 14px rgba(0,0,0,.7)}
+.tvn .tv-screen-inner{border-radius:6px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.06),inset 0 0 50px rgba(0,0,0,.9)}
+.tvn .tv-screen-inner::after{content:"";position:absolute;inset:0;pointer-events:none;z-index:3;background:linear-gradient(115deg,rgba(255,255,255,.045) 0,rgba(255,255,255,.045) 12%,transparent 12.2%)}
+.tvn .tv-bars{position:absolute;left:0;right:0;bottom:0;height:9%;opacity:.5;background:linear-gradient(90deg,#c8c8c8 0 14.28%,#c8c800 0 28.57%,#00c8c8 0 42.85%,#00c800 0 57.14%,#c800c8 0 71.43%,#c80000 0 85.71%,#0000c8 0 100%)}
+.tvn .tv-noscreen-big{font-size:24px}
+.tvn .tv-noscreen-sub{font-size:15px;letter-spacing:1px}
+.tvn .tv-c{position:absolute;width:26px;height:26px;border:0 solid var(--cy);opacity:.75;z-index:4}
+.tvn .tv-c.tl{top:14px;left:14px;border-top-width:3px;border-left-width:3px}
+.tvn .tv-c.tr{top:14px;right:14px;border-top-width:3px;border-right-width:3px}
+.tvn .tv-c.bl{bottom:14px;left:14px;border-bottom-width:3px;border-left-width:3px}
+.tvn .tv-c.br{bottom:14px;right:14px;border-bottom-width:3px;border-right-width:3px}
+.tvn .tv-controls-bottom{height:24px;grid-template-columns:auto auto 1fr auto;padding:0 6px;gap:12px}
+.tvn .tv-knob{width:22px;height:22px}
+.tvn .tv-knob::after{top:4px;height:7px}
+.tvn .tv-speaker{height:16px}
+.tvn .tv-power{width:14px;height:14px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#8cffb0,#19b45a 60%,#07391c);box-shadow:0 0 8px rgba(25,180,90,.7)}
+.tarrovision.tvn.cuatro3{grid-template-rows:auto auto auto}
+.tarrovision.tvn.cuatro3 .tv-screen-inner{height:auto;aspect-ratio:4/3}
+.gp-tv.tvw{container-type:size;width:100%}
+.gp-tv .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;max-width:none;width:calc(min(100cqw - 56px,(min(100cqh,780px) - 118px)*4/3) + 56px)}
+.dual-grid.tvw{position:relative;gap:14px;padding:0 4px 20px}
+.dual-grid.tvw .dual-cell{flex:1 1 0;max-width:none}
+.dual-cell.tvw .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;width:100%;max-width:none}
+.dual-grid.tvw .dual-vs{position:absolute;left:50%;top:calc(50% - 38px);transform:translate(-50%,-50%);z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;background:var(--dk);border:3px solid var(--ye);box-shadow:0 0 26px rgba(255,210,63,.55)}
+.slide.cmpn{padding:6px 12px}
+.cmpn-title{flex:none;text-align:center;font-family:'Orbitron';font-weight:900;font-size:46px;line-height:1;color:#fff;letter-spacing:2px;margin-bottom:10px}
+.cmpn-grid{flex:1;min-height:0;position:relative;display:flex;gap:16px}
+.cmpn-cell{flex:1 1 0;min-width:0;container-type:size;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px}
+.cmpn-cell .tarrovision.tvn.cuatro3{height:auto;aspect-ratio:auto;max-width:none;max-height:none;width:calc(min(100cqw - 56px,(100cqh - 62px - 118px)*4/3) + 56px)}
+.cmpn-cell .tv-namebox{min-width:260px;min-height:54px;border-color:transparent;background:none}
+.cmpn-cell .tv-namebox::before,.cmpn-cell .tv-namebox::after{display:none}
+.cmpn-grid .cmpn-vs{position:absolute;left:50%;top:calc(50% - 31px);transform:translate(-50%,-50%);z-index:5;width:96px;height:96px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:42px;background:var(--dk);border:3px solid var(--ye);box-shadow:0 0 26px rgba(255,210,63,.55)}
+
+.notas .n-pc{border:2px solid var(--ye);background:rgba(255,210,63,.1);border-radius:4px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.notas .n-pc .n-line{border-left-color:var(--ye)}
+
+.ficha-familia{align-self:flex-start;font-family:'Share Tech Mono';font-size:21px;color:var(--cy);letter-spacing:1px;margin-top:-4px}
+
+.notas .n-guion{border:2px solid var(--mg);background:rgba(255,46,136,.1);border-radius:4px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
+.notas .n-guion .n-line{border-left-color:var(--mg);color:#fff;font-size:18px}
+</style></head><body><div class="read-indicator no-capture">● MODO LECTURA (N)</div><div class="notas-hotzone no-capture"></div><button class="notas-toggle no-capture" id="notasToggle">📖 NOTAS (N)</button><header><div class="hdr-logo">RETROTARROS</div><div class="hdr-tag">RESEÑA · MEGA MAN X4</div><div class="hdr-rec"><div class="dot"></div>EN VIVO</div></header><div class="deck" id="deck">
+<section class="slide active"><span class="slide-num">01</span><div class="pedido"><div class="ped-tag">NOS LO PIDIERON</div><img class="ped-shot" src="img/resenas/mega-man-x4-pedido.png" alt="" onerror="this.style.display='none'"><div class="ped-cta">Pa la proxima? Pa ahora.</div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Este pedido vino con saludo para Coco.</div><div class="n-line">Nos escribio @visarronico6376: 'Buena los cabros, saludos al Coco, pa cuando los temas de tricot? Una reseña de Megaman X4 pa la proxima'.</div><div class="n-line">[PAUSA: Coco responde lo de Tricot]</div><div class="n-line">Gracias, @visarronico6376. La proxima es esta.</div></div><h4>APUNTES · PEDIDO · COLD OPEN</h4><div class="n-line">Mostrar la captura. Coco puede contestar lo de la bateria.</div><div class="n-cue">GANCHO: Coco y el tricot.</div></aside></section>
+<section class="slide" style="overflow:hidden"><span class="slide-num">02</span><div class="portada-fondo" style="background-image:url(img/resenas/mega-man-x4.jpg)"></div><img class="portada-caja" style="width:30%;height:auto" src="img/resenas/mega-man-x4.jpg" alt=""><div class="portada con-caja"><div class="ep-tag">RESEÑA RETROTARRISTICA</div><div class="ep-title">MEGA MAN X4</div><div class="ep-sub">X dispara, Zero corta: dos formas de jugar la misma guerra</div></div><aside class="notas"><div class="n-pc"><h4>POR CONFIRMAR ANTES DE GRABAR</h4><div class="n-line">Fecha de Norteamerica: las fuentes se contradicen entre septiembre y octubre de 1997, decir "1997".</div><div class="n-line">Probar el codigo de la armadura final en la version que se grabe.</div><div class="n-line">No esta en la coleccion: ver de donde sale el material de juego.</div></div><div class="n-guion"><h4>GUION</h4><div class="n-line">Hoy en la reseña retrotarristica: Mega Man X4.</div><div class="n-line">Año 1997. PlayStation ya esta en las casas y Mega Man X llega a la nueva generacion.</div><div class="n-line">La portada con X y Zero, el azul y el rojo, y la promesa de dos aventuras en una.</div><div class="n-line">Hoy vemos como se hizo, de que se trata, como se juega y los trucos.</div><div class="n-line">Y la pregunta que divide la mesa: azul o rojo. Vayan pensando.</div><div class="n-line">[PAUSA: cada uno elige bando y cuenta por que]</div><div class="n-line">Miren la caja: X adelante, Zero detras con el sable, y el logo enorme. Ya con eso uno sabia que venia accion.</div><div class="n-line">El que era fan de Zero en esa epoca sintio que por fin le daban su lugar.</div><div class="n-line">[PAUSA: comentar la caja]</div><div class="n-line">Vamos por orden: ficha, contexto, historia, comparativa, como se juega, trucos, graficos y veredicto.</div></div><h4>APUNTES · PORTADA</h4><div class="n-line">La caja es la de Norteamerica. En la coleccion de Retrotarros hay Mega Man X de Super Nintendo.</div></aside></section>
+<section class="slide"><span class="slide-num">03</span><div class="ficha-detail"><div class="ficha-cart"><img src="img/resenas/mega-man-x4.jpg" alt="" onerror="this.style.display='none'"></div><div class="ficha-info"><div class="ficha-title">MEGA MAN X4</div><div class="ficha-stats"><div class="ficha-stat"><span class="lbl">CONSOLA</span><span class="val"><div class="chips"><span class="chip first"><b>PS1</b><i>1997</i></span><span class="arr">▸</span><span class="chip"><b>SATURN</b><i>1997</i></span><span class="arr">▸</span><span class="chip"><b>PC</b><i>1998</i></span></div></span></div><div class="ficha-stat"><span class="lbl">AÑO</span><span class="val">1997</span></div><div class="ficha-stat"><span class="lbl">DESARROLLADOR</span><span class="val">Capcom</span></div><div class="ficha-stat"><span class="lbl">GENERO</span><span class="val">Accion y plataformas en 2D</span></div></div><div class="ficha-owned faltan">NO ESTA EN LA COLECCION</div><div class="ficha-familia">Tenemos Mega Man X de Super Nintendo</div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Vamos a la ficha.</div><div class="n-line">Desarrollado y publicado por Capcom.</div><div class="n-line">Salio en Japon el 1 de agosto de 1997 en PlayStation y Saturn, y ese mismo año llego a America.</div><div class="n-line">En Europa salio solo en PlayStation, y en 1998 hubo version de PC.</div><div class="n-line">No tuvo version arcade.</div><div class="n-line">Los productores fueron Keiji Inafune y Yoshinori Takenaka.</div><div class="n-line">La musica es de Toshihiko Horiyama.</div><div class="n-line">Es el cuarto de la serie X.</div><div class="n-line">Si vienen de Super Nintendo, este es el primero de la serie X que muchos jugaron con disco.</div><div class="n-line">Despues llego la Mega Man X Collection a PlayStation 2 y GameCube, para quien quiera revisarlo ahi.</div></div><h4>APUNTES · FICHA</h4><div class="n-line">Fuente: Wikipedia. No tuvo arcade. Hoy esta en la Mega Man X Legacy Collection (2018).</div></aside></section>
+<section class="slide"><span class="slide-num">04</span><div class="contexto con-imagen"><img class="ctx-img" style="width:30vw;height:auto" src="img/resenas/mega-man-x4.jpg" alt=""><div class="ctx-texto"><div class="ctx-tag">CONTEXTO DE EPOCA</div><div class="ctx-year">Llegamos a <b>1997</b></div><div class="ctx-body">Fue el salto de la serie X a PlayStation y Saturn, con escenas animadas, sprites grandes y, por primera vez, la opcion de elegir a Zero como protagonista de toda la aventura.</div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">La serie X nacio en Super Nintendo en 1993 como la version mas adulta y rapida de Mega Man.</div><div class="n-line">Con las consolas de 32 bits, Capcom quiso llevarla mas lejos.</div><div class="n-line">El juego partio pensado para Saturn y despues se abrio a PlayStation.</div><div class="n-line">Sony en America no queria juegos en 2D en esa epoca, y Capcom tuvo que conseguir el permiso.</div><div class="n-line">El equipo redibujo a Zero como un espadachin, con movimientos inspirados en Street Fighter.</div><div class="n-line">Y sumaron escenas animadas hechas por el estudio Xebec.</div><div class="n-line">En Japon la version de PlayStation vendio casi doscientas mil copias en 1997.</div><div class="n-line">Hay que pensar en 1997: todo el mundo hablaba de 3D, y aca Capcom insistio con dibujo en dos dimensiones.</div><div class="n-line">Con los años esa decision se ve muy bien, porque los sprites se conservan frescos.</div><div class="n-line">Mega Man venia saliendo harto seguido, asi que necesitaban algo que se sintiera nuevo, y elegir a Zero lo fue.</div><div class="n-line">Keiji Inafune, que es de las figuras de la serie, ayudo tambien con la historia.</div><div class="n-line">En las casas el cambio de generacion se sentia fuerte: del cartucho al disco, con musica de mejor calidad y video.</div><div class="n-line">Los que venian de Super Nintendo querian ver a su heroe en la consola nueva.</div><div class="n-line">Y los que tenian PlayStation buscaban algo de accion para jugar toda la tarde.</div><div class="n-line">En ese momento las revistas eran la forma de enterarse, y las capturas se miraban una y otra vez.</div><div class="n-line">[PAUSA: que revista leian]</div><div class="n-line">La serie X ya tenia su publico fiel, y el desafio era sumar gente nueva sin perderlos.</div></div><h4>APUNTES · CONTEXTO</h4><div class="n-line">Fuente: Wikipedia.</div><div class="n-line">Recepcion, no para pantalla: buenas criticas en consola; la actuacion de voz en ingles fue muy comentada.</div><div class="n-line">TRAMA RESUMIDA (para llevar el hilo): la ciudad flotante Sky Lagoon cae, la Repliforce de General y Colonel busca independencia, y X o Zero se enfrentan a ocho Mavericks mientras Sigma maneja todo por detras.</div><div class="n-line">SPOILER, no decir sin aviso: el destino de Iris y el papel de Double.</div></aside></section>
+<section class="slide"><span class="slide-num">05</span><div class="trama con-tv"><div class="tr-tv"><div class="tarrovision tvn ancha"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 16:9</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div></div><div class="tr-lado"><div class="tr-head"><div class="tr-tag">LA TRAMA</div><div class="tr-sin">SIN SPOILERS</div></div><div class="tr-premisa">Una ciudad flotante cae, y la Repliforce se levanta para buscar la independencia de los reploids.</div><div class="tr-actos"><div class="tr-acto"><div class="tr-n">1</div><div class="tr-act-t"><div class="tr-at">EL MUNDO</div><div class="tr-atxt">Un futuro donde conviven humanos y robots que piensan.</div></div></div><div class="tr-acto"><div class="tr-n">2</div><div class="tr-act-t"><div class="tr-at">EL CONFLICTO</div><div class="tr-atxt">La Repliforce y los Maverick Hunters quedan en bandos contrarios.</div></div></div><div class="tr-acto"><div class="tr-n">3</div><div class="tr-act-t"><div class="tr-at">LA META</div><div class="tr-atxt">Vencer a los ocho Mavericks y descubrir quien mueve los hilos.</div></div></div></div><div class="tr-pers"><div class="tr-p"><b>X</b><i>el que dispara</i></div><div class="tr-p"><b>ZERO</b><i>el del sable</i></div><div class="tr-p"><b>IRIS</b><i>la aliada</i></div><div class="tr-p"><b>COLONEL</b><i>segundo de la Repliforce</i></div></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">La historia parte fuerte: una ciudad flotante se viene abajo.</div><div class="n-line">La culpa cae sobre la Repliforce, un ejercito de reploids que quiere su propio pais.</div><div class="n-line">[PAUSA: mostrar la introduccion animada]</div><div class="n-line">X y Zero son cazadores de Mavericks, y les toca ir contra ellos.</div><div class="n-line">Del otro lado estan General y Colonel, que se sienten con honor y no piensan rendirse.</div><div class="n-line">Y entre medio esta Iris, cercana a Zero, con un lazo que complica las cosas.</div><div class="n-line">Segun a quien elijas, ves la historia desde un lado u otro.</div><div class="n-line">El final es mejor que lo descubran jugando.</div><div class="n-line">Lo interesante es que los villanos no son monstruos sin motivo: la Repliforce cree que tiene razon.</div><div class="n-line">Eso le da peso a las peleas, sobre todo si eligen a Zero.</div><div class="n-line">Los jefes son animales robot, cada uno con su etapa: una araña, un pavo real, un buho, un dragon.</div><div class="n-line">Y como en toda la serie, hay alguien detras de todo que ya conocemos.</div><div class="n-line">Lo bonito de la estructura es que los dos personajes viven la misma guerra con distinta mirada.</div><div class="n-line">Por eso jugarlo dos veces no se siente como repetir.</div><div class="n-line">Fijense en como se presentan los jefes antes de pelear: cada uno tiene su razon.</div><div class="n-line">Las escenas animadas marcan los momentos fuertes, y conviene no saltarselas la primera vez.</div><div class="n-line">[PAUSA: que personaje les cae mejor]</div><div class="n-line">Y el titulo de Maverick Hunter deja claro el trabajo: perseguir a los reploids que se salen de la linea.</div></div><h4>APUNTES · LA TRAMA</h4><div class="n-line">EN CAMARA: la intro y la seleccion de personaje.</div></aside></section>
+<section class="slide cmpn"><span class="slide-num">06</span><div class="cmpn-title">COMPARATIVA</div><div class="cmpn-grid"><div class="cmpn-cell"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 01</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div><div class="tv-namebox"></div></div><div class="dual-vs cmpn-vs">VS</div><div class="cmpn-cell"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 02</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div><div class="tv-namebox"></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">La comparativa: PlayStation contra Saturn.</div><div class="n-line">El mismo juego, el mismo año, en dos consolas rivales.</div><div class="n-line">La de Saturn tiene la portada con Zero solo.</div><div class="n-line">[PAUSA: la misma etapa en las dos]</div><div class="n-line">Fijense en los colores, los efectos de transparencia y los tiempos de carga.</div><div class="n-line">Comentamos solo lo que se ve en pantalla.</div><div class="n-line">Y que nos digan cuantos aca tenian Saturn.</div><div class="n-line">Para el video, lo ideal es grabar el mismo jefe en las dos y ponerlo lado a lado.</div><div class="n-line">Luis mira la izquierda y Coco la derecha.</div><div class="n-line">[PAUSA: comentarios en vivo]</div><div class="n-line">Despues cambiamos de lado y vemos si cambia la opinion.</div><div class="n-line">Comparen primero la seleccion de etapas, que es la pantalla donde mas rato se pasa.</div><div class="n-line">Despues el disparo cargado y el sable, a ver como se ven los efectos.</div><div class="n-line">Miren tambien cuanto demora en cargar entre una pantalla y otra.</div><div class="n-line">[PAUSA: cronometrar la carga en las dos]</div><div class="n-line">Quien tenia Saturn en Chile era una especie rara y orgullosa, asi que un saludo para ellos.</div><div class="n-line">Las dos son la misma aventura, y lo importante es haberla jugado.</div></div><h4>APUNTES · COMPARATIVA</h4><div class="n-line">No afirmar diferencias tecnicas que no se vean.</div><div class="n-line">En Europa no salio la de Saturn (Wikipedia).</div></aside></section>
+<section class="slide"><span class="slide-num">07</span><div class="gp-head"><div class="gp-title">JUGABILIDAD HOY</div><div class="gp-meta">PLAYSTATION · 1997 · GAMEPLAY</div></div><div class="gp-body"><div class="gp-tv tvw"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 03</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div></div><div class="gp-side"><div class="gp-vinetas"><div class="vineta"><div class="vn">01</div><div class="vt"><div class="vtit">DOS HEROES</div><div class="vtxt">X dispara y Zero pelea con sable</div></div></div><div class="vineta"><div class="vn">02</div><div class="vt"><div class="vtit">TU ORDEN</div><div class="vtxt">Las ocho etapas se eligen como quieras</div></div></div><div class="vineta"><div class="vn">03</div><div class="vt"><div class="vtit">MEJORAS</div><div class="vtxt">Capsulas de armadura y corazones para mas vida</div></div></div></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Vamos a como se juega.</div><div class="n-line">Al comienzo eliges: X o Zero. No se cambia en la partida.</div><div class="n-line">X dispara, carga el X-Buster y copia un arma de cada jefe que vence.</div><div class="n-line">Zero pelea con el Z-Saber y aprende tecnicas, como el dash en el aire y el doble salto, sin gastar municion.</div><div class="n-line">Las ocho etapas se juegan en el orden que quieras.</div><div class="n-line">Cada jefe tiene un punto debil, asi que el orden importa harto.</div><div class="n-line">Hay un corazon escondido por etapa para alargar la barra de vida.</div><div class="n-line">Los Sub Tanks guardan energia para los momentos dificiles.</div><div class="n-line">X ademas encuentra capsulas con partes de armadura.</div><div class="n-line">[PAUSA: probar a los dos en la misma etapa]</div><div class="n-line">En algunas etapas hay motos y armaduras robot.</div><div class="n-line">El consejo: con X armen la cadena de debilidades; con Zero practiquen el salto y el corte.</div><div class="n-line">La primera partida suele ser de puro aprender patrones, y eso esta bien.</div><div class="n-line">Cuando un jefe no cae, prueben otra etapa y vuelvan con otra arma.</div><div class="n-line">Con Zero las tecnicas se activan con combinaciones, asi que conviene probarlas en una zona tranquila.</div><div class="n-line">[PAUSA: turno de Coco con Zero]</div><div class="n-line">Los espinos no perdonan, y ahi el dash bien usado salva la vida.</div><div class="n-line">Desafio para la mesa: vencer un jefe usando solo el arma basica.</div><div class="n-line">[PAUSA: intento]</div><div class="n-line">Si no sale, se muestra igual, que la gracia es que se note que lo estamos pasando bien.</div><div class="n-line">Un habito que ayuda mucho es cargar el disparo mientras uno avanza, asi siempre hay un tiro listo.</div><div class="n-line">En las paredes conviene saltar en zigzag y no apurarse.</div><div class="n-line">Cuando aparezca un precipicio, respiren antes del dash.</div><div class="n-line">El que juega con Zero tiene que acercarse, y eso lo hace mas arriesgado y tambien mas entretenido.</div><div class="n-line">[PAUSA: un jefe completo en camara]</div><div class="n-line">Comentemos que arma nueva les gusto mas y para que la usan.</div><div class="n-line">Revisar los corazones vale la pena: una barra mas larga cambia las ultimas peleas.</div><div class="n-line">Y si se quedan sin energia en un arma, no la desperdicien en enemigos chicos.</div></div><h4>APUNTES · JUGABILIDAD</h4><div class="n-line">Fuente: Wikipedia. X: armas con municion limitada. Zero no mejora armadura.</div><div class="n-line">Salto en pared, dash y corte: la base de la serie.</div><div class="n-line">Ride Chasers y Ride Armors en algunas etapas.</div></aside></section>
+<section class="slide"><span class="slide-num">08</span><div class="gp-head"><div class="gp-title">TRUCOS Y TECNICAS</div><div class="gp-meta">PLAYSTATION · 1997 · GAMEPLAY</div></div><div class="gp-body"><div class="gp-tv tvw"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 04</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div></div><div class="gp-side"><div class="gp-vinetas"><div class="vineta"><div class="vn">01</div><div class="vt"><div class="vtit">CADENA DE DEBILIDADES</div><div class="vtxt">Cada arma nueva le pega fuerte a otro jefe</div></div></div><div class="vineta"><div class="vn">02</div><div class="vt"><div class="vtit">ARMADURA FINAL</div><div class="vtxt">Con un codigo al elegir a X se obtiene la armadura completa</div></div></div><div class="vineta"><div class="vn">03</div><div class="vt"><div class="vtit">SOUL BODY Y COMPAÑIA</div><div class="vtxt">Pavo real con Soul Body, buho con Aiming Laser, dragon con Double Cyclone</div></div></div></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Vamos con los trucos.</div><div class="n-line">Primero la tecnica de siempre: la cadena de debilidades. El arma de un jefe es la kriptonita de otro.</div><div class="n-line">El pavo real cibernetico sufre con Soul Body. El buho con Aiming Laser. El dragon con Double Cyclone.</div><div class="n-line">La araña cae con Twin Slasher, y hasta se le puede cortar la tela.</div><div class="n-line">El caballo de batalla es partir por el que se les haga mas facil y seguir la cadena.</div><div class="n-line">[PAUSA: mostrar un jefe con su debilidad]</div><div class="n-line">Segundo, el codigo famoso: en la pantalla de seleccion, con X marcado, Circulo dos veces, Izquierda seis veces, dejar apretados L1 y R2 y Start.</div><div class="n-line">Aparece la armadura final, con un ataque especial sin gasto de energia.</div><div class="n-line">[PAUSA: probar el codigo]</div><div class="n-line">Cuentanos si lo conocian o lo aprendieron en el recreo.</div></div><h4>APUNTES · TRUCOS Y TECNICAS</h4><div class="n-line">Debilidades con X: Web Spider Twin Slasher; Split Mushroom Lightning Web; Cyber Peacock Soul Body; Storm Owl Aiming Laser; Magma Dragoon Double Cyclone; Jet Stingray Frost Tower; Slash Beast Ground Hunter; Frost Walrus Rising Fire (PSU y GameRevolution).</div><div class="n-line">Armadura final, PlayStation: en la seleccion, sobre X, Circulo dos veces, Izquierda seis veces, mantener L1 y R2 y apretar Start (MMHP; GameRevolution da la version de Saturn equivalente).</div><div class="n-cue">Mostrar el codigo en la pantalla de seleccion.</div></aside></section>
+<section class="slide"><span class="slide-num">09</span><div class="gp-head"><div class="gp-title">GRAFICOS Y SONIDO HOY</div><div class="gp-meta">PLAYSTATION · 1997 · GAMEPLAY</div></div><div class="gp-body"><div class="gp-tv tvw"><div class="tarrovision tvn cuatro3"><div class="tv-controls-top"><span class="tv-led"></span><span class="tv-brand">TARROVISION</span><span class="tv-channel">CH 05</span></div><div class="tv-screen"><div class="tv-screen-inner"><div class="tv-noscreen"><div class="tv-bars"></div><div class="tv-noscreen-big">NO SIGNAL</div><div class="tv-noscreen-sub">Inserta gameplay aqui &middot; 4:3</div></div><i class="tv-c tl"></i><i class="tv-c tr"></i><i class="tv-c bl"></i><i class="tv-c br"></i></div></div><div class="tv-controls-bottom"><div class="tv-knob"></div><div class="tv-knob cy"></div><div class="tv-speaker"></div><div class="tv-power"></div></div></div></div><div class="gp-side"><div class="gp-dato"><span class="lbl">EL DATO</span>Sprites animados con mucho detalle, escenas de dibujo animado y musica con ritmo.</div><div class="gp-compositor"><div class="gc-lbl">BANDA SONORA</div><div class="gc-txt">Toshihiko Horiyama</div></div></div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Vamos con los graficos y el sonido.</div><div class="n-line">Los sprites son grandes y se mueven con harta animacion.</div><div class="n-line">Los fondos tienen profundidad y cada etapa su personalidad: selva, nieve, ciudad cibernetica.</div><div class="n-line">Las escenas animadas fueron un lujo para la serie.</div><div class="n-line">[PAUSA: una escena animada]</div><div class="n-line">En la version japonesa los temas de apertura y cierre los canta Yukie Nakama.</div><div class="n-line">La musica de Horiyama empuja a seguir corriendo.</div><div class="n-line">Coco, esto es doble pedal.</div><div class="n-line">Escuchen la seleccion de etapas, que es de esas musicas que uno deja sonando.</div><div class="n-line">[PAUSA: solo audio]</div><div class="n-line">En una tele antigua los pixeles se suavizan, y en una moderna se aprecia el detalle del dibujo.</div><div class="n-line">Comparen como se mueve el pelo de Zero y la armadura de X: la animacion cuida esos detalles.</div><div class="n-line">Las explosiones al vencer un jefe son de las que uno espera.</div><div class="n-line">[PAUSA: cada uno elige su etapa favorita]</div><div class="n-line">Y si recuerdan el menu de armas, con sus colores, cuentenlo.</div></div><h4>APUNTES · GRAFICOS Y SONIDO</h4><div class="n-line">Canciones de Yukie Nakama (Wikipedia).</div><div class="n-line">IDEA DE SHORT: el mismo jefe con X y con Zero.</div></aside></section>
+<section class="slide"><span class="slide-num">10</span><div class="veredicto"><div class="ver-pre">VEREDICTO RETROTARROS</div><div class="ver-tag">JUEGAZO</div><div class="ver-escala"><div class="ver-pill">IMPRESCINDIBLE</div><div class="ver-pill on">JUEGAZO</div><div class="ver-pill">MEMORABLE</div><div class="ver-pill">COLECCIONABLE</div></div><div class="ver-resumen">Accion rapida, dos personajes que se sienten distintos y muchas ganas de repetirlo con el otro. De lo mas querido de la serie X.</div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Llegamos al veredicto.</div><div class="n-line">Mega Man X4 da dos juegos en uno, con control preciso y ritmo altisimo.</div><div class="n-line">Uno lo termina con X y altiro quiere probar con Zero.</div><div class="n-line">Antes de cerrar, una frase cada uno.</div><div class="n-line">Y la pregunta: con cual deberia partir alguien nuevo.</div><div class="n-line">Repasemos rapido: lo mejor de la historia, del control y del sonido.</div><div class="n-line">[PAUSA: una frase de Luis y una de Coco]</div><div class="n-line">Para quien lo recomendarian: para el que quiere un desafio justo y con estilo.</div><div class="n-line">Nuestro veredicto: JUEGAZO.</div></div><h4>APUNTES · VEREDICTO</h4><div class="n-line">JUEGAZO; cambiar antes de grabar si no estan de acuerdo.</div><div class="n-line">Pregunta: '¿X o Zero?'</div></aside></section>
+<section class="slide"><span class="slide-num">11</span><div class="divider"><div class="pre mg">RETROTARROS</div><div class="title mg">SUSCRIBETE</div><div class="sub">Activa la campana para no perderte la proxima reseña. ¿Que juego quieres que revisemos? Comenta abajo.</div></div><aside class="notas"><div class="n-guion"><h4>GUION</h4><div class="n-line">Gracias, @visarronico6376. Cumplido.</div><div class="n-line">Cuentanos en los comentarios: X o Zero.</div><div class="n-line">Si te gusto, suscribete y activa la campana.</div><div class="n-line">Y como siempre, los pedidos se leen, dejenlos abajo.</div><div class="n-line">Si tienen el disco original, mandennos la foto.</div><div class="n-line">Y cuentennos que jefe les costo mas.</div><div class="n-line">Nos vemos en la proxima reseña retrotarristica.</div></div><h4>APUNTES · CIERRE</h4><div class="n-line">Proxima reseña: se completa despues de grabar.</div></aside></section>
+</div><nav class="footer"><button class="nav-btn" id="prevBtn">◀ ANTERIOR</button><div class="nav-center"><div class="nav-counter" id="counter">01 / 07</div><div class="nav-progress"><div class="bar" id="bar"></div></div></div><div class="nav-hint">← → NAVEGAR</div><button class="nav-btn" id="nextBtn">SIGUIENTE ▶</button></nav><script>
+const slides=document.querySelectorAll('.slide');const prevBtn=document.getElementById('prevBtn');
+const nextBtn=document.getElementById('nextBtn');const counter=document.getElementById('counter');const bar=document.getElementById('bar');
+let current=0;const total=slides.length;function pad(n){return String(n).padStart(2,'0')}
+function go(i){if(i<0||i>=total)return;slides[current].classList.remove('active');current=i;slides[current].classList.add('active');
+prevBtn.disabled=current===0;nextBtn.disabled=current===total-1;counter.textContent=pad(current+1)+' / '+pad(total);bar.style.width=((current+1)/total*100)+'%'}
+prevBtn.addEventListener('click',()=>go(current-1));nextBtn.addEventListener('click',()=>go(current+1));
+// Click en el deck: mitad derecha avanza, mitad izquierda retrocede (util grabando:
+// no hay que apuntar al boton chico). No cambia de slide si el click fue dentro
+// del panel de notas (para poder hacer scroll/leer sin querer cambiar de slide).
+document.getElementById('deck').addEventListener('click',(e)=>{
+  if(e.target.closest('.notas'))return;
+  if(e.clientX<window.innerWidth/2)go(current-1);else go(current+1);
+});
+document.addEventListener('keydown',e=>{
+  if(e.key==='ArrowRight'||e.key===' '){e.preventDefault();go(current+1)}
+  if(e.key==='ArrowLeft'){e.preventDefault();go(current-1)}
+  if(e.key==='Home'){go(0)}
+  if(e.key==='End'){go(total-1)}
+  if(e.key==='n'||e.key==='N'){toggleRead()}
+});
+function toggleRead(){document.body.classList.toggle('read-mode')}
+document.getElementById('notasToggle').addEventListener('click',toggleRead);
+go(0);
+</script></body></html>
