@@ -57,6 +57,7 @@ from pathlib import Path
 import tarrovision as TV
 import comparativa as CMP
 from resena_lint import ESCALA_VEREDICTO, formatear, revisar
+import ficha as FICHA
 from resena_teleprompter import generar_teleprompter, tiene_guion
 
 REPO = Path(__file__).resolve().parent.parent
@@ -916,6 +917,10 @@ def generar_resena(data: dict, out_slug: str, lint: bool = True, teleprompter: b
         '<button class="nav-btn" id="nextBtn">SIGUIENTE ▶</button></nav>'
         f'<script>{SCRIPT}</script></body></html>'
     )
+    # Ficha ampliada (Luis 2026-12-30): mismo parche que usa scripts/ficha.py en decks ya armados.
+    ficha = data.get("ficha") or FICHA.cargar().get(out_slug)
+    if ficha:
+        html = FICHA.parchar_html(html, ficha)[0]
     out_dir = REPO / "studio" / "resenas"
     out_dir.mkdir(parents=True, exist_ok=True)
     out = out_dir / f"{out_slug}.html"
