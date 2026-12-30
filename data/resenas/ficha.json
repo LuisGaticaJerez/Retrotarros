@@ -1,0 +1,23 @@
+{
+ "resena-medal-of-honor-allied-assault-pedido": {
+  "lanzamiento": "22 de enero de 2002 (Norteamerica)",
+  "publicado_por": "Electronic Arts",
+  "direccion": ["LIDER DEL EQUIPO", "Vince Zampella"],
+  "musica": "Michael Giacchino",
+  "jugadores": "1, con multijugador",
+  "hardware": {"titulo": "LO QUE PEDIA TU PC EN 2002", "items": [["PENTIUM 450", "MHz, o Athlon 500"], ["128 MB", "de RAM en Windows 98"], ["1,2 GB", "de disco"], ["16 MB", "de video"], ["CD 8X", "o DVD"]]},
+  "notas": ["Requisitos minimos: Pentium 450 MHz o Athlon 500, 128 MB de RAM (256 MB en Windows 2000 o XP), video de 16 MB, 1,2 GB de disco y unidad 8x."],
+  "fuentes": ["https://en.wikipedia.org/wiki/Medal_of_Honor:_Spearhead", "https://gamesystemrequirements.com/game/medal-of-honor-allied-assault", "https://www.systemrequirementslab.com/cyri/requirements/medal-of-honor-allied-assault/10539"]
+ },
+ "resena-the-lion-king-pedido": {
+  "lanzamiento": "9 de noviembre de 1994 (Norteamerica)",
+  "publicado_por": "Virgin Interactive",
+  "direccion": ["DIRECCION", "Louis Castle"],
+  "musica": "Frank Klepacki, Matt Furniss y otros",
+  "jugadores": "1",
+  "hardware": {"titulo": "DENTRO DEL CARTUCHO DE SNES", "items": [["24 MEGAS", "3 MB de memoria"], ["SIN CHIP", "extra"], ["SIN PILA", "no guarda partida"]]},
+  "copia": "Cartucho suelto de SNES",
+  "notas": ["Cartucho de SNES: 24 megas (3 MB), sin chip extra y sin memoria de guardado."],
+  "fuentes": ["https://en.wikipedia.org/wiki/The_Lion_King_(video_game)", "https://datacrystal.tcrf.net/wiki/The_Lion_King_(SNES)", "https://snescentral.com/article.php?id=0442"]
+ }
+}
